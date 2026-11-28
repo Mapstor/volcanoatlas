@@ -1,0 +1,290 @@
+{
+ "slug": "mayon",
+ "volcano_number": 273030,
+ "name": "Mayon",
+ "country": "Philippines",
+ "title": "Mayon Volcano: Eruption Now, Alert Level, Deaths & Height",
+ "description": "Mayon in the Philippines is listed as erupting since January 2026: its alert level as read in November 2026, the danger zone, the deaths on record, height.",
+ "h1": "Mayon Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1616
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "lava flows and ash bursts at the summit",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Alert Level 3.** PHIVOLCS’s monitoring page, read on {read_date}, showed Mayon at Alert Level 3: magma is close to the crater.[[phivolcs]] The level went from 2 to 3 after a moderately explosive eruption on October 30, 2026, and everyone living within 3.7 miles (6 km) of the summit was ordered to leave.[[pna1103]][[pna1104b]]",
+ "lede": "Mayon is a symmetrical cone above the Albay Gulf in the Philippines, and the Smithsonian calls it the country’s most active volcano. It has been erupting since January 6, 2026, by the Smithsonian’s list: lava ran down three gullies, the alert came down in August, and a moderately explosive eruption on October 30 sent it up to Level 3 and the people living in the danger zone out of their homes. By NOAA’s counts, mudflows set off by typhoons, with no eruption under way, have killed more people here than the eruptions have. Below: its status now, the eruption of 2026, the deaths on record, the dangers, the earlier eruptions, its height and every eruption on record.",
+ "answer": "**Mayon is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update.[[gvp]] The Philippine volcano agency, PHIVOLCS, had the volcano at **Alert Level 3**, on a scale from 0 to 5, when its page was read on {read_date}.[[phivolcs]][[gvp]] Mayon is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1600,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1814.1,
+    "label": "1814"
+   },
+   {
+    "year": 1897.4,
+    "label": "1897"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The two oldest eruptions lie off the left edge. The raised stretch at the right edge is the eruption the list has as continuing since {cur_since}."
+ },
+ "section": {
+  "kind": "land",
+  "note": "a symmetrical cone",
+  "crater": "summit crater",
+  "crater_share": 0.05,
+  "caption": "Mayon cut open. The summit height and the land around the volcano are to scale; the outline and the crater are schematic.[[gvp]][[etopo]] The Smithsonian describes steep upper slopes capped by a small summit crater.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mayon?",
+   "map": true,
+   "paras": [
+    "In Albay province in southeastern Luzon, in the [Philippines](/volcanoes-in-philippines).[[gvp]][[pna1103]] Mayon rises above the Albay Gulf northwest of Legazpi City, and the Smithsonian places it at {coords}.[[gvp]]",
+    "It is one of {n_country} volcanoes in the Philippines on the Smithsonian’s Holocene list; [Taal](/volcano/taal), [Pinatubo](/volcano/pinatubo), [Kanlaon](/volcano/kanlaon) and [Bulusan](/volcano/bulusan) are four others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mayon erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]]",
+    "PHIVOLCS had the volcano at **Alert Level 3** when its page was read on {read_date}. The scale runs from 0 to 5.[[gvp]] At Level 3, the page says, magma is close to the crater, and an eruption is possible within weeks if the unrest keeps growing.[[phivolcs]] The Philippine News Agency words the level as an increased tendency toward a hazardous eruption.[[pna1104b]]",
+    "The level has gone down and up this year. PHIVOLCS lowered it to 2 on August 5, 2026.[[pna0818]] It went from 2 to 3 after a moderately explosive eruption on October 30, and it was still at 3 after a burst of ash on November 3.[[pna1103]][[pna1104a]]",
+    "One source differs. The Smithsonian’s weekly report for November 12 to 18, 2026 gives Alert Level 2.[[gvp]] PHIVOLCS’s own page showed Level 3 on {read_date}, and this page follows the agency. The level can change at any time; the agency’s page has the one in force.[[phivolcs]]"
+   ]
+  },
+  {
+   "id": "2026",
+   "h": "What has happened in Mayon’s eruption of 2026?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption on the Smithsonian’s list began on {cur_since}.[[gvp]] By mid-August lava had run 2.4 miles (3.8 km) down the Basud gully, 2 miles (3.2 km) down the Bonga gully and 1.7 miles (2.7 km) down the Mi-isi gully.[[pna0818]]",
+    "PHIVOLCS lowered the alert to Level 2 on August 5. Twelve days later the volcano gave off 8,393 tons of sulfur dioxide in a day, the most since the gas began to fall on July 16, and the agency warned that the eruption could pick up again.[[pna0818]]",
+    "The eruption was still going in October. The Smithsonian’s report for October 8 to 14 has 6 to 14 volcanic earthquakes a day and one small burst at the summit, at 3:18 a.m. on October 11, with ash to 1,600 ft (500 m).[[gvp]]",
+    "October 30 brought what the Philippine News Agency calls a moderately explosive eruption. Ash fell on several towns, most of it on Guinobatan. The governor of Albay ordered everyone out of the permanent danger zone and suspended classes across the province.[[pna1103]][[pna1104b]]",
+    "At 8:22 a.m. on November 3 a burst at the summit crater sent a plume 5,200 ft (1,600 m) up.[[pna1104a]] By November 4, 525 families, 1,729 people in all, were out of their homes, most of them in 11 evacuation centers.[[pna1104b]]",
+    "The Smithsonian’s report for November 12 to 18 lists 8 to 20 volcanic earthquakes a day and small bursts at the summit on November 11 and 12.[[gvp]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Mayon killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n} entries** for Mayon, from {noaa_first} to {noaa_last}. Of those, {noaa_fatal_word} give a count of deaths, {noaa_deaths} in all, and {noaa_described_word} more record deaths without a number.[[noaa]]",
+    "Most of the counted deaths came from mud, with no eruption under way. Four entries are mudflows set off by a typhoon or heavy rain: 49 dead in 1766, 1,500 in 1875, at least 200 in 1981 and 1,266 dead or missing on November 30, 2006. Together that is 3,015 of the {noaa_deaths}.[[noaa]]",
+    "The mudflows of 2006 came two months after an eruption had ended. Typhoon Durian set loose material on the flanks, and the mudflows buried houses under about 5 ft (1.5 m) of debris and mud. Two weeks later the Smithsonian’s Bulletin had 720 people killed and 762 missing.[[gvp]]",
+    "The deadliest eruption on the list is that of February 1, 1814, with 1,200 deaths. NOAA’s note says later work points to pyroclastic flows, more than mudflows, as the main cause; the town of Budiao was destroyed and Camalig was destroyed and burned.[[noaa]]",
+    "Among the other entries: 350 dead in 1897, burned or suffocated by hot clouds of ash; 75 killed by a pyroclastic flow on the southeast flank on February 2, 1993; and five climbers killed near the summit on May 7, 2013, when a steam explosion threw large blocks at them.[[noaa]][[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Mayon dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow PHIVOLCS and the local disaster offices in Albay.",
+   "paras": [
+    "Yes. The Smithsonian calls it the most active volcano of the Philippines. Its pyroclastic density currents and mudflows have often swept down the roughly 40 ravines that run from the summit and damaged the populated lowlands.[[gvp]]",
+    "A permanent danger zone with a radius of 3.7 miles (6 km) surrounds the summit.[[pna1104a]] In the eruptions of 2000, 2001 and 2006 the zone was widened on the southeast side to 4.3 or 5 miles (7 or 8 km).[[gvp]]",
+    "In 2018 pyroclastic density currents ran more than 3 miles (5 km) from the summit, and more than 50,000 people had moved to shelters by January 23.[[gvp]]",
+    "Rain is a danger of its own, as the deaths on record show. In August 2026 PHIVOLCS warned of mudflows along the channels that drain the volcano in heavy rain.[[pna0818]]"
+   ]
+  },
+  {
+   "id": "past",
+   "h": "What happened in Mayon’s earlier eruptions?",
+   "paras": [
+    "The Smithsonian rates two eruptions VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index), the highest on Mayon’s record: 1814 and, with a question mark, 1897.[[gvp]]",
+    "The eruption of 2018 began with a steam explosion at 4:21 p.m. on January 13 that sent ash 8,200 ft (2,500 m) above the summit. The alert reached Level 4 after January 22, and lava fountains rose as high as 2,300 ft (700 m). The alert came down to 3 on March 6 and to 2 on March 29.[[gvp]]",
+    "In the eruption that began on December 14, 2009 the alert reached Level 4 on December 20, and more than 47,000 people were ordered to leave for nearly three weeks.[[gvp]]",
+    "In 2006 lava flowed from July 13 to October 1 and reached 4.2 miles (6.8 km) to the southeast by August 18; the alert stood at Level 4 from August 6 to September 11.[[gvp]]",
+    "The eruption before the present one ran from {prev_start} to {prev_end}, by the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mayon erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, the year its written record begins.[[gvp]]",
+    "From {counted_from} to the list’s last update the volcano was erupting on {share} percent of the days, by the list’s dates.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mayon, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Mayon as a stratovolcano of {rock}. It describes the volcano as symmetrical, with steep upper slopes capped by a small summit crater, and says its eruptions come mostly from one central conduit.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mayon’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Mayon has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The eruption of 2026 in two numbers",
+ "callouts": [
+  {
+   "number": "1,729",
+   "unit": "people",
+   "text": "Out of their homes by November 4, 2026, after the alert went up to Level 3.",
+   "source": "Source: Philippine News Agency.[[pna1104b]]"
+  },
+  {
+   "number": "2.4",
+   "unit": "miles",
+   "text": "Length of the longest lava flow by mid-August 2026, in the Basud gully (3.8 km).",
+   "source": "Source: Philippine News Agency, relaying PHIVOLCS.[[pna0818]]"
+  }
+ ],
+ "faq_h": "Mayon questions and answers",
+ "faq": [
+  [
+   "Is Mayon erupting now?",
+   "By the Smithsonian’s list, yes: the eruption began on {cur_since} and was continuing at the list’s last update, on {cur_last}. PHIVOLCS had the volcano at Alert Level 3 on {read_date}."
+  ],
+  [
+   "What is Mayon’s alert level?",
+   "Alert Level 3, on a scale from 0 to 5, when PHIVOLCS’s page was read on {read_date}. The level went from 2 to 3 after a moderately explosive eruption on October 30, 2026. It can change at any time; the agency’s page has the one in force."
+  ],
+  [
+   "How big is the danger zone around Mayon?",
+   "The permanent danger zone has a radius of 3.7 miles (6 km). After the eruption of October 30, 2026 everyone living inside it was ordered to leave."
+  ],
+  [
+   "What was Mayon’s deadliest eruption?",
+   "The eruption of February 1, 1814, with 1,200 deaths on NOAA’s list. Two mudflow disasters with no eruption under way killed more: 1,500 people in 1875 and 1,266 dead or missing in 2006."
+  ],
+  [
+   "Is Mayon a perfect cone?",
+   "The Smithsonian describes it as symmetrical, with steep upper slopes capped by a small summit crater. Its eruptions come mostly from one central conduit."
+  ],
+  [
+   "How tall is Mayon?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian."
+  ],
+  [
+   "Where is Mayon?",
+   "In Albay province in southeastern Luzon, in the Philippines, above the Albay Gulf northwest of Legazpi City."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Mayon record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=273030"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "phivolcs",
+   "publisher": "DOST-PHIVOLCS, GeoRisk Philippines",
+   "title": "HazardHunterPH: volcano monitoring, alert levels",
+   "url": "https://hazardhunter.georisk.gov.ph/monitoring/volcano"
+  },
+  {
+   "id": "pna1103",
+   "publisher": "Philippine News Agency",
+   "title": "Gov’t agencies provide immediate response to Mayon eruption-affected LGUs (November 3, 2026)",
+   "url": "https://www.pna.gov.ph/article/govt-agencies-provide-immediate-response-to-mayon-eruption-affected-lgus"
+  },
+  {
+   "id": "pna1104a",
+   "publisher": "Philippine News Agency",
+   "title": "Mayon emits 1.6-km ash plume; Alert Level 3 remains (November 4, 2026)",
+   "url": "https://www.pna.gov.ph/article/mayon-emits-16-km-ash-plume-alert-level-3-remains"
+  },
+  {
+   "id": "pna1104b",
+   "publisher": "Philippine News Agency",
+   "title": "DSWD Bicol sustains aid to 525 families displaced by Mayon unrest (November 4, 2026)",
+   "url": "https://www.pna.gov.ph/article/dswd-bicol-sustains-aid-to-525-families-displaced-by-mayon-unrest"
+  },
+  {
+   "id": "pna0818",
+   "publisher": "Philippine News Agency",
+   "title": "Mayon SO2 emission spikes to over 8K tons/day; renewed unrest possible (August 18, 2026)",
+   "url": "https://www.pna.gov.ph/articles/1282108"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "**3,015 deaths from mudflows:** 49 + 1,500 + 200 + 1,266, the four NOAA entries whose notes name a typhoon or heavy rain and no eruption (1766, 1875, 1981, 2006). NOAA’s figure for 1981 is “at least 200”.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time. Earlier eruptions on the list often lack an end date.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet and miles are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "January 6, 2026",
+  "cur_last": "November 11, 2026",
+  "prev_start": "May 30",
+  "prev_end": "July 18, 2024",
+  "n_all": "66",
+  "n_since": "64",
+  "since_year": "1616",
+  "n_written": "64",
+  "n_rc": "2",
+  "n_unconfirmed": "3",
+  "max_vei": "4",
+  "n_vei4": "2",
+  "noaa_n": "19",
+  "noaa_first": "1766",
+  "noaa_last": "2018",
+  "noaa_deaths": "4,704",
+  "noaa_fatal_count": "13",
+  "noaa_described_count": "5",
+  "worst_deaths": "1,500",
+  "worst_date": "1875",
+  "counted_from": "February 21, 2006",
+  "share": "21",
+  "summit_m": "2,462",
+  "summit_ft": "8,077",
+  "ground_m": "100",
+  "rise_m": "2,350",
+  "coords": "13.257°N, 123.685°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "oldest": "3100 BCE"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
