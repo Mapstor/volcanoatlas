@@ -212,6 +212,12 @@ export interface RecordProfile {
     ice_label?: string;
     /** Land: what the bottom line is called when the volcano rises from water ("sea level" when left out). */
     baseline?: string;
+    /**
+     * Land, with `baseline`: the named water lies so little above the sea that the drawing cannot show the difference
+     * (Lake Taal, 3 m). The summit label then stays "above sea level", as the source gives the height, and the
+     * caption has to say how high the water lies.
+     */
+    baseline_at_sea?: boolean;
     /** Land, rising from water: no waves are drawn (frozen sea). */
     still_water?: boolean;
     /**
@@ -706,6 +712,7 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   const seamount = profile.section.seamount;
   const rows = profile.section.rows;
   if (rows !== undefined && (profile.section.kind !== 'land' || ![3, 5, 7].includes(rows))) throw new Error(`record profile ${profile.slug}: section.rows is 3, 5 or 7 and belongs to the land drawing`);
+  if (profile.section.baseline_at_sea && (!profile.section.baseline || profile.facts.ground)) throw new Error(`record profile ${profile.slug}: section.baseline_at_sea needs section.baseline and a volcano drawn rising from water (no facts.ground)`);
   if (rows !== undefined && (profile.section.crater || profile.section.crater_share || profile.section.crater_depth_m !== undefined || profile.section.dome_m || profile.section.former || profile.section.ice_from_m !== undefined)) throw new Error(`record profile ${profile.slug}: section.rows cannot be combined with a crater, a dome, an ice line or an earlier summit`);
   if ((profile.section.kind === 'seamount') !== Boolean(seamount)) throw new Error(`record profile ${profile.slug}: section.kind "seamount" and section.seamount go together`);
   // a top under the sea is printed as a depth ("111 ft (34 m) below sea level"), never as a height with a minus sign

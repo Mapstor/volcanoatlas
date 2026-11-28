@@ -535,7 +535,8 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   const label =
     `Section drawing of ${profile.name}: the summit is ${fmt(summit)} m above sea level` +
     (data.ground ? `, and the land around the volcano is at about ${fmt(ground)} m, so it stands about ${riseM} m above its surroundings` : '') +
-    (rows ? '. The volcano is drawn as a row of small cones on a low lava field' : '') +
+    (rows ? `. The volcano is drawn as a row of small cones on a low ${onWater && sec.baseline ? 'island' : 'lava field'}` : '') +
+    (onWater && sec.baseline ? `. It rises from ${sec.baseline}` : '') +
     (former ? `. A dashed outline shows the earlier summit at ${fmt(former.m)} m` : '') +
     (cut ? '. The land under the volcano is cut short in the drawing' : '') +
     '.';
@@ -623,7 +624,7 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
       <text x={xa + 12} y={summitY - 12 - line * (shortLabel ? 1 : 2)} fontSize={bold} fontWeight={700} fill={PAL.ink}>{fmt(summitFt)} ft</text>
       <text x={xa + 12} y={summitY - 11 - (shortLabel ? 0 : line)} fontSize={fs} fill={PAL.ink}>({fmt(summit)} m)</text>
       {!shortLabel && (
-        <text x={xa + 12} y={summitY - 10} fontSize={fs} fill={PAL.ink}>above {onWater && sec.baseline ? 'the water' : 'sea level'}</text>
+        <text x={xa + 12} y={summitY - 10} fontSize={fs} fill={PAL.ink}>above {onWater && sec.baseline && !sec.baseline_at_sea ? 'the water' : 'sea level'}</text>
       )}
 
       {/* summit above the land around it */}
