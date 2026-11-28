@@ -427,7 +427,8 @@ export function eruptionStats(volcanoNumber: number | string): EruptionStats {
     lastEndQuestioned: Boolean(over && over.edmod === '?' && precisionOf(over.edunc) === 'day'),
     lastYearOnly: newest && !over && !newest.emod && !newest.smod && newest.sy > 0 && !newest.sunc ? (newest.ey || newest.sy) : null,
     lastYearMargin: newest && !over && !newest.emod && !newest.smod && (!newest.sm || precisionOf(newest.sdunc) === 'year') && !newest.ey && newest.sunc ? { year: newest.sy, margin: newest.sunc } : null,
-    lastYearQuestioned: newest && !over && !newest.emod && newest.smod === '?' && !newest.sm && !newest.ey && !newest.sunc ? newest.sy : null,
+    // a questioned year the list stores with a mid-year placeholder date and a day uncertainty of half a year counts too (Taranaki: "1800 ?")
+    lastYearQuestioned: newest && !over && !newest.emod && newest.smod === '?' && (!newest.sm || precisionOf(newest.sdunc) === 'year') && !newest.ey && !newest.sunc ? newest.sy : null,
     current,
     currentStart,
     currentLast,

@@ -1,0 +1,295 @@
+{
+ "slug": "tongariro",
+ "volcano_number": 241080,
+ "name": "Tongariro",
+ "country": "New Zealand",
+ "title": "Tongariro Volcano: Last Eruption, Alert Level, Ngauruhoe",
+ "description": "Tongariro, New Zealand: GeoNet’s Alert Level 0, the Te Maari eruptions of 2012, Ngauruhoe’s last eruption, the Alpine Crossing’s hazard zone, its record.",
+ "h1": "Tongariro",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1839
+ },
+ "vents": {
+  "ngauruhoe": "Ngauruhoe",
+  "temaari": "Te Ma+ri",
+  "red": "Red Crater"
+ },
+ "big": {
+  "line": "Last eruption: {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "from the Te Maari craters",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 0, on New Zealand’s scale of 0 to 5.** GeoNet’s page for Tongariro showed Level 0, no volcanic unrest, and aviation color code green when it was read on {read_date}; its page for Ngauruhoe, the cone on Tongariro’s south end, showed the same.[[geonetabout]][[geonetnga]] An eruption may occur at any level, GeoNet adds.[[geonetval]]",
+ "lede": "Tongariro is a cluster of volcanic cones and craters on New Zealand’s North Island, and the Tongariro Alpine Crossing runs through its hazard zone. Its last eruptions came from the Te Maari craters in 2012. Its youngest cone, Ngauruhoe, erupted dozens of times in the 19th and 20th centuries and has been quiet since the 1970s. Below: its state now, the eruptions of 2012, Ngauruhoe, the dangers and every eruption on record.",
+ "answer": "**Tongariro is not erupting.** Its last eruption was on **{last_end}**, a blast of less than five minutes from the Upper Te Maari crater; a larger one had come from the same crater on August 6 that year.[[gvp]][[geonet2012]] GeoNet keeps Tongariro and its cone Ngauruhoe at **Volcanic Alert Level 0**, no volcanic unrest.[[geonetabout]][[geonetnga]] The Smithsonian gives the summit as **{summit_ft} ft ({summit_m} m)**.[[gvp]]",
+ "timeline": {
+  "from": 1835,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1839.12,
+    "label": "1839"
+   },
+   {
+    "year": 1896.87,
+    "label": "1896"
+   },
+   {
+    "year": 1954.36,
+    "label": "1954"
+   },
+   {
+    "year": 1975.12,
+    "label": "1975"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The list files the eruptions of Ngauruhoe, Red Crater and the Te Maari craters under Tongariro. The {n_dated} older eruptions, dated from deposits, lie off the left edge, and eruptions known only by their start show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "many cones, one volcano",
+  "caption": "Tongariro as a simple outline. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid. The outline is schematic and shows one cone where the volcano has many.[[gvp]][[etopo]]"
+ },
+ "map_zoom": 11,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Tongariro?",
+   "map": true,
+   "paras": [
+    "On New Zealand’s North Island, in Tongariro National Park, which it shares with [Ruapehu](/volcano/ruapehu) to the south.[[doc]][[gnsnga]] The Smithsonian places it at {coords}.[[gvp]]",
+    "It is a complex of cones and craters, formed by eruptions from at least 12 vents over more than 275,000 years.[[gnsfact]] GeoNet names Te Māri, Emerald Lakes, North Crater and Red Crater as its active vents, and Ngauruhoe, the youngest and largest cone, has grown on its south end.[[geonetabout]][[geonetnga]]",
+    "The park was given to the nation in 1887 by the Māori chief Te Heuheu Tukino IV.[[gnsfact]] Tongariro is one of {n_country} volcanoes in [New Zealand](/volcanoes-in-new-zealand) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Tongariro erupting now?",
+   "paras": [
+    "No. GeoNet’s pages for Tongariro and for Ngauruhoe both showed Volcanic Alert Level 0, no volcanic unrest, and aviation color code green on {read_date}.[[geonetabout]][[geonetnga]]",
+    "Level 0 is the lowest step of New Zealand’s scale of 0 to 5. The hazards at that level are those of any volcanic ground: hot springs and steam, gas, earthquakes and landslides. An eruption may still occur at any level, GeoNet warns.[[geonetval]]",
+    "The Department of Conservation, which looks after the park, had no added advice for Tongariro at that level when its page was read on {read_date}.[[doc]]"
+   ]
+  },
+  {
+   "id": "2012",
+   "h": "What happened at Te Maari in 2012?",
+   "aside": "callouts",
+   "paras": [
+    "Tongariro’s last two eruptions came from the Upper Te Maari crater.[[gvp]][[geonet2012]] There were signs first: three swarms of earthquakes in July 2012, and GeoNet raised the alert level to 1 on July 20.[[geonet2012]]",
+    "The first eruption began at 11:52 p.m. on August 6, 2012, with lightning, rumbling and explosions. The ash cloud rose more than 7 miles (12 km), and ash fell as far away as Hawke’s Bay.[[geonet2012]]",
+    "About 13,000 blocks of rock, from 4 inches to 10 ft (10 cm to 3 m) across, were thrown out. They damaged a stretch of the Tongariro Alpine Crossing and left holes in the roof and floor of Ketetahi Hut, about a mile (1.5 km) away. Part of the crater’s flank collapsed, and a flow of debris ran down a valley to the west.[[geonet2012]]",
+    "The second eruption, at 1:25 p.m. on {last_end}, lasted less than five minutes. Its ash reached about 2 to 2.5 miles (3 to 4 km) and could be seen from Taupō.[[geonet2012]][[gvp]] They were the first eruptions from Te Maari since the 1890s.[[geonet2012]][[gvp]]"
+   ]
+  },
+  {
+   "id": "ngauruhoe",
+   "h": "When did Ngauruhoe last erupt?",
+   "paras": [
+    "Ngauruhoe is Tongariro’s youngest and largest cone, about 7,000 years old, and at 7,516 ft (2,291 m) the highest point of the complex.[[geonetnga]][[gnsnga]] The Smithsonian files its eruptions under Tongariro: of the {n_since} eruptions on its list since {since_year}, {n_vent_ngauruhoe} name Ngauruhoe, {n_vent_temaari} the Te Maari craters and {n_vent_red} Red Crater.[[gvp]]",
+    "Its last large eruptions came in the 1970s. In January 1973 it threw out red-hot blocks of lava, and in 1974 and 1975 explosions of ash hurled blocks as far as 1.9 miles (3 km). In the last violent eruption gas streamed from the crater for hours, the ash rose as high as 8 miles (13 km), and avalanches of ash and scoria ran down the cone.[[geonetnga]]",
+    "The sources differ on its very last eruption. GeoNet gives 1973 to 1975, and GNS Science’s fact sheet on Ngauruhoe says there has been none since 1975; the Smithsonian’s list has smaller ones after that, the last on {vent_last_ngauruhoe}, and GNS Science’s fact sheet on Tongariro also gives 1977.[[geonetnga]][[gnsnga]][[gvp]][[gnsfact]]",
+    "Lava last flowed down the cone in 1954.[[geonetnga]] It used to erupt at least every 9 years, GNS Science’s fact sheet says.[[gnsnga]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Tongariro dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use GeoNet’s bulletins and the Department of Conservation’s notices for Tongariro National Park.[[geonetabout]][[doc]]",
+   "paras": [
+    "Eruptions can occur with little or no warning, the Department of Conservation says.[[doc]] Its hazard zone for Tongariro is a circle of 1.9 miles (3 km) around each of three vents, Te Maari, Red Crater and Ngauruhoe, and both the Tongariro Alpine Crossing and the Tongariro Northern Circuit pass through it.[[doc]]",
+    "At Level 0 the department adds no advice of its own. If the alert level rises, it closes tracks or parts of them.[[doc]]",
+    "The eruption of August 2012 shows what the zone is for: its blocks landed on the Alpine Crossing and went through a hut.[[geonet2012]] NOAA’s database of significant eruptions has no entry for Tongariro.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Tongariro erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them from written reports since {since_year}, and most of those are Ngauruhoe’s.[[gvp]] After Ngauruhoe’s eruption of {vent_last_ngauruhoe} the whole volcano stayed quiet for {longest_gap_years} years, until Te Maari erupted in 2012.[[gvp]]",
+    "A catalog of observed activity since the 1830s, compiled by GNS Science, turned up 29 reports of activity at Red Crater, more than scientists had known of.[[geonetcat]]",
+    "The largest eruptions are far older. The list rates {n_max_vei} of them VEI {max_vei}, the newest dated about {largest_year}; the largest since {since_year}, {n_vei3} of them, are rated VEI 3.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Tongariro, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** at its summit, by the Smithsonian’s record; Ngauruhoe, on its south side, is higher, at 7,516 ft (2,291 m).[[gvp]][[gnsfact]]",
+    "It is an active stratovolcano, built of layers of ash and rock and of lava that is mainly andesite; the Smithsonian lists its main rock as {rock}.[[gnsfact]][[gvp]] Its name means “fire carried away or seized by the cold south wind”, GNS Science writes.[[gnsfact]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[etopo]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Tongariro’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Tongariro has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year} and {n_dated} older ones dated from deposits, the oldest about {oldest}.[[gvp]] It includes the eruptions of Ngauruhoe, Red Crater and the Te Maari craters. The list also carries {n_unconfirmed_word} reports it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Tongariro in two numbers",
+ "callouts": [
+  {
+   "number": "13,000",
+   "unit": "flying blocks",
+   "text": "Thrown out by the eruption of August 6, 2012, from 4 inches to 10 ft across. Some went through the roof and floor of a hut about a mile away.",
+   "source": "Source: GeoNet.[[geonet2012]]"
+  },
+  {
+   "number": "{n_vent_ngauruhoe}",
+   "unit": "eruptions",
+   "text": "Of Ngauruhoe, Tongariro’s youngest cone, on the Smithsonian’s list since {since_year}. The last was on {vent_last_ngauruhoe}.",
+   "source": "Source: Smithsonian Global Volcanism Program.[[gvp]]"
+  }
+ ],
+ "faq_h": "Tongariro questions and answers",
+ "faq": [
+  [
+   "Is Tongariro erupting?",
+   "No. GeoNet’s page showed Volcanic Alert Level 0, no volcanic unrest, when it was read on {read_date}."
+  ],
+  [
+   "When did Tongariro last erupt?",
+   "On {last_end}, from the Upper Te Maari crater. A larger eruption came from the same crater on August 6, 2012."
+  ],
+  [
+   "When did Ngauruhoe last erupt?",
+   "Its last large eruptions were in 1974 and 1975. The Smithsonian’s list has smaller ones after them, the last on {vent_last_ngauruhoe}."
+  ],
+  [
+   "Is Ngauruhoe part of Tongariro?",
+   "Yes. Ngauruhoe is the youngest and largest cone of the Tongariro complex, and the Smithsonian lists its eruptions under Tongariro. GeoNet gives it an alert level of its own."
+  ],
+  [
+   "Is the Tongariro Alpine Crossing in a volcanic hazard zone?",
+   "Yes. The track passes through the Department of Conservation’s hazard zone, 1.9 miles (3 km) around each of three vents."
+  ],
+  [
+   "Is Tongariro an active volcano?",
+   "Yes. It has {n_since} eruptions on the Smithsonian’s list since {since_year}, the last two in 2012."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Tongariro record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=241080"
+  },
+  {
+   "id": "geonetabout",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Tongariro: alert level, overview and eruption history",
+   "url": "https://www.geonet.org.nz/about/volcano/tongariro"
+  },
+  {
+   "id": "geonetnga",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Ngauruhoe: alert level, overview and most recent eruption",
+   "url": "https://www.geonet.org.nz/about/volcano/ngauruhoe"
+  },
+  {
+   "id": "geonetval",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Volcanic Alert Levels",
+   "url": "https://www.geonet.org.nz/about/volcano/val"
+  },
+  {
+   "id": "geonet2012",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Te Maari: Ten-year anniversary of the 2012 eruption(s), August 5, 2022",
+   "url": "https://www.geonet.org.nz/news/1wJOejzSje4TmJnphO8bBM"
+  },
+  {
+   "id": "geonetcat",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Comprehensive volcanic activity records are now available online for Ruapehu and Tongariro volcanoes, December 17, 2021",
+   "url": "https://www.geonet.org.nz/news/4lo0QD0AQKHVA5THaNopkH"
+  },
+  {
+   "id": "gnsfact",
+   "publisher": "GNS Science",
+   "title": "Volcano fact sheet: Tongariro Volcano",
+   "url": "https://www.gns.cri.nz/assets/Our-Science/Subfiles/Natural-Hazards-and-Risks/Subfiles/Volcanoes/Volcano-Fact-Sheet-Tongariro.pdf"
+  },
+  {
+   "id": "gnsnga",
+   "publisher": "GNS Science",
+   "title": "Volcano fact sheet: Ngauruhoe",
+   "url": "https://www.gns.cri.nz/assets/Our-Science/Subfiles/Natural-Hazards-and-Risks/Subfiles/Volcanoes/Volcano-Fact-Sheet-Ngauruhoe.pdf"
+  },
+  {
+   "id": "doc",
+   "publisher": "Department of Conservation (New Zealand)",
+   "title": "Volcanic risk in Tongariro National Park",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the last eruption on the Smithsonian’s list, to today.",
+  "**Eruptions by vent:** counted from the vent or area the Smithsonian’s list names for each eruption since {since_year}. One eruption, of 1926, names both Ngauruhoe and Red Crater and is counted for each, so the three counts add up to one more than {n_since}.",
+  "**Ngauruhoe’s last eruption:** GeoNet gives 1973 to 1975; GNS Science’s two fact sheets give 1975 and 1977; the Smithsonian’s list ends Ngauruhoe’s record on {vent_last_ngauruhoe}.",
+  "**Te Maari before 2012:** GeoNet’s article says the eruptions of 2012 were the first since September 1899 and, in another place, the first for 123 years; the Smithsonian’s list has its previous Te Maari eruption in 1896. This page says “since the 1890s”.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Feet, inches and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "November 21, 2012",
+  "last_span": "November 21, 2012",
+  "prev_end": "August 7, 2012",
+  "quiet_unit": "years",
+  "n_all": "76",
+  "n_since": "70",
+  "since_year": "1839",
+  "n_written": "70",
+  "n_dated": "6",
+  "oldest": "9850 BCE",
+  "max_vei": "5",
+  "n_max_vei": "4",
+  "largest_year": "550 BCE",
+  "n_vei3": "3",
+  "n_vent_ngauruhoe": "61",
+  "n_vent_temaari": "6",
+  "n_vent_red": "4",
+  "vent_last_ngauruhoe": "July 4, 1977",
+  "vent_last_temaari": "November 21, 2012",
+  "longest_gap_years": "35",
+  "n_unconfirmed_word": "three",
+  "noaa_n": "0",
+  "summit_m": "1,978",
+  "summit_ft": "6,490",
+  "rise_m": "1,200",
+  "coords": "39.157°S, 175.632°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

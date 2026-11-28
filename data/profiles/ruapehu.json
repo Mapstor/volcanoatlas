@@ -1,0 +1,329 @@
+{
+ "slug": "ruapehu",
+ "volcano_number": 241100,
+ "name": "Ruapehu",
+ "country": "New Zealand",
+ "title": "Mount Ruapehu Volcano: Alert Level, Last Eruption, Lahars",
+ "description": "Mount Ruapehu, New Zealand: GeoNet’s Alert Level 1 in November 2026, the eruption of 2007, the ash of 1995–96, the Tangiwai lahar and its record.",
+ "h1": "Mount Ruapehu",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1861
+ },
+ "big": {
+  "line": "Last eruption: {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "lahars reached a ski area",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 1, on New Zealand’s scale of 0 to 5.** GeoNet’s newest bulletin on Ruapehu, of October 29, 2026, kept the level at 1: volcanic tremor had risen slightly, and nothing else had changed. Its page for the volcano still showed Level 1 and aviation color code green when it was read on {read_date}.[[geonet]] Level 1 stands for minor volcanic unrest.[[geonetval]]",
+ "lede": "Ruapehu is the highest mountain of New Zealand’s North Island and one of the country’s most active volcanoes, with a warm, acid crater lake over its vent and ski fields on its slopes. It last erupted on September 25, 2007, and GeoNet keeps it at Alert Level 1, minor unrest. Below: its state now, the last eruption, the eruptions of 1995 and 1996, the Tangiwai disaster, the dangers and every eruption on record.",
+ "answer": "**Ruapehu is not erupting.** Its last eruption was on **{last_end}**, a brief explosion that sent lahars down two valleys.[[gvp]][[geonet2007]] GeoNet keeps it at **Volcanic Alert Level 1**, minor volcanic unrest; its newest bulletin, of October 29, 2026, reported a slight rise in volcanic tremor and no other change.[[geonet]] The summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1855,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1861.37,
+    "label": "1861"
+   },
+   {
+    "year": 1895.19,
+    "label": "1895"
+   },
+   {
+    "year": 1945.18,
+    "label": "1945"
+   },
+   {
+    "year": 1995.03,
+    "label": "1995"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The {n_dated} older eruptions, dated from deposits, lie off the left edge. Eruptions known only by their start show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "a warm lake over the vent",
+  "caption": "Ruapehu as a simple outline. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[etopo]]"
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Ruapehu?",
+   "map": true,
+   "paras": [
+    "On New Zealand’s North Island, in Tongariro National Park.[[doc]] The Smithsonian places it at {coords}.[[gvp]]",
+    "At {summit_ft} ft ({summit_m} m) it is the highest mountain of the North Island.[[geonetabout]] Its name means “pit of noise” or “exploding pit” in the Māori language, GeoNet writes.[[geonet1995]]",
+    "Ruapehu is one of {n_country} volcanoes in [New Zealand](/volcanoes-in-new-zealand) on the Smithsonian’s Holocene list; [Tongariro](/volcano/tongariro), its neighbor in the park, and [Whakaari/White Island](/volcano/whakaari-white-island) are two others.[[gvp]][[doc]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mount Ruapehu erupting now?",
+   "paras": [
+    "No. GeoNet, which watches New Zealand’s volcanoes, kept Ruapehu at Volcanic Alert Level 1 in its newest bulletin, of October 29, 2026. Volcanic tremor had moved between low and moderate levels since August, with a gradual rise in recent weeks, while gas emissions and the temperature of the crater lake had hardly changed.[[geonet]]",
+    "Level 1 means minor volcanic unrest, and at Ruapehu that is the usual state: New Zealand’s Department of Conservation calls it a normal level of unrest there.[[geonetval]][[doc]]",
+    "The crater lake, Te Wai ā-moe, warms and cools in cycles. Its temperature typically moves between about 54°F and 113°F (12°C and 45°C) over periods of up to a year, and in the 15 years before 2022 such cycles passed many times without an eruption, GeoNet wrote that year.[[geonet2022]]",
+    "In 2022 GeoNet went a step higher. In March it raised the level to 2, when the lake had warmed to 88°F (31°C) and volcanic tremor was strong; the lake peaked at 104°F (40°C) in early May, and on July 4 the level went back to 1. No eruption followed.[[vab2203]][[vab2207]][[geonet2007]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Mount Ruapehu last erupt?",
+   "paras": [
+    "On **{last_end}**, at 8:26 p.m.[[gvp]][[geonet2007]] Explosions threw rock and water across the summit plateau and sent lahars of icy slurry down two valleys, one of them in the Whakapapa ski area. There was no high ash plume, so no ash fell far away.[[geonet2007]][[geonetabout]]",
+    "Two climbers were sheltering in a hut about 2,000 ft (600 m) from the crater lake. The blast caught them; one was severely injured and was later rescued.[[geonet2007]]",
+    "Eruptions of this kind come with little or no warning, GeoNet writes. Scientists concluded that a pulse of volcanic gas from depth had broken through a sealed system of hot water and rock under the lake.[[geonet2007]] GeoNet’s own accounts differ on the length: its look back at the eruption says the explosion lasted less than a minute, its page on the volcano says about 7 minutes.[[geonet2007]][[geonetabout]]",
+    "The eruption before it, on {prev_end}, was small and stayed inside the lake basin.[[gvp]][[geonet2022]] GeoNet also describes a similar small event in July 2009 that sent a minor flood down the Whangaehu valley; the Smithsonian’s list has no eruption that year.[[geonet2022]][[gvp]]"
+   ]
+  },
+  {
+   "id": "1995",
+   "h": "What happened in 1995 and 1996?",
+   "aside": "callouts",
+   "paras": [
+    "Ruapehu’s last major eruptions came in 1995 and 1996, when a string of eruptions burst through the crater lake, sent lahars down the mountain and, once the lake was gone, threw ash high over a wide area.[[geonet2022]] The Smithsonian rates each of the two years’ eruptions VEI 3; only {n_vei3} of its {n_all} confirmed eruptions of Ruapehu reach that size, and one older one is rated higher.[[gvp]]",
+    "Small steam-driven eruptions began about January 11, 1995. On Monday, September 18, at 8:07 a.m., a moderate explosion through the lake sent a flood and a lahar down the Whangaehu River.[[vab1995]] The most notable blast followed on September 23: rocks flew, plumes of hot ash and steam rose, and lahars ran through the ski fields and into the Whangaehu. No one was hurt or killed.[[geonet1995]]",
+    "Ash then settled on homes, cars and buildings. It damaged crops, disrupted water supplies, roads and power, and closed airports, and some animals died from eating it.[[geonet1995]]",
+    "The eruptions removed the crater lake. A new lake began to fill in 2003 behind a dam of volcanic debris; the dam gave way on March 18, 2007, and a lahar ran down the Whangaehu valley.[[geonet1995]][[gnsfact]]"
+   ]
+  },
+  {
+   "id": "tangiwai",
+   "h": "What was the Tangiwai disaster?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Ruapehu, and its note says there was no eruption.[[noaa]] On {worst_date}, the crater lake drained when a cracking glacier brought down the barrier of ash that held it in, and the water ran down the Whangaehu River as a lahar.[[noaa]][[nzhist]]",
+    "Minutes later the night express from Wellington to Auckland reached the rail bridge at Tangiwai. The locomotive, its tender and five second-class carriages fell from the weakened bridge into the flooded river, and the first of the first-class carriages toppled in moments later. Of the 285 people on board, {worst_deaths} were killed, in the worst railway disaster in New Zealand’s history.[[nzhist]][[noaa]]",
+    "Bridges have since been raised and strengthened, GeoNet writes, and the largest lahar in written history ran in 1863.[[geonet1995]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Mount Ruapehu dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use GeoNet’s bulletins and the Department of Conservation’s notices for Tongariro National Park.[[geonet]][[doc]]",
+   "paras": [
+    "Near the top and in the valleys, yes. Eruptions can come at any time with little or no warning, the Department of Conservation says.[[doc]]",
+    "At Level 1, the department’s page on {read_date} told visitors not to go within about 2,300 ft (700 m) of the center of the crater lake and not to camp within about a mile (1.5 km) of it, on the summit plateau or in valleys. Its summit hazard zone is a circle of 1.9 miles (3 km) around the lake.[[doc]]",
+    "On the ski area an eruption detection system listens with sound and earthquake sensors; it sets off a siren and a voice message that tell people to leave the valleys for higher ground. The department adds that such systems cannot guarantee anyone’s safety.[[doc]]",
+    "Small eruptions touch only the summit plateau around the lake. Larger ones, which send lahars down the slopes, come about once every 7 years on average and often in clusters, GeoNet wrote in 2022.[[geonet2022]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Ruapehu erupt?",
+   "table": "periods",
+   "paras": [
+    "Often, and in clusters. The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them from written reports since {since_year}.[[gvp]] A catalog of observed activity since the 1830s, compiled by GNS Science, holds more than 600 observations; it shows Ruapehu very active in 1895, 1910, 1944 to 1946, 1982, 1987 to 1990 and 1995 to 1996.[[geonetcat]]",
+    "From 1964 to 1995 unrest ran high almost without a break, with many small eruptions. Since the eruptions of 1995 and 1996 there have been only two, GeoNet wrote in 2021; the table below, from the Smithsonian’s list, also has a small one in October 1997.[[geonetcat]][[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Ruapehu, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, the highest mountain of New Zealand’s North Island.[[gvp]][[geonetabout]] It is a stratovolcano of {rock}, and it began erupting at least 250,000 years ago, GNS Science writes.[[gvp]][[gnsfact]] It carries the North Island’s only glaciers and two large commercial ski fields, Whakapapa and Turoa.[[gnsfact]]",
+    "Three craters at the summit have been active in the last 10,000 years. The active vent lies in South Crater, under Crater Lake, and eruptions often throw the lake’s water onto the ice and snow around it, which causes lahars.[[geonetabout]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[etopo]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mount Ruapehu’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Ruapehu has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year} and {n_dated} older ones dated from deposits, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} reports, of 1994 and 1996, that it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Ruapehu in two numbers",
+ "callouts": [
+  {
+   "number": "{worst_deaths}",
+   "unit": "deaths",
+   "text": "At Tangiwai on December 24, 1953, when a lahar from the crater lake weakened a rail bridge minutes before a night express reached it.",
+   "source": "Source: NOAA; Manatū Taonga.[[noaa]][[nzhist]]"
+  },
+  {
+   "number": "7",
+   "unit": "years",
+   "text": "The average time between eruptions large enough to send lahars down the slopes.",
+   "source": "Source: GeoNet, 2022.[[geonet2022]]"
+  }
+ ],
+ "faq_h": "Mount Ruapehu questions and answers",
+ "faq": [
+  [
+   "Is Mount Ruapehu erupting?",
+   "No. GeoNet kept it at Volcanic Alert Level 1, minor volcanic unrest, in its bulletin of October 29, 2026."
+  ],
+  [
+   "When did Mount Ruapehu last erupt?",
+   "On {last_end}. A brief explosion threw rock and water across the summit and sent lahars down two valleys."
+  ],
+  [
+   "Is Mount Ruapehu an active volcano?",
+   "Yes. It is one of New Zealand’s most active cone volcanoes, with {n_since} eruptions on the Smithsonian’s list since {since_year}."
+  ],
+  [
+   "What does Alert Level 1 mean?",
+   "Minor volcanic unrest, on New Zealand’s scale of 0 to 5. An eruption may occur at any level."
+  ],
+  [
+   "What caused the Tangiwai disaster?",
+   "A lahar from Ruapehu’s crater lake on December 24, 1953. It weakened a rail bridge minutes before a night express arrived, and 151 of the 285 people on board were killed."
+  ],
+  [
+   "How tall is Mount Ruapehu?",
+   "{summit_ft} ft ({summit_m} m), the highest mountain of New Zealand’s North Island."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Ruapehu record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=241100"
+  },
+  {
+   "id": "geonet",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Ruapehu: alert level, aviation color code and the bulletin of October 29, 2026",
+   "url": "https://www.geonet.org.nz/volcano/ruapehu"
+  },
+  {
+   "id": "geonetval",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Volcanic Alert Levels",
+   "url": "https://www.geonet.org.nz/about/volcano/val"
+  },
+  {
+   "id": "geonetabout",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Ruapehu: overview and most recent eruption",
+   "url": "https://www.geonet.org.nz/about/volcano/ruapehu"
+  },
+  {
+   "id": "geonet2007",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "A look back at the 2007 Mt Ruapehu Eruption",
+   "url": "https://www.geonet.org.nz/news/5tfEGe715frnIQmutEhklB"
+  },
+  {
+   "id": "geonet2022",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Mount Ruapehu: What’s happening under the hood, April 8, 2022",
+   "url": "https://www.geonet.org.nz/news/CCYsek8HocojEodoo3t4s"
+  },
+  {
+   "id": "geonet1995",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Remembering the Ruapehu eruptions, 25 years on, September 23, 2020",
+   "url": "https://www.geonet.org.nz/news/5tLqMVFXpvYHxor2kq4VqE"
+  },
+  {
+   "id": "geonetcat",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Comprehensive volcanic activity records are now available online for Ruapehu and Tongariro volcanoes, December 17, 2021",
+   "url": "https://www.geonet.org.nz/news/4lo0QD0AQKHVA5THaNopkH"
+  },
+  {
+   "id": "vab2203",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Mt Ruapehu’s crater lake heating is accompanied by strong volcanic tremor. Volcanic Alert Level raised to Level 2 (bulletin of March 2022)",
+   "url": "https://www.geonet.org.nz/vabs/2Cy40dBlXKJ0KXP4eAfMM2"
+  },
+  {
+   "id": "vab2207",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Volcanic Activity Bulletin RUA-2022/18, July 4, 2022: Volcanic Alert Level lowered to 1",
+   "url": "https://www.geonet.org.nz/vabs/6ek5OkTf13CM9BqY538frb"
+  },
+  {
+   "id": "vab1995",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Science Alert Bulletin RUA-1995/10, September 21, 1995",
+   "url": "https://www.geonet.org.nz/vabs/eCSZ6WuHXUwYIWqMWO00k"
+  },
+  {
+   "id": "gnsfact",
+   "publisher": "GNS Science",
+   "title": "Volcano fact sheets: Ruapehu Volcano",
+   "url": "https://www.gns.cri.nz/assets/Our-Science/Subfiles/Natural-Hazards-and-Risks/Subfiles/Volcanoes/All-Volcano-Fact-Sheets.pdf"
+  },
+  {
+   "id": "doc",
+   "publisher": "Department of Conservation (New Zealand)",
+   "title": "Volcanic risk in Tongariro National Park",
+   "url": "https://www.doc.govt.nz/parks-and-recreation/places-to-go/central-north-island/places/tongariro-national-park/know-before-you-go/volcanic-risk-in-tongariro-national-park/"
+  },
+  {
+   "id": "nzhist",
+   "publisher": "Manatū Taonga, Ministry for Culture and Heritage (New Zealand)",
+   "title": "Tangiwai railway disaster, 24 December 1953 (NZHistory)",
+   "url": "https://nzhistory.govt.nz/tangiwai-railway-disaster-0"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the last eruption on the Smithsonian’s list, to today.",
+  "**The length of the 2007 eruption:** GeoNet’s look back says the explosion lasted less than a minute; its page on the volcano, its article of 2022 and GNS Science’s fact sheet say about 7 minutes. This page prints both.",
+  "**How long it has erupted:** GNS Science’s fact sheet says at least 250,000 years; GeoNet’s article of 2020 says over 200,000 years.",
+  "**Since 1995–96:** GeoNet counted two eruptions in 2021; the Smithsonian’s list has three, in October 1997, October 2006 and September 2007.",
+  "**The Tangiwai toll:** NOAA’s record and New Zealand’s Ministry for Culture and Heritage both give 151 dead; the ministry gives 285 people on board.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Feet, miles and degrees Fahrenheit are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "September 25, 2007",
+  "last_span": "September 25, 2007",
+  "prev_end": "October 4, 2006",
+  "quiet_unit": "years",
+  "n_all": "64",
+  "n_since": "58",
+  "since_year": "1861",
+  "n_written": "58",
+  "n_dated": "6",
+  "oldest": "9850 BCE",
+  "max_vei": "4",
+  "n_vei3": "4",
+  "n_vei4": "1",
+  "n_unconfirmed_word": "two",
+  "noaa_n": "1",
+  "noaa_n_word": "one",
+  "noaa_described_count": "0",
+  "worst_date": "December 24, 1953",
+  "worst_deaths": "151",
+  "summit_m": "2,797",
+  "summit_ft": "9,177",
+  "rise_m": "1,900",
+  "coords": "39.28°S, 175.57°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
