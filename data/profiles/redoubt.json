@@ -1,0 +1,288 @@
+{
+ "slug": "redoubt",
+ "volcano_number": 313030,
+ "name": "Redoubt",
+ "country": "United States",
+ "title": "Redoubt Volcano, Alaska: 2009 Eruption, 1989 Ash, Alert",
+ "description": "Redoubt Volcano, Alaska: its alert level, the 2009 eruption that shut Anchorage’s airport, the 1989 ash that stalled a 747, and its full record.",
+ "h1": "Redoubt Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1902,
+  "summit_m": 3108,
+  "summit_ft": 10196,
+  "summit_source": "avo",
+  "summit_source_name": "the Alaska Volcano Observatory"
+ },
+ "big": {
+  "line": "Last eruption ended in {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "ash rose to 62,000 ft",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting.** When this page was checked on {read_date}, the Alaska Volcano Observatory showed aviation color code GREEN and alert level NORMAL for Redoubt, with no new update since April 23, 2010.[[avo]] The Smithsonian’s list has no eruption after {last_end}.[[gvp]]",
+ "lede": "Redoubt is an ice-covered stratovolcano on the west side of Alaska’s Cook Inlet, about 108 miles (174 km) from Anchorage. Its eruptions of 1989 to 1990 and of 2009 threw ash across flight paths and sent floods of meltwater, ice and rock down the Drift River valley to an oil terminal near the river’s mouth. Below: its state now, the eruption of 2009, the ash that stalled a jet in 1989, the dangers and every eruption on record.",
+ "answer": "**Redoubt is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] The Alaska Volcano Observatory shows it at **GREEN and NORMAL**, with no new update since April 2010.[[avo]] The summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[avo]]",
+ "timeline": {
+  "from": 1895,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1902.05,
+    "label": "1902"
+   },
+   {
+    "year": 1966.1,
+    "label": "1966"
+   },
+   {
+    "year": 1989.95,
+    "label": "1989"
+   },
+   {
+    "year": 2009.2,
+    "label": "2009"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The {n_dated} older eruptions, dated from deposits, lie off the left edge."
+ },
+ "section": {
+  "kind": "land",
+  "crater": "ice-filled crater",
+  "crater_share": 0.18,
+  "note": "Drift Glacier starts here",
+  "caption": "Redoubt as a simple outline. Two heights are to scale: the summit, by the Alaska Volcano Observatory, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic, and the crater’s width follows the observatory’s figures, 1.1 miles (1.8 km) on a cone about 6 miles (10 km) across.[[avo]][[etopo]]"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Redoubt Volcano?",
+   "map": true,
+   "paras": [
+    "On the west side of Cook Inlet in Alaska, 108.3 miles (174.2 km) from Anchorage.[[sum09]][[avo]] The Smithsonian places it at {coords}.[[gvp]]",
+    "The Alaska Volcano Observatory (AVO) lists Ninilchik 47.5 miles (76.4 km) to the south-east, Salamatof 48.5 miles (78 km) to the east-north-east and Clam Gulch 49.4 miles (79.4 km) to the east-south-east as the nearest communities.[[avo]] Redoubt is one of {n_country} volcanoes in the [United States](/volcanoes-in-united-states) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Redoubt erupting now?",
+   "paras": [
+    "No. The Smithsonian’s list has no eruption since {last_end}.[[gvp]] When this page was checked on {read_date}, AVO showed aviation color code GREEN and alert level NORMAL for Redoubt, with no new update since April 23, 2010; that update reported a small swarm of earthquakes and no sign of an eruption to come.[[avo]]",
+    "The USGS ranks it among the five Alaska volcanoes of highest priority for monitoring, with Akutan, Augustine, Makushin and Spurr, in a table drawn from its 2018 threat assessment.[[nvews]]"
+   ]
+  },
+  {
+   "id": "2009",
+   "h": "What happened in 2009?",
+   "paras": [
+    "Redoubt erupted in March 2009 after about six months of unrest that began with weak tremor on September 23, 2008. A first steam-driven explosion came on March 15, and the first explosion of fresh magma at 10:34 p.m. on March 22.[[sum09]]",
+    "In all, nineteen major explosions sent ash clouds 17,000 to 62,000 ft (5.2 to 18.9 km) high by April 4. Ted Stevens International Airport in Anchorage was shut for 20 hours on March 28 and 29, and ash from the last explosion, on April 4, fell up to 0.08 inches (2 mm) deep on Homer, Anchor Point and Seldovia.[[sum09]]",
+    "Lahars, floods of meltwater and rock, ran up to 33 ft (10 m) deep in the upper Drift River valley on March 23 and April 4 and flooded parts of the Drift River oil terminal.[[sum09]] NOAA’s record notes that the terminal, by then evacuated, held six million gallons of crude oil, and that the dike protecting it worked as designed.[[noaa2009]]",
+    "After April 4 a lava dome grew in the summit crater until about July 1, 2009, to some 94 million cubic yards (72 million cubic meters).[[sum09]] The Smithsonian’s list dates the eruption {last_span}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "1989",
+   "h": "What happened in 1989 and 1990?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption began at 9:47 a.m. on December 14, 1989, with an explosion that followed less than 24 hours of strong earthquakes.[[avo89]]",
+    "The next day KLM Flight 867, a Boeing 747 with 231 passengers bound for Anchorage, flew into the ash cloud 150 miles (240 km) from the volcano. All four engines stopped, and for five minutes the plane fell, from 27,900 ft to 13,300 ft (8,500 m to 4,050 m), before the crew restarted them and landed safely in Anchorage. The repairs, with four new engines, cost $80 million.[[fs]]",
+    "The observatory’s account counts 23 major explosive events from December 1989 to April 1990 and 14 separate lava domes.[[avo89]] On January 2, 1990 the largest flood of the eruption covered the floor of the Drift River valley, 1.2 miles (2 km) wide, reached Cook Inlet and left up to 2.5 ft (75 cm) of water in buildings of the Drift River oil terminal, which stopped work for a time.[[avo89]]",
+    "A study the observatory cites put the eruption’s cost at about $160 million, the second most costly eruption in U.S. history.[[avo89]] The Smithsonian’s list dates it from {prev_start} to {prev_end}, an end day it marks as uncertain.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Redoubt dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For current warnings, use the Alaska Volcano Observatory’s notices.[[hans]]",
+   "paras": [
+    "Its ash and its floods have done the damage. Ash from Redoubt has stopped a jet’s engines in flight and shut Anchorage’s airport, and in each of its last three eruptive periods, of 1966 to 1968, 1989 to 1990 and 2009, lahars flooded the Drift River valley.[[fs]][[sum09]]",
+    "The volcano carries the ice for those floods: its summit crater, 1.1 miles (1.8 km) wide, is filled with ice, and a glacier known as Drift Glacier flows north out of it into the upper Drift River valley.[[avo]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Redoubt, neither with a death. The older, of about 1550 BCE, is what NOAA calls Redoubt’s largest eruption of the Holocene: the summit collapsed down the south flank, and the avalanche ran 19 miles (30 km) down the Crescent River valley to the shore of Cook Inlet, where old tsunami deposits near Homer suggest it pushed up a wave.[[noaa1550]] The other is the eruption of 2009.[[noaa2009]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Redoubt erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, the oldest about {oldest}. Only {n_since} are known from written reports, all since {since_year}; the other {n_dated} were dated from deposits, most of them by counting yearly layers of lake sediment.[[gvp]]",
+    "In written history Redoubt erupted in 1902, three times from 1966 to 1968, in 1989 to 1990 and in 2009, and the list rates all {n_since} at VEI {max_vei}.[[gvp]] Each of the last three eruptive periods lasted several months, brought many ash explosions and ended with a lava dome growing in the summit crater.[[sum09]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Redoubt, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, by the Alaska Volcano Observatory.[[avo]] It is a stratovolcano, a cone about 6 miles (10 km) across at its base with a volume of 7 to 8 cubic miles (30 to 35 cubic km).[[avo]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it, and the Smithsonian lists its main rock as {rock}.[[etopo]][[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Redoubt’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Redoubt has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year} and {n_dated} dated from deposits, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed, of 1819 and 1933; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Redoubt in two numbers",
+ "callouts": [
+  {
+   "number": "$160",
+   "unit": "million",
+   "text": "About what the eruption of 1989 to 1990 cost, by a study the observatory cites.",
+   "source": "Source: Alaska Volcano Observatory.[[avo89]]"
+  },
+  {
+   "number": "62,000",
+   "unit": "ft",
+   "text": "The height of the highest ash cloud of the 2009 eruption.",
+   "source": "Source: Alaska DGGS and USGS.[[sum09]]"
+  }
+ ],
+ "faq_h": "Redoubt questions and answers",
+ "faq": [
+  [
+   "Is Redoubt Volcano erupting?",
+   "No. Its last eruption on the Smithsonian’s list ended in {last_end}. When this page was checked on {read_date}, the Alaska Volcano Observatory showed color code GREEN and alert level NORMAL."
+  ],
+  [
+   "When did Redoubt last erupt?",
+   "From {last_span}, by the Smithsonian’s list: nineteen major explosions with ash up to 62,000 ft (18.9 km) high, then a lava dome that grew until about July 1."
+  ],
+  [
+   "What happened to KLM Flight 867?",
+   "On December 15, 1989 the Boeing 747, with 231 passengers, flew into Redoubt’s ash 150 miles (240 km) from the volcano. All four engines stopped; the crew restarted them after a fall of more than 2 miles and landed safely in Anchorage."
+  ],
+  [
+   "Where is Redoubt Volcano?",
+   "On the west side of Cook Inlet in Alaska, 108.3 miles (174.2 km) from Anchorage."
+  ],
+  [
+   "How tall is Redoubt Volcano?",
+   "{summit_ft} ft ({summit_m} m), by the Alaska Volcano Observatory."
+  ],
+  [
+   "Is Redoubt Volcano dangerous?",
+   "Its ash is a danger to aircraft, and its eruptions melt ice into floods that run down the Drift River valley to Cook Inlet. NOAA’s two entries for it record no deaths."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Redoubt record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=313030"
+  },
+  {
+   "id": "hans",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcano Notification Service",
+   "url": "https://volcanoes.usgs.gov/hans-public/"
+  },
+  {
+   "id": "avo",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Redoubt: facts, description and current activity",
+   "url": "https://avo.alaska.edu/volcano/redoubt"
+  },
+  {
+   "id": "sum09",
+   "publisher": "Alaska Division of Geological & Geophysical Surveys and U.S. Geological Survey",
+   "title": "Schaefer, ed. (2012), The 2009 eruption of Redoubt Volcano, Alaska, Report of Investigations 2011-5 (abstract)",
+   "url": "https://pubs.usgs.gov/publication/70007150"
+  },
+  {
+   "id": "avo89",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Redoubt 1989/12: the eruption of 1989 to 1990",
+   "url": "https://avo.alaska.edu/eruption/redoubt-1989-12"
+  },
+  {
+   "id": "fs",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcanic Ash–Danger to Aircraft in the North Pacific, Fact Sheet 030-97",
+   "url": "https://pubs.usgs.gov/fs/fs030-97/"
+  },
+  {
+   "id": "nvews",
+   "publisher": "U.S. Geological Survey",
+   "title": "National Volcano Early Warning System: monitoring volcanoes according to their threat",
+   "url": "https://www.usgs.gov/programs/VHP/national-volcano-early-warning-system-monitoring-volcanoes-according-their-threat"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaa1550",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Redoubt, about 1550 BCE (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/5024"
+  },
+  {
+   "id": "noaa2009",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Redoubt, March 23, 2009 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/5026"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from the end of the last eruption on the Smithsonian’s list, which it puts on July 1, 2009, give or take {last_end_unc_days} days, to today; the page prints the month.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**The height in feet:** the observatory prints 10,196 ft for 3,108 m.",
+  "**The explosions of 2009:** the report on the eruption counts nineteen major ash-producing explosions from March 22 to April 4; NOAA’s record gives the highest ash at 60,000 ft (18.2 km), the report at 62,000 ft (18.9 km).",
+  "Miles, feet and cubic yards are converted from the metric figures in the sources and rounded, except where the source prints them."
+ ],
+ "expect": {
+  "last_end": "July 2009",
+  "last_span": "March 15, 2009 to July 2009",
+  "last_end_unc_days": "30",
+  "quiet_unit": "years",
+  "prev_start": "December 14, 1989",
+  "prev_end": "June 20, 1990",
+  "n_all": "97",
+  "n_since": "6",
+  "since_year": "1902",
+  "n_written": "6",
+  "n_dated": "91",
+  "oldest": "9310 BCE",
+  "max_vei": "3",
+  "n_vei3": "6",
+  "n_unconfirmed_word": "two",
+  "noaa_n": "2",
+  "noaa_n_word": "two",
+  "noaa_fatal_count": "0",
+  "noaa_first": "1550 BCE",
+  "summit_m": "3,108",
+  "summit_ft": "10,196",
+  "rise_m": "2,300",
+  "coords": "60.485°N, 152.742°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

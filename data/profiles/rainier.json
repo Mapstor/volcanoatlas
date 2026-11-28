@@ -1,0 +1,306 @@
+{
+ "slug": "rainier",
+ "volcano_number": 321030,
+ "name": "Mount Rainier",
+ "country": "United States",
+ "title": "Mount Rainier Volcano: Last Eruption, Lahars, Alert Level",
+ "description": "Mount Rainier, Washington: when it last erupted, its alert level, the lahars that reached Puget Sound, the 2025 earthquakes and its full record.",
+ "h1": "Mount Rainier",
+ "facts": {
+  "ground": "etopo",
+  "summit_m": 4392,
+  "summit_ft": 14410,
+  "summit_source": "usgs",
+  "summit_source_name": "USGS"
+ },
+ "agency_last": {
+  "text": "about 1,000 years ago",
+  "ago": 1000,
+  "source": "usgs",
+  "name": "USGS"
+ },
+ "big": {
+  "line": "Last eruption, by the USGS: about",
+  "number": "{agency_ago}",
+  "unit": "years ago",
+  "note": "the Smithsonian’s list: about {last_year}",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Volcano Alert Level Normal, Aviation Color Code Green.** The weekly update of the USGS Cascades Volcano Observatory of November 20, 2026, read on {read_date}, put every Cascade volcano, Mount Rainier among them, at normal background activity; it noted small earthquakes at Mount Rainier that week, in line with background levels.[[cvo]]",
+ "lede": "Mount Rainier is an ice-covered stratovolcano in Washington State and the highest peak of the Cascade Range. By the USGS it has not erupted in about 1,000 years, but its mudflows, called lahars, have reached the Puget Sound lowland at least nine times in the last 5,600 years, and towns now stand on their deposits. Below: its state now, its last eruptions, the lahars, the dangers and every eruption on record.",
+ "answer": "**Mount Rainier is not erupting.** The USGS dates its most recent eruption with strong geologic evidence to **about 1,000 years ago**; the Smithsonian’s list carries a newer entry, dated {last_span}.[[n2508]][[gvp]] The volcano stands at alert level **NORMAL**, and the USGS rates it a Very High Threat volcano, with lahars as its most hazardous phenomenon.[[cvo]][[n2508]] Its summit is **{summit_ft} ft ({summit_m} m)** above sea level.[[usgs]]",
+ "timeline": {
+  "from": -8300,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": -8049.5,
+    "label": "8050 BCE"
+   },
+   {
+    "year": -3649.5,
+    "label": "3650 BCE"
+   },
+   {
+    "year": -249.5,
+    "label": "250 BCE"
+   },
+   {
+    "year": 1450.5,
+    "label": "1450"
+   }
+  ],
+  "note": "{n_all} eruptions, all dated from their deposits",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one eruption on the list, dated by radiocarbon or from layers of ash, so each date carries a margin. The USGS dates the last eruption with strong evidence to about 1,000 years ago.[[n2508]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "two steaming craters",
+  "caption": "Mount Rainier as a simple outline. Two heights are to scale: the summit, by the USGS, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[usgs]][[etopo]]"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Rainier?",
+   "map": true,
+   "paras": [
+    "In Pierce County, Washington, inside Mount Rainier National Park; the USGS names Orting, Seattle, Tacoma and Yakima as nearby towns.[[usgs]][[n2507]] The Smithsonian places it at {coords}.[[gvp]]",
+    "It is the highest peak in the Cascade Range and, the National Park Service says, the highest volcanic peak in the contiguous United States.[[faq]][[nps]] Mount Rainier is one of {n_country} volcanoes in the [United States](/volcanoes-in-united-states) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mount Rainier erupting now?",
+   "paras": [
+    "No. The weekly update of the USGS Cascades Volcano Observatory of November 20, 2026, read on {read_date}, put every Cascade volcano at normal background activity, with alert level NORMAL and aviation color code GREEN; it noted small earthquakes at Mount Rainier that week, in line with background levels.[[cvo]]",
+    "Earthquakes are normal there: the observatory locates about nine a month, and swarms come once or twice a year.[[n2507]] A swarm that began on July 8, 2025 brought more than 1,350 located earthquakes, the largest of magnitude 2.42, about 2.8 miles (4.5 km) beneath the summit on average, at up to 40 an hour, and faded over several weeks.[[n2508]]",
+    "The USGS tied that swarm to the volcano’s hydrothermal system, found the gases from its steam vents broadly unchanged and saw no unusual swelling or sinking of the ground; the alert level stayed at NORMAL throughout.[[n2508]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Mount Rainier last erupt?",
+   "paras": [
+    "**About 1,000 years ago**, by the USGS: that is its date for the most recent eruption with strong geologic evidence, and for the last eruption of fresh magma.[[n2508]][[usgs]] Eruptions of that time left only thin layers of fine ash and sent lahars down the White River as far as Auburn.[[sv09]][[holo]] The last lava flows came about 2,200 years ago.[[geo]]",
+    "The Smithsonian’s list has a newer entry, {last_span}, dated by radiocarbon.[[gvp]] About 500 years ago the Electron Mudflow ran down the Puyallup valley; the USGS found no evidence of an eruption with it.[[lahmon]]",
+    "Settlers reported dark clouds over the summit from the 1840s on, and in late 1894 Seattle newspapers wrote of steam and black smoke. No deposits confirm any of it: the USGS calls the eruption of 1894 disputed, and the Smithsonian’s list keeps {n_unconfirmed_word} such reports, from 1843 to 1894, as unconfirmed.[[holo]][[n2508]][[gvp]]"
+   ]
+  },
+  {
+   "id": "lahars",
+   "h": "What are Mount Rainier’s lahars?",
+   "aside": "callouts",
+   "paras": [
+    "Lahars are volcanic mudflows. They are common at Mount Rainier because its snow and ice supply the water and its upper slopes hold much loose, weak rock that hot fluids have altered.[[lahars]]",
+    "The largest was the Osceola Mudflow of about 5,600 years ago, when the top of the volcano collapsed during a time of eruptions. It carried 0.5 to 0.7 cubic miles (2 to 3 cubic km) of mostly altered rock down the White River, past where Enumclaw now stands, to Puget Sound near Auburn, and covered about 212 square miles (550 square km) of the lowland. Orting, Buckley, Sumner, Puyallup, Enumclaw and Auburn stand wholly or partly on its deposits.[[lahars]]",
+    "The collapse left a crater a mile (1.8 km) wide, open to the north-east; later eruptions rebuilt the summit and filled it.[[lahars]][[usgs]]",
+    "The newest large lahar, the Electron Mudflow of about 500 years ago, began as an avalanche of altered rock from the west side of the mountain. It was 98 ft (30 m) deep where it entered the lowland at Electron and ran at least as far as Sumner.[[lahars]][[holo]] In all, at least nine large lahars have reached the Puget Sound lowland in the last 5,600 years, most of them during eruptions.[[lahmon]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Mount Rainier dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use the USGS’s volcano notices and your county’s emergency alerts.[[hans]]",
+   "paras": [
+    "The USGS rates it a Very High Threat volcano. Lahars are its most hazardous phenomenon, the USGS says: many reached the Puget Sound lowland, which is now densely settled, while ash fall, pyroclastic flows and short lava flows would stay well inside the national park.[[n2508]][[n2507]]",
+    "Pierce County counts 2.5 million people in the six river drainages that lahars from Mount Rainier could affect, the National Park Service says.[[nps]]",
+    "A lahar detection system has watched the Carbon and Puyallup valleys since 1998, with sirens that cover the towns from Orting to the Port of Tacoma, and it is being extended to the Nisqually side. If the west flank collapsed, models show a lahar reaching homes outside the park in 15 to 60 minutes.[[lahmon]]",
+    "The USGS calls the lahar of about 500 years ago a “no-notice lahar”: no eruption is known to have set it off.[[n2508]] NOAA’s database of significant eruptions has no entry for Mount Rainier.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Rainier erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since about {oldest}, every one dated from its deposits: {n_rc} by radiocarbon and {n_tephra_word} from layers of ash.[[gvp]] The USGS groups the volcano’s eruptions into four eruptive periods and several separate episodes between about 11,000 years ago and now.[[holo]]",
+    "A study of 2009 found ten to twelve eruptions in the last 2,600 years alone, more than had been counted before, most of them weakly explosive.[[sv09]] The largest on the Smithsonian’s list, rated VEI {max_vei}, is dated about {largest_year}; the USGS names an eruption of about 2,200 years ago, which left the ash layer it calls C, as the largest ash eruption since the last ice age.[[gvp]][[holo]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Rainier, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, by the USGS, the highest peak in the Cascade Range.[[usgs]][[faq]] It is a stratovolcano that has been active for about 500,000 years.[[geo]]",
+    "About 26 glaciers cover it, more than five times the glacier area of all the other Cascade volcanoes together, and two craters at the summit, each about a quarter of a mile (0.4 km) across, give off steam.[[faq]][[geo]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[etopo]] The USGS gives its rock as andesite to dacite; the Smithsonian’s list, as {rock}.[[usgs]][[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mount Rainier’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Mount Rainier has **{n_all} confirmed eruptions**, all dated from deposits, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} reports from 1843 to 1894 that it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Mount Rainier in two numbers",
+ "callouts": [
+  {
+   "number": "2.5",
+   "unit": "million people",
+   "text": "Live in the six river drainages that lahars from Mount Rainier could affect, by Pierce County’s count.",
+   "source": "Source: National Park Service.[[nps]]"
+  },
+  {
+   "number": "9",
+   "unit": "large lahars",
+   "text": "At least that many reached the Puget Sound lowland in the last 5,600 years.",
+   "source": "Source: USGS.[[lahmon]]"
+  }
+ ],
+ "faq_h": "Mount Rainier questions and answers",
+ "faq": [
+  [
+   "Is Mount Rainier erupting?",
+   "No. The USGS’s weekly update of November 20, 2026 put it at normal background activity, with alert level NORMAL."
+  ],
+  [
+   "When did Mount Rainier last erupt?",
+   "About 1,000 years ago, by the USGS, counting eruptions with strong geologic evidence; the Smithsonian’s list has a newer entry dated {last_span}. Reports of an eruption in 1894 were never confirmed by deposits."
+  ],
+  [
+   "Is Mount Rainier an active volcano?",
+   "Yes. The USGS calls it an active volcano, with earthquakes, hot springs and steam vents, and rates it a Very High Threat volcano."
+  ],
+  [
+   "What is a lahar?",
+   "A volcanic mudflow. At least nine large ones from Mount Rainier have reached the Puget Sound lowland in the last 5,600 years."
+  ],
+  [
+   "What was the Osceola Mudflow?",
+   "A lahar of about 5,600 years ago that began when the top of Mount Rainier collapsed; it reached Puget Sound and covered about 212 square miles (550 square km) of the lowland."
+  ],
+  [
+   "How tall is Mount Rainier?",
+   "{summit_ft} ft ({summit_m} m), the highest peak in the Cascade Range."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Rainier record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=321030"
+  },
+  {
+   "id": "hans",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcano Notification Service",
+   "url": "https://volcanoes.usgs.gov/hans-public/"
+  },
+  {
+   "id": "cvo",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcano Updates: Cascades Volcano Observatory weekly update of November 20, 2026",
+   "url": "https://www.usgs.gov/programs/VHP/volcano-updates"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Mount Rainier: quick facts and summary",
+   "url": "https://www.usgs.gov/volcanoes/mount-rainier"
+  },
+  {
+   "id": "n2508",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Volcano notice for Mount Rainier, August 25, 2025: the earthquake swarm has ended",
+   "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-CVO-2025-08-25T22:19:13+00:00"
+  },
+  {
+   "id": "n2507",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Volcano notice for Mount Rainier, July 8, 2025: an earthquake swarm",
+   "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-CVO-2025-07-08T14:41:41+00:00"
+  },
+  {
+   "id": "holo",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Holocene, or Post-Glacial, Eruptions of Mount Rainier",
+   "url": "https://www.usgs.gov/volcanoes/mount-rainier/science/holocene-or-post-glacial-eruptions-mount-rainier"
+  },
+  {
+   "id": "lahars",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Significant Lahars at Mount Rainier",
+   "url": "https://www.usgs.gov/volcanoes/mount-rainier/significant-lahars-mount-rainier"
+  },
+  {
+   "id": "lahmon",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Monitoring Lahars at Mount Rainier",
+   "url": "https://www.usgs.gov/volcanoes/mount-rainier/science/monitoring-lahars-mount-rainier"
+  },
+  {
+   "id": "geo",
+   "publisher": "U.S. Geological Survey, Cascades Volcano Observatory",
+   "title": "Geology and History Summary for Mount Rainier",
+   "url": "https://www.usgs.gov/volcanoes/mount-rainier/geology-and-history-summary-mount-rainier/"
+  },
+  {
+   "id": "sv09",
+   "publisher": "U.S. Geological Survey",
+   "title": "Sisson and Vallance (2009), Frequent eruptions of Mount Rainier over the last ~2,600 years, Bulletin of Volcanology (publication record)",
+   "url": "https://www.usgs.gov/publications/frequent-eruptions-mount-rainier-over-last-2600-years"
+  },
+  {
+   "id": "faq",
+   "publisher": "U.S. Geological Survey",
+   "title": "Frequently asked questions: which mountain in the conterminous U.S. has the most glaciers",
+   "url": "https://www.usgs.gov/faqs/which-mountain-conterminous-us-has-most-glaciers"
+  },
+  {
+   "id": "nps",
+   "publisher": "U.S. National Park Service",
+   "title": "Mount Rainier National Park: Lahar Detection System and Volcano Monitoring Network Expansion and Upgrades",
+   "url": "https://parkplanning.nps.gov/projectHome.cfm?projectID=95553"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**About 1,000 years ago:** the USGS’s own round figure for the most recent eruption with strong geologic evidence. This page counts nothing from it.",
+  "**The Smithsonian’s newest entry:** {last_span}, dated by radiocarbon; counted to today that is about {quiet_number} years ago, to the nearest {quiet_round} years.",
+  "**The Osceola Mudflow:** the USGS’s page on lahars gives 2 to 3 cubic km and about 550 square km; its page on the eruptions of the last 11,000 years gives roughly 4 cubic km and 210 square km. This page prints the first pair.",
+  "**The height in meters:** the USGS’s volcano page prints 4,392 m with 14,410 ft; its page on glaciers prints 4,393 m.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Miles and feet are converted from the metric figures in the sources and rounded, except where the source prints them."
+ ],
+ "expect": {
+  "last_span": "about 1450 (± 100 years)",
+  "last_year": "1450",
+  "quiet_number": "600",
+  "quiet_round": "100",
+  "n_all": "20",
+  "n_rc": "15",
+  "n_tephra_word": "five",
+  "oldest": "8050 BCE",
+  "max_vei": "4",
+  "largest_year": "250 BCE",
+  "n_unconfirmed_word": "seven",
+  "noaa_n": "0",
+  "summit_m": "4,392",
+  "summit_ft": "14,410",
+  "rise_m": "3,100",
+  "coords": "46.853°N, 121.76°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
