@@ -300,8 +300,9 @@ export function Timeline({ data, small = false }: { data: RecordData; small?: bo
         ))}
       {startX !== null && stats.currentStart && (() => {
         const text =
-          stats.current?.sdmod === '<'
-            ? `by ${dateText(stats.currentStart, precisionOf(stats.current.sdunc))}: current eruption under way`
+          // an upper limit on the start day, or on the year of a start whose day has no mark (Bagana's 2000)
+          (stats.current?.sdmod ?? stats.current?.smod) === '<'
+            ? `by ${dateText(stats.currentStart, precisionOf(stats.current?.sdunc))}: current eruption under way`
             : // a start day the Smithsonian marks with a question mark says so here too, as the end of a last eruption does below
               `${dateText(stats.currentStart, precisionOf(stats.current?.sdunc))}${stats.current?.sdmod === '?' ? ' (uncertain)' : ''}: current eruption begins`;
         // the label goes left of its tick when it would run off the right end of the strip

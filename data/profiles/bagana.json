@@ -1,0 +1,288 @@
+{
+ "slug": "bagana",
+ "volcano_number": 255020,
+ "name": "Bagana",
+ "country": "Papua New Guinea",
+ "title": "Bagana Volcano: Erupting Since 2000, 2023 Eruption, Facts",
+ "description": "Bagana on Bougainville, Papua New Guinea: erupting since at least 2000, the ash of July 2023 that affected 8,000 people, and every eruption on record.",
+ "h1": "Bagana",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1842
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "built of its own lava",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting on the Smithsonian’s list since {cur_since}.** Its last update of that eruption is dated {cur_last}.[[gvp]] The newest alert level found is the Rabaul Volcanological Observatory’s Stage 1 of June 2026, which the observatory calls close to normal.[[nbc2026]][[wvar2026]] No later statement from the observatory was found when the sources were read, on {read_date}, and the list of ash advisories from the past seven days had none for Bagana.[[vaacrecent]]",
+ "lede": "Bagana is a lava cone in the remote center of Bougainville Island, in Papua New Guinea, and one of the youngest and most active volcanoes in Melanesia. It has been erupting since at least 2000; in July 2023 its ash fell on the villages around it and thousands of people left their homes. Below: its eruption now, the ash of 2026 and 2023, how lava built it, the dangers and every eruption on record.",
+ "answer": "**Bagana is erupting, by the Smithsonian’s list:** its current eruption has run since {cur_since}, and was continuing at the last update, on {cur_last}.[[gvp]] The newest alert level found is **Stage 1**, set by the Rabaul Volcanological Observatory in June 2026 and described by it as close to normal.[[nbc2026]] Its summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1830,
+  "to": 2030,
+  "low_label": "paused",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1842.2,
+    "label": "1842"
+   },
+   {
+    "year": 1883.95,
+    "label": "1883"
+   },
+   {
+    "year": 1952.2,
+    "label": "1952"
+   },
+   {
+    "year": 2000.2,
+    "label": "2000"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The raised stretches are long eruptions on the list; the one at the right edge is the eruption listed as continuing since {cur_since}. Many eruptions before 1900 are known only by their year and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "crater": "summit crater",
+  "crater_share": 0.06,
+  "note": "a small lava dome up here",
+  "caption": "Bagana as a simple outline. Two heights are to scale: the summit, by the Smithsonian, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[etopo]] The drawing shows lava at the vent for as long as the Smithsonian lists the eruption as continuing."
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Bagana?",
+   "map": true,
+   "paras": [
+    "On Bougainville Island, in Papua New Guinea; the Smithsonian places it at {coords}, in a remote part of the island’s center.[[gvp]] It is one of {n_country} volcanoes in [Papua New Guinea](/volcanoes-in-papua-new-guinea) on the Smithsonian’s Holocene list.[[gvp]]",
+    "Villages named in reports of its eruptions include Gotana, about 6 miles (9 km) south-west, Piva, about 8 miles (13 km) south-west, and Ruruvu, about 14 miles (22 km) north.[[noaa2023]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Bagana erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. Its current eruption has run since **{cur_since}** and was continuing when the list was last updated, on {cur_last}; the list rates it VEI {last_vei}.[[gvp]] The list dates only {older_count_word} of its {n_cont} continuing eruptions to an earlier start: {older}.[[gvp]]",
+    "The newest alert level found is the one the Rabaul Volcanological Observatory set in June 2026: Stage 1, or Alert Level 1, which it describes as close to normal.[[nbc2026]][[wvar2026]] No later statement from the observatory was found when the sources for this page were read, on {read_date}, and the list of ash advisories from the past seven days had none for Bagana.[[vaacrecent]]"
+   ]
+  },
+  {
+   "id": "2026",
+   "h": "What happened in June 2026?",
+   "paras": [
+    "Overnight on June 19, 2026, Bagana showed its brightest continuous glow at the summit in nearly two years, and separate explosions threw glowing lava fragments down its north-west slopes; at dawn on June 20 a low gray ash plume drifted north.[[nbc2026]] The Autonomous Bougainville Government reported ash-and-gas plumes rising at 11:58 p.m. on June 19.[[wvar2026]]",
+    "The ash drifted north-west and fell widely on villages of the Rotokas constituency in Wakunai District, on Sirivai, and on Atsinima, about 17 miles (28 km) west, both in Torokina District. It left a thin layer on roofs, food crops, plants, rivers, creeks and water catchments.[[wvar2026]]",
+    "Papua New Guinea’s National Broadcasting Corporation reported it as the most significant activity since the volcano’s monitoring was restored in 2024.[[nbc2026]] The observatory raised the alert to Stage 1 and told communities near the volcano to stay watchful in their daily lives if the activity went on.[[nbc2026]][[wvar2026]]"
+   ]
+  },
+  {
+   "id": "2023",
+   "h": "What happened in July 2023?",
+   "aside": "callouts",
+   "paras": [
+    "On July 7, 2023, an explosion sent a large plume of ash, gas and steam high into the sky. By about 10 p.m. it had reached the upper troposphere, and satellite readings of sulfur dioxide the next day put it at 10 to 11 miles (16 to 18 km) above sea level.[[noaa2023]]",
+    "Ash began falling between 8 and 9 p.m. on Vuakovi, Gotana, Koromaketo, Laruma and Atsilima, and kept falling until July 9. It covered plants, destroyed bushes and gardens and fouled the rivers and streams people used for washing and drinking; residents drank from coconuts and from ground water piped through bamboo.[[noaa2023]]",
+    "A second explosion on July 15 sent ash to about 10 miles (16.5 km) above sea level. Small pyroclastic-flow deposits in one valley, seen from the air by the Rabaul Volcanological Observatory on July 17, came from the eruption of July 7.[[noaa2023]]",
+    "The Autonomous Bougainville Government told people in the affected communities of Wakunai and Torokina to move to their district stations, where food and water were handed out, and warned them not to drink, cook or wash with contaminated water.[[abg2023]] By its count about 8,111 people were affected, and Ruruvu and five other communities in Wakunai District were asked to evacuate within 24 hours.[[noaa2023]]",
+    "New Zealand flew about 15,400 lb (7,000 kg) of supplies to Buka after Papua New Guinea’s prime minister asked for help; its statement of August 11, 2023 put the people affected at more than 8,000 and the displaced at about 3,500, in two evacuation camps.[[mfat2023]]"
+   ]
+  },
+  {
+   "id": "built",
+   "h": "How did lava build Bagana?",
+   "paras": [
+    "Bagana is a lava cone: a massive, symmetrical cone built mostly by flows of thick, sticky andesite lava. The Smithsonian calls it one of the youngest and most active volcanoes in Melanesia, and says that at its present rate of lava output the whole cone could have been built in about 300 years.[[gvp]]",
+    "Its usual activity is a slow outpouring of viscous lava that keeps a small lava dome in its summit crater, with explosions now and then that send pyroclastic flows down its sides. Lava flows up to about 160 ft (50 m) thick, with tongue-shaped lobes and raised edges called levees, run down every side of the cone.[[gvp]][[wvar2026]]",
+    "Its summit stands {summit_ft} ft ({summit_m} m) above sea level and about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[gvp]][[etopo]] Its main rock on the Smithsonian’s list is {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Bagana dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings, follow Papua New Guinea’s Rabaul Volcanological Observatory and the Autonomous Bougainville Government.",
+   "paras": [
+    "Its ash reaches the villages around it: in 2023 and again in 2026 it fell on roofs, gardens and the water people drink.[[noaa2023]][[wvar2026]] Explosions can also send pyroclastic flows down its sides, as on July 7, 2023.[[gvp]][[noaa2023]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Bagana. For the “Great Explosion” of December 1883 or January 1884 it gives no count of the dead: it puts the toll in its class “some” (about 51 to 100 people), while its note says the explosion killed several people.[[noaa1883]] Its entry for July 2023 records damage and destroyed houses without counts, and gives no deaths.[[noaa2023]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Bagana erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list counts {n_since} eruptions since {since_year}, all known from written reports. It has Bagana erupting from {prev_start} to {prev_end} or later, and again since {cur_since}.[[gvp]]",
+    "Its largest on the list, rated VEI {max_vei}, began in {largest_year}; the list rates {n_vei3} of its eruptions at VEI 3 and {n_vei2} at VEI 2.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Bagana’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Bagana has **{n_all} confirmed eruptions**, all known from written reports since {since_year}.[[gvp]] The list also carries {n_unconfirmed_word} eruption it does not count as confirmed; it is not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Bagana in two numbers",
+ "callouts": [
+  {
+   "number": "300",
+   "unit": "years",
+   "text": "About how long the whole cone could have taken to build at Bagana’s present rate of lava output.",
+   "source": "Source: Smithsonian.[[gvp]]"
+  },
+  {
+   "number": "8,111",
+   "unit": "people",
+   "text": "Affected by the ash of July 2023, by the count of the Autonomous Bougainville Government.",
+   "source": "Source: NOAA.[[noaa2023]]"
+  }
+ ],
+ "faq_h": "Bagana questions and answers",
+ "faq": [
+  [
+   "Is Bagana erupting?",
+   "Yes, by the Smithsonian’s list: its current eruption has run since {cur_since}, and was continuing at the last update, on {cur_last}."
+  ],
+  [
+   "What is Bagana’s alert level?",
+   "The newest found is Stage 1, which the Rabaul Volcanological Observatory set in June 2026 and describes as close to normal; no later statement was found when the sources were read, on {read_date}."
+  ],
+  [
+   "What happened at Bagana in 2023?",
+   "An explosion on July 7, 2023 sent a plume of gas and ash 10 to 11 miles (16 to 18 km) high, and ash fell on nearby villages for days; about 8,111 people were affected, by the Autonomous Bougainville Government’s count, and villages were told to move to their district stations."
+  ],
+  [
+   "How tall is Bagana?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian."
+  ],
+  [
+   "Where is Bagana?",
+   "In a remote part of central Bougainville Island, Papua New Guinea, at {coords}."
+  ],
+  [
+   "How was Bagana formed?",
+   "By lava: it is a lava cone built mostly of thick andesite lava flows, and at its present rate of output the whole cone could have been built in about 300 years, the Smithsonian says."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Bagana record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=255020"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "wvar2026",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report, June 18–24, 2026: Bagana",
+   "url": "https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20260618-255020"
+  },
+  {
+   "id": "nbc2026",
+   "publisher": "National Broadcasting Corporation, Papua New Guinea",
+   "title": "Bougainville’s Mount Bagana on stage 1 alert (June 21, 2026)",
+   "url": "https://www.nbc.com.pg/post/36918/bougainvilles-mount-bagana-on-stage-1-alert"
+  },
+  {
+   "id": "vaacrecent",
+   "publisher": "Bureau of Meteorology, Australia",
+   "title": "Volcanic ash advisories received in the last 7 days",
+   "url": "https://www.bom.gov.au/products/Volc_ash_recent.shtml"
+  },
+  {
+   "id": "abg2023",
+   "publisher": "Autonomous Bougainville Government",
+   "title": "Mt Bagana Update (as at July 18, 2023)",
+   "url": "https://abg.gov.pg/index.php/news/read/mt-bagana-update-as-at-july-18-2023"
+  },
+  {
+   "id": "mfat2023",
+   "publisher": "Ministry of Foreign Affairs and Trade, New Zealand",
+   "title": "New Zealand sends aid to Autonomous Region of Bougainville after eruption (August 11, 2023)",
+   "url": "https://www.mfat.govt.nz/en/media-and-resources/new-zealand-sends-aid-to-autonomous-region-of-bougainville-after-eruption"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaa1883",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Bagana, December 1883 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/2190"
+  },
+  {
+   "id": "noaa2023",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Bagana, July 7, 2023 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/7560"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_start}, the date on or before which the Smithsonian’s list starts the current eruption, to today; the eruption may be older.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**NOAA’s class “some”:** the database’s legend puts “some deaths” at about 51 to 100 people; it uses the class where it gives no count.",
+  "Miles, feet and pounds are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "cur_since": "at least February 28, 2000",
+  "cur_start": "February 28, 2000",
+  "cur_last": "October 29, 2026",
+  "last_vei": "2",
+  "older_count_word": "six",
+  "n_cont": "48",
+  "n_country": "39",
+  "n_all": "25",
+  "n_since": "25",
+  "since_year": "1842",
+  "n_written": "25",
+  "n_unconfirmed_word": "one",
+  "max_vei": "4",
+  "largest_year": "1952",
+  "n_vei3": "6",
+  "n_vei2": "15",
+  "prev_start": "1972",
+  "prev_end": "1995",
+  "noaa_n": "2",
+  "noaa_described_count": "1",
+  "noaa_first": "1883",
+  "noaa_last": "2023",
+  "summit_m": "1,855",
+  "summit_ft": "6,086",
+  "rise_m": "1,500",
+  "rise_ft": "4,900",
+  "coords": "6.137°S, 155.196°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Lava cone"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
