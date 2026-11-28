@@ -79,14 +79,14 @@
    "paras": [
     "In mid-July 2025, earthquakes tied to moving fluids and volcanic tremor rose sharply from July 10; on July 15 the observatory counted 105 such events in three hours. In its report for July 1 to 15 it raised the alert level to yellow, as a precaution against sudden small to moderate explosions.[[oavv2507]][[oavv0715]]",
     "At 6:50 a.m. on October 25, 2025, the craters began to puff out gas and fine ash in a plume rising about 2,000 ft (600 m) above the crater and drifting north-north-west, toward Chile.[[oavv1025]] On December 4 a pulse of gas and ash rose about 2,800 ft (850 m) above the crater.[[oavv1204]] The Smithsonian’s list ends that eruption on {last_end}, after {last_length}.[[gvp]]",
-    "The level stayed yellow through the southern summer: in late February 2026 the observatory saw only low white plumes of gas, up to about 1,500 ft (460 m) above the crater, and no ash.[[oavv2602]] On April 5 an earthquake of magnitude 3.1 broke rock 4.1 miles (6.6 km) down, with no other change.[[oavv0405]]"
+    "The level stayed yellow through the southern summer: in late February 2026 the observatory saw only low white plumes of gas, up to about 1,500 ft (460 m) above the crater, and no ash.[[oavv2602]] On April 5 a rock-breaking earthquake of magnitude 3.1 struck 4.1 miles (6.6 km) down, with no other change.[[oavv0405]]"
    ]
   },
   {
    "id": "earlier",
    "h": "When did it erupt before 2025?",
    "paras": [
-    "The eruption before the last one began by {prev_start} and ended {prev_end}, by the Smithsonian’s list; the one before that came in 2011, and another in 2010.[[gvp]] Argentina’s observatory describes the eruptions since about 1600 as of low explosivity, though its recent ones have been more explosive.[[oavv]]",
+    "The eruption before the last one began by {prev_start} and ended {prev_end}, by the Smithsonian’s list; the one before that came in 2011, and another in 2010.[[gvp]] Argentina’s observatory describes its eruptions since about 1600 as weakly explosive, though the recent ones have been more explosive.[[oavv]]",
     "The largest on the list, rated VEI {max_vei}, came in {largest_year} from Peteroa, about 1.2 miles (2 km) south of the summit of Planchón.[[gvp]]"
    ]
   },
@@ -95,7 +95,7 @@
    "h": "Is Planchón-Peteroa dangerous?",
    "note": "This page is a record, not a safety guide. For current warnings, follow Argentina’s and Chile’s volcano observatories and civil protection.",
    "paras": [
-    "Mostly near its craters. During the 2025 eruption Argentina’s observatory warned that small to moderate explosions affecting the immediate crater area could not be ruled out, and that, depending on the wind, ash would fall mainly near the volcano.[[oavv1025]][[oavv1204]] Its standing advice is to keep at least 0.6 miles (1 km) from the crater.[[oavv10]]",
+    "Argentina’s observatory warns mainly about the area around its craters. During the 2025 eruption it said that small to moderate explosions affecting the immediate crater area could not be ruled out, and that, depending on the wind, ash would fall mainly near the volcano.[[oavv1025]][[oavv1204]] Its standing advice is to keep at least 0.6 miles (1 km) from the crater.[[oavv10]]",
     "When it puts out ash, the Volcanic Ash Advisory Center of Argentina’s weather service in Buenos Aires forecasts where the ash will go.[[oavv]] NOAA’s database of significant eruptions has no entry for Planchón-Peteroa.[[noaa]]"
    ]
   },
@@ -154,7 +154,7 @@
   ],
   [
    "How tall is Planchón-Peteroa?",
-   "{summit_ft} ft ({summit_m} m) at its highest point, by the Smithsonian; Argentina’s observatory gives 3,512 m."
+   "{summit_ft} ft ({summit_m} m) at its highest point, by the Smithsonian; Argentina’s observatory gives 11,522 ft (3,512 m)."
   ],
   [
    "Where is Planchón-Peteroa?",
