@@ -1,0 +1,252 @@
+{
+ "slug": "bardarbunga",
+ "volcano_number": 373030,
+ "name": "Bardarbunga",
+ "country": "Iceland",
+ "title": "Bardarbunga (Bárðarbunga): Holuhraun Eruption, Status Now",
+ "description": "Bardarbunga in Iceland: its status as read in November 2026, the Holuhraun eruption of 2014 and 2015, the caldera under the ice, the largest eruptions.",
+ "h1": "Bardarbunga (Bárðarbunga)",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1477
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "at Holuhraun, 28 miles away",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Aviation color code green.** The Icelandic Meteorological Office’s table of color-code notices, read on {read_date}, shows Bardarbunga at green since June 15, 2026, after a day and a half at yellow.[[vona]] The code tells pilots, the public and aviation authorities about volcanoes that could affect air traffic.[[vona]]",
+ "lede": "Bardarbunga, in Icelandic Bárðarbunga, is a volcano under the northwest part of the Vatnajökull ice cap in Iceland. Its last eruption came up outside the ice: in 2014 magma pushed through the crust and erupted at Holuhraun, about 28 miles (45 km) from the caldera and beyond the edge of the ice cap, where it built a lava field of almost 33 square miles (85 km²) in six months. An earthquake swarm shook the caldera in January 2025; the aviation color code went to yellow then and again in June 2026, and each time it was back at green within three days. Below: its status now, the Holuhraun eruption, the caldera under the ice, the largest eruptions, the damage on record and every eruption on record.",
+ "answer": "**Bardarbunga is not erupting.** Its last eruption, at the Holuhraun vent, ran from {last_span}.[[gvp]] Iceland’s weather office has kept its aviation color code at **green** since June 15, 2026, after a day and a half at yellow.[[vona]] The Smithsonian gives the summit, under the ice, as **{summit_ft} ft ({summit_m} m)**.[[gvp]]",
+ "timeline": {
+  "from": 1470,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1477.1,
+    "label": "1477"
+   },
+   {
+    "year": 1717.6,
+    "label": "1717"
+   },
+   {
+    "year": 1862.5,
+    "label": "1862"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The 22 older eruptions lie off the left edge. Most eruptions here are known only by the year or the day they began and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "ice about 2,800 ft thick",
+  "crater": "ice-filled caldera",
+  "crater_share": 0.22,
+  "caption": "Bardarbunga cut open. The summit height and the height of the surface around the volcano are to scale; the outline is schematic. Where there is ice, NOAA’s grid gives the top of the ice.[[gvp]][[etopo]] Its caldera, about 7 miles (11 km) across and 2,300 ft (700 m) deep, lies under ice about 2,800 ft (850 m) thick.[[gvp]]"
+ },
+ "map_zoom": 8,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Bardarbunga?",
+   "map": true,
+   "paras": [
+    "In [Iceland](/volcanoes-in-iceland), under the northwest part of the Vatnajökull ice cap.[[gvp]] The Smithsonian places the volcano at {coords}.[[gvp]]",
+    "Its eruptions do not all come up at the mountain. The vent of the last one, Holuhraun, lies about 28 miles (45 km) northeast of the caldera and about 2.8 miles (4.5 km) beyond the edge of the ice.[[gvp]] Bardarbunga is one of {n_country} volcanoes in Iceland on the Smithsonian’s Holocene list; [Katla](/volcano/katla) and [Hekla](/volcano/hekla) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Bardarbunga erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ended on {last_end}.[[gvp]] Iceland’s weather office shows the volcano at aviation color code **green**: its table of notices, read on {read_date}, has no entry for Bardarbunga after the return to green at 12:42 on June 15, 2026.[[vona]]",
+    "Twice since late 2024 the office raised the code to yellow. The first time was on January 14, 2025. An earthquake swarm began in the northwest part of the caldera at 6:10 that morning, the code went to yellow at 7:05, an earthquake of magnitude 5 followed at 8:05, and about 130 earthquakes had been counted by 2:18 p.m. The swarm did not grow, and the code went back to green on January 16.[[gvp]]",
+    "The second time was on June 14, 2026, when the table shows yellow from 12:43 a.m.; green returned the next day. The table gives the color and the time, not the reason.[[vona]]"
+   ]
+  },
+  {
+   "id": "holuhraun",
+   "h": "What happened in the Holuhraun eruption of 2014 and 2015?",
+   "aside": "callouts",
+   "paras": [
+    "Magma left Bardarbunga sideways. An earthquake swarm began under the ice on August 16, 2014. In the week of August 20 to 26 the sheet of magma moving away from the volcano grew from 16 to 25 miles (25 to 40 km) long, and its tip lay about 3 miles (5 km) beyond the edge of the glacier.[[gvp]]",
+    "A first fissure eruption broke out at Holuhraun on August 29, and the main eruption began there on August 31 along a fissure about 0.9 miles (1.5 km) long. It ended on February 27, 2015, by the Smithsonian’s list and weekly reports; its Bulletin gives February 28.[[gvp]]",
+    "The lava field covered almost 33 square miles (85 km²), with a volume put at 0.34 cubic miles (1.4 km³). The eruption gave off about 880 lb (400 kg) of sulfur dioxide a second on average, with peaks near 2,900 lb (1,300 kg).[[gvp]]",
+    "While the lava ran out, the caldera sank: 200 ft (61 m) in all by late January 2015.[[gvp]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "What is under the ice at Bardarbunga?",
+   "paras": [
+    "A caldera about 7 miles (11 km) across and 2,300 ft (700 m) deep, covered by ice about 2,800 ft (850 m) thick, by a study the Smithsonian’s Bulletin cites.[[gvp]]",
+    "The Bulletin’s report on early 2016 describes a hollow 213 ft (65 m) deep in the glacier that had become 26 ft (8 m) shallower, and magma flowing in again from about 6 to 9 miles (10 to 15 km) down.[[gvp]]"
+   ]
+  },
+  {
+   "id": "largest",
+   "h": "What were Bardarbunga’s largest eruptions?",
+   "paras": [
+    "The largest on the Smithsonian’s list came in {largest_year}, at Veidivötn: the only eruption it rates VEI {max_vei} for this volcano.[[gvp]] An eruption of about 870, at Vatnaöldur, is rated VEI 4.[[gvp]]",
+    "Some of the oldest entries are lava flows at Veidivötn too. The list records the one of about 6650 BCE as a large flow that reached water.[[gvp]]",
+    "One of its eruptions, at Tröllagígar, ran from June 30, 1862 to October 1864.[[gvp]]"
+   ]
+  },
+  {
+   "id": "damage",
+   "h": "Has Bardarbunga killed anyone?",
+   "table": "noaa",
+   "paras": [
+    "No death is on record. NOAA’s database of significant eruptions has {noaa_n_word} entries for Bardarbunga, from {noaa_first} to {noaa_last}, and none gives a death: each carries the same note, damage to land and property.[[noaa]]",
+    "The database has no entry for the eruption of 2014 and 2015.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Bardarbunga dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Icelandic Meteorological Office and Iceland’s civil protection authorities.",
+   "paras": [
+    "In its last eruption the dangers were gas and, for a time, the risk to flights. Sulfur dioxide at the eruption site reached about 84,000 micrograms per cubic meter on January 21, 2015, the highest value measured at ground level during the eruption.[[gvp]]",
+    "The weather office put the aviation color code at red twice, on August 23 and August 31, 2014, and lowered it to orange within a day each time. The code stayed at orange through the eruption, went to yellow on February 27, 2015 and to green on April 26.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Bardarbunga erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] Before 2014 the last confirmed one was in 1910, {longest_gap_years} years earlier.[[gvp]]",
+    "The list also carries {n_unconfirmed} entries it does not count as confirmed, most of them from the Loki cauldrons between 1986 and 2008.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Bardarbunga, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] The surface {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it; where there is ice, NOAA’s grid measures the top of the ice.[[etopo]]",
+    "The Smithsonian lists Bardarbunga as a stratovolcano, and its main rock as {rock}.[[gvp]] Its reports describe a caldera under the ice.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Bardarbunga’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Bardarbunga has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_other} dated from layers of ash, ice cores or radiocarbon, or listed with no method, the oldest about {oldest}.[[gvp]] The {n_unconfirmed} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Holuhraun in two numbers",
+ "callouts": [
+  {
+   "number": "33",
+   "unit": "sq miles",
+   "text": "Area of the lava field the eruption of 2014 and 2015 left at Holuhraun (almost 85 km²).",
+   "source": "Source: Smithsonian Global Volcanism Program.[[gvp]]"
+  },
+  {
+   "number": "200",
+   "unit": "ft",
+   "text": "How far the caldera under the ice had sunk by late January 2015 (61 m).",
+   "source": "Source: Smithsonian Global Volcanism Program.[[gvp]]"
+  }
+ ],
+ "faq_h": "Bardarbunga questions and answers",
+ "faq": [
+  [
+   "Is Bardarbunga erupting?",
+   "No. Its last eruption ended on {last_end}. Iceland’s weather office has shown it at aviation color code green since June 15, 2026, in its table of notices as read on {read_date}."
+  ],
+  [
+   "When did Bardarbunga last erupt?",
+   "From {last_span}, at Holuhraun, about 28 miles (45 km) northeast of the caldera. The eruption left a lava field of almost 33 square miles (85 km²)."
+  ],
+  [
+   "What was the Holuhraun eruption?",
+   "The eruption of Bardarbunga in 2014 and 2015. Magma moved away from the volcano underground and erupted about 28 miles (45 km) northeast of the caldera, beyond the edge of the ice cap, for six months."
+  ],
+  [
+   "Is Bardarbunga under a glacier?",
+   "Yes. It lies under the northwest part of the Vatnajökull ice cap, and its caldera is covered by ice about 2,800 ft (850 m) thick."
+  ],
+  [
+   "How big was Bardarbunga’s largest eruption?",
+   "The Smithsonian rates the eruption of 1477, at Veidivötn, VEI 6, the only one at that level on its list for this volcano."
+  ],
+  [
+   "How tall is Bardarbunga?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Bardarbunga record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=373030"
+  },
+  {
+   "id": "vona",
+   "publisher": "Icelandic Meteorological Office",
+   "title": "VONA notifications: changes in the aviation color code of Iceland’s volcanoes",
+   "url": "https://en.vedur.is/earthquakes-and-volcanism/volcanoes/vona-notifications/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
+  "**About {rise_ft} ft ({rise_m} m) above the surface around it:** the summit height minus the median height of the surface, ice or ground, 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**The end of the last eruption:** February 27, 2015 by the Smithsonian’s list and weekly reports; February 28 in its Bulletin.",
+  "Miles, feet, square and cubic miles and pounds are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "February 27, 2015",
+  "last_span": "August 29, 2014 to February 27, 2015",
+  "n_all": "44",
+  "n_since": "22",
+  "since_year": "1477",
+  "n_written": "13",
+  "n_other": "31",
+  "n_unconfirmed": "11",
+  "max_vei": "6",
+  "n_max_vei": "1",
+  "largest_year": "1477",
+  "n_vei4": "1",
+  "longest_gap_years": "103",
+  "longest_gap_from_year": "1910",
+  "longest_gap_to_year": "2014",
+  "noaa_n": "6",
+  "noaa_first": "1477",
+  "noaa_last": "1729",
+  "noaa_deaths": "0",
+  "noaa_described_count": "0",
+  "summit_m": "2,000",
+  "summit_ft": "6,562",
+  "rise_m": "550",
+  "coords": "64.633°N, 17.516°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
