@@ -379,7 +379,7 @@ export function eruptionStats(volcanoNumber: number | string): EruptionStats {
       row.pauseAfter = limited(
         about(span),
         row.eruption.edmod === '<' || next.eruption.sdmod === '>' || next.eruption.smod === '>',
-        row.eruption.edmod === '>' || next.eruption.sdmod === '<',
+        row.eruption.edmod === '>' || next.eruption.sdmod === '<' || next.eruption.smod === '<',
       );
       pauses.push({ from: row.end, to: next.start, days, text: span.text, approx: span.approx });
     }
@@ -470,8 +470,10 @@ export function startLabel(e: Eruption): string {
     // ("1886 ± 8 years" for the Smithsonian's "1886 Jul 2 ± 8 years ± 182 days")
     const margin = e.sunc ? ` ± ${fmt(e.sunc)} year${e.sunc === 1 ? '' : 's'}` : '';
     const text = precision === 'year' ? `${yearText(e.sy)}${margin}` : dateText([e.sy, e.sm, e.sd], precision);
-    // when only the year is known, a question mark on the year is kept (El Chichón’s 1850, Kilauea’s 1820, Ambae’s 1870)
-    return marked(text, e.sdmod ?? (precision === 'year' ? e.smod : null));
+    // when only the year is known, a question mark on the year is kept (El Chichón’s 1850, Kilauea’s 1820, Ambae’s 1870);
+    // a limit on the year ("in or before", "in or after") holds for the whole date when the day has no mark of its own
+    // (Bagana’s 2000, Ol Doinyo Lengai’s 2011, Tinakula’s 1595), so a full date does not read surer than the record
+    return marked(text, e.sdmod ?? (precision === 'year' || e.smod === '<' || e.smod === '>' ? e.smod : null));
   }
   // a start the record gives to the month but not the day ("May 1554", and Etna's "Aug 479 BCE")
   if (e.sm) return marked(dateText([e.sy, e.sm, 1], 'month'), e.smod);

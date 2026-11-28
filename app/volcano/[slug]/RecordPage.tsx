@@ -222,7 +222,7 @@ export default async function RecordPage({ profile }: { profile: RecordProfile }
                 <td className="va-dur">
                   {tie(
                     row.continuing && ctx.cur_number
-                      ? `${row.eruption.sdmod === '<' ? 'at least ' : ''}${ctx.cur_number} ${ctx.cur_unit} so far`
+                      ? `${(row.eruption.sdmod ?? row.eruption.smod) === '<' ? 'at least ' : ''}${ctx.cur_number} ${ctx.cur_unit} so far`
                       : i === periodRows.length - 1 && profile.table?.last_length
                         ? profile.table.last_length
                         : row.length,

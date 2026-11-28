@@ -374,12 +374,13 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   // current eruption and its place among continuing ones
   if (stats.currentStart && stats.currentLast) {
     // the start is written no more exactly than the record gives it: "at least" when the record only has an upper
-    // limit, "(date uncertain)" when the record puts a question mark on the day
+    // limit (on the day, or on the year of a date whose day has no mark: Bagana's 2000), "(date uncertain)" when the
+    // record puts a question mark on the day
     const startPrecision = precisionOf(stats.current?.sdunc);
     set('cur_start', dateText(stats.currentStart, startPrecision, true));
     set(
       'cur_since',
-      `${stats.current?.sdmod === '<' ? 'at least ' : ''}${dateText(stats.currentStart, startPrecision, true)}${stats.current?.sdmod === '?' ? ' (date uncertain)' : ''}`,
+      `${(stats.current?.sdmod ?? stats.current?.smod) === '<' ? 'at least ' : ''}${dateText(stats.currentStart, startPrecision, true)}${stats.current?.sdmod === '?' ? ' (date uncertain)' : ''}`,
     );
     set('cur_start_year', stats.currentStart[0]);
     set('cur_last', longDate(stats.currentLast));
