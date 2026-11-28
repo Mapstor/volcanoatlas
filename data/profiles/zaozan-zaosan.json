@@ -1,0 +1,317 @@
+{
+ "slug": "zaozan-zaosan",
+ "volcano_number": 283190,
+ "name": "Mount Zao",
+ "country": "Japan",
+ "title": "Mount Zao (Zaozan) Volcano: Okama Crater Lake, Last Eruption",
+ "description": "Mount Zao (Zaozan) in Japan: its alert level as read in November 2026, the last eruption in 1940, the Okama crater lake and the warnings of 2015 and 2018.",
+ "h1": "Mount Zao (Zaozan)",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1620
+ },
+ "vents": {
+  "okama": "Okama"
+ },
+ "big": {
+  "line": "Last eruption: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "a small steam-driven blast",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 1 of five.** The Japan Meteorological Agency’s page for Zaozan showed its eruption forecast at Level 1 when it was read on {read_date}; the level has stood there since March 6, 2018, when the agency lowered it from 2.[[jmanow]] It warns of fumes and volcanic gas at Maruyamasawa and Furikosawa, inside the summit caldera.[[jmanow]]",
+ "lede": "Mount Zao, listed by the Smithsonian as Zaozan, is a group of volcanoes on the border of Miyagi and Yamagata prefectures in northern Honshu, Japan. Its eruptions in written history came mainly from Okama, a crater lake 1,180 ft (360 m) across near the summit. The last was a small steam-driven blast in 1940; the one with a count of the dead, in 1867, killed three people in a flood of muddy water from the lake. Earthquakes, tremor and swelling of the ground brought warnings in 2015 and 2018. Below: what the volcano is doing now, what the alert levels mean, the last eruption, the lake, the two warnings, the deaths on record and every eruption on record.",
+ "answer": "**Mount Zao is not erupting.** Its last eruption was a small steam-driven blast in **{last_year}**, which the Smithsonian dates to {last_end} and Japan’s weather agency to April 16.[[gvp]][[jmahist]] The agency keeps the volcano at **Volcanic Alert Level 1 of five**, where it has stood since March 6, 2018.[[jmanow]] Its highest peak, Kumanodake, is **{summit_ft} ft ({summit_m} m)** high.[[jmacat]][[gvp]]",
+ "timeline": {
+  "from": 1600,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1623.4,
+    "label": "1623"
+   },
+   {
+    "year": 1694.4,
+    "label": "1694"
+   },
+   {
+    "year": 1867.8,
+    "label": "1867"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The 16 older eruptions lie off the left edge. Most eruptions here are known only by the day, month or year they began and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "Okama, the crater lake",
+  "caption": "Mount Zao drawn as one cone. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[etopo]] The real volcano is a group of peaks, with the crater lake Okama near the top.[[jmapage]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Zao?",
+   "map": true,
+   "paras": [
+    "On the border of Miyagi and Yamagata prefectures in northern Honshu, about 25 miles (40 km) west of Sendai Bay.[[jmacat]][[gvp]] The Smithsonian places the volcano at {coords}.[[gvp]]",
+    "Mount Zao is a cluster of volcanoes. The central group carries the highest peak, Kumanodake, and Goshikidake, the cone that holds the crater lake Okama; other groups stand to the west and south.[[gvp]][[jmapage]] Zaozan is one of {n_country} volcanoes in [Japan](/volcanoes-in-japan) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mount Zao erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list was in {last_year}, and Japan’s weather agency lists none since.[[gvp]][[jmahist]]",
+    "The agency keeps the volcano at **Volcanic Alert Level 1** of five, the lowest.[[jmanow]] Its commentary for August 2026 reports no notable change: no fumes seen at Maruyamasawa or around Okama, few volcanic earthquakes, no tremor and no ground movement put down to the volcano.[[jma2608]]",
+    "From about 2013 to 2019 the volcano stirred at times, with changes in its earthquakes, in the ground and in the height of its fumes. The agency’s satellite-positioning stations recorded a slight swelling in 2014 and 2015 and nothing tied to the volcano since.[[jma2608]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What do Mount Zao’s alert levels mean?",
+   "paras": [
+    "Japan’s volcanic alert levels run from 1 to 5, and Mount Zao has used them since July 26, 2016. They are tied to an assumed crater area: the part of the summit caldera, called Umanose, that holds Goshikidake and Okama.[[jmaleaf]]",
+    "**Level 1** is a reminder that the volcano is active: ash can still be thrown out inside the crater area, where being caught by it can be fatal. **Level 2** restricts the area around the crater, **Level 3** closes the mountain, **Level 4** calls for older and vulnerable people to leave, and **Level 5** is evacuation.[[jmaleaf]]",
+    "The warning of 2015 covered about 0.75 miles (1.2 km) around the assumed crater area, and the forecast that ended Level 2 in 2018 speaks of the same distance.[[jma2015a]][[jmanow]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Mount Zao last erupt?",
+   "paras": [
+    "In {last_year}. A small steam-driven eruption broke out at Torijigoku, northeast of Okama, and left new fumaroles. Japan’s weather agency dates it to April 16, 1940; the Smithsonian’s list dates it to {last_end} and records ash and blocks.[[jmahist]][[jmacat]][[gvp]]",
+    "It came in years of change at the lake. In July 1939 Okama’s water changed color and bubbled, and that November steam rose from it.[[jmahist]]",
+    "Before 1940, the last eruptions the agency marks in its table are those of 1895. On February 15 and 19 explosions made the lake boil; a flood ran down the Shiroishi River on March 22, and ash fell in August and September.[[jmahist]]"
+   ]
+  },
+  {
+   "id": "okama",
+   "h": "What is Okama, Mount Zao’s crater lake?",
+   "aside": "callouts",
+   "paras": [
+    "Okama is the crater lake of Goshikidake, a cone inside the summit caldera that has been active for about 2,000 years. The lake is 1,180 ft (360 m) across and is also called Goshikinuma.[[jmapage]] The Smithsonian describes it as strongly acidic and about 200 ft (60 m) deep, with white mud on its floor that gas stirs up from time to time, changing the color of the water.[[gvp]]",
+    "Mount Zao’s eruptions in written history came mainly from Okama, and they often brought mudflows.[[jmapage]] In 1821 the lake clouded and boiled and the Nigori River rose; in 1867 the lake boiled, and a flood of sulfurous, muddy water killed three people.[[jmacat]]",
+    "On the Smithsonian’s list, {n_vent_okama} of the {n_since} eruptions since {since_year} name Okama as the vent.[[gvp]]"
+   ]
+  },
+  {
+   "id": "unrest",
+   "h": "What happened at Mount Zao in 2015 and 2018?",
+   "paras": [
+    "Twice the agency warned that a small eruption was possible, and its table of the volcano’s history lists no eruption after either warning.[[jma2015a]][[gvp]][[jmahist]]",
+    "On April 13, 2015 it issued a warning for about 0.75 miles (1.2 km) around the assumed crater area, where large blocks could fall. Volcanic earthquakes near Okama had increased that April; they became few from late May, the last tremor came on May 17, and the agency lifted the warning on June 16.[[jma2015a]][[jma2015b]]",
+    "From January 28 to February 8, 2018 the volcano produced six bursts of tremor. The one on January 30 was the strongest since measurements began in September 2010, and tiltmeters recorded the ground rising south of Kumanodake. The agency raised the alert level to 2 on January 30 and lowered it to 1 on March 6.[[jma2018]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Mount Zao killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Zaozan: the eruption of {worst_date}, with {worst_deaths} deaths.[[noaa]] Its notes say muddy water overflowing from Okama killed three people bathing at hot springs at the east foot of Goshikidake.[[noaa1867]] Japan’s weather agency gives the same count.[[jmahist]]",
+    "An older account has no count. In the eruption of 1230, the agency’s table says, rocks thrown out by the volcano hurt or killed many people and animals.[[jmahist]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Mount Zao dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Japan Meteorological Agency and the local governments around the volcano.",
+   "paras": [
+    "At Level 1 the agency’s warning is for the summit caldera: fumes and volcanic gas rise at Maruyamasawa and Furikosawa, and it tells people to leave the caldera quickly if anything seems wrong.[[jmanow]]",
+    "In an eruption the dangers its leaflet names are blocks, pyroclastic flows, mudflows from Okama and mudflows from melted snow.[[jmaleaf]]",
+    "Many people come to the summit. Miyagi Prefecture counted 584,676 sightseers at Zao’s Kattadake summit in 2010, the agency’s catalogue says, and the Smithsonian puts 632 people within 3 miles (5 km) of the volcano and 550,409 within 19 miles (30 km).[[jmacat]][[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Zao erupt?",
+   "paras": [
+    "Often from the 17th to the 19th century, and not since {last_year}. The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]]",
+    "The largest on the list is an eruption of about {largest_year} CE that the Smithsonian rates VEI {max_vei}; it rates {n_vei3} others VEI 3.[[gvp]]",
+    "Japan’s weather agency describes the eruptions of the past 2,000 years as small but frequent, often beginning with steam-driven explosions and turning into eruptions of magma.[[jmapage]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Zao, and what type of volcano is it?",
+   "paras": [
+    "Its highest peak, Kumanodake, is **{summit_ft} ft ({summit_m} m)** above sea level.[[jmacat]][[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Zaozan as a complex volcano, and its main rock as {rock}.[[gvp]] Japan’s weather agency describes a group of stratovolcanoes that began erupting under water about 1 million years ago; a caldera about 1.2 miles (2 km) across formed at the summit about 30,000 years ago.[[jmapage]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mount Zao’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Zaozan has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_rc_word} dated by radiocarbon and {n_tephra_word} from a layer of ash, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Mount Zao in two numbers",
+ "callouts": [
+  {
+   "number": "1,180",
+   "unit": "ft",
+   "text": "Across Okama, the crater lake where most of the eruptions in written history began (360 m).",
+   "source": "Source: Japan Meteorological Agency.[[jmapage]]"
+  },
+  {
+   "number": "{worst_deaths}",
+   "unit": "deaths",
+   "text": "In the flood of muddy water from Okama on October 21, 1867.",
+   "source": "Source: NOAA and the Japan Meteorological Agency.[[noaa]][[jmahist]]"
+  }
+ ],
+ "faq_h": "Mount Zao questions and answers",
+ "faq": [
+  [
+   "Is Mount Zao erupting?",
+   "No. Its last eruption was in {last_year}. Japan’s weather agency keeps it at Volcanic Alert Level 1 of five, where the level has stood since March 6, 2018."
+  ],
+  [
+   "When did Mount Zao last erupt?",
+   "In {last_year}: a small steam-driven eruption northeast of the Okama crater lake. Japan’s weather agency dates it to April 16 and the Smithsonian to {last_end}."
+  ],
+  [
+   "What is the Okama crater?",
+   "A crater lake 1,180 ft (360 m) across inside Goshikidake, a cone near Mount Zao’s summit. The volcano’s eruptions in written history came mainly from it."
+  ],
+  [
+   "Is Mount Zao an active volcano?",
+   "Yes. Japan’s weather agency monitors it continuously. Earthquakes, tremor and swelling of the ground led to warnings in 2015 and 2018, and its record lists no eruption after either."
+  ],
+  [
+   "Has Mount Zao killed anyone?",
+   "Yes. A flood of muddy water from Okama killed three people on {worst_date}, by NOAA’s database and Japan’s weather agency. An older account, of 1230, tells of many casualties without a count."
+  ],
+  [
+   "How tall is Mount Zao?",
+   "{summit_ft} ft ({summit_m} m) at Kumanodake, its highest peak."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Zaozan record, eruption list, reports and photo captions",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=283190"
+  },
+  {
+   "id": "jmanow",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic activity of Zaozan: forecast, alert level and newest information (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/activity_info/212.html"
+  },
+  {
+   "id": "jma2608",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Monthly volcanic activity commentary: Zaozan, August 2026 (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/sendai/26m08/212_26m08.pdf"
+  },
+  {
+   "id": "jmapage",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Zaozan: overview (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sendai/212_Zaozan/212_index.html"
+  },
+  {
+   "id": "jmahist",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Zaozan: volcanic activity in historical times (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sendai/212_Zaozan/212_history.html"
+  },
+  {
+   "id": "jmacat",
+   "publisher": "Japan Meteorological Agency",
+   "title": "National Catalogue of the Active Volcanoes in Japan, fourth edition, English version: 33. Zaozan (Zaosan) (PDF)",
+   "url": "https://www.data.jma.go.jp/vois/data/filing/souran_eng/volcanoes/033_zaozan.pdf"
+  },
+  {
+   "id": "jmaleaf",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic Alert Levels of Zaozan, leaflet, September 2024 (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/filing/level/PDF/level_212.pdf"
+  },
+  {
+   "id": "jma2015a",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Press release: warning for the area around Zaozan’s crater, April 13, 2015 (in Japanese)",
+   "url": "https://www.jma.go.jp/jma/press/1504/13a/zaozan150413.html"
+  },
+  {
+   "id": "jma2015b",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Press release: warning for Zaozan lifted, June 16, 2015 (PDF, in Japanese)",
+   "url": "https://www.jma.go.jp/jma/press/1506/16a/150616zaozan.pdf"
+  },
+  {
+   "id": "jma2018",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic activity of Zaozan in 2018, annual report (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/sendai/2018y/212_18y.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaa1867",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Zaozan, October 21, 1867 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/1232"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the Smithsonian’s date for the last eruption, to today. Japan’s weather agency dates that eruption to April 16, 1940.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**Eruptions at Okama:** counted from the vent or area the Smithsonian’s list names for each eruption since {since_year}.",
+  "Miles and feet are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "May 18, 1940",
+  "last_year": "1940",
+  "n_all": "43",
+  "n_since": "27",
+  "since_year": "1620",
+  "n_written": "31",
+  "n_rc_word": "11",
+  "n_tephra_word": "one",
+  "n_unconfirmed_word": "eight",
+  "max_vei": "4",
+  "n_max_vei": "1",
+  "largest_year": "300",
+  "n_vei3": "5",
+  "n_vent_okama": "26",
+  "noaa_n": "1",
+  "noaa_deaths": "3",
+  "noaa_described_count": "0",
+  "worst_date": "October 21, 1867",
+  "worst_deaths": "3",
+  "summit_m": "1,841",
+  "summit_ft": "6,040",
+  "rise_m": "1,450",
+  "coords": "38.1439°N, 140.4397°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Complex volcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
