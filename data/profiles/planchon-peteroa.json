@@ -1,0 +1,275 @@
+{
+ "slug": "planchon-peteroa",
+ "volcano_number": 357040,
+ "name": "Planchón-Peteroa",
+ "country": "Chile",
+ "title": "Planchón-Peteroa Volcano: 2025 Eruption, Alert Level, Facts",
+ "description": "Planchón-Peteroa on the Chile–Argentina border: its 2025 eruption, Argentina’s alert level back to green since July 2026 and every eruption on record.",
+ "h1": "Planchón-Peteroa",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1660
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "it lasted {last_length}",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Argentina’s alert level: green since July 2026.** Argentina’s volcano observatory (OAVV) lowered the level from yellow to green in its report for July 16 to 31, 2026, and its report for October 2026, the newest when this page was checked on {read_date}, keeps it at green and records no eruption.[[oavv2607]][[oavv10]] Chile’s geological survey, SERNAGEOMIN, also monitors the volcano; its website could not be read for this page.",
+ "lede": "Planchón-Peteroa is a group of stratovolcanoes on the border between Chile and Argentina. Its craters erupted gas and ash from October to December 2025, after Argentina’s volcano observatory had raised its alert level to yellow in July 2025; the level went back to green in July 2026. Below: its state now, the eruption of 2025, the earlier eruptions, the dangers and every eruption on record.",
+ "answer": "**Planchón-Peteroa is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Argentina’s volcano observatory lowered its alert level from yellow to **green** at the end of July 2026 and kept it there in its report for October 2026.[[oavv2607]][[oavv10]] The highest point of the complex is **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1650,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1762.9,
+    "label": "1762"
+   },
+   {
+    "year": 1889.7,
+    "label": "1889"
+   },
+   {
+    "year": 2010.7,
+    "label": "2010"
+   },
+   {
+    "year": 2025.8,
+    "label": "2025"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The {n_rc_word} older eruptions, dated by radiocarbon, lie off the left edge. Many eruptions before 1900 are known only by their year and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "highest point of the group",
+  "caption": "Planchón-Peteroa drawn as one cone. The height of its highest point, from the Smithsonian, and the land around it are to scale; the outline is schematic.[[gvp]][[etopo]] The real volcano is a group of stratovolcanoes whose eruptions on record came mostly from the Peteroa craters; Argentina’s observatory gives the complex a height of 11,522 ft (3,512 m).[[gvp]][[oavv]]"
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Planchón-Peteroa?",
+   "map": true,
+   "paras": [
+    "On the border between Chile and [Argentina](/volcanoes-in-argentina); the Smithsonian places it at {coords} and lists it under Chile.[[gvp]] It is one of {n_country} volcanoes in [Chile](/volcanoes-in-chile) on the Smithsonian’s Holocene list.[[gvp]]",
+    "On the Argentine side it lies in the province of Mendoza, and Argentina’s observatory names Las Loicas, Malargüe, Bardas Blancas and Las Leñas as the nearest places.[[oavv]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Planchón-Peteroa erupting now?",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list ended on {last_end}.[[gvp]] Argentina’s volcano observatory (OAVV) lowered its alert level from yellow to **green** in its report for July 16 to 31, 2026, almost a year after raising it, and kept it at green in its report for October 2026.[[oavv2607]][[oavv10]]",
+    "In October 2026 the observatory recorded slightly fewer and weaker rock-breaking earthquakes than in September, the largest of magnitude 1.2 about 2.4 miles (3.8 km) east of the volcano. Steam rose now and then in very low plumes, satellite images showed gas coming from crater 3 and water inside it, and there was no sign of sulfur dioxide or ground deformation.[[oavv10]]",
+    "Its advice is to go on with normal activities but to stay at least 0.6 miles (1 km) from the crater. It works with Chile’s volcano observatory, OVDAS, part of SERNAGEOMIN.[[oavv10]]"
+   ]
+  },
+  {
+   "id": "2025",
+   "h": "What happened in 2025?",
+   "aside": "callouts",
+   "paras": [
+    "In mid-July 2025, earthquakes tied to moving fluids and volcanic tremor rose sharply from July 10; on July 15 the observatory counted 105 such events in three hours. In its report for July 1 to 15 it raised the alert level to yellow, as a precaution against sudden small to moderate explosions.[[oavv2507]][[oavv0715]]",
+    "At 6:50 a.m. on October 25, 2025, the craters began to puff out gas and fine ash in a plume rising about 2,000 ft (600 m) above the crater and drifting north-north-west, toward Chile.[[oavv1025]] On December 4 a pulse of gas and ash rose about 2,800 ft (850 m) above the crater.[[oavv1204]] The Smithsonian’s list ends that eruption on {last_end}, after {last_length}.[[gvp]]",
+    "The level stayed yellow through the southern summer: in late February 2026 the observatory saw only low white plumes of gas, up to about 1,500 ft (460 m) above the crater, and no ash.[[oavv2602]] On April 5 a rock-breaking earthquake of magnitude 3.1 struck 4.1 miles (6.6 km) down, with no other change.[[oavv0405]]"
+   ]
+  },
+  {
+   "id": "earlier",
+   "h": "When did it erupt before 2025?",
+   "paras": [
+    "The eruption before the last one began by {prev_start} and ended {prev_end}, by the Smithsonian’s list; the one before that came in 2011, and another in 2010.[[gvp]] Argentina’s observatory describes its eruptions since about 1600 as weakly explosive, though the recent ones have been more explosive.[[oavv]]",
+    "The largest on the list, rated VEI {max_vei}, came in {largest_year} from Peteroa, about 1.2 miles (2 km) south of the summit of Planchón.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Planchón-Peteroa dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow Argentina’s and Chile’s volcano observatories and civil protection.",
+   "paras": [
+    "Argentina’s observatory warns mainly about the area around its craters. During the 2025 eruption it said that small to moderate explosions affecting the immediate crater area could not be ruled out, and that, depending on the wind, ash would fall mainly near the volcano.[[oavv1025]][[oavv1204]] Its standing advice is to keep at least 0.6 miles (1 km) from the crater.[[oavv10]]",
+    "When it puts out ash, the Volcanic Ash Advisory Center of Argentina’s weather service in Buenos Aires forecasts where the ash will go.[[oavv]] NOAA’s database of significant eruptions has no entry for Planchón-Peteroa.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Planchón-Peteroa erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year}, {n_rc_word} dated by radiocarbon, the oldest about {oldest}, and one seen from satellites.[[gvp]] It has erupted four times since 2010: in 2010, 2011, 2018–2019 and 2025.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Planchón-Peteroa?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** at the highest point of the complex, by the Smithsonian; Argentina’s observatory gives 11,522 ft (3,512 m).[[gvp]][[oavv]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the top stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists it as a group of stratovolcanoes, and its main rock as {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Planchón-Peteroa’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Planchón-Peteroa has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year}, {n_rc_word} dated by radiocarbon and one seen from satellites.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Planchón-Peteroa in two numbers",
+ "callouts": [
+  {
+   "number": "2,800",
+   "unit": "ft",
+   "text": "How high above the crater a pulse of gas and ash rose on December 4, 2025.",
+   "source": "Source: OAVV.[[oavv1204]]"
+  },
+  {
+   "number": "{n_all}",
+   "unit": "eruptions",
+   "text": "Confirmed on the Smithsonian’s list, the oldest about {oldest}.",
+   "source": "Source: Smithsonian.[[gvp]]"
+  }
+ ],
+ "faq_h": "Planchón-Peteroa questions and answers",
+ "faq": [
+  [
+   "Is Planchón-Peteroa erupting?",
+   "No. Its last eruption on the Smithsonian’s list ended on {last_end}, and Argentina’s volcano observatory kept it at green in its report for October 2026."
+  ],
+  [
+   "What is Planchón-Peteroa’s alert level?",
+   "Green, by Argentina’s volcano observatory, since its report for July 16 to 31, 2026; it had been yellow since July 2025."
+  ],
+  [
+   "When did Planchón-Peteroa last erupt?",
+   "From {last_span}, by the Smithsonian’s list: its craters put out gas and ash from October 25, and a pulse on December 4 rose about 2,800 ft (850 m)."
+  ],
+  [
+   "How tall is Planchón-Peteroa?",
+   "{summit_ft} ft ({summit_m} m) at its highest point, by the Smithsonian; Argentina’s observatory gives 11,522 ft (3,512 m)."
+  ],
+  [
+   "Where is Planchón-Peteroa?",
+   "On the Chile–Argentina border, at {coords}; on the Argentine side it lies in Mendoza province, near Las Loicas and Malargüe."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Planchón-Peteroa record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=357040"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "oavv",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Planchón-Peteroa: volcano page (in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/monitoreo-volcanico/planchon-peteroa/"
+  },
+  {
+   "id": "oavv10",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Planchón-Peteroa, October 1–31, 2026 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&anio=2026&mes=10"
+  },
+  {
+   "id": "oavv2607",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Planchón-Peteroa, July 16–31, 2026: level lowered to green (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=851"
+  },
+  {
+   "id": "oavv0405",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Special volcanic activity report, Planchón-Peteroa, April 5, 2026 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=793"
+  },
+  {
+   "id": "oavv2602",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Planchón-Peteroa, February 16–28, 2026 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=779"
+  },
+  {
+   "id": "oavv1204",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Special volcanic activity report, Planchón-Peteroa, December 4, 2025 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=741"
+  },
+  {
+   "id": "oavv1025",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Special volcanic activity report, Planchón-Peteroa, October 25, 2025 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=722"
+  },
+  {
+   "id": "oavv0715",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Special volcanic activity report, Planchón-Peteroa, July 15, 2025 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=662"
+  },
+  {
+   "id": "oavv2507",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Planchón-Peteroa, July 1–15, 2025: level raised to yellow (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=3&popup=0&id_reporte=665"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**Two heights:** the Smithsonian gives 3,977 m for the highest point of the complex and Argentina’s observatory 3,512 m; this page uses the Smithsonian’s.",
+  "**The alert levels:** Argentina’s observatory names the level in its regular reports (yellow in July 2025, green in July 2026); its special reports during the eruption say only that the level was kept.",
+  "Miles and feet are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "December 4, 2025",
+  "last_span": "October 25 to December 4, 2025",
+  "last_length": "40 days",
+  "prev_start": "November 7, 2018",
+  "prev_end": "about May 7, 2019",
+  "n_all": "21",
+  "n_written": "18",
+  "n_rc": "2",
+  "n_other": "3",
+  "since_year": "1660",
+  "n_unconfirmed_word": "four",
+  "max_vei": "4",
+  "largest_year": "1762",
+  "noaa_n": "0",
+  "summit_m": "3,977",
+  "summit_ft": "13,048",
+  "rise_m": "1,550",
+  "coords": "35.223°S, 70.568°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

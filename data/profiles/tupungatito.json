@@ -1,0 +1,217 @@
+{
+ "slug": "tupungatito",
+ "volcano_number": 357010,
+ "name": "Tupungatito",
+ "country": "Chile-Argentina",
+ "title": "Tupungatito Volcano: Alert Level, Last Eruption, Height",
+ "description": "Tupungatito on the Chile–Argentina border: Argentina’s green alert level in October 2026, the last eruption in 1987 and every eruption on record.",
+ "h1": "Tupungatito",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1829
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "it lasted {last_length}",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Argentina’s alert level: green.** The report of Argentina’s volcano observatory (OAVV) for October 2026, the newest when this page was checked on {read_date}, keeps Tupungatito at green and records no eruption.[[oavv10]] Chile’s geological survey, SERNAGEOMIN, also monitors the volcano; its website could not be read for this page.",
+ "lede": "Tupungatito is a stratovolcano on the border between Chile and Argentina. The Smithsonian lists {n_all} eruptions since {since_year}, none above VEI 2, the last in 1987. Below: its state now, the last eruptions, how often it erupts, its height and every eruption on record.",
+ "answer": "**Tupungatito is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Argentina’s volcano observatory kept it at **green** in its report for October 2026, a level it describes as active but stable, with no immediate risk.[[oavv10]] Its summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1820,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1829.5,
+    "label": "1829"
+   },
+   {
+    "year": 1959.5,
+    "label": "1959"
+   },
+   {
+    "year": 1987.9,
+    "label": "1987"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Many of the older eruptions are known only by their year and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "summit on the border",
+  "caption": "Tupungatito drawn as one cone. Its summit height, from the Smithsonian, and the land around it are to scale; the outline is schematic.[[gvp]][[etopo]] Argentina’s observatory gives a lower summit, 18,383 ft (5,603 m).[[oavv]]"
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Tupungatito?",
+   "map": true,
+   "paras": [
+    "On the border between [Chile](/volcanoes-in-chile) and [Argentina](/volcanoes-in-argentina); the Smithsonian places it at {coords}.[[gvp]]",
+    "Argentina’s observatory names La Consulta, San Carlos, Tunuyán and Tupungato as the nearest towns, in the province of Mendoza.[[oavv]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Tupungatito erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Argentina’s volcano observatory (OAVV) kept the volcano at **green** in its report for October 1 to 31, 2026, the newest when this page was checked.[[oavv10]]",
+    "That report counted about as many small rock-breaking earthquakes as in September, with less energy; the largest, magnitude 1.2, lay 7.6 miles (12.2 km) north-west of the active crater and 2.9 miles (4.6 km) deep. Earthquakes tied to moving fluids were fewer, satellites saw only four very weak heat spots, and an image of October 8 showed the cone under heavy snow with no change on its surface.[[oavv10]]",
+    "The observatory says green means the volcano is active but behaving steadily, with no immediate risk, and it works with Chile’s volcano observatory, OVDAS, part of SERNAGEOMIN.[[oavv10]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Tupungatito last erupt?",
+   "aside": "callouts",
+   "paras": [
+    "From **{last_span}**, by the Smithsonian’s list. The eruption before it was on {prev_end}, from the north-west craters.[[gvp]]",
+    "Argentina’s observatory dates its last eruption to 1987 at the head of its page and to 1986 in its text, where it describes a weak column of gas and ash.[[oavv]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Tupungatito erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since {since_year}, all known from written reports and all small: it rates {n_vei2} of them VEI 2 and the rest lower.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed.[[gvp]]",
+    "The eruptions of 1958 to 1961 form the cycle that Argentina’s observatory calls the largest observed there.[[gvp]][[oavv]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Tupungatito dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow Argentina’s and Chile’s volcano observatories and civil protection.",
+   "paras": [
+    "The Smithsonian rates none of its eruptions above VEI 2, and NOAA’s database of significant eruptions has no entry for it.[[gvp]][[noaa]] If it puts out ash, the Volcanic Ash Advisory Center of Argentina’s weather service in Buenos Aires forecasts where the ash will go, 6, 12 and 18 hours ahead.[[oavv]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Tupungatito?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian; Argentina’s observatory gives 18,383 ft (5,603 m).[[gvp]][[oavv]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "It is a stratovolcano, and its main rock on the Smithsonian’s list is {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Tupungatito’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Tupungatito has **{n_all} confirmed eruptions**, all known from written reports since {since_year}.[[gvp]] The {n_unconfirmed_word} eruptions it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Tupungatito in two numbers",
+ "callouts": [
+  {
+   "number": "{n_all}",
+   "unit": "eruptions",
+   "text": "Confirmed on the Smithsonian’s list since {since_year}, none above VEI 2.",
+   "source": "Source: Smithsonian.[[gvp]]"
+  },
+  {
+   "number": "{summit_ft}",
+   "unit": "ft",
+   "text": "The summit, by the Smithsonian; Argentina’s observatory gives 18,383 ft.",
+   "source": "Sources: Smithsonian; OAVV.[[gvp]][[oavv]]"
+  }
+ ],
+ "faq_h": "Tupungatito questions and answers",
+ "faq": [
+  [
+   "Is Tupungatito erupting?",
+   "No. Its last eruption on the Smithsonian’s list ended on {last_end}, and Argentina’s volcano observatory kept it at green in its report for October 2026."
+  ],
+  [
+   "What is Tupungatito’s alert level?",
+   "Green in the report of Argentina’s volcano observatory for October 2026, which it describes as active but stable, with no immediate risk."
+  ],
+  [
+   "When did Tupungatito last erupt?",
+   "From {last_span}, by the Smithsonian’s list."
+  ],
+  [
+   "How tall is Tupungatito?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian; Argentina’s observatory gives 18,383 ft (5,603 m)."
+  ],
+  [
+   "Where is Tupungatito?",
+   "On the Chile–Argentina border, at {coords}; the nearest Argentine towns listed by the observatory are La Consulta, San Carlos, Tunuyán and Tupungato."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Tupungatito record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=357010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "oavv",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Tupungatito: volcano page (in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/monitoreo-volcanico/tupungatito/"
+  },
+  {
+   "id": "oavv10",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Tupungatito, October 1–31, 2026 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=6&popup=0&anio=2026&mes=10"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**Two heights:** the Smithsonian gives 5,660 m and Argentina’s observatory 5,603 m; this page uses the Smithsonian’s.",
+  "Miles and feet are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "November 30, 1987",
+  "last_span": "November 28 to November 30, 1987",
+  "last_length": "2 days",
+  "prev_end": "January 20, 1986",
+  "n_all": "18",
+  "n_written": "18",
+  "n_since": "18",
+  "since_year": "1829",
+  "n_vei2": "17",
+  "max_vei": "2",
+  "n_unconfirmed_word": "two",
+  "noaa_n": "0",
+  "summit_m": "5,660",
+  "summit_ft": "18,570",
+  "rise_m": "1,550",
+  "coords": "33.425°S, 69.797°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
