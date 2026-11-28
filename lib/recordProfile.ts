@@ -243,8 +243,12 @@ export interface RecordProfile {
    * the key facts name the observatory. Tokens: {agency_last}, {agency_last_year}, {agency_quiet_number},
    * {agency_quiet_unit}, {agency_quiet_span} and {agency_gap} (from the list's last end to the observatory's date).
    * The build stops once the list reaches that date: the field is then dropped.
+   * A second form, for an observatory that gives its last eruption as an age and not a date (Mount Rainier: the USGS
+   * says "about 1,000 years ago", the list's newest entry is about 1450): `text` holds the observatory's own words and
+   * `ago` the round number of years in them. Tokens: {agency_last} (the text) and {agency_ago}. No time is counted from
+   * it, and the strip's end is labeled as the newest eruption on the list.
    */
-  agency_last?: { date: string; source: string; name: string };
+  agency_last?: { date?: string; text?: string; ago?: number; source: string; name: string };
   /** Day the author read and approved this page, YYYY-MM-DD. Null until he has: no byline is shown before that. */
   reviewed: string | null;
 }
@@ -491,8 +495,21 @@ export function buildRecordData(profile: RecordProfile): RecordData {
     set('quiet_round', '100');
   }
   // the observatory's last eruption, when it is later than the newest on the list (D-68)
-  if (profile.agency_last) {
-    const { date, source } = profile.agency_last;
+  if (profile.agency_last && !profile.agency_last.date) {
+    // the observatory gives an age, not a date: its own words lead the headline and the key facts, nothing is counted
+    const { text, ago, source } = profile.agency_last;
+    if (!text) throw new Error(`record profile ${profile.slug}: agency_last needs a date or a text`);
+    if (!profile.sources.some((s) => s.id === source)) {
+      throw new Error(`record profile ${profile.slug}: agency_last.source "${source}" is not among the page's sources`);
+    }
+    if (stats.current) {
+      throw new Error(`record profile ${profile.slug}: the Smithsonian lists this volcano as erupting; drop agency_last and re-read the page`);
+    }
+    set('agency_last', text);
+    if (ago !== undefined) set('agency_ago', fmt(ago));
+  } else if (profile.agency_last) {
+    const { source } = profile.agency_last;
+    const date = profile.agency_last.date as string;
     const match = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(date);
     if (!match) throw new Error(`record profile ${profile.slug}: agency_last.date "${date}" is not YYYY-MM-DD or YYYY-MM`);
     if (!profile.sources.some((s) => s.id === source)) {

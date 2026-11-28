@@ -1,0 +1,267 @@
+{
+ "slug": "pavlof",
+ "volcano_number": 312030,
+ "name": "Pavlof",
+ "country": "United States",
+ "title": "Pavlof Volcano, Alaska: Last Eruption, Alert Level, Ash",
+ "description": "Pavlof Volcano on the Alaska Peninsula: its alert level, the 2021–2022 eruption, the ash of March 2016 that grounded flights, every eruption on record.",
+ "h1": "Pavlof Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1790,
+  "summit_m": 2518,
+  "summit_ft": 8261,
+  "summit_source": "avo",
+  "summit_source_name": "the Alaska Volcano Observatory"
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "it lasted {last_length}",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting.** When this page was checked on {read_date}, the Alaska Volcano Observatory showed aviation color code GREEN and alert level NORMAL for Pavlof, with no new update since January 23, 2026.[[avo]] The Smithsonian’s list has no eruption after {last_end}.[[gvp]]",
+ "lede": "Pavlof is a snow- and ice-covered stratovolcano near the end of the Alaska Peninsula and one of the most active volcanoes of the Aleutian arc, with over 40 eruptions in written history. Its last, in 2021 and 2022, sent small lava flows and low ash clouds from a vent high on its south-east side. Below: its state now, the last eruption, the ash of March 2016, the dangers and every eruption on record.",
+ "answer": "**Pavlof is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] The Alaska Volcano Observatory raised its alert level for a week in January 2026, when earthquakes increased, and returned it to **GREEN and NORMAL** on January 21, 2026 without an eruption.[[avo2601]][[avo]] The summit stands **{summit_ft} ft ({summit_m} m)** above sea level, by the observatory.[[avo]]",
+ "timeline": {
+  "from": 1788,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1790.5,
+    "label": "1790"
+   },
+   {
+    "year": 1906.5,
+    "label": "1906"
+   },
+   {
+    "year": 1986.3,
+    "label": "1986"
+   },
+   {
+    "year": 2016.2,
+    "label": "2016"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The list’s oldest entry, of 1762 to 1786, lies off the left edge. Many eruptions before 1900 are known only by their year and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "active vents near the top",
+  "caption": "Pavlof as a simple outline. Two heights are to scale: the summit, by the Alaska Volcano Observatory, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[avo]][[etopo]]"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Pavlof Volcano?",
+   "map": true,
+   "paras": [
+    "On the south-western end of the Alaska Peninsula, about 592 miles (953 km) south-west of Anchorage.[[avo2601]] The Smithsonian places it at {coords}.[[gvp]] It stands high on the north-east flank of Emmons Lake Caldera, in a line of vents that includes its neighbor Pavlof Sister.[[avo]]",
+    "The Alaska Volcano Observatory (AVO) lists Belkofski 22.7 miles (36.5 km) to the south-south-west, King Cove 29.5 miles (47.6 km) to the south-west, Cold Bay 36.3 miles (58.4 km) to the west-south-west, Nelson Lagoon 48.5 miles (78.1 km) to the north-north-east and Sand Point 55.1 miles (88.6 km) to the east.[[avo]] Pavlof is one of {n_country} volcanoes in the [United States](/volcanoes-in-united-states) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Pavlof erupting now?",
+   "paras": [
+    "No. The Smithsonian’s list has no eruption since {last_end}.[[gvp]] When this page was checked on {read_date}, AVO showed aviation color code GREEN and alert level NORMAL for Pavlof, with no new update since January 23, 2026.[[avo]]",
+    "On January 14, 2026 AVO raised Pavlof to YELLOW and ADVISORY after long-period earthquakes rose above background levels early that morning. Clear webcam views showed no eruption and no emissions from the summit.[[avo2601]] The earthquakes fell back to background levels, and on January 21 AVO lowered the volcano to GREEN and NORMAL.[[avo]]",
+    "Earthquakes of that kind have come before eruptions at Pavlof and have also ended without one, the observatory wrote.[[avo2601]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Pavlof last erupt?",
+   "paras": [
+    "From **{last_span}**, by the Smithsonian’s list.[[gvp]] Tremor began on July 9, 2021, and AVO raised the alert level that day; the first small explosions and low ash clouds were seen on August 5.[[avo21]]",
+    "The eruption came from a new vent on the upper south-east flank. Lava flows from it were about 2,000 ft (600 m) long by December 19, 2021, and lahars, volcanic mudflows fed by snow and ice that the hot rock melted, ran about 1.2 miles (2 km) beyond the vent. Thin ash clouds rose to about 12,000 ft (3,700 m) above sea level, and explosions in mid-November 2021 threw blocks as far as 1.6 miles (2.5 km).[[avo21]]",
+    "No explosions were detected after December 11, 2022, and AVO returned Pavlof to GREEN and NORMAL on January 19, 2023.[[avo21]]"
+   ]
+  },
+  {
+   "id": "2016",
+   "h": "What happened in March 2016?",
+   "aside": "callouts",
+   "paras": [
+    "On March 27, 2016 Pavlof erupted with almost no warning. Earthquake activity rose abruptly at about 3:53 p.m. Alaska time, and at 5:12 p.m. AVO raised the alert to RED and WARNING.[[avo16]]",
+    "The ash plume rose to about 41,000 ft (12.5 km) above sea level, and by the next morning a satellite image showed a plume about 550 miles (885 km) long over interior Alaska.[[avo16]]",
+    "Between 0.125 and 0.66 inches (3 to 17 mm) of dark ash fell on Nelson Lagoon, 48 miles (77 km) to the north-east, and traces fell as far as Dillingham, 281 miles (453 km) away. More than a hundred flights were canceled between March 27 and March 29.[[avo16]]",
+    "The intense phase lasted about one day. Smaller bursts of ash followed in May and July, and the Smithsonian’s list ends the eruption on {prev_end}.[[avo16]][[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Pavlof dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use the Alaska Volcano Observatory’s notices.[[hans]]",
+   "paras": [
+    "Its ash reaches farthest. Past eruptions sent ash plumes as high as 49,000 ft (14.9 km) above sea level, AVO says, and the ash of March 2016 was tracked as far as eastern Canada.[[avo2601]]",
+    "Its eruptions can begin with little warning: a rapid start with few earthquakes beforehand is common at Pavlof, the observatory’s account of 2016 says.[[avo16]] On the volcano itself, hot rock melts snow and ice into lahars, and explosions throw blocks.[[avo21]]",
+    "AVO’s notices name Cold Bay, about 37 miles (60 km) to the south-west, as the nearest community.[[avo2601]] NOAA’s database of significant eruptions has no entry for Pavlof.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Pavlof erupt?",
+   "table": "periods",
+   "paras": [
+    "Often. The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}; AVO counts over 40 eruptions in written history and calls Pavlof one of the most consistently active volcanoes in the Aleutian arc.[[gvp]][[avo2601]]",
+    "Its eruptions are mostly spells of lava fountaining that go on for several months, the observatory says.[[avo2601]] The list rates {n_vei3} of them VEI 3 and {n_vei2} VEI 2.[[gvp]] Its oldest entry, of 1762 to 1786, is rated VEI {max_vei} with a question mark, and the list marks it “volcano uncertain”.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Pavlof, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, by the Alaska Volcano Observatory; the Smithsonian’s list gives {gvp_summit_ft} ft ({gvp_summit_m} m).[[avo]][[gvp]]",
+    "It is a stratovolcano, a cone-shaped mountain about 4.4 miles (7 km) across, largely covered by snow and ice, with active vents on its north and east sides close to the summit.[[avo]][[avo2601]] The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it, and the Smithsonian lists its main rock as {rock}.[[etopo]][[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Pavlof’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Pavlof has **{n_all} confirmed eruptions**, {n_written} of them known from written reports; for the oldest, of 1762, it names no method.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Pavlof in two numbers",
+ "callouts": [
+  {
+   "number": "41,000",
+   "unit": "ft",
+   "text": "About how high the ash of March 27 and 28, 2016 rose above sea level.",
+   "source": "Source: Alaska Volcano Observatory.[[avo16]]"
+  },
+  {
+   "number": "{n_all}",
+   "unit": "eruptions",
+   "text": "Confirmed on the Smithsonian’s list, {n_since} of them since {since_year}.",
+   "source": "Source: Smithsonian.[[gvp]]"
+  }
+ ],
+ "faq_h": "Pavlof questions and answers",
+ "faq": [
+  [
+   "Is Pavlof Volcano erupting?",
+   "No. Its last eruption on the Smithsonian’s list ended on {last_end}. When this page was checked on {read_date}, the Alaska Volcano Observatory showed color code GREEN and alert level NORMAL."
+  ],
+  [
+   "When did Pavlof last erupt?",
+   "From {last_span}, by the Smithsonian’s list: small lava flows, lahars and low ash clouds from a vent on its upper south-east flank."
+  ],
+  [
+   "Where is Pavlof Volcano?",
+   "On the south-western end of the Alaska Peninsula, about 592 miles (953 km) south-west of Anchorage and 36.3 miles (58.4 km) from Cold Bay."
+  ],
+  [
+   "How tall is Pavlof Volcano?",
+   "{summit_ft} ft ({summit_m} m), by the Alaska Volcano Observatory; the Smithsonian’s list gives {gvp_summit_ft} ft ({gvp_summit_m} m)."
+  ],
+  [
+   "How often does Pavlof erupt?",
+   "Often: the Smithsonian’s list has {n_all} confirmed eruptions, and the Alaska Volcano Observatory counts over 40 in written history."
+  ],
+  [
+   "What happened at Pavlof in 2016?",
+   "On March 27, 2016 it erupted with almost no warning: ash rose to about 41,000 ft (12.5 km), fell on Nelson Lagoon, and more than a hundred flights were canceled."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Pavlof record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=312030"
+  },
+  {
+   "id": "hans",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcano Notification Service",
+   "url": "https://volcanoes.usgs.gov/hans-public/"
+  },
+  {
+   "id": "avo",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Pavlof: facts, description and current activity",
+   "url": "https://avo.alaska.edu/volcano/pavlof"
+  },
+  {
+   "id": "avo2601",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Volcanic activity notice for Pavlof Volcano, January 14, 2026",
+   "url": "https://avo.alaska.edu/news/hans/DOI-USGS-AVO-2026-01-14T18:07:02+00:00"
+  },
+  {
+   "id": "avo21",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Pavlof 2021/08: the eruption of 2021 to 2022",
+   "url": "https://avo.alaska.edu/eruption/pavlof-2021-08"
+  },
+  {
+   "id": "avo16",
+   "publisher": "Alaska Volcano Observatory (USGS, University of Alaska Fairbanks, Alaska Division of Geological and Geophysical Surveys)",
+   "title": "Pavlof 2016/3: the eruption of March to July 2016",
+   "url": "https://avo.alaska.edu/eruption/pavlof-2016-3"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**The end of the last eruption:** the Smithsonian’s list ends it on {last_end}; the observatory’s summary says no explosions were detected after December 11, 2022. This page uses the list’s dates.",
+  "**Two heights:** the observatory gives 8,261 ft (2,518 m) and the Smithsonian’s list {gvp_summit_m} m; this page uses the observatory’s.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the observatory’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**The ash of March 2016:** the observatory’s summary of the eruption gives about 41,000 ft (12.5 km) for the plume; its notice of January 2026 says 40,000 ft.",
+  "**Cold Bay:** the observatory’s page lists it 36.3 miles (58.4 km) from the volcano; its notice of January 2026 says about 37 miles (60 km).",
+  "Miles and feet are converted from the metric figures in the sources and rounded, except where the source prints them."
+ ],
+ "expect": {
+  "last_end": "December 7, 2022",
+  "last_span": "August 5, 2021 to December 7, 2022",
+  "last_length": "16 months",
+  "quiet_unit": "years",
+  "prev_end": "July 30, 2016",
+  "n_all": "44",
+  "n_since": "43",
+  "since_year": "1790",
+  "n_written": "43",
+  "n_vei3": "10",
+  "n_vei2": "28",
+  "max_vei": "4",
+  "n_unconfirmed_word": "four",
+  "noaa_n": "0",
+  "summit_m": "2,518",
+  "summit_ft": "8,261",
+  "gvp_summit_m": "2,493",
+  "gvp_summit_ft": "8,179",
+  "rise_m": "2,300",
+  "coords": "55.417°N, 161.894°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

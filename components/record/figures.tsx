@@ -189,13 +189,19 @@ export function Timeline({ data, small = false }: { data: RecordData; small?: bo
     const x = X(year);
     const major = year % labelStep === 0;
     grid.push(<line key={`g${year}`} x1={x} y1={top - 8} x2={x} y2={yb + 22} stroke={PAL.grid} strokeWidth={major ? 1.4 : 0.7} />);
-    if (major)
+    if (major) {
+      // a year whose label would cross the strip's edge is set against that edge, so it is never cut in half
+      // (Mount Rainier on a phone: "8000 BCE" read "3000 BCE"); the letters run about 0.56 of the font size each
+      const label = gridYear(year);
+      const half = (label.length * fs * 0.56) / 2;
+      const anchor = x - half < 2 ? 'start' : x + half > w - 2 ? 'end' : 'middle';
       // the years are drawn last, on a paper edge, so a red date tick passes behind them
       gridLabels.push(
-        <text key={`t${year}`} x={x} y={yb + 42} textAnchor="middle" fontSize={fs} fill={PAL.mute} stroke={PAL.paper} strokeWidth={4} paintOrder="stroke">
-          {gridYear(year)}
+        <text key={`t${year}`} x={anchor === 'start' ? 2 : anchor === 'end' ? w - 2 : x} y={yb + 42} textAnchor={anchor} fontSize={fs} fill={PAL.mute} stroke={PAL.paper} strokeWidth={4} paintOrder="stroke">
+          {label}
         </text>,
       );
+    }
   }
   const startX = stats.currentStart ? X(decimalYear(stats.currentStart)) : null;
   const lastX = !erupting && stats.lastEnd ? X(decimalYear(stats.lastEnd)) : null;
@@ -346,7 +352,7 @@ export function Timeline({ data, small = false }: { data: RecordData; small?: bo
             fontWeight={700}
             fill={PAL.ink}
           >
-            {stats.lastYearOnly}: last eruption on record
+            {stats.lastYearOnly}{profile.agency_last ? ': newest eruption on this list' : ': last eruption on record'}
           </text>
         </>
       )}
@@ -361,7 +367,7 @@ export function Timeline({ data, small = false }: { data: RecordData; small?: bo
             fontWeight={700}
             fill={PAL.ink}
           >
-            about {`${yearText(lastAbout.year)}${lastAbout.questioned ? ' (uncertain)' : ''}`}: last eruption on record
+            about {`${yearText(lastAbout.year)}${lastAbout.questioned ? ' (uncertain)' : ''}`}{profile.agency_last ? ': newest eruption on this list' : ': last eruption on record'}
           </text>
         </>
       )}

@@ -2,20 +2,36 @@
 
 Desktop: every country page - map markers and table rows against the published volcano count, blank rows, raw markup.
 Desktop: every rebuilt volcano page (data/profiles) - no table that scrolls sideways inside its box, no raw markup.
-Phone (390 px): sideways scroll, map height and tiles, menu opens with links, on one page of every type.
+Phone (390 px): sideways scroll, map height and tiles, menu opens with links, on one page of every type and on every
+rebuilt volcano page (taken from data/profiles, so a new page is checked without being added by hand).
+Both widths: on the eruption strip no word leaves the drawing and no two year labels touch.
 
 Usage:
     python3 scripts/check-render.py http://localhost:3100 . /tmp/shots
+    python3 scripts/check-render.py http://localhost:3100 . /tmp/shots rainier,pavlof    (these record pages only)
 """
 import os, sys, json, glob, re
 from playwright.sync_api import sync_playwright
 base, repo, out = sys.argv[1].rstrip('/'), sys.argv[2], sys.argv[3]
+only = set(sys.argv[4].split(',')) if len(sys.argv) > 4 else None  # a quick look at a few record pages: country pages are skipped
+os.makedirs(out, exist_ok=True)
 proxy = os.environ.get('HTTPS_PROXY')
 countries = {}
 for p in sorted(glob.glob(os.path.join(repo, 'data/content/country-*.json'))):
     d = json.load(open(p, encoding='utf-8-sig'))
     countries[d['slug']] = d['hero'].get('volcano_count')
 report = {'countries': {}, 'mobile': {}, 'errors': []}
+# The eruption strip: no word leaves the drawing and no two year labels touch. (On a phone Mount Rainier's "8000 BCE"
+# was cut at the left edge and read "3000 BCE".) Hand-written notes are checked for leaving the drawing only.
+STRIP = """() => { const out = []; for (const svg of document.querySelectorAll('svg.va-tl')) {
+  const box = svg.getBoundingClientRect(); if (box.width < 5) continue;
+  const texts = [...svg.querySelectorAll('text')].map(t => ({t: t.textContent, r: t.getBoundingClientRect(), y: t.getAttribute('y'), hand: t.classList.contains('va-hand')}));
+  for (const x of texts) if (x.r.left < box.left - 1.5 || x.r.right > box.right + 1.5) out.push('outside: ' + x.t);
+  const rows = {}; texts.filter(x => !x.hand).forEach(x => (rows[x.y] = rows[x.y] || []).push(x));
+  for (const y in rows) { const row = rows[y].sort((a, b) => a.r.left - b.r.left);
+    for (let i = 1; i < row.length; i++) if (row[i].r.left < row[i - 1].r.right + 2) out.push('touching: ' + row[i - 1].t + ' / ' + row[i].t); }
+} return out; }"""
+profiles = sorted(os.path.basename(f)[:-5] for f in glob.glob(os.path.join(repo, 'data/profiles/*.json')))
 def tiles_ok(page):
     return page.evaluate("""() => { const t=[...document.querySelectorAll('img.leaflet-tile')]; return {n:t.length, ok:t.filter(i=>i.complete&&i.naturalWidth>0).length, src:(t[0]||{}).src||null}; }""")
 with sync_playwright() as p:
@@ -24,7 +40,7 @@ with sync_playwright() as p:
     page = ctx.new_page()
     errs = []
     page.on('pageerror', lambda e: errs.append(str(e)[:160]))
-    for slug, count in countries.items():
+    for slug, count in ({} if only else countries).items():
         errs.clear()
         page.goto(f'{base}/volcanoes-in-{slug}', wait_until='domcontentloaded', timeout=60000)
         try:
@@ -49,8 +65,9 @@ with sync_playwright() as p:
         report['countries'][slug] = info
     # every rebuilt volcano page at desktop width: a table that scrolls sideways there hides a column
     report['record'] = {}
-    for p_ in sorted(glob.glob(os.path.join(repo, 'data/profiles/*.json'))):
-        slug = os.path.basename(p_)[:-5]
+    for slug in profiles:
+        if only and slug not in only:
+            continue
         errs.clear()
         resp = page.goto(f'{base}/volcano/{slug}', wait_until='domcontentloaded', timeout=60000)
         page.wait_for_timeout(700)
@@ -65,6 +82,7 @@ with sync_playwright() as p:
             byline: /Reviewed [A-Z][a-z]+ \d/.test(main.innerText),
         }; }""")
         info['status'] = resp.status if resp else None
+        info['strip'] = page.evaluate(STRIP)
         info['errors'] = list(errs)
         report['record'][slug] = info
     ctx.close()
@@ -73,7 +91,10 @@ with sync_playwright() as p:
                         user_agent='Mozilla/5.0 (iPhone; CPU iPhone OS 17_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Mobile/15E148 Safari/604.1')
     page = ctx.new_page()
     page.on('pageerror', lambda e: errs.append(str(e)[:160]))
-    for path in ['/', '/countries', '/volcanoes', '/map', '/latest-eruptions', '/volcano/stromboli', '/volcano/mauna-loa', '/volcano/st-helens', '/volcano/erebus', '/volcano/kilauea', '/volcano/eyjafjallajokull', '/volcano/pinatubo', '/volcano/cotopaxi', '/volcano/aira', '/volcano/arenal', '/volcano/pelee', '/volcano/asamayama', '/volcano/kanlaon', '/volcano/bulusan', '/volcano/ambae', '/volcano/nyiragongo', '/volcano/colima', '/volcano/shishaldin', '/volcano/manam', '/volcano/fujisan', '/volcano/hekla', '/volcano/reventador', '/volcano/fernandina', '/volcano/chichon-el', '/volcano/orizaba-pico-de', '/volcano/santorini', '/volcano/krakatau', '/volcano/etna', '/volcano/langila', '/volcano/chimborazo', '/volcano/galeras', '/volcano/bamus', '/volcano/pagan', '/volcano/blup-blup', '/volcano/pululahua', '/volcano/nabro', '/volcano/suwanosejima', '/volcano/purace', '/volcano/ruiz-nevado-del', '/volcano/kirishimayama', '/volcano/la-palma', '/volcano/sabancaya', '/volcano/izu-oshima', '/volcano/vulcano', '/volcano/miyakejima', '/volcano/whakaari-white-island', '/volcano/katla', '/volcano/barren-island', '/volcano/tinakula', '/volcano/gaua', '/volcano/crater-lake', '/volcano/east-epi', '/volcano/lengai-ol-doinyo', '/volcano/witori', '/volcano/akutan', '/volcano/asosan', '/volcano/bagana', '/volcano/tupungatito', '/volcano/planchon-peteroa', '/volcano/yellowstone', '/volcano/agung', '/volcanoes-in-italy', '/volcanoes-in-united-states', '/ring-of-fire', '/tallest-volcanoes', '/active-volcanoes', '/volcanic-explosivity-index', '/about', '/contact', '/privacy', '/this-page-does-not-exist']:
+    phone = (['/volcano/' + q for q in profiles if q in only] if only else list(dict.fromkeys(
+        ['/', '/countries', '/volcanoes', '/map', '/latest-eruptions'] + ['/volcano/' + q for q in profiles]
+        + ['/volcano/yellowstone', '/volcano/agung', '/volcanoes-in-italy', '/volcanoes-in-united-states', '/ring-of-fire', '/tallest-volcanoes', '/active-volcanoes', '/volcanic-explosivity-index', '/about', '/contact', '/privacy', '/this-page-does-not-exist'])))
+    for path in phone:
         errs.clear()
         resp = page.goto(base + path, wait_until='domcontentloaded', timeout=60000)
         page.wait_for_timeout(1500)
@@ -87,6 +108,7 @@ with sync_playwright() as p:
             return {overflow: de.scrollWidth - window.innerWidth, wide, h1: (document.querySelector('h1')||{}).innerText, maps: document.querySelectorAll('.leaflet-container').length, mapHeights: [...document.querySelectorAll('.leaflet-container')].map(m=>Math.round(m.getBoundingClientRect().height)), smallText: [...document.querySelectorAll('main p, main li, main td')].filter(e=>parseFloat(getComputedStyle(e).fontSize)<12).length}; }""")
         info['status'] = resp.status if resp else None
         info['tiles'] = t
+        info['strip'] = page.evaluate(STRIP) if path.startswith('/volcano/') else []
         page.evaluate('window.scrollTo(0,0)'); page.wait_for_timeout(200)
         # menu
         btn = page.locator('header button[aria-controls]')
@@ -116,8 +138,8 @@ print('rows without a volcano link:', {s: v['rows'] - v['linkedRows'] for s, v i
 print('js errors on country pages:', {s: v['errors'][:1] for s, v in c.items() if v['errors']})
 print('--- rebuilt volcano pages at 1440 px:', len(report['record']))
 for slug, v in report['record'].items():
-    bad = v['status'] != 200 or v['scrolling'] or v['overflow'] > 0 or v['rawMarkup'] or v['undef'] or v['errors']
-    print(f"{slug:28s} {'PROBLEM' if bad else 'ok':8s} status={v['status']} tables scrolling={v['scrolling']} overflow={v['overflow']} raw={v['rawMarkup']} undef={v['undef']} reviewed={v['byline']} err={v['errors'][:1]}")
+    bad = v['status'] != 200 or v['scrolling'] or v['overflow'] > 0 or v['rawMarkup'] or v['undef'] or v['errors'] or v['strip']
+    print(f"{slug:28s} {'PROBLEM' if bad else 'ok':8s} status={v['status']} tables scrolling={v['scrolling']} overflow={v['overflow']} raw={v['rawMarkup']} undef={v['undef']} reviewed={v['byline']} strip={v['strip']} err={v['errors'][:1]}")
 print('--- phone (390 px)')
 for path, v in report['mobile'].items():
-    print(f"{path:32s} status={v['status']} overflow={v['overflow']:>3} maps={v['maps']} heights={v['mapHeights']} tiles={v['tiles']['ok']}/{v['tiles']['n']} menu={v['menu']} small={v['smallText']} wide={v['wide']} err={v['errors'][:1]}")
+    print(f"{path:32s} status={v['status']} overflow={v['overflow']:>3} maps={v['maps']} heights={v['mapHeights']} tiles={v['tiles']['ok']}/{v['tiles']['n']} menu={v['menu']} small={v['smallText']} wide={v['wide']} strip={v['strip']} err={v['errors'][:1]}")
