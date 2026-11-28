@@ -1,0 +1,269 @@
+{
+ "slug": "taranaki",
+ "volcano_number": 241030,
+ "name": "Taranaki",
+ "country": "New Zealand",
+ "title": "Mount Taranaki Volcano: Last Eruption, Risk, Alert Level",
+ "description": "Taranaki Maunga (Mount Taranaki), New Zealand: when it last erupted, GeoNet’s Alert Level 0, the chance of a new eruption, its collapses and its record.",
+ "h1": "Mount Taranaki",
+ "facts": {
+  "ground": "etopo"
+ },
+ "agency_last": {
+  "text": "around 1854",
+  "year": 1854,
+  "source": "geonetabout",
+  "name": "GeoNet"
+ },
+ "big": {
+  "line": "Last eruption, by GeoNet, {agency_last}: about",
+  "number": "{agency_ago}",
+  "unit": "years ago",
+  "note": "the Smithsonian’s list: about {last_year}",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 0, on New Zealand’s scale of 0 to 5.** GeoNet’s page for Taranaki Maunga showed Level 0, no volcanic unrest, and aviation color code green when it was read on {read_date}.[[geonetabout]] An eruption may occur at any level, GeoNet adds.[[geonetval]]",
+ "lede": "Taranaki Maunga, long called Mount Taranaki or Mount Egmont, is a cone volcano in the Taranaki region of New Zealand’s North Island and the island’s second highest peak. It has been quiet since the 1800s, but New Zealand’s scientists call it a sleeping volcano that is likely to erupt again. Below: its state now, when it last erupted, how likely an eruption is, the dangers, its names and every eruption on record.",
+ "answer": "**Taranaki Maunga (Mount Taranaki) is not erupting.** GeoNet dates its most recent eruption to **around 1854**, a minor explosive eruption of ash; the Smithsonian’s list keeps that one as unconfirmed and ends with an eruption of {last_span}.[[geonetabout]][[gvp]] GeoNet keeps the volcano at **Volcanic Alert Level 0**, no volcanic unrest.[[geonetabout]] Its summit is **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": -7900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": -7649.5,
+    "label": "7650 BCE"
+   },
+   {
+    "year": -1699.5,
+    "label": "1700 BCE"
+   },
+   {
+    "year": 1655.5,
+    "label": "1655"
+   }
+  ],
+  "note": "{n_all} eruptions, all dated from their deposits",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one eruption on the list, dated by radiocarbon, from layers of ash or from tree rings, so most dates carry a margin. GeoNet dates a later, minor eruption to around 1854.[[geonetabout]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "rebuilt after collapses",
+  "caption": "Taranaki as a simple outline. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[etopo]]"
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Taranaki?",
+   "map": true,
+   "paras": [
+    "In the Taranaki region of New Zealand’s North Island; it is the highest peak of the national park Te Papa-Kura-o-Taranaki.[[geonetabout]][[act]] The Smithsonian places it at {coords}.[[gvp]]",
+    "The mountain dominates the farmland of the region, GeoNet writes, and the region’s western 580 square miles (1,500 square km) are a landscape built from the volcano’s own products.[[geonetabout]]",
+    "Taranaki is one of {n_country} volcanoes in [New Zealand](/volcanoes-in-new-zealand) on the Smithsonian’s Holocene list; [Ruapehu](/volcano/ruapehu) and [Tongariro](/volcano/tongariro) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mount Taranaki erupting now?",
+   "paras": [
+    "No. GeoNet’s page for Taranaki Maunga showed Volcanic Alert Level 0, no volcanic unrest, and aviation color code green on {read_date}.[[geonetabout]]",
+    "GeoNet locates around 300 earthquakes a year in the Taranaki region and has recorded none tied to the volcano since detailed monitoring began in the early 1990s.[[geonetnews]] It watches the mountain with seismographs, GPS instruments and a webcam and checks nearby warm springs. The likeliest first sign of an awakening would be earthquakes under the volcano as magma moved toward the surface.[[geonetnews]][[gnsfact]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Mount Taranaki last erupt?",
+   "paras": [
+    "**Around 1854**, by GeoNet, in a minor explosive eruption of ash.[[geonetabout]] The Smithsonian’s list also has an eruption of 1854 but does not count it as confirmed; its newest confirmed entry is {last_span}, dated from a layer of ash.[[gvp]]",
+    "The largest recent eruption came in about 1655 and spread ash across the central North Island, GeoNet writes; the Smithsonian’s list rates it VEI 4.[[geonetabout]][[gvp]] GNS Science adds a medium-sized explosive eruption of ash around 1755 and minor events in the 1800s, among them the growth and collapse of a lava dome.[[gnsfact]]"
+   ]
+  },
+  {
+   "id": "chance",
+   "h": "Will Mount Taranaki erupt again?",
+   "aside": "callouts",
+   "paras": [
+    "GNS Science calls it a sleeping active volcano that is likely to erupt again.[[gnsfact]] From its eruptions over the last 30,000 years, researchers put the chance of a new one at between 1 and 1.3 percent in any one year, GeoNet reports.[[geonetnews]]",
+    "Taranaki’s civil defense group put it another way in 2023: a 50 percent chance of an eruption in the next 50 years, with activity likely to last many years, if not decades, once it starts.[[cdem]]",
+    "Large eruptions have come about every 500 years on average and smaller ones about 90 years apart, by GNS Science’s fact sheet.[[gnsfact]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Mount Taranaki dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use GeoNet’s bulletins and the notices of Taranaki’s civil defense group.[[geonetabout]]",
+   "paras": [
+    "Not today: the volcano shows no unrest.[[geonetabout]] For an eruption, GNS Science names lahars, debris avalanches and floods as its hazards.[[gnsfact]]",
+    "The mountain has also fallen apart before. GeoNet counts three collapses of earlier cones, to the north-east, the south-east and the west; GNS Science’s fact sheet says at least five eruptions involved a collapse. The landslides ran as far as 25 miles (40 km), to today’s coast, and left the mounds that dot the plain around the volcano.[[geonetabout]][[gnsfact]]",
+    "NOAA’s database of significant eruptions has no entry for Taranaki.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Taranaki erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since about {oldest}, every one dated from its deposits: {n_rc} by radiocarbon, {n_tephra} from layers of ash and the rest from tree rings.[[gvp]]",
+    "The largest on the list, rated VEI {max_vei}, is dated about {largest_year}.[[gvp]] Volcanic activity at this spot goes back about 130,000 years.[[geonetabout]][[gnsfact]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Taranaki, and what type of volcano is it?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, the second highest peak of the North Island.[[gvp]][[gnsfact]] It is a stratovolcano of mostly andesite lava and ash, with a second cone, Fanthams Peak, on its south side.[[gnsfact]]",
+    "The Kaitake and Pouakai ranges are the worn-down remains of older, once-large volcanoes in the same chain.[[gnsfact]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[etopo]] The Smithsonian lists its main rock as {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "name",
+   "h": "Is it Mount Taranaki, Mount Egmont or Taranaki Maunga?",
+   "paras": [
+    "Taranaki Maunga, since 2025. A New Zealand law that took effect on February 2, 2025, made Taranaki Maunga the official name of the peak and Te Papa-Kura-o-Taranaki the official name of the national park. Mount Taranaki, Mount Egmont and Egmont National Park stopped being official names.[[act]]",
+    "The same law recognizes Te Kāhui Tupua, the mountain together with other ancestral mountains, among them Pouākai and Kaitake, and the lands around them, as a legal person with the rights, powers and duties of one.[[act]]",
+    "Tara means mountain peak, and naki may come from a word for shining, for the winter snow, GNS Science writes.[[gnsfact]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mount Taranaki’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Taranaki has **{n_all} confirmed eruptions**, all dated from deposits, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} eruption, of 1854, that it does not count as confirmed. It is not in the table, and it is the one GeoNet gives as the most recent.[[gvp]][[geonetabout]]"
+   ]
+  }
+ ],
+ "callout_note": "Taranaki in two numbers",
+ "callouts": [
+  {
+   "number": "50",
+   "unit": "percent",
+   "text": "The chance of an eruption in the next 50 years, as Taranaki’s civil defense group put it in 2023.",
+   "source": "Source: Taranaki Civil Defence Emergency Management Group.[[cdem]]"
+  },
+  {
+   "number": "25",
+   "unit": "miles",
+   "text": "How far landslides from its collapsing cones ran: 40 km, to today’s coast.",
+   "source": "Source: GNS Science; GeoNet.[[gnsfact]][[geonetabout]]"
+  }
+ ],
+ "faq_h": "Mount Taranaki questions and answers",
+ "faq": [
+  [
+   "Is Mount Taranaki erupting?",
+   "No. GeoNet’s page showed Volcanic Alert Level 0, no volcanic unrest, when it was read on {read_date}."
+  ],
+  [
+   "When did Mount Taranaki last erupt?",
+   "Around 1854, by GeoNet, in a minor eruption of ash. The Smithsonian’s list ends with an eruption of {last_span} and keeps the one of 1854 as unconfirmed."
+  ],
+  [
+   "Is Mount Taranaki an active volcano?",
+   "Yes. GNS Science calls it a sleeping active volcano that is likely to erupt again."
+  ],
+  [
+   "How likely is an eruption of Mount Taranaki?",
+   "Researchers put the chance at 1 to 1.3 percent in any one year. Taranaki’s civil defense group speaks of 50 percent in the next 50 years."
+  ],
+  [
+   "Is Mount Egmont the same mountain?",
+   "Yes. Mount Egmont and Mount Taranaki were its earlier official names; since February 2, 2025 the official name is Taranaki Maunga."
+  ],
+  [
+   "How tall is Mount Taranaki?",
+   "{summit_ft} ft ({summit_m} m), the second highest peak of New Zealand’s North Island."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Taranaki record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=241030"
+  },
+  {
+   "id": "geonetabout",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Taranaki Maunga: alert level, overview and most recent eruption",
+   "url": "https://www.geonet.org.nz/about/volcano/taranakiegmont"
+  },
+  {
+   "id": "geonetval",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Volcanic Alert Levels",
+   "url": "https://www.geonet.org.nz/about/volcano/val"
+  },
+  {
+   "id": "geonetnews",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "Keeping an eye on Taranaki Volcano",
+   "url": "https://www.geonet.org.nz/news/33FEjuhLK0sMvicGQkOPaR"
+  },
+  {
+   "id": "gnsfact",
+   "publisher": "GNS Science",
+   "title": "Volcano fact sheets: Taranaki / Egmont Volcano",
+   "url": "https://www.gns.cri.nz/assets/Our-Science/Subfiles/Natural-Hazards-and-Risks/Subfiles/Volcanoes/All-Volcano-Fact-Sheets.pdf"
+  },
+  {
+   "id": "cdem",
+   "publisher": "Taranaki Civil Defence Emergency Management Group",
+   "title": "Joint Committee agenda, May 18, 2023: quarter three performance report, Volcanic Plan",
+   "url": "https://www.trc.govt.nz/assets/Documents/Meetings/CDEM-Joint-Committee/2023/CDEM-Joint-Committee-Agenda-18-May-2023.pdf"
+  },
+  {
+   "id": "act",
+   "publisher": "New Zealand Legislation, Parliamentary Counsel Office",
+   "title": "Te Ture Whakatupua mō Te Kāhui Tupua 2025/Taranaki Maunga Collective Redress Act 2025, sections 17, 18 and 23",
+   "url": "https://legislation.govt.nz/act/public/2025/1/en/latest/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**About {agency_ago} years ago:** this year minus 1854, to the nearest 10 years, because GeoNet gives the year as approximate. GeoNet’s own pages say “about 150 years ago”.",
+  "**The Smithsonian’s newest entry:** {last_span}; counted to today that is about {quiet_number} years ago, to the nearest {quiet_round} years.",
+  "**The collapses:** GeoNet names three collapses of earlier cones; GNS Science’s fact sheet says at least five eruptions involved one.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Feet, miles and square miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_span": "about 1800 (date uncertain)",
+  "last_year": "1800",
+  "quiet_number": "200",
+  "quiet_round": "100",
+  "agency_ago": "170",
+  "n_all": "42",
+  "n_rc": "27",
+  "n_tephra": "13",
+  "oldest": "7650 BCE",
+  "max_vei": "5",
+  "largest_year": "1700 BCE",
+  "n_vei4": "1",
+  "n_unconfirmed_word": "one",
+  "noaa_n": "0",
+  "summit_m": "2,518",
+  "summit_ft": "8,261",
+  "rise_m": "2,200",
+  "coords": "39.3°S, 174.07°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

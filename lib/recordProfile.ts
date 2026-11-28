@@ -22,6 +22,7 @@ import {
   getGround,
   type EruptionStats,
   type NoaaEvent,
+  type Precision,
   type SourceVolcano,
   type Ymd,
 } from './eruptions';
@@ -246,9 +247,19 @@ export interface RecordProfile {
    * A second form, for an observatory that gives its last eruption as an age and not a date (Mount Rainier: the USGS
    * says "about 1,000 years ago", the list's newest entry is about 1450): `text` holds the observatory's own words and
    * `ago` the round number of years in them. Tokens: {agency_last} (the text) and {agency_ago}. No time is counted from
-   * it, and the strip's end is labeled as the newest eruption on the list.
+   * it, and the strip's end is labeled as the newest eruption on the list. When the observatory gives an approximate
+   * year instead (Taranaki: GeoNet's "around 1854"), `year` holds it and {agency_ago} is this year minus that year, to
+   * the nearest 10 years.
    */
-  agency_last?: { date?: string; text?: string; ago?: number; source: string; name: string };
+  agency_last?: { date?: string; text?: string; ago?: number; year?: number; source: string; name: string };
+  /**
+   * Vents the page counts on their own, for a volcano whose eruptions the Smithsonian files under several vents
+   * (Tongariro: Ngauruhoe, Red Crater, Te Maari). Each value is a pattern tested, without regard to case, against the
+   * list's "area" field of every confirmed eruption (from `facts.count_from` on, when that is set). Tokens:
+   * {n_vent_<key>} (how many) and {vent_last_<key>} (the start of the newest one, no more exactly than the list gives
+   * it). The build stops when a pattern matches nothing, or when the newest match carries a mark on its date.
+   */
+  vents?: Record<string, string>;
   /** Day the author read and approved this page, YYYY-MM-DD. Null until he has: no byline is shown before that. */
   reviewed: string | null;
 }
@@ -438,7 +449,8 @@ export function buildRecordData(profile: RecordProfile): RecordData {
     set('last_end_short', dateText(stats.lastEnd, stats.lastEndPrecision));
     // an eruption that began and ended on one day is printed as that day, not as a range
     const oneDay = exact && stats.lastStart.every((part, i) => part === stats.lastEnd![i]);
-    set('last_span', oneDay ? dateText(stats.lastEnd, stats.lastEndPrecision, true) : `${ctx.last_start} to ${ctx.last_end}`);
+    // the same holds when both dates print alike because the record gives them only to the month (Okataina: "May 1981")
+    set('last_span', oneDay || ctx.last_start === ctx.last_end ? ctx.last_end : `${ctx.last_start} to ${ctx.last_end}`);
     set('last_year', stats.lastEnd[0]);
     set('last_end_unc_days', stats.lastEndUncertaintyDays);
     const length = spanBetween(stats.lastStart, stats.lastStartPrecision, stats.lastEnd, stats.lastEndPrecision);
@@ -497,7 +509,7 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   // the observatory's last eruption, when it is later than the newest on the list (D-68)
   if (profile.agency_last && !profile.agency_last.date) {
     // the observatory gives an age, not a date: its own words lead the headline and the key facts, nothing is counted
-    const { text, ago, source } = profile.agency_last;
+    const { text, ago, year, source } = profile.agency_last;
     if (!text) throw new Error(`record profile ${profile.slug}: agency_last needs a date or a text`);
     if (!profile.sources.some((s) => s.id === source)) {
       throw new Error(`record profile ${profile.slug}: agency_last.source "${source}" is not among the page's sources`);
@@ -507,6 +519,7 @@ export function buildRecordData(profile: RecordProfile): RecordData {
     }
     set('agency_last', text);
     if (ago !== undefined) set('agency_ago', fmt(ago));
+    else if (year !== undefined) set('agency_ago', fmt(roundTo(new Date().getUTCFullYear() - year, 10)));
   } else if (profile.agency_last) {
     const { source } = profile.agency_last;
     const date = profile.agency_last.date as string;
@@ -557,6 +570,21 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   if (profile.facts.count_from) {
     set('since_year', profile.facts.count_from);
     set('n_since', stats.all.filter((e) => e.sy >= (profile.facts.count_from as number)).length);
+  }
+  // eruptions by vent, from the list's own "area" field
+  if (profile.vents) {
+    const from = profile.facts.count_from;
+    const pool = stats.all.filter((e) => from === undefined || e.sy >= from);
+    for (const [key, pattern] of Object.entries(profile.vents)) {
+      const re = new RegExp(pattern, 'i');
+      const hits = pool.filter((e) => e.area && re.test(e.area));
+      if (!hits.length) throw new Error(`record profile ${profile.slug}: no eruption on the list names the vent "${pattern}"`);
+      const newest = hits[hits.length - 1];
+      if (newest.smod || newest.sdmod) throw new Error(`record profile ${profile.slug}: the newest eruption at "${pattern}" carries a mark on its date; write that sentence by hand`);
+      const precision: Precision = newest.sm && newest.sd ? precisionOf(newest.sdunc) : newest.sm ? 'month' : 'year';
+      set(`n_vent_${key}`, hits.length);
+      set(`vent_last_${key}`, dateText([newest.sy, newest.sm || 1, newest.sd || 1], precision, true));
+    }
   }
 
   // pauses and share of time in eruption

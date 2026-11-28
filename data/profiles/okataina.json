@@ -1,0 +1,288 @@
+{
+ "slug": "okataina",
+ "volcano_number": 241050,
+ "name": "Okataina",
+ "country": "New Zealand",
+ "title": "Okataina Volcano & Mount Tarawera: 1886 Eruption, Status",
+ "description": "Okataina, New Zealand: Mount Tarawera’s eruption of 1886, the steam blasts at Waimangu since, GeoNet’s Alert Level 0 and the deaths on record.",
+ "h1": "Okataina (Mount Tarawera)",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1886
+ },
+ "vents": {
+  "waimangu": "^Waimangu|^Rotomahana",
+  "tarawera": "^Tarawera"
+ },
+ "agency_last": {
+  "text": "June 1886",
+  "year": 1886,
+  "source": "geonetabout",
+  "name": "GeoNet"
+ },
+ "big": {
+  "line": "Last eruption, by GeoNet: {agency_last}, about",
+  "number": "{agency_ago}",
+  "unit": "years ago",
+  "note": "steam blasts at Waimangu since",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 0, on New Zealand’s scale of 0 to 5.** GeoNet’s page for Okataina showed Level 0, no volcanic unrest, and aviation color code green when it was read on {read_date}.[[geonetabout]] An eruption may occur at any level, GeoNet adds.[[geonetval]]",
+ "lede": "Okataina is a volcanic center east of Rotorua on New Zealand’s North Island: a caldera partly filled by dome volcanoes. Its best-known volcano is Mount Tarawera, whose eruption of June 10, 1886 was the deadliest in New Zealand’s recorded history. Below: its state now, when it last erupted, the eruption of 1886, the deaths on record, the dangers and every eruption on record.",
+ "answer": "**Okataina is not erupting.** GeoNet gives **June 1886** as its most recent eruption: Mount Tarawera split open on June 10 that year and buried three villages.[[geonetabout]] Small steam-driven blasts have followed at Waimangu, at the far end of the rift of 1886; the Smithsonian’s list ends with one in {last_end}, and GeoNet has reported one in May 2016.[[gvp]][[geonet1886]] GeoNet keeps Okataina at **Volcanic Alert Level 0**.[[geonetabout]]",
+ "timeline": {
+  "from": 1880,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1886.44,
+    "label": "1886"
+   },
+   {
+    "year": 1917.23,
+    "label": "1917"
+   },
+   {
+    "year": 1951.45,
+    "label": "1951"
+   },
+   {
+    "year": 1973.14,
+    "label": "1973"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] After 1886 every spike is a small blast at Waimangu or Lake Rotomahana. The {n_dated} older eruptions, dated from deposits, lie off the left edge."
+ },
+ "section": {
+  "kind": "land",
+  "note": "split by a rift in 1886",
+  "caption": "Mount Tarawera, whose height the Smithsonian gives for Okataina, as a simple outline. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[gnsfact]][[etopo]]"
+ },
+ "map_zoom": 10,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Okataina?",
+   "map": true,
+   "paras": [
+    "East of Rotorua, on New Zealand’s North Island. The Okataina Volcanic Centre reaches from Lake Rotoma in the north to Waiotapu in the south, GeoNet writes.[[geonet1886]][[geonetabout]] The Smithsonian places it at {coords}.[[gvp]]",
+    "It is a caldera, a broad basin left by collapse, which last fell in about 64,000 years ago. Eruptions from many vents on its floor have since built dome volcanoes, the large young ones being Tarawera and Haroharo.[[gnsfact]][[geonetabout]] More than 35 vents have been active in the last 21,000 years.[[geonetabout]]",
+    "Okataina is one of {n_country} volcanoes in [New Zealand](/volcanoes-in-new-zealand) on the Smithsonian’s Holocene list; [Whakaari/White Island](/volcano/whakaari-white-island) and [Ruapehu](/volcano/ruapehu) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Okataina erupting now?",
+   "paras": [
+    "No. GeoNet’s page for Okataina showed Volcanic Alert Level 0, no volcanic unrest, and aviation color code green on {read_date}.[[geonetabout]]",
+    "The caldera is watched with 8 seismographs and 7 continuous GPS stations, and its lakes are monitored as well, by GNS Science’s fact sheet.[[gnsfact]] At Waimangu, GeoNet follows Inferno Crater Lake, whose level rises and falls by 26 to 33 ft (8 to 10 m) over 38 days.[[geonet1886]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Okataina last erupt?",
+   "paras": [
+    "It depends on what counts. GeoNet’s page on the volcano gives **June 1886**, the eruption of Mount Tarawera.[[geonetabout]] Everything since has been small and steam-driven, in the Waimangu area at the far end of the rift that opened in 1886.[[geonet1886]]",
+    "The Smithsonian’s list counts those blasts as eruptions, {n_vent_waimangu} of them after 1886, the newest in {last_end}.[[gvp]] GeoNet has reported one more since, in May 2016, from three vents in Raupo Pond Crater.[[geonet1886]]",
+    "Before 1886, the list’s previous eruption of Tarawera is dated about 1310 and rated VEI 5; GNS Science dates the lava of the mountain’s three summit domes to about 800 years ago.[[gvp]][[gnsfact]]"
+   ]
+  },
+  {
+   "id": "1886",
+   "h": "What happened at Mount Tarawera in 1886?",
+   "aside": "callouts",
+   "paras": [
+    "Early on June 10, 1886, people around Rotorua felt earthquakes that kept growing, and at about 2 a.m. Mount Tarawera began to erupt.[[geonet1886]] The eruption started near the summit of Ruawahia Dome and spread along the mountain. About three hours in, it reached Lake Rotomahana, where magma met water and the largest explosions followed.[[geonet1886]]",
+    "Within hours a rift 11 miles (17 km) long had opened, from the mountain through Lake Rotomahana to Waimangu.[[geonetabout]][[geonet1886]] Mud and ash up to 3 ft (1 m) deep covered the country around, many buildings collapsed, and three villages were buried; the Māori village of Te Wairoa was completely buried.[[geonetabout]]",
+    "The Pink and White Terraces on Lake Rotomahana, counted among the natural wonders of the world, were destroyed. Parts of them have since been found at a depth of about 130 ft (40 m).[[geonetabout]][[nzhist]][[geonet1886]]",
+    "The noise carried to Auckland and Nelson, and to Blenheim in the South Island.[[geonet1886]][[geonetabout]] GNS Science calls it New Zealand’s largest eruption of the last 500 years; the Smithsonian’s list rates it VEI {max_vei}.[[gnsfact]][[gvp]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Okataina killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Okataina, with {noaa_deaths} deaths between them.[[noaa]]",
+    "By far the worst is the eruption of {worst_date}: {worst_deaths} dead by NOAA’s count, 147 Māori and 6 Europeans, almost all of them buried by the ash and rock that fell on villages that included Te Ariki, Moura, Te Wairoa and Rotomahana.[[noaa]] Other counts are lower. GeoNet gives 108 on its page for the volcano and 106 in an article of 2017, and New Zealand’s Ministry for Culture and Heritage writes of perhaps 120.[[geonetabout]][[geonet1886]][[nzhist]]",
+    "Two entries are steam blasts at Waimangu. Four people were killed when the Waimangu geyser erupted on August 30, 1903. On April 1, 1917, a blast at Frying Pan Flat lifted the roof off the guesthouse half a mile (800 m) away and scalded three people inside; the wife and child of the resident guide died later.[[noaa]]",
+    "The two newest entries, of 2013 and 2015, are single deaths at hot pools in Rotorua that NOAA files under Okataina. Its notes on both say there was no eruption.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Okataina dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, use GeoNet’s bulletins and New Zealand’s civil defense notices.[[geonetabout]]",
+   "paras": [
+    "Its large eruptions are rare and far bigger than those of a cone volcano. GNS Science puts the time between them at 700 to 3,000 years and their size at 100 to 10,000 times that of cone volcanoes’ eruptions.[[gnsfact]] The Smithsonian’s list rates {n_max_vei} of Okataina’s eruptions VEI {max_vei}.[[gvp]]",
+    "Between them the danger is steam. The hot ground at Waimangu has blown out many times since 1886, twice with deaths.[[geonet1886]][[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Okataina erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since about {oldest}: {n_since} from written reports since {since_year} and {n_dated} older ones dated from deposits.[[gvp]]",
+    "Of the {n_since}, {n_vent_waimangu} are small blasts at Waimangu and Lake Rotomahana, each rated VEI 1, of the kind GeoNet calls steam-driven; the other is Tarawera’s eruption of 1886.[[gvp]][[geonet1886]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Okataina, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives Okataina a summit of **{summit_ft} ft ({summit_m} m)**, which is the height of Mount Tarawera in GNS Science’s fact sheet.[[gvp]][[gnsfact]] Tarawera is a dome volcano inside an active caldera; the lava of its three summit domes is rhyolite, and the rift of 1886 runs across the mountaintop.[[gnsfact]][[gvp]]",
+    "The eruptions that built Mount Tarawera began about 18,000 years ago, and those that formed the caldera around 400,000 years ago. The name Tarawera means “burnt peak” or “burnt cliff”.[[gnsfact]][[geonet1886]]",
+    "The summit stands about {rise_ft} ft ({rise_m} m) above the land {ring_mi} miles ({ring_km} km) around it.[[etopo]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Okataina’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Okataina has **{n_all} confirmed eruptions**: {n_written} known from written reports since {since_year} and {n_dated} older ones dated from deposits, the oldest about {oldest}.[[gvp]] GeoNet’s blast of May 2016 at Waimangu is not on the list.[[geonet1886]]"
+   ]
+  }
+ ],
+ "callout_note": "Okataina in two numbers",
+ "callouts": [
+  {
+   "number": "{worst_deaths}",
+   "unit": "deaths",
+   "text": "In the eruption of June 10, 1886, by NOAA’s count. GeoNet’s own figures are 108 and 106.",
+   "source": "Source: NOAA; GeoNet.[[noaa]][[geonetabout]]"
+  },
+  {
+   "number": "11",
+   "unit": "miles",
+   "text": "The length of the rift that opened within hours, 17 km, from Mount Tarawera to Waimangu.",
+   "source": "Source: GeoNet.[[geonetabout]]"
+  }
+ ],
+ "faq_h": "Okataina and Mount Tarawera questions and answers",
+ "faq": [
+  [
+   "Is Okataina erupting?",
+   "No. GeoNet’s page showed Volcanic Alert Level 0, no volcanic unrest, when it was read on {read_date}."
+  ],
+  [
+   "When did Mount Tarawera last erupt?",
+   "On {vent_last_tarawera}. A rift 11 miles (17 km) long opened within hours, and three villages were buried."
+  ],
+  [
+   "When did Okataina last erupt?",
+   "GeoNet gives June 1886, the Tarawera eruption. Small steam-driven blasts have followed at Waimangu: the Smithsonian’s list ends with one in {last_end}, and GeoNet reported one in May 2016."
+  ],
+  [
+   "How many people died in the Tarawera eruption?",
+   "NOAA counts {worst_deaths}. GeoNet gives 108 and, in another article, 106; New Zealand’s Ministry for Culture and Heritage writes of perhaps 120."
+  ],
+  [
+   "What happened to the Pink and White Terraces?",
+   "The eruption of 1886 destroyed them. Parts have since been found at a depth of about 130 ft (40 m)."
+  ],
+  [
+   "Is Mount Tarawera part of Okataina?",
+   "Yes. Tarawera is one of the dome volcanoes inside the Okataina caldera, east of Rotorua."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Okataina record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=241050"
+  },
+  {
+   "id": "geonetabout",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Okataina: alert level, overview and most recent eruption",
+   "url": "https://www.geonet.org.nz/about/volcano/okataina"
+  },
+  {
+   "id": "geonetval",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "About Volcanic Alert Levels",
+   "url": "https://www.geonet.org.nz/about/volcano/val"
+  },
+  {
+   "id": "geonet1886",
+   "publisher": "GeoNet (Earth Sciences New Zealand)",
+   "title": "10 June 1886: Tarawera eruption, June 10, 2017",
+   "url": "https://www.geonet.org.nz/news/2Kn6Y3k2dakcQWgkME0Okc"
+  },
+  {
+   "id": "gnsfact",
+   "publisher": "GNS Science",
+   "title": "Volcano fact sheet: Tarawera Volcano and the Okataina Volcanic Centre",
+   "url": "https://www.gns.cri.nz/assets/Our-Science/Subfiles/Natural-Hazards-and-Risks/Subfiles/Volcanoes/Volcano-Fact-Sheet-Tarawera.pdf"
+  },
+  {
+   "id": "nzhist",
+   "publisher": "Manatū Taonga, Ministry for Culture and Heritage (New Zealand)",
+   "title": "Tarawera eruption, 1886 (NZHistory)",
+   "url": "https://nzhistory.govt.nz/page/tarawera-eruption"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**About {agency_ago} years ago:** this year minus 1886, to the nearest 10 years.",
+  "**The newest eruption on the Smithsonian’s list:** {last_end}, give or take {last_end_unc_days} days, a blast at Waimangu. GeoNet’s blast of May 2016 is not on the list.",
+  "**The deaths of 1886:** NOAA counts 153; GeoNet 108 on its page for the volcano and 106 in its article of 2017; GNS Science’s fact sheet says more than 100; New Zealand’s Ministry for Culture and Heritage, perhaps 120. The table prints NOAA’s count.",
+  "**The start of the eruption of 1886:** GeoNet’s article says 2 a.m.; GNS Science’s fact sheet says 1:30 a.m. and about 5 hours in all.",
+  "**Eruptions by vent:** counted from the vent or area the Smithsonian’s list names for each eruption since {since_year}.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "May 1981",
+  "last_end_unc_days": "15",
+  "agency_ago": "140",
+  "n_all": "31",
+  "n_since": "21",
+  "since_year": "1886",
+  "n_written": "21",
+  "n_dated": "10",
+  "oldest": "8050 BCE",
+  "max_vei": "5",
+  "n_max_vei": "5",
+  "n_vent_waimangu": "20",
+  "n_vent_tarawera": "1",
+  "vent_last_tarawera": "June 10, 1886",
+  "noaa_n": "5",
+  "noaa_n_word": "five",
+  "noaa_deaths": "161",
+  "noaa_described_count": "0",
+  "worst_date": "June 10, 1886",
+  "worst_deaths": "153",
+  "summit_m": "1,111",
+  "summit_ft": "3,645",
+  "rise_m": "700",
+  "coords": "38.1569°S, 176.5069°E",
+  "rock": "rhyolite",
+  "type": "Lava dome"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
