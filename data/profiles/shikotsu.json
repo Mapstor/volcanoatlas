@@ -1,0 +1,334 @@
+{
+ "slug": "shikotsu",
+ "volcano_number": 285040,
+ "name": "Shikotsu",
+ "country": "Japan",
+ "title": "Shikotsu Caldera & Mount Tarumae: Last Eruption, Alert Level",
+ "description": "Shikotsu caldera in Japan: Mount Tarumae’s alert level as read in November 2026, its last eruption in 1981, the eruptions of 1667 and 1739, the lava dome.",
+ "h1": "Shikotsu (Mount Tarumae)",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1667,
+  "summit_m": 1041,
+  "summit_ft": 3415,
+  "summit_source": "jmacat",
+  "summit_source_name": "Japan Meteorological Agency"
+ },
+ "vents": {
+  "tarumai": "^Tarumai",
+  "eniwa": "^Eniwa"
+ },
+ "big": {
+  "line": "Last eruption: {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "slight ash on Mount Tarumae",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 1 of five at Mount Tarumae.** The Japan Meteorological Agency’s page for the volcano showed its eruption forecast at Level 1 when it was read on {read_date}; that forecast has been in force since December 1, 2007.[[jmanow]] The agency warns of sudden bursts of gas and ash at the lava dome, which stays hot.[[jmanow]][[jma2608]]",
+ "lede": "Shikotsu is a caldera on the Japanese island of Hokkaido, filled by Lake Shikotsu, with three younger volcanoes in a line across it. Nearly all of its eruptions in written history came from one of them, Mount Tarumae (Tarumaesan), which covered the land to its east and northeast in pumice and ash in 1667 and 1739, grew the lava dome on its summit in 1909 and last erupted in 1981. Below: what it is doing now, what the alert levels mean, the last eruptions, the two great eruptions, the dome, the other two volcanoes and every eruption on record.",
+ "answer": "**Shikotsu is not erupting.** Its last eruption was a very small one at Mount Tarumae on **{last_end}**.[[gvp]][[jmahist]] Japan’s weather agency keeps Mount Tarumae at **Volcanic Alert Level 1 of five** and reported no sign of an eruption in its commentary for August 2026.[[jmanow]][[jma2608]] Mount Tarumae is **{summit_ft} ft ({summit_m} m)** high; the Smithsonian’s figure for Shikotsu, {gvp_summit_ft} ft ({gvp_summit_m} m), equals the height the agency gives for Mount Eniwa, on the far side of the lake.[[jmacat]][[gvp]][[jmaeniwa]]",
+ "timeline": {
+  "from": 1660,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1667.73,
+    "label": "1667"
+   },
+   {
+    "year": 1739.63,
+    "label": "1739"
+   },
+   {
+    "year": 1909.03,
+    "label": "1909"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The six older eruptions lie off the left edge. The long bar from 1804 to 1817 is one eruption known only to have happened within those years.[[gvp]][[jmahist]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the lava dome of 1909",
+  "caption": "Mount Tarumae as a simple outline. Two heights are to scale: its summit, from Japan’s weather agency, and the land around it, from NOAA’s elevation grid; the outline is schematic.[[jmacat]][[etopo]] Mount Eniwa and Mount Fuppushi are not drawn."
+ },
+ "map_zoom": 10,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Shikotsu?",
+   "map": true,
+   "paras": [
+    "On Hokkaido, the northern island of Japan. The caldera is 8 by 9 miles (13 by 15 km) across and holds Lake Shikotsu.[[gvp]] The Smithsonian’s coordinates for the volcano, {coords}, fall on Mount Tarumae, which Japan’s weather agency places southeast of the lake.[[gvp]][[jmacat]]",
+    "Three small volcanoes stand in a line across the caldera: Mount Eniwa on the northwest rim, and Mount Fuppushi and Mount Tarumae side by side near the southeast rim.[[gvp]] Tomakomai and Chitose are the two cities the agency names in its forecast for Mount Tarumae.[[jmanow]]",
+    "The caldera formed more than 30,000 years ago, in an eruption that threw out 30 cubic miles (125 km³) of rhyolite ash and pumice and sent pyroclastic flows as far as 25 miles (40 km), to the Pacific coast.[[gvp]] Shikotsu is one of {n_country} volcanoes in [Japan](/volcanoes-in-japan) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Shikotsu erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list, at Mount Tarumae, was on {last_end}, and Japan’s weather agency lists none since.[[gvp]][[jmahist]]",
+    "The agency keeps Mount Tarumae at **Volcanic Alert Level 1** of five, the lowest.[[jmanow]] Its commentary for August 2026 calls the volcano generally calm: fumes rose less than 330 ft (100 m) above the crater rims, volcanic earthquakes were few, there was no tremor, and a survey from the air on August 21 found no notable change at the lava dome.[[jma2608]]",
+    "The agency warns of sudden releases of volcanic gas around the dome, where the A crater has stayed hot since 1999.[[jma2608]][[jmalevel]]",
+    "For Mount Eniwa the agency’s forecast carries no level number, only the standing reminder that it is an active volcano. A survey from the air on September 10, 2026 found weak fumes in the crater east of its summit, as before.[[jmaeniwa2609]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What do Mount Tarumae’s alert levels mean?",
+   "paras": [
+    "Japan’s volcanic alert levels run from 1 to 5, and Mount Tarumae has used them since December 1, 2007.[[jmalevel]]",
+    "**Level 1** means the volcano is calm, though ash or gas may still burst out inside the crater. **Level 2** restricts the area around the crater, for large blocks thrown about 0.6 miles (1 km). **Level 3** closes the mountain, for large blocks thrown about 2 miles (3 km), or pyroclastic flows. **Level 4** and **Level 5** are for pyroclastic flows, or mudflows from melted snow, that are expected to reach the places where people live or have reached them.[[jmalevel]]",
+    "As past cases the agency names the small eruptions of 1978, 1979 and 1981 for Level 2, and the eruptions of 1874 and 1917 for Level 3.[[jmalevel]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Shikotsu last erupt?",
+   "paras": [
+    "On {last_end}. A very small eruption from the A crater, on Mount Tarumae’s lava dome, left a little ash near the summit; volcanic earthquakes had been frequent since November 1980.[[jmahist]]",
+    "It ended a run of small eruptions from the same crater. On May 14, 1978 a flow of ash hotter than 428°F (220°C) ran about 330 ft (100 m) down the slope, and ash fell on the shores of Lake Shikotsu. From January to May 1979 the crater gave off ash on more than a dozen days.[[jmahist]] The Smithsonian lists the eruptions of those months as one, from {prev_start} to {prev_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "great",
+   "h": "What were the eruptions of 1667 and 1739?",
+   "aside": "callouts",
+   "paras": [
+    "The two great eruptions of Mount Tarumae in written history. The Smithsonian rates {n_max_vei} of Shikotsu’s eruptions VEI {max_vei}, its highest for this volcano, and these are the two newest.[[gvp]]",
+    "In 1667 the mountain rumbled on the evening of September 23 and erupted in bursts from September 24 to 26. Pumice and ash fell to the east, about 6.5 ft (2 m) deep north of today’s Tomakomai, and the eruption threw out 0.67 cubic miles (2.8 km³) of material in all.[[jmahist]]",
+    "In 1739 an earthquake on August 16 was followed by eruptions from August 18 to 30. Falling ash darkened the sky for two or three days, about 3 ft (1 m) of it fell where Chitose Airport now stands, and pyroclastic flows ran 6 miles (10 km), some of them into Lake Shikotsu. About 1 cubic mile (4 km³) of material came out, and the summit was left with a crater about 0.7 by 0.9 miles (1.2 by 1.5 km) across.[[jmahist]]",
+    "In both eruptions pyroclastic flows reached the land to the south where people live today, and the Pacific coast, the agency says.[[jmalevel]]"
+   ]
+  },
+  {
+   "id": "dome",
+   "h": "How did Mount Tarumae’s lava dome form?",
+   "paras": [
+    "In the eruption of 1909. Small eruptions began on January 11. An explosion on March 30 sent a plume about 24,900 ft (7,600 m) high and threw out blocks up to 6.5 ft (2 m) across, and a second explosion followed on April 12. The dome grew inside the crater from April 17 to 19; by May 2 it was about 1,480 ft (450 m) across and 440 ft (134 m) high, at 855°F (457°C).[[jmahist]]",
+    "It was the second dome on the summit. An earlier one, formed in 1867, was destroyed by the eruption of 1874.[[jmahist]]",
+    "The dome is still hot: its A crater measured 1,254°F (679°C) in June 2001.[[jmanow]][[jmahist]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "Has Shikotsu killed anyone?",
+   "paras": [
+    "No death is firmly on record. NOAA’s database of significant eruptions has {noaa_n_word} entry for Shikotsu, the eruption of 1804, and gives no count of the dead: it describes the toll only as many. NOAA’s own note says that some sources report many fatalities, that one compiler thought the report doubtful and that another lists none.[[noaa1804]]",
+    "Japan’s weather agency dates that eruption only to the Bunka era, 1804 to 1817, and writes that some documents report many casualties.[[jmahist]]",
+    "The one case of injury in the agency’s table came on August 12, 1923, when blocks thrown out by Mount Tarumae hurt two elementary-school teachers from Sapporo.[[jmahist]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Shikotsu dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Japan Meteorological Agency and the local governments around the volcano.",
+   "paras": [
+    "At Level 1 the agency’s warning is for Mount Tarumae’s lava dome and the ground next to it, where gas and ash can burst out.[[jmanow]]",
+    "A larger eruption would reach much farther. The agency plans for blocks thrown about 0.6 miles (1 km) in a small eruption and, in a large one, for pyroclastic flows and mudflows from melted snow that reach the towns.[[jmalevel]] In 1874 pyroclastic flows ran about 2 miles (3 km) down the valleys, and ash fell in Sapporo.[[jmalevel]][[jmahist]]",
+    "Many people live and travel close by. The agency’s catalogue counts 174,023 people in Tomakomai in 2011, about 901,200 visitors to Lake Shikotsu in 2010 and 20,574 climbers on Mount Tarumae that year.[[jmacat]]"
+   ]
+  },
+  {
+   "id": "others",
+   "h": "What are Mount Eniwa and Mount Fuppushi?",
+   "paras": [
+    "The other two volcanoes of the caldera. **Mount Eniwa (Eniwadake)**, {gvp_summit_ft} ft ({gvp_summit_m} m) high, stands on the inner northwest wall. Its last eruption of magma came about 2,000 years ago. Early in the 17th century a steam-driven eruption brought down the east side of its summit, and the debris ran into Lake Shikotsu; at least two more steam-driven eruptions followed in the next 150 years or so.[[jmaeniwa]] The Smithsonian dates the newest eruption it lists at Eniwa to about {vent_last_eniwa}.[[gvp]]",
+    "**Mount Fuppushi (Fuppushidake)**, 3,615 ft (1,102 m) high, stands about 2 miles (3 km) north-northwest of Mount Tarumae. It erupted about 8,500 and about 4,500 years ago and has no fumaroles today.[[jmacat]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Shikotsu erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}: {n_vent_tarumai} at Tarumai, its name for Mount Tarumae, and {n_vent_eniwa} at Eniwa.[[gvp]] Japan’s weather agency writes of more than 70 eruptions recorded since the 19th century, none of them large.[[jmapage]]",
+    "The longest quiet spell between eruptions since {counted_year} ran {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}; the quiet since {last_year} has lasted {quiet_number} years.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Shikotsu, and what type of volcano is it?",
+   "paras": [
+    "Mount Tarumae, the volcano that erupts, is **{summit_ft} ft ({summit_m} m)** high by Japan’s weather agency. Mount Fuppushi is 3,615 ft (1,102 m), and Mount Eniwa {gvp_summit_ft} ft ({gvp_summit_m} m), the height the Smithsonian lists for Shikotsu.[[jmacat]][[jmaeniwa]][[gvp]] The land {ring_mi} miles from Mount Tarumae lies at about {ground_ft} ft ({ground_m} m), so the mountain stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Shikotsu as a caldera, and its main rock as {rock}.[[gvp]] Mount Tarumae is a cone of pumice and ash, about 9,000 years old, with the lava dome of 1909 on top.[[jmacat]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Shikotsu’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Shikotsu has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_rc_word} dated by radiocarbon and {n_tephra_word} from layers of ash, the oldest about {oldest}.[[gvp]] The list also carries {n_unconfirmed_word} eruptions it does not count as confirmed; they are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Mount Tarumae in two numbers",
+ "callouts": [
+  {
+   "number": "6.5",
+   "unit": "ft",
+   "text": "Depth of the pumice and ash that fell north of today’s Tomakomai in 1667 (about 2 m).",
+   "source": "Source: Japan Meteorological Agency.[[jmahist]]"
+  },
+  {
+   "number": "440",
+   "unit": "ft",
+   "text": "Height of the lava dome on May 2, 1909, about two weeks after it appeared (134 m).",
+   "source": "Source: Japan Meteorological Agency.[[jmahist]]"
+  }
+ ],
+ "faq_h": "Shikotsu and Mount Tarumae questions and answers",
+ "faq": [
+  [
+   "Is Shikotsu erupting?",
+   "No. Its last eruption, at Mount Tarumae, was on {last_end}. Japan’s weather agency keeps Mount Tarumae at Volcanic Alert Level 1 of five and reported no sign of an eruption in its commentary for August 2026."
+  ],
+  [
+   "When did Mount Tarumae last erupt?",
+   "On {last_end}: a very small eruption from the A crater on its lava dome, which left a little ash near the summit."
+  ],
+  [
+   "What is Mount Tarumae’s alert level?",
+   "Level 1 of five when the agency’s page was read on {read_date}, under a forecast in force since December 1, 2007."
+  ],
+  [
+   "Is Lake Shikotsu a volcano?",
+   "The lake fills the Shikotsu caldera, a basin 8 by 9 miles (13 by 15 km) across that formed in a giant eruption more than 30,000 years ago. Three younger volcanoes stand in a line across it: Mount Tarumae, Mount Fuppushi and Mount Eniwa."
+  ],
+  [
+   "How big were the eruptions of 1667 and 1739?",
+   "The Smithsonian rates both VEI 5. By Japan’s weather agency, the eruption of 1667 threw out 0.67 cubic miles (2.8 km³) of material and that of 1739 about 1 cubic mile (4 km³)."
+  ],
+  [
+   "How tall is Mount Tarumae?",
+   "{summit_ft} ft ({summit_m} m), by Japan’s weather agency. The {gvp_summit_ft} ft ({gvp_summit_m} m) the Smithsonian lists for Shikotsu equals the height of Mount Eniwa."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Shikotsu record, eruption list and photo captions",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=285040"
+  },
+  {
+   "id": "jmanow",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic activity of Tarumaesan: forecast, alert level and newest information (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/activity_info/109.html"
+  },
+  {
+   "id": "jma2608",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Monthly volcanic activity commentary: Tarumaesan, August 2026 (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/sapporo/26m08/109_26m08.pdf"
+  },
+  {
+   "id": "jmapage",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Tarumaesan: overview (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sapporo/109_Tarumae/109_index.html"
+  },
+  {
+   "id": "jmahist",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Tarumaesan: volcanic activity in historical times (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sapporo/109_Tarumae/109_history.html"
+  },
+  {
+   "id": "jmacat",
+   "publisher": "Japan Meteorological Agency",
+   "title": "National Catalogue of the Active Volcanoes in Japan, fourth edition, English version: 12. Tarumaesan (PDF)",
+   "url": "https://www.data.jma.go.jp/vois/data/filing/souran_eng/volcanoes/012_tarumaesan.pdf"
+  },
+  {
+   "id": "jmalevel",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Criteria for the volcanic alert levels of Tarumaesan, with explanation, as of March 26, 2021 (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/filing/level_kijunn/109_level_kaisetsu.pdf"
+  },
+  {
+   "id": "jmaeniwa",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Eniwadake: overview (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sapporo/110_Eniwa/110_index.html"
+  },
+  {
+   "id": "jmaeniwa2609",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Monthly volcanic activity commentary: Eniwadake, September 2026 (PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/sapporo/26m09/110_26m09.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaa1804",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Shikotsu, 1804 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4488"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the last eruption on the Smithsonian’s list, to today.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** Mount Tarumae’s height minus the median height of the land 14 to 16 km from the Smithsonian’s coordinates in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "**Eruptions by vent:** counted from the vent or area the Smithsonian’s list names for each eruption since {since_year}.",
+  "**The eruption of 1804 to 1817:** the Smithsonian’s list and Japan’s weather agency give only the span of years in which it happened.",
+  "Miles, feet and degrees Fahrenheit are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "February 27, 1981",
+  "last_year": "1981",
+  "prev_start": "December 12, 1978",
+  "prev_end": "May 11, 1979",
+  "n_all": "41",
+  "n_since": "35",
+  "since_year": "1667",
+  "n_written": "34",
+  "n_rc_word": "five",
+  "n_tephra_word": "two",
+  "n_unconfirmed_word": "two",
+  "max_vei": "5",
+  "n_max_vei": "4",
+  "largest_year": "1739",
+  "n_vent_tarumai": "34",
+  "n_vent_eniwa": "1",
+  "vent_last_eniwa": "1707",
+  "counted_year": "1874",
+  "longest_gap_years": "23",
+  "longest_gap_from_year": "1955",
+  "longest_gap_to_year": "1978",
+  "noaa_n": "1",
+  "noaa_described_count": "1",
+  "noaa_fatal_count": "0",
+  "summit_m": "1,041",
+  "summit_ft": "3,415",
+  "gvp_summit_m": "1,320",
+  "gvp_summit_ft": "4,331",
+  "rise_m": "800",
+  "coords": "42.688°N, 141.38°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Caldera"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
