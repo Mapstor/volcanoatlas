@@ -428,7 +428,10 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   const cut = !onWater && ground > (highest - ground) * 1.2;
   const slab = compact ? 58 : 66;
   const room = (compact ? 420 : 520) - (compact ? 34 : 40) - topY;
-  const k = cut ? Math.min((room - slab) / (highest - ground), W / (highest - ground)) : Math.min(room / highest, W / (highest - ground));
+  // crater rows are low and long: the drawing keeps the width of a cone and about half its height
+  const rows = sec.rows ?? 0;
+  const reach = rows ? W * 0.52 : W;
+  const k = cut ? Math.min((room - slab) / (highest - ground), reach / (highest - ground)) : Math.min(room / highest, reach / (highest - ground));
   const seaY = cut ? topY + (highest - ground) * k + slab : topY + highest * k;
   const h = Math.round(seaY + (compact ? 34 : 40));
   const Y = (m: number) => (cut ? seaY - slab - (m - ground) * k : seaY - m * k);
@@ -441,9 +444,9 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   const summitY = Y(summit);
   const groundY = Y(ground);
   const H = groundY - summitY;
-  const notch = sec.crater_share ? W * sec.crater_share : compact ? 6 : 9;
+  const notch = rows ? (compact ? 4.5 : 7.5) : sec.crater_share ? W * sec.crater_share : compact ? 6 : 9;
   // a crater is drawn to scale down to 60% of the drawn height (Fernandina's caldera is 850 m deep in a 1,476 m volcano)
-  const crater = Math.min(H * 0.6, Math.max(3, (sec.crater_depth_m ?? 0) * k));
+  const crater = rows ? (compact ? 3.5 : 5.5) : Math.min(H * 0.6, Math.max(3, (sec.crater_depth_m ?? 0) * k));
   const inset = Math.min(notch * 0.4, crater * 0.5);
   const dome = sec.dome_m ? Math.min(crater * 0.8, sec.dome_m * k) : 0;
   // flanks of a stratovolcano: gentle at the foot, steeper under the summit
@@ -460,13 +463,48 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
     [cx + W, groundY],
   ];
   // the same cone without its crater, for the layer lines inside
-  const body = `M${f(cx - W)} ${f(groundY)} C${f(cx - W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx - W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx)} ${f(summitY + crater + 4)} C${f(cx + W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx + W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx + W)} ${f(groundY)}`;
-  const outline =
+  const coneBody = `M${f(cx - W)} ${f(groundY)} C${f(cx - W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx - W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx)} ${f(summitY + crater + 4)} C${f(cx + W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx + W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx + W)} ${f(groundY)}`;
+  const coneOutline =
     `M${f(left[0][0])} ${f(left[0][1])} ${cubic(left)} L${f(cx - notch + inset)} ${f(summitY + crater)} ` +
     (dome
       ? `L${f(cx - (notch - inset) * 0.55)} ${f(summitY + crater)} Q${f(cx)} ${f(summitY + crater - dome * 2)} ${f(cx + (notch - inset) * 0.55)} ${f(summitY + crater)} `
       : '') +
     `L${f(cx + notch - inset)} ${f(summitY + crater)} L${f(right[0][0])} ${f(right[0][1])} ${cubic(right)} Z`;
+  // crater rows: a low lava field with a row of small cones that run into each other at the foot; the middle one
+  // stands at the summit height, every cone has the same slope and a small crater (Reykjanes)
+  const rowShape = (() => {
+    if (!rows) return null;
+    const field = H * 0.52;
+    const fieldY = groundY - field;
+    const tallest = H - field;
+    const step = (W * 1.04) / (rows - 1);
+    const x0 = cx - W * 0.52;
+    const slope = tallest / (step * 0.74);
+    const share = [0.62, 0.8, 0.55, 0.74, 0.6, 0.82, 0.58];
+    const mid = (rows - 1) / 2;
+    const tops = Array.from({ length: rows }, (_, i) => (i === mid ? tallest : tallest * share[i]));
+    const foot = (t: number) => notch + t / slope;
+    let cones = ` L${f(x0 - foot(tops[0]))} ${f(fieldY)}`;
+    for (let i = 0; i < rows; i++) {
+      const x = x0 + step * i;
+      const t = tops[i];
+      cones += ` L${f(x - notch)} ${f(fieldY - t)} L${f(x - notch * 0.4)} ${f(fieldY - t + crater)} L${f(x + notch * 0.4)} ${f(fieldY - t + crater)} L${f(x + notch)} ${f(fieldY - t)}`;
+      if (i === rows - 1) {
+        cones += ` L${f(x + foot(t))} ${f(fieldY)}`;
+        break;
+      }
+      // the valley between two neighbours, or flat lava when they do not touch
+      const next = tops[i + 1];
+      const xv = x + step / 2 + (t - next) / (2 * slope);
+      const yv = t - slope * (xv - x - notch);
+      cones += yv > 0 ? ` L${f(xv)} ${f(fieldY - yv)}` : ` L${f(x + foot(t))} ${f(fieldY)} L${f(x + step - foot(next))} ${f(fieldY)}`;
+    }
+    const up = `M${f(cx - W)} ${f(groundY)} C${f(cx - W * 0.94)} ${f(groundY - field * 0.62)} ${f(cx - W * 0.9)} ${f(fieldY)} ${f(cx - W * 0.8)} ${f(fieldY)}`;
+    const down = ` L${f(cx + W * 0.8)} ${f(fieldY)} C${f(cx + W * 0.9)} ${f(fieldY)} ${f(cx + W * 0.94)} ${f(groundY - field * 0.62)} ${f(cx + W)} ${f(groundY)} Z`;
+    return { outline: up + cones + down, body: up + down };
+  })();
+  const outline = rowShape ? rowShape.outline : coneOutline;
+  const body = rowShape ? rowShape.body : coneBody;
   const active = Boolean(stats.current);
   const ventY = summitY + crater;
   const xa = compact ? 12 : 16;
@@ -497,6 +535,7 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   const label =
     `Section drawing of ${profile.name}: the summit is ${fmt(summit)} m above sea level` +
     (data.ground ? `, and the land around the volcano is at about ${fmt(ground)} m, so it stands about ${riseM} m above its surroundings` : '') +
+    (rows ? '. The volcano is drawn as a row of small cones on a low lava field' : '') +
     (former ? `. A dashed outline shows the earlier summit at ${fmt(former.m)} m` : '') +
     (cut ? '. The land under the volcano is cut short in the drawing' : '') +
     '.';
