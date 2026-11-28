@@ -1,0 +1,311 @@
+{
+ "slug": "reykjanes",
+ "volcano_number": 371020,
+ "name": "Reykjanes",
+ "country": "Iceland",
+ "title": "Reykjanes Volcano: Status Now, Grindavík Eruptions 2023–2025",
+ "description": "Reykjanes in Iceland: its color code as read in November 2026, the nine eruptions near Grindavík from 2023 to 2025, the hazard map, the full record.",
+ "h1": "Reykjanes (Sundhnúkur crater row)",
+ "facts": {
+  "count_from": 1210
+ },
+ "vents": {
+  "sund": "^Sundhn"
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "the ninth since December 2023",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Aviation color code yellow.** The Icelandic Meteorological Office’s table of color-code notices, read on {read_date}, shows Reykjanes at yellow in every notice since the last eruption was declared over on August 5, 2025; the newest is dated November 24, 2026.[[vona]][[imonews]] The office’s hazard map of September 30, 2026 calls a new magma intrusion, possibly with an eruption along the Sundhnúkur crater row, the most likely scenario.[[hazmap]]",
+ "lede": "Reykjanes is a broad area of crater rows and small shield volcanoes at the southwest tip of Iceland’s Reykjanes Peninsula. Between December 2023 and August 2025 it erupted nine times along one of those rows, Sundhnúkur, near the town of Grindavík: lava set houses in the town on fire, crossed roads and a hot-water pipeline, and ran over the parking lot of the Blue Lagoon. The ninth eruption ended on August 5, 2025. Magma has kept gathering under Svartsengi since then, and Iceland’s weather office calls a new intrusion, possibly with an eruption on the same row, the most likely scenario. Below: its status now, what the weather office expects, the last eruption, the nine eruptions in order, the death and damage on record, the dangers, the older eruptions and every eruption on record.",
+ "answer": "**Reykjanes is not erupting.** Its last eruption, the ninth in a series near Grindavík, ran from {last_span}.[[gvp]][[imonews]] Iceland’s weather office shows the volcano at aviation color code **yellow**, and its hazard map calls a new magma intrusion, possibly with an eruption, the most likely scenario.[[vona]][[hazmap]] Its highest point is **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1200,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1226.5,
+    "label": "1226"
+   },
+   {
+    "year": 1583.5,
+    "label": "1583"
+   },
+   {
+    "year": 1783.4,
+    "label": "1783"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The 9 older eruptions lie off the left edge. Eruptions known only by the year they began show as a single spike. The list files the first seven eruptions of the present series as one, from December 2023 to December 2024."
+ },
+ "section": {
+  "kind": "land",
+  "rows": 5,
+  "note": "a row of craters",
+  "caption": "Reykjanes as a simple outline rising from the sea: a low lava field with a row of small craters. Only the height of its highest point is to scale; the outline is schematic.[[gvp]] The real volcano is a broad area of crater rows and small shield volcanoes, part of it under the sea, and the fissure of December 18, 2023 alone was about 2.5 miles (4 km) long.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Reykjanes?",
+   "map": true,
+   "paras": [
+    "At the southwest tip of the Reykjanes Peninsula in [Iceland](/volcanoes-in-iceland), where the Mid-Atlantic Ridge rises above the sea.[[gvp]] The Smithsonian places the volcano at {coords}, the point marked on the map, and counts the Reykjaneshryggur system, which continues it under the sea, as part of the volcano.[[gvp]]",
+    "The eruptions since December 2023 broke out on the Sundhnúkur crater row (Sundhnúkagígar on the Smithsonian’s list), near the town of Grindavík, which the map shows east of the marker. The first fissure opened about 2 miles (3 km) northeast of the town and about 30 miles (50 km) southwest of Reykjavík, Iceland’s capital.[[gvp]][[nasa23]]",
+    "Reykjanes is one of {n_country} volcanoes in Iceland on the Smithsonian’s Holocene list; [Hekla](/volcano/hekla), [Katla](/volcano/katla) and [Bardarbunga](/volcano/bardarbunga) are three others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Reykjanes erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ended on {last_end}, and Iceland’s weather office declared it over that day.[[gvp]][[imonews]] The office’s table of aviation color-code notices, read on {read_date}, has two entries for Reykjanes since then, dated November 10 and November 24, 2026, both at **yellow**.[[vona]]",
+    "Magma is still gathering. On June 9, 2026 the office put the magma collected under Svartsengi since mid-July 2025 at about 36 million cubic yards (27.5 million m³) and called the trend stable.[[imonews]] On November 9, 2026 it wrote that the slow uplift of the ground at Svartsengi continued and that earthquake activity remained low.[[imo1109]]",
+    "The color code is made for air traffic. The office also runs an alert level system for effects on the ground, and the two can show different colors; this page gives the color code only.[[vona]]"
+   ]
+  },
+  {
+   "id": "next",
+   "h": "Will Reykjanes erupt again?",
+   "paras": [
+    "Iceland’s weather office gives no date. Its hazard map of September 30, 2026, valid until January 5, 2027 unless conditions change, describes the most likely scenario: magma keeps building up slowly under Svartsengi, which leads to a new intrusion and possibly an eruption along the Sundhnúkur crater row.[[hazmap]]",
+    "Fissures could open along a stretch of about 12 miles (20 km), from Grindavík in the south to an area northwest of Keilir.[[hazmap]]",
+    "The office adds that the next eruption could be larger than those so far, and that an intrusion that stays underground could have greater effects. Its reasons: the long pause since the last event and the large volume of magma under Svartsengi.[[hazmap]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Reykjanes last erupt?",
+   "paras": [
+    "From {last_span}, by the Smithsonian’s list.[[gvp]] Iceland’s weather office counts it as the ninth eruption on the Sundhnúkur crater row. It declared the eruption over on August 5, issued a new hazard map and warned that unstable new lava and possible gas pollution remained a danger to life.[[imonews]]",
+    "The office’s color-code table shows red at 1:06 a.m. on July 16, 2025. The code changed between red and orange three more times before 5 a.m., stayed at orange and returned to yellow on August 5. The table gives colors and times, not reasons.[[vona]]",
+    "The eruption before it, the eighth, lasted one day on the list: {prev_end}.[[gvp]] The first signs came about 3 hours and 12 minutes before the fissure opened, and the magma surfaced inside the protective barriers.[[hazmap]]"
+   ]
+  },
+  {
+   "id": "series",
+   "h": "What happened in the eruptions near Grindavík from 2023 to 2025?",
+   "aside": "callouts",
+   "paras": [
+    "The series began with earthquakes: a swarm started on October 24, 2023. On November 10 a sheet of magma about 9 miles (15 km) long pushed in under the ground, passing beneath Grindavík and out under the sea, and about 4,000 people left the town that day. Cracks and sinkholes opened in and around it. The Blue Lagoon had closed the day before, and by November 15 earth barriers were going up around the Svartsengi power station.[[gvp]]",
+    "The first eruption began at 10:17 p.m. on December 18, 2023, along a fissure about 2.5 miles (4 km) long. It had stopped by the morning of December 21, leaving about 16 million cubic yards (12 million m³) of lava over 1.3 square miles (3.4 km²).[[gvp]]",
+    "The second reached the town. On January 14, 2024 a fissure opened just north of Grindavík at about 7:57 a.m. and crossed part of the earth barrier built to protect it. A second, shorter fissure opened at 12:10 p.m. about 650 ft (200 m) from the Efrahópi neighborhood, and its lava set at least three houses on fire. The main flow stopped around 1 a.m. on January 16.[[gvp]]",
+    "Three more followed by midsummer. On February 8, 2024 lava crossed two roads and a hot-water pipeline; that eruption was over by about noon the next day. The fourth began on March 16 and the Smithsonian’s reports end it on May 8; about 700 people were cleared from the Blue Lagoon within about half an hour. The fifth began on May 29 along a fissure that grew to 2.1 miles (3.4 km). A Smithsonian report calls it the largest of the five to that date: 31 million cubic yards (24 million m³) of lava over 3.4 square miles (8.7 km²) by the second day.[[gvp]]",
+    "The sixth began at 9:26 p.m. on August 22, 2024.[[cams]] The seventh began on November 20, 2024 near Stóra Skógfell, after more than two months of quiet. Its lava crossed major roads and ran over the parking lot of the Blue Lagoon, where it enveloped a small service building.[[nasa24]] The Smithsonian’s list files these seven as one eruption that ended on December 8, 2024.[[gvp]]",
+    "The eighth, on {prev_end}, and the ninth, from {last_span}, are the two newest entries on the list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "Has Reykjanes killed anyone?",
+   "table": "noaa",
+   "paras": [
+    "One death is on record. NOAA’s database of significant eruptions has {noaa_n_word} entry for Reykjanes, dated {worst_date}, and it gives one death: a man who was filling cracks in Grindavík fell into one on January 10, 2024 and could not be found. The search stopped two days later because conditions in the crack were unsafe.[[noaa]]",
+    "The same entry counts three houses destroyed, the ones that lava set on fire in Grindavík on January 14, 2024.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Reykjanes dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Icelandic Meteorological Office and Iceland’s civil protection authorities.",
+   "paras": [
+    "Its recent eruptions were lava eruptions from fissures: the Smithsonian rates none of the three entries since 2023 above VEI 1.[[gvp]] The lava did the damage, to houses, roads and a pipeline, and earth barriers turned some of it away from Grindavík.[[gvp]]",
+    "The hazard map warns that the time from the first detected signs to magma at the surface may be under an hour, and that clear signs may not appear in the days before. On December 18, 2023 it was about an hour and a half; on January 14, 2024 about 4 hours and 40 minutes.[[hazmap]]",
+    "Gas reaches farther than lava. Sulfur dioxide from the eruption of August 2024 crossed the North Atlantic and reached northwestern Europe two days later, with its highest concentrations 3 to 5 miles (5 to 8 km) up. At ground level there the readings rose to at most 20 micrograms per cubic meter, against a European Union threshold of 350.[[cams]]",
+    "NASA’s accounts of the first eruption and of the seventh both say that flights to and from Iceland were not affected.[[nasa23]][[nasa24]]"
+   ]
+  },
+  {
+   "id": "older",
+   "h": "What were Reykjanes’ largest and oldest eruptions?",
+   "paras": [
+    "The largest on the Smithsonian’s list began in July {largest_year} at Reykjaneshryggur, the part under the sea, and is the only one it rates VEI {max_vei}.[[gvp]] It belongs to a burst of seven eruptions between 1210 and 1240.[[gvp]]",
+    "After 1240 the list has three eruptions before the present series, in 1583, 1783 and 1830, all at Reykjaneshryggur. Some eruptions under the sea there have built islands that did not last.[[gvp]]",
+    "The oldest entries are dated from layers of ash and from radiocarbon. The first is from about {oldest}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Reykjanes erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] The nine eruptions of 2023 to 2025 make up three of those entries, because the list files the first seven as one.[[gvp]][[imonews]]",
+    "They come in bursts. Seven fall between 1210 and 1240. The list then has nothing until 1583, three eruptions between 1583 and 1831, and nothing again for {longest_gap_years} years, until December 2023.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Reykjanes, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its highest point as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+    "The Smithsonian lists its type as crater rows and its main rock as {rock}.[[gvp]] It describes a broad area of crater rows and small shield volcanoes formed since the last ice age, the westernmost of the fissure systems that cross the Reykjanes Peninsula; lava of that age covers most of the part above the sea.[[gvp]]",
+    "The Smithsonian also calls the part above the sea the Reykjanes/Svartsengi system, and Iceland’s weather office files its color-code notices for the eruptions near Grindavík under Reykjanes.[[gvp]][[vona]] Fagradalsfjall, which erupted in 2021, 2022 and 2023, is a separate volcano on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Reykjanes’ full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Reykjanes has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_tephra_word} dated from layers of ash and {n_rc_word} by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The series in two numbers",
+ "callouts": [
+  {
+   "number": "9",
+   "unit": "eruptions",
+   "text": "On the Sundhnúkur crater row between December 18, 2023 and August 5, 2025, by the count of Iceland’s weather office.",
+   "source": "Source: Icelandic Meteorological Office.[[imonews]]"
+  },
+  {
+   "number": "4,000",
+   "unit": "people",
+   "text": "About that many left Grindavík on November 10, 2023, when magma pushed in under the town.",
+   "source": "Source: Smithsonian Global Volcanism Program.[[gvp]]"
+  }
+ ],
+ "faq_h": "Reykjanes questions and answers",
+ "faq": [
+  [
+   "Is Reykjanes erupting?",
+   "No. Its last eruption ended on {last_end}. Iceland’s weather office showed the volcano at aviation color code yellow in its newest notice, dated November 24, 2026, as read on {read_date}."
+  ],
+  [
+   "When did Reykjanes last erupt?",
+   "From {last_span}. Iceland’s weather office counts it as the ninth eruption on the Sundhnúkur crater row since December 2023."
+  ],
+  [
+   "How many times has Reykjanes erupted since 2023?",
+   "Nine times, by the count of Iceland’s weather office: seven between December 18, 2023 and December 2024, one on April 1, 2025 and one from July 16 to August 5, 2025. The Smithsonian’s list files the first seven as one eruption."
+  ],
+  [
+   "Will Reykjanes erupt again?",
+   "Iceland’s weather office gives no date. Its hazard map of September 30, 2026 calls a new magma intrusion, possibly with an eruption along the Sundhnúkur crater row, the most likely scenario."
+  ],
+  [
+   "Did the lava reach Grindavík?",
+   "Yes. On January 14, 2024 a fissure opened about 650 ft (200 m) from the Efrahópi neighborhood and its lava set at least three houses on fire. About 4,000 people had left the town on November 10, 2023."
+  ],
+  [
+   "Is Reykjanes the same volcano as Fagradalsfjall?",
+   "No. The Smithsonian lists Fagradalsfjall, which erupted in 2021, 2022 and 2023, as a separate volcano. It files the eruptions near Grindavík since December 2023 under Reykjanes."
+  ],
+  [
+   "How tall is Reykjanes?",
+   "{summit_ft} ft ({summit_m} m) above sea level at its highest point, by the Smithsonian."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Reykjanes record, eruption list and reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=371020"
+  },
+  {
+   "id": "vona",
+   "publisher": "Icelandic Meteorological Office",
+   "title": "VONA notifications: changes in the aviation color code of Iceland’s volcanoes",
+   "url": "https://en.vedur.is/earthquakes-and-volcanism/volcanoes/vona-notifications/"
+  },
+  {
+   "id": "hazmap",
+   "publisher": "Icelandic Meteorological Office",
+   "title": "Hazard map for the Reykjanes Peninsula, issued September 30, 2026",
+   "url": "https://en.vedur.is/volcanoes/fagradalsfjall-eruption/hazard-map/"
+  },
+  {
+   "id": "imonews",
+   "publisher": "Icelandic Meteorological Office",
+   "title": "Reykjanes Peninsula news and alerts: items of August 5, 2025 and June 9, 2026",
+   "url": "https://en.vedur.is/volcanoes/fagradalsfjall-eruption/news-and-alerts/"
+  },
+  {
+   "id": "imo1109",
+   "publisher": "Icelandic Meteorological Office",
+   "title": "Situation on the Reykjanes Peninsula, news of November 9, 2026",
+   "url": "https://en.vedur.is/about-imo/news/ground-uplift-and-magma-accumulation-continue-beneath-svartsengi"
+  },
+  {
+   "id": "nasa23",
+   "publisher": "NASA Earth Observatory",
+   "title": "Iceland Erupts (December 20, 2023)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/iceland-erupts-152227/"
+  },
+  {
+   "id": "nasa24",
+   "publisher": "NASA Earth Observatory",
+   "title": "Lava Nears Iceland’s Blue Lagoon (November 27, 2024)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lava-nears-icelands-blue-lagoon-153630/"
+  },
+  {
+   "id": "cams",
+   "publisher": "Copernicus Atmosphere Monitoring Service (ECMWF, for the European Commission)",
+   "title": "SO2 from Reykjanes volcano reaches Europe (August 27, 2024)",
+   "url": "https://atmosphere.copernicus.eu/so2-reykjanes-volcano-reaches-europe"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole months.",
+  "**Nine eruptions, three entries:** Iceland’s weather office counts nine eruptions on the Sundhnúkur crater row from December 2023 to August 2025. The Smithsonian’s list files the first seven as one eruption, from December 18, 2023 to December 8, 2024.",
+  "**Which eruption is which:** the sixth and the seventh take their numbers from the Copernicus and NASA accounts cited beside them, the ninth from the weather office. The eighth is the entry between them on the list.",
+  "Miles, feet, square miles and cubic yards are converted from the metric figures in the sources and rounded. Clock times are as the sources give them."
+ ],
+ "expect": {
+  "last_end": "August 5, 2025",
+  "last_span": "July 16 to August 5, 2025",
+  "prev_end": "April 1, 2025",
+  "n_all": "22",
+  "n_since": "13",
+  "since_year": "1210",
+  "n_vent_sund": "3",
+  "vent_last_sund": "July 16, 2025",
+  "n_written": "14",
+  "n_tephra": "5",
+  "n_rc": "3",
+  "n_other": "8",
+  "n_unconfirmed": "2",
+  "max_vei": "4",
+  "n_max_vei": "1",
+  "largest_year": "1226",
+  "n_vei0": "7",
+  "n_vei1": "2",
+  "n_vei2": "4",
+  "longest_gap_years": "192",
+  "longest_gap_from_year": "1831",
+  "longest_gap_to_year": "2023",
+  "noaa_n": "1",
+  "noaa_deaths": "1",
+  "worst_date": "December 18, 2023",
+  "worst_deaths": "1",
+  "summit_m": "140",
+  "summit_ft": "459",
+  "coords": "63.817°N, 22.717°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Crater rows",
+  "oldest": "8000 BCE"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

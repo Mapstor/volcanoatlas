@@ -214,6 +214,12 @@ export interface RecordProfile {
     baseline?: string;
     /** Land, rising from water: no waves are drawn (frozen sea). */
     still_water?: boolean;
+    /**
+     * Land drawing only: the volcano is a field of crater rows and has no mountain (Reykjanes). It is drawn as a low
+     * lava field with this many small cones in a row (3, 5 or 7); only the middle one reaches the summit height. The
+     * summit and the land around it stay to one scale, the outline is schematic, and the caption has to say so.
+     */
+    rows?: number;
   };
   /** The table of recent eruptions: how many rows (newest), and the heading of the gap column. */
   /** last_length replaces the calculated length of the newest eruption when a report gives it more exactly than the dates do. */
@@ -698,6 +704,9 @@ export function buildRecordData(profile: RecordProfile): RecordData {
     set('gvp_summit_ft', fmt(Math.round(feet(volcano.elevation))));
   }
   const seamount = profile.section.seamount;
+  const rows = profile.section.rows;
+  if (rows !== undefined && (profile.section.kind !== 'land' || ![3, 5, 7].includes(rows))) throw new Error(`record profile ${profile.slug}: section.rows is 3, 5 or 7 and belongs to the land drawing`);
+  if (rows !== undefined && (profile.section.crater || profile.section.crater_share || profile.section.crater_depth_m !== undefined || profile.section.dome_m || profile.section.former || profile.section.ice_from_m !== undefined)) throw new Error(`record profile ${profile.slug}: section.rows cannot be combined with a crater, a dome, an ice line or an earlier summit`);
   if ((profile.section.kind === 'seamount') !== Boolean(seamount)) throw new Error(`record profile ${profile.slug}: section.kind "seamount" and section.seamount go together`);
   // a top under the sea is printed as a depth ("111 ft (34 m) below sea level"), never as a height with a minus sign
   if (summit && summit.m < 0 && !seamount) throw new Error(`record profile ${profile.slug}: a summit below sea level needs the seamount drawing`);
