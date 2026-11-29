@@ -485,8 +485,10 @@ export function startLabel(e: Eruption): string {
     // (Bagana’s 2000, Ol Doinyo Lengai’s 2011, Tinakula’s 1595), so a full date does not read surer than the record
     return marked(text, e.sdmod ?? (precision === 'year' || e.smod === '<' || e.smod === '>' ? e.smod : null));
   }
-  // a start the record gives to the month but not the day ("May 1554", and Etna's "Aug 479 BCE")
-  if (e.sm) return marked(dateText([e.sy, e.sm, 1], 'month'), e.smod);
+  // a start the record gives to the month but not the day ("May 1554", and Etna's "Aug 479 BCE"). The Smithsonian keeps the
+  // mark of such a date in the day's field ("1734 Jun (in or before)", Santa Ana; "1565 Aug (?)", Pacaya): it was not
+  // printed until 2026-11-29, so those starts read surer than the record
+  if (e.sm) return marked(dateText([e.sy, e.sm, 1], 'month'), e.sdmod ?? e.smod);
   const era = yearText(e.sy);
   // the Smithsonian's "in or before" reads "(or earlier)" ("6580 BCE (or earlier)", "1558 (or earlier)"); its "in or after", "(or later)"
   if (e.smod === '<') return `${era} (or earlier)`;
