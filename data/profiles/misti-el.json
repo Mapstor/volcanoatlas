@@ -1,0 +1,337 @@
+{
+ "slug": "misti-el",
+ "volcano_number": 354010,
+ "name": "El Misti",
+ "country": "Peru",
+ "title": "El Misti Volcano: Is It Active? Last Eruption, Height, Climb",
+ "description": "El Misti stands 11 miles from central Arequipa, Peru: its alert level in November 2026, the disputed last eruption, the dangers, the climb and the height.",
+ "h1": "El Misti Volcano",
+ "facts": {
+  "summit_m": 5822,
+  "summit_ft": 19101,
+  "summit_source": "igpd",
+  "summit_source_name": "IGP",
+  "ground": "etopo",
+  "count_from": 1454
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "Peru counts it as steam only",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Peru’s alert level: green.** The list of bulletins of Peru’s Geophysical Institute (IGP), read on {read_date}, showed El Misti’s newest bulletin, published on November 2, 2026, at green, the lowest of four levels.[[igplist]][[igpd]] The newest bulletin whose text could be read covers December 2025: about 9 small earthquakes a day, gas and water vapor up to 330 ft (100 m) above the summit, no deformation, no heat anomaly, and no sign of an eruption in the short or medium term.[[igp0105]]",
+ "lede": "El Misti is the cone that stands over Arequipa, Peru’s second-largest city: the summit is 11 miles from the city’s center, and more than a million people live within 19 miles of it. It is not erupting, and Peru’s Geophysical Institute keeps it at green. The Smithsonian dates its last eruption to 1985; Peru’s own institutes count that event as steam and date the last eruption to the 1400s. Below: its state now, the last eruption and the dispute about it, the largest eruption, the dangers to Arequipa, the climb, its height and every eruption on record.",
+ "answer": "**El Misti is not erupting.** The last eruption on the Smithsonian’s list was in **{last_year}**, {quiet_span} ago.[[gvp]] Peru’s Geophysical Institute dates the last eruption to 1440 to 1470 and keeps the volcano at **green**, the lowest of its four alert levels.[[igpd]][[igplist]] The summit is **{summit_ft} ft ({summit_m} m)** high, 11 miles (17 km) from the center of Arequipa.[[igpd]][[nasa2009]]",
+ "timeline": {
+  "from": 1400,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1677.33,
+    "label": "1677"
+   },
+   {
+    "year": 1454.5,
+    "label": "about 1454"
+   },
+   {
+    "year": 1786.0,
+    "label": "1784, 1787"
+   },
+   {
+    "year": 1985.5,
+    "label": "1985"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; the list gives most of them a start date only, and dates the first to 1454, give or take 16 years. Peru’s institutes read the spikes after the 1400s as bursts of steam, not eruptions.[[ovi]][[igpd]] The {n_rc_word} older eruptions on the list, dated by radiocarbon, are in the table at the foot of the page."
+ },
+ "section": {
+  "kind": "land",
+  "note": "steam vents in here",
+  "crater": "inner crater",
+  "crater_depth_m": 198,
+  "crater_depth_text": "about 650 ft deep",
+  "crater_share": 0.08,
+  "caption": "El Misti cut open. The summit height, the depth of the inner crater and the land around the volcano are to scale; the outline is schematic.[[igpd]][[gvp]][[etopo]] The real summit has two craters, one inside the other: the outer about 3,070 by 2,260 ft (935 by 690 m), the inner in a cinder cone about 1,790 ft (545 m) wide.[[gvp]] The land 9 miles away is high ground on most sides; Arequipa, to the southwest, lies far lower and is not drawn.[[etopo]][[igp2023]]"
+ },
+ "map_zoom": 9,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is El Misti?",
+   "map": true,
+   "paras": [
+    "In southern [Peru](/volcanoes-in-peru), immediately northeast of the city of Arequipa.[[gvp]] The Smithsonian places the summit at {coords}.[[gvp]] The city’s center is 11 miles (17 km) from the summit, and the city lies at the volcano’s southwestern foot, about 11,500 ft (3,500 m) below the top.[[nasa2009]][[igp2023]]",
+    "El Misti stands on the western edge of the Andes’ Cordillera Occidental between two other volcanoes, Chachani to the northwest and Pichu Pichu to the southeast.[[igp2023]] The Chili River runs through a canyon between El Misti and Chachani; the same river passes the center of Arequipa.[[nasa2009]]",
+    "Arequipa is Peru’s second-largest city. It is called the White City for its building stone, sillar, which is quarried from old pyroclastic-flow deposits nearby.[[nasa2009]]",
+    "El Misti is one of {n_country} volcanoes in Peru on the Smithsonian’s Holocene list; [Sabancaya](/volcano/sabancaya) and [Ubinas](/volcano/ubinas) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is El Misti active, and is it erupting now?",
+   "paras": [
+    "It is active and it is not erupting. Peru’s Geophysical Institute (IGP) lists El Misti among the active volcanoes it watches and has monitored it permanently since 2005.[[igpd]] The network had six seismometers, one satellite-positioning station and two cameras when the institute described it in 2023.[[igp2023]]",
+    "The alert level is **green**. IGP uses four colors: green for stability, yellow for unrest, orange for an eruption under way and red for a critical eruption.[[igpd]] Its bulletin list, read on {read_date}, showed El Misti’s newest bulletin, published on November 2, 2026, at green.[[igplist]]",
+    "The text of that bulletin could not be opened for this page. The newest one that could be read covers December 2025 and was issued on January 5, 2026. It reports an average of 9 earthquakes a day, all below magnitude 2 and at the usual level; gas and water vapor rising up to 330 ft (100 m) above the summit; no significant deformation; no heat anomaly. Its conclusion: no sign of an eruptive process in the short or medium term.[[igp0105]]",
+    "IGP’s daily report of November 5, 2025 counted 38 small earthquakes and no fumaroles over the crater, with no deformation and no heat anomaly.[[igpd]]",
+    "Peru’s geological survey, INGEMMET, saw fumaroles 330 to 660 ft (100 to 200 m) high in 2008 and 2009, visible from Arequipa, and notes that the strong periods usually follow heavy rain and snow at the crater.[[ovi]] The hottest fumarole on the lava plug measured 428 °F (220 °C) in December 1997.[[gvp]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did El Misti last erupt?",
+   "paras": [
+    "The sources give two answers. The Smithsonian’s list has **{last_year}** as the last eruption, rated VEI 1 with a question mark.[[gvp]] IGP’s reports give the last eruption as **1440 to 1470**.[[igpd]]",
+    "The difference is in what counts as an eruption. In April and May 1984 vapor rose about 3,300 ft (1 km) above the crater, and on April 29 the gases stopped people who wanted to take samples inside it. On August 7 and 8, 1985 six vents on the floor of the inner cone gave off vigorous fumaroles.[[gvp]] INGEMMET’s history of the volcano lists 1984 and 1985 with other years of stronger fumaroles and says these episodes do not seem to be eruptions.[[ovi]] The Smithsonian’s own summary allows for this: some of the reported eruptions, it says, may have been increased fumarolic activity.[[gvp]]",
+    "INGEMMET doubts the three entries before it as well. For 1677 INGEMMET finds that everything points to fumaroles only. For July 9, 1784 the old account speaks of a tremor, a noise and a ball of fire and does not name the volcano. In 1787 dense fumes rose from July 28, and an expedition at the crater on October 10 watched a column of vapor for six hours; INGEMMET reads it as a possible steam-driven event of at least two months that threw out very little ash, if any.[[ovi]]",
+    "The last eruption that left a layer of ash is the one of the 1400s. The Smithsonian’s list dates it to 1454, give or take 16 years, and rates it VEI 2.[[gvp]] Its bulletin places it in the reign of the Inca Pachacutec, between 1438 and 1471, with several weeks of ash that made people flee.[[gvp]] The ash is a thin black layer that lies directly under the white ash of Huaynaputina’s eruption of 1600. INGEMMET measured about 4 in (10 cm) of it near the summit cone and 0.4 to 1.6 in (1 to 4 cm) around Arequipa; IGP writes of up to 4 in (10 cm) in Arequipa and of damage in what is now the district of Cayma.[[ovi]][[igp2023]]"
+   ]
+  },
+  {
+   "id": "big",
+   "h": "What was El Misti’s largest eruption?",
+   "paras": [
+    "The largest on the Smithsonian’s list is dated by radiocarbon to **{largest_year}**, give or take 75 years, and rated VEI {max_vei} with a question mark.[[gvp]] Peru’s institutes describe the same event as the eruption of about 2,050 years ago and rate it higher. IGP calls it a Plinian eruption of VEI 5: a column more than 16 miles (25 km) high, more than 0.24 cubic mile (1 km³) of pumice, ash and pyroclastic flows, and up to 1 ft (30 cm) of pumice and ash where Arequipa stands today.[[igp2023]]",
+    "A pyroclastic flow of about that time ran 7 miles (12 km) to the south, by the Smithsonian’s summary.[[gvp]] INGEMMET ties the outer crater at the summit to that eruption; the cone inside it formed later, in historical times.[[ovi]]",
+    "Older eruptions were larger still. A study published in 2023, listed by the USGS, dates one to between 38,500 and 32,400 years ago: VEI 5, about 0.7 cubic mile (3 km³) of pumice and ash within tens of hours. Its authors write that such an eruption today would threaten Arequipa’s more than 1,100,000 residents.[[usgs]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is El Misti?",
+   "aside": "callouts",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow IGP’s volcano center.[[igplist]]",
+   "paras": [
+    "IGP’s review of 2023, citing a study of 2022, calls El Misti the volcano with the highest hazard in Peru.[[igp2023]] IGP counts 1,031,807 people within 19 miles (30 km) of the crater.[[igpd]]",
+    "INGEMMET’s hazard map sorts the land around the volcano into three zones by how often it has been hit. The red zone, nearest the crater, can be reached by any eruption, even a small one like that of the 1400s; the map puts such an eruption at one every 500 to 1,500 years. The orange zone is reached by eruptions like the one of about 2,050 years ago, one every 2,000 to 4,000 years. The yellow zone is reached only by the largest eruptions, like those of about 33,800 and 13,600 years ago, one every 10,000 to 15,000 years.[[ovimap]]",
+    "IGP’s review gives the number of people exposed to each hazard: 978,278 to ashfall, at least 149,751 to lahars, 27,456 to lava flows and 2,548 to pyroclastic flows.[[igp2023]]",
+    "Lahars, flows of mud and rock, need no eruption: rain is enough. In February 2026 intense rain set off several of the ravines that rise on El Misti and its neighbor Chachani, and the flows reached built-up Arequipa. IGP’s report names ten districts, among them Cayma, Alto Selva Alegre, Miraflores, Mariano Melgar and Paucarpata, with flooding, collapsed houses and damaged roads. It gives the cause as 60 years of building that narrowed the ravines’ natural channels.[[igp2026]] The newest lahar alert for El Misti on IGP’s list is dated February 22, 2026.[[igpalerts]]",
+    "With an eruption the flows would be far larger. IGP’s scenarios use lahars of 1.5, 3 and 9 million cubic meters (about 2, 4 and 12 million cubic yards); the middle one reaches up to 12 miles (20 km) from the crater.[[igp2023]] A NASA page of 2001 noted that building had spread up the flanks along the gullies that would carry such flows.[[nasa2001]]",
+    "NOAA’s database of significant eruptions has no entry for El Misti."
+   ]
+  },
+  {
+   "id": "climb",
+   "h": "Can you climb El Misti?",
+   "paras": [
+    "Yes. Peru’s tourism board, PromPerú, describes the ascent as a two-day trek with a night in a camp above 13,100 ft (4,000 m). It asks for good physical condition, not for mountaineering experience, and says specialized agencies provide the guides.[[promperu]]",
+    "PromPerú recommends April to December, when the weather is drier and more stable. For a view without the climb it names the viewpoints of Yanahuara and Sachaca in the city.[[promperu]]",
+    "PromPerú’s page gives no route, fee or permit rule, and none was found on an official page for this account."
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is El Misti, and what type of volcano is it?",
+   "paras": [
+    "Peru’s Geophysical Institute gives the summit as **{summit_ft} ft ({summit_m} m)** above sea level, and NASA uses the same height.[[igpd]][[nasa2009]] The Smithsonian lists {gvp_summit_ft} ft ({gvp_summit_m} m), and PromPerú 19,111 ft (5,825 m).[[gvp]][[promperu]]",
+    "The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]] Arequipa is much lower than that high ground: the summit is about 11,500 ft (3,500 m) above the city.[[igp2023]]",
+    "The Smithsonian lists El Misti as a [stratovolcano](/types-of-volcanoes) of {rock}. Eruptions from the present cone began about 13,700 and 11,300 years ago, inside a caldera of 0.9 by 1.2 miles (1.5 by 2 km) that collapsed about 50,000 years ago.[[gvp]]",
+    "The summit has two craters, one inside the other. The outer one measures about 3,070 by 2,260 ft (935 by 690 m). Inside its southeast rim stands a cinder cone about 1,790 ft (545 m) wide at the top, and the crater in that cone is about 650 ft (198 m) deep with a flat floor about 520 ft (158 m) across.[[gvp]] Strong winds have piled the volcano’s ash into a field of dunes that reaches up to 12 miles (20 km) downwind.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does El Misti erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** in a little over 9,000 years: {n_rc_word} dated by radiocarbon, from about {oldest} on, and five known from written reports, from {since_year} to {last_year}.[[gvp]] Only one of them is rated above VEI 2, and nine carry no rating.[[gvp]]",
+    "Peru’s institutes count fewer eruptions than the list, as the section on the last eruption shows. Their hazard map gives the long-run rates: a small eruption every 500 to 1,500 years, one like that of 2,050 years ago every 2,000 to 4,000 years.[[ovimap]]",
+    "A NASA page of 2001 speaks of five minor eruptions “this century”.[[nasa2001]] The Smithsonian’s list has one for the 20th century, in {last_year}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "El Misti’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for El Misti has **{n_all} confirmed eruptions**: five known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, from 1542 to 1870, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "El Misti and Arequipa in two numbers",
+ "callouts": [
+  {
+   "number": "1,031,807",
+   "unit": "people",
+   "text": "Living within 19 miles (30 km) of the crater, by IGP’s count.",
+   "source": "Source: IGP, daily report of November 5, 2025.[[igpd]]"
+  },
+  {
+   "number": "11",
+   "unit": "miles",
+   "text": "From the summit to the center of Arequipa (17 km).",
+   "source": "Source: NASA Earth Observatory, 2009.[[nasa2009]]"
+  }
+ ],
+ "faq_h": "El Misti questions and answers",
+ "faq": [
+  [
+   "Is El Misti an active volcano?",
+   "Yes. Peru’s Geophysical Institute lists it as active and has monitored it permanently since 2005. It is not erupting: the alert level was green on the institute’s bulletin list in November 2026."
+  ],
+  [
+   "When did El Misti last erupt?",
+   "In {last_year}, by the Smithsonian’s list. Peru’s Geophysical Institute gives 1440 to 1470 as the last eruption and Peru’s geological survey reads the events of 1984 and 1985 as stronger fumaroles, not an eruption."
+  ],
+  [
+   "How tall is El Misti?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by Peru’s Geophysical Institute and NASA. The Smithsonian lists {gvp_summit_ft} ft ({gvp_summit_m} m)."
+  ],
+  [
+   "How far is El Misti from Arequipa?",
+   "The summit is 11 miles (17 km) from the center of Arequipa, by NASA’s figure, and about 11,500 ft (3,500 m) above the city."
+  ],
+  [
+   "How many people live near El Misti?",
+   "Peru’s Geophysical Institute counts 1,031,807 people within 19 miles (30 km) of the crater."
+  ],
+  [
+   "Can you climb El Misti?",
+   "Yes. Peru’s tourism board describes a two-day trek with a camp above 13,100 ft (4,000 m), for fit walkers with a guide from a specialized agency, best from April to December."
+  ],
+  [
+   "What was El Misti’s biggest eruption?",
+   "On the Smithsonian’s list, the one of about {largest_year}, rated VEI {max_vei} with a question mark. Peru’s Geophysical Institute describes it as a Plinian eruption of VEI 5 about 2,050 years ago, with a column more than 16 miles (25 km) high."
+  ],
+  [
+   "What type of volcano is El Misti?",
+   "A stratovolcano, by the Smithsonian’s list: a symmetrical cone of andesite with two craters at its summit, one inside the other."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): El Misti record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=354010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "igplist",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Boletines vulcanológicos: the list of bulletins, with El Misti’s of November 2, 2026 (in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/productos/boletines-vulcanologicos"
+  },
+  {
+   "id": "igp0105",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Boletín vulcanológico Misti IGP/CENVUL-MIS/BV 2026-0001: December 2025, issued January 5, 2026 (PDF, in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/backend/uploads/boletin_misti_202601_8408073ea9.pdf"
+  },
+  {
+   "id": "igpd",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Reporte vulcanológico diario IGP/CENVUL/RVD 2025-0309, November 5, 2025 (PDF, in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/backend/uploads/REPORTE_VULCANOLOGICO_DIARIO_5_DE_NOVIEMBRE_DE_2025_4947d3363d.pdf"
+  },
+  {
+   "id": "igpalerts",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Alertas vulcanológicas: the list of ash and lahar alerts (in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/productos/alertas-vulcanologicas"
+  },
+  {
+   "id": "igp2023",
+   "publisher": "Instituto Geofísico del Perú (IGP)",
+   "title": "Estado del conocimiento sobre la actividad de los volcanes activos de Arequipa, Informe Técnico N° 010-2023/IGP, May 2023 (PDF, in Spanish)",
+   "url": "https://repositorio.igp.gob.pe/server/api/core/bitstreams/7862b1d1-2719-4404-872e-b1cad24ba5dc/content"
+  },
+  {
+   "id": "igp2026",
+   "publisher": "Instituto Geofísico del Perú (IGP)",
+   "title": "Evaluación geodinámica de los daños ocasionados por el descenso de lahares en la ciudad de Arequipa durante febrero de 2026: technical report of March 2026, repository record (in Spanish)",
+   "url": "https://repositorio.igp.gob.pe/items/3888283d-36bb-4177-9857-bb3aa23159de/full"
+  },
+  {
+   "id": "ovi",
+   "publisher": "Observatorio Vulcanológico del INGEMMET (OVI)",
+   "title": "Actividad histórica del volcán Misti (in Spanish)",
+   "url": "http://ovi.ingemmet.gob.pe/?page_id=126"
+  },
+  {
+   "id": "ovimap",
+   "publisher": "Observatorio Vulcanológico del INGEMMET (OVI)",
+   "title": "Mapa de peligros del volcán Misti (in Spanish)",
+   "url": "http://ovi.ingemmet.gob.pe/?page_id=128"
+  },
+  {
+   "id": "nasa2009",
+   "publisher": "NASA Earth Observatory",
+   "title": "El Misti Volcano and Arequipa, Peru (Image of the Day for November 2, 2009)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/el-misti-volcano-and-arequipa-peru-40968/"
+  },
+  {
+   "id": "nasa2001",
+   "publisher": "NASA Earth Observatory",
+   "title": "El Misti Volcano and the City of Arequipa, Peru (December 31, 2001)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/el-misti-volcano-and-the-city-of-arequipa-peru-2055/"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey",
+   "title": "The late Pleistocene Sacarosa tephra-fall deposit, Misti Volcano, Arequipa, Peru (publication record; Bulletin of Volcanology, 2023)",
+   "url": "https://www.usgs.gov/publications/late-pleistocene-sacarosa-tephra-fall-deposit-misti-volcano-arequipa-peru-its-magma"
+  },
+  {
+   "id": "promperu",
+   "publisher": "PromPerú, Peru Travel",
+   "title": "Misti, historia y fuego andino: cuatro razones para descubrir al guardián volcánico de Arequipa (May 29, 2025, in Spanish)",
+   "url": "https://www.peru.travel/es/inspirate/misti-historia-y-fuego-andino-cuatro-razones-para-descubrir-al-guardian-volcanico-de-arequipa"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from {last_year}, the last eruption on the Smithsonian’s list, to today. The list dates that eruption only to the year, so the count can be off by one.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m. Arequipa is not on that ring of high ground; the 3,500 m between the city and the summit is IGP’s figure.",
+  "**{summit_ft} ft:** IGP’s 5,822 m converted to feet. PromPerú’s 5,825 m is 19,111 ft.",
+  "**A little over 9,000 years:** from the oldest eruption on the list, about {oldest}, to {last_year}.",
+  "Feet, miles, inches, cubic miles, cubic yards and degrees Fahrenheit are converted from the metric figures in the sources and rounded. The crater measurements are printed in brackets in the Smithsonian’s bulletin, which marks them as converted figures."
+ ],
+ "expect": {
+  "last_year": "1985",
+  "last_vei": "1?",
+  "quiet_span": "about 41 years",
+  "n_all": "15",
+  "n_rc": "10",
+  "n_written": "5",
+  "n_unconfirmed": "7",
+  "n_since": "5",
+  "since_year": "1454",
+  "max_vei": "4",
+  "n_max_vei_firm": "0",
+  "n_vei4": "1",
+  "n_vei3": "0",
+  "n_vei_none": "9",
+  "largest_year": "80 BCE",
+  "oldest": "7190 BCE",
+  "summit_m": "5,822",
+  "summit_ft": "19,101",
+  "gvp_summit_m": "5,793",
+  "gvp_summit_ft": "19,006",
+  "ground_m": "4,000",
+  "rise_m": "1,800",
+  "coords": "16.2991°S, 71.4056°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "noaa_n": "0",
+  "n_country": "13"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
