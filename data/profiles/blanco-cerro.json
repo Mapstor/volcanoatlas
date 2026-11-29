@@ -1,0 +1,245 @@
+{
+ "slug": "blanco-cerro",
+ "volcano_number": 355210,
+ "name": "Cerro Blanco",
+ "country": "Argentina",
+ "title": "Cerro Blanco Volcano: VEI 7 Eruption, Status Now, Height",
+ "description": "Cerro Blanco, Argentina: one eruption on record, about 4,300 years ago, rated VEI 7. The caldera has been sinking for decades. No observatory monitors it.",
+ "h1": "Cerro Blanco",
+ "facts": {
+  "ground": "etopo"
+ },
+ "big": {
+  "line": "Last eruption on record: about {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "no observatory monitors it",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, and no observatory monitors it.** Argentina’s volcano observatory puts Cerro Blanco among the six volcanoes with the highest relative risk in the country, and its ranking page, read on {read_date}, says it is the one volcano on the list that neither it nor Chile’s observatory monitors.[[oavvrank]] The Smithsonian’s list has no eruption after about {last_year}.[[gvp]]",
+ "lede": "Cerro Blanco is a caldera about 3 miles (5 km) wide on the Puna of Catamarca, in northwestern Argentina. The Smithsonian lists a single eruption, about {last_year}, and rates it VEI {max_vei}; the study that dated it calls it the largest eruption in the Central Andes in the last 5,000 years. The caldera has been sinking slowly since satellites first measured it in the 1990s, and no observatory monitors it. Below: its state now, the eruption, the dangers, its height and the record.",
+ "answer": "**Cerro Blanco is not erupting.** The one eruption on the Smithsonian’s list came about **{last_year}**, {quiet_span} ago, and is rated **VEI {max_vei}**.[[gvp]] Argentina’s volcano observatory says that neither it nor Chile’s observatory monitors the volcano.[[oavvrank]] Its highest point stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": -2700,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": -2300,
+    "label": "2300 BCE"
+   }
+  ],
+  "note": "one eruption on the list, about {last_year}",
+  "note_at": 0.55,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The spike is the only eruption on the list. Its date comes from radiocarbon and carries a margin of {last_margin} years either way."
+ },
+ "section": {
+  "kind": "land",
+  "note": "a caldera 3 miles wide",
+  "caption": "Cerro Blanco drawn as one hill. Two heights are to scale: the summit, which is a lava dome on the caldera’s rim, and the land around the volcano; the outline is schematic.[[gvp]][[etopo]] The real volcano is a caldera about 3 miles (5 km) wide, which the Smithsonian places at 13,450 ft (4,100 m).[[gvp]]"
+ },
+ "map_zoom": 8,
+ "table": null,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Cerro Blanco?",
+   "map": true,
+   "paras": [
+    "In northwestern [Argentina](/volcanoes-in-argentina), on the Puna of Catamarca.[[gvp]][[ibigeo]] The Smithsonian places it at {coords}, about 50 miles (80 km) southwest of the Cerro Galán caldera.[[gvp]]",
+    "Few people live near it. The Smithsonian’s page counts 39 within 6 miles (10 km) and about 14,300 within 60 miles (100 km).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Cerro Blanco still active?",
+   "paras": [
+    "It is not erupting, and the Smithsonian’s list has no eruption after about {last_year}.[[gvp]] It is not counted as dead either: a 2021 report from an institute of Argentina’s research council, CONICET, says the caldera is still considered active.[[ibigeo]]",
+    "The ground there moves. A satellite radar survey found the caldera sinking in the 1990s, by as much as 0.8 to 1 inch (2 to 2.5 cm) a year along the satellite’s line of sight, at a rate that seemed to be slowing; it put the source 2.8 to 3.7 miles (4.5 to 6 km) below sea level.[[gvp]] The 2021 report says high-precision measurements of the caldera’s movement began in 2004, and gives the sinking as about 0.4 inches (1 cm) a year.[[ibigeo]]",
+    "Argentina’s volcano observatory also records gas release and earthquakes at Cerro Blanco, and says the earthquakes appear to come from faults north of the volcano.[[oavvrank]]",
+    "No observatory watches it. The observatory’s ranking page says every volcano on its list is monitored by it or by Chile’s observatory, except Cerro Blanco.[[oavvrank]]"
+   ]
+  },
+  {
+   "id": "eruption",
+   "h": "What happened in Cerro Blanco’s eruption?",
+   "aside": "callouts",
+   "paras": [
+    "The Smithsonian dates the eruption to about **{last_year}**, give or take {last_margin} years, from calibrated radiocarbon ages, and rates it VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] The study that dated it puts it about 4,200 years ago.[[csic]]",
+    "It was a Plinian eruption of rhyolite, and lava domes grew before and after the explosive phase. The large Cerro Blanco del Robledo dome overgrew the southwest rim of the caldera.[[gvp]]",
+    "Spain’s research council, whose scientists led the study, puts the ash at more than 40 cubic miles (170 km³) and calls the eruption the largest of the last 5,000 years in the Central Volcanic Zone of the Andes; the Smithsonian’s summary gives about 26 cubic miles (110 km³) of ashfall.[[csic]][[gvp]]",
+    "Ash covered about 190,000 square miles (500,000 km²), and deposits lie about 250 miles (400 km) from the caldera, near Santiago del Estero. Computer simulations put the cloud of ash and gas nearly 20 miles (32 km) high.[[csic]]",
+    "Pyroclastic flows filled the valleys around the volcano with thick deposits, some of them about 22 miles (35 km) away. As the magma chamber emptied, the volcano collapsed and left the caldera.[[csic]]",
+    "The date comes from plant remains in the sediment under the ash. The team sampled 62 outcrops and analyzed more than 230 samples of ash.[[csic]]",
+    "People lived within reach of the ash. At the Abra del Toro rock shelter in the Yocavil valley of Catamarca, a layer of volcanic ash about 3 ft (1 m) thick, moved there by wind from the ash that had fallen around it, lies between two phases of use by hunter-gatherers, a 2022 study found: people used the shelter before the eruption and again after it.[[abra]]",
+    "An archaeologist on the team that dated the eruption said its findings help interpret how the hunter-gatherer societies of northwestern Argentina occupied the land and moved through it.[[csic]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Cerro Blanco dangerous?",
+   "note": "This page is a record, not a safety guide. Argentina’s volcano observatory (OAVV) and its civil protection agencies issue the warnings for volcanoes in Argentina.",
+   "paras": [
+    "Argentina’s volcano observatory puts it in the highest of its five groups for relative risk, with [Planchón-Peteroa](/volcano/planchon-peteroa), [Copahue](/volcano/copahue), [Tupungatito](/volcano/tupungatito), Lanín and Laguna del Maule.[[oavvrank]]",
+    "For hazard alone it ranks Cerro Blanco and Laguna del Maule next after Planchón-Peteroa, the Andean system it rates most dangerous, and notes that both have produced eruptions of VEI 5 or more since the last ice age.[[oavvrank]]",
+    "The ranking multiplies a volcano’s hazard by what stands in harm’s way; it does not say how likely an eruption is.[[oavvrank]] NOAA’s database of significant eruptions has no entry for Cerro Blanco.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Cerro Blanco erupt?",
+   "paras": [
+    "The Smithsonian’s list has **one confirmed eruption** for Cerro Blanco, about {last_year}, {quiet_span} ago.[[gvp]] One dated eruption is too little to speak of a rhythm."
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Cerro Blanco, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives **{summit_ft} ft ({summit_m} m)** above sea level, the height of the Cerro Blanco del Robledo lava dome on the caldera’s rim; it places the caldera itself at 13,450 ft (4,100 m).[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Cerro Blanco as a caldera whose main rock is {rock}.[[gvp]] The caldera is about 3 miles (5 km) across.[[gvp]][[ibigeo]]",
+    "It is not a supervolcano by the U.S. Geological Survey’s definition, which keeps that word for a volcano that has had an eruption of VEI 8, more than 240 cubic miles (1,000 km³) of material at once.[[usgs]] Cerro Blanco’s eruption is rated VEI {max_vei}.[[gvp]] The [supervolcanoes](/supervolcanoes) page lists the ones that qualify."
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Cerro Blanco’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Cerro Blanco has **one confirmed eruption**, dated by radiocarbon.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The eruption in two numbers",
+ "callouts": [
+  {
+   "number": "40+",
+   "unit": "cubic miles",
+   "text": "Ash thrown out, by Spain’s research council: more than 170 km³. The Smithsonian’s summary gives about 110 km³ of ashfall.",
+   "source": "Source: GEO3BCN-CSIC, release of May 15, 2019.[[csic]]"
+  },
+  {
+   "number": "190,000",
+   "unit": "square miles",
+   "text": "Area the ash covered, about 500,000 km².",
+   "source": "Source: GEO3BCN-CSIC, release of May 15, 2019.[[csic]]"
+  }
+ ],
+ "faq_h": "Cerro Blanco questions and answers",
+ "faq": [
+  [
+   "Is Cerro Blanco erupting now?",
+   "No. The only eruption on the Smithsonian’s list came about {last_year}, {quiet_span} ago. The caldera is still considered active, and it has been sinking slowly since satellites first measured it in the 1990s."
+  ],
+  [
+   "When did Cerro Blanco last erupt?",
+   "About {last_year}, give or take {last_margin} years, by the Smithsonian’s list. The study that dated the eruption puts it about 4,200 years ago."
+  ],
+  [
+   "How big was Cerro Blanco’s eruption?",
+   "The Smithsonian rates it VEI 7. Spain’s research council puts the ash at more than 40 cubic miles (170 km³), spread over about 190,000 square miles (500,000 km²), and calls it the largest eruption of the last 5,000 years in the Central Volcanic Zone of the Andes."
+  ],
+  [
+   "Is Cerro Blanco a supervolcano?",
+   "Not by the U.S. Geological Survey’s definition: a supervolcano has had a VEI 8 eruption, more than 240 cubic miles (1,000 km³) at once. The Smithsonian rates Cerro Blanco’s eruption VEI 7."
+  ],
+  [
+   "Is Cerro Blanco monitored?",
+   "Not by an observatory. Argentina’s volcano observatory says every volcano on its risk ranking is monitored by it or by Chile’s observatory, except Cerro Blanco. Researchers track the caldera’s sinking with satellite radar and GPS."
+  ],
+  [
+   "Is the Cerro Blanco caldera sinking?",
+   "By the published measurements, yes. Satellite radar found it sinking by as much as 0.8 to 1 inch (2 to 2.5 cm) a year in the 1990s, and a 2021 report from Argentina’s research council gives about 0.4 inches (1 cm) a year."
+  ],
+  [
+   "How tall is Cerro Blanco?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian; that is the lava dome on the caldera’s rim. The caldera itself lies at about 13,450 ft (4,100 m)."
+  ],
+  [
+   "Where is Cerro Blanco?",
+   "On the Puna of Catamarca in northwestern Argentina, about 50 miles (80 km) southwest of the Cerro Galán caldera."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Cerro Blanco record, eruption list and Bulletin report 28:05",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=355210"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "oavvrank",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Ranking de riesgo volcánico: relative volcanic risk ranking for Argentina (in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/ranking-de-riesgo-volcanico/"
+  },
+  {
+   "id": "csic",
+   "publisher": "Geosciences Barcelona (GEO3BCN), Spanish National Research Council (CSIC)",
+   "title": "Cerro Blanco was the largest volcanic eruption of the last 5000 years in the Central Andes (May 15, 2019), on the study in Estudios Geológicos 75(1): e088",
+   "url": "https://www.geo3bcn.csic.es/news-and-media/news/cerro-blanco-was-the-largest-volcanic-eruption-of-the-last-5000-years-in-the-central-andes/"
+  },
+  {
+   "id": "abra",
+   "publisher": "Geosciences Barcelona (GEO3BCN), Spanish National Research Council (CSIC)",
+   "title": "The Abra del Toro rock shelter, northwestern Argentina, a space occupied by hunter-gatherers that was hit by the large 4.2 ka Cerro Blanco eruption: abstract of the paper in Journal of Archaeological Science: Reports 45, 103629 (2022), doi:10.1016/j.jasrep.2022.103629",
+   "url": "https://www.geo3bcn.csic.es/es/publications/publications-2022/the-abra-del-toro-rock-shelter-northwestern-argentina-a-space-occupied-by-hunter-gatherers-that-was-hit-by-the-large-4-2-ka-cerro-blanco-eruption/"
+  },
+  {
+   "id": "ibigeo",
+   "publisher": "IBIGEO, CONICET and Universidad Nacional de Salta (Argentina)",
+   "title": "Satélites, sistemas de información, riesgos geológicos y alertas tempranas (September 7, 2021, in Spanish)",
+   "url": "https://ibigeo.conicet.gov.ar/satelites-sistemas-de-informacion-riesgos-geologicos-y-alertas-tempranas/"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey",
+   "title": "What is a supervolcano? What is a supereruption? (FAQ)",
+   "url": "https://www.usgs.gov/faqs/what-a-supervolcano-what-a-supereruption"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_span} ago:** counted from about {last_year}, the eruption’s date on the Smithsonian’s list, to today, rounded to the nearest 100 years. That date carries a margin of {last_margin} years either way, which covers the study’s “about 4,200 years ago.”",
+  "**Two volumes:** the release of Spain’s research council gives more than 170 km³ of ash; the Smithsonian’s summary gives about 110 km³ of ashfall. This page prints both.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Miles, feet, inches, square miles and cubic miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_year": "2300 BCE",
+  "last_margin": "160",
+  "quiet_unit": "years",
+  "quiet_span": "about 4,300 years",
+  "n_all": "1",
+  "n_rc": "1",
+  "max_vei": "7",
+  "noaa_n": "0",
+  "summit_m": "4,670",
+  "summit_ft": "15,322",
+  "ground_m": "3,900",
+  "rise_m": "750",
+  "coords": "26.7657°S, 67.746°W",
+  "rock": "rhyolite",
+  "type": "Caldera"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
