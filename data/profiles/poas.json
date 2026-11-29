@@ -1,0 +1,308 @@
+{
+ "slug": "poas",
+ "volcano_number": 345040,
+ "name": "Poás",
+ "country": "Costa Rica",
+ "title": "Poás Volcano: Erupting Now? Alert Level, Park, Crater Lake",
+ "description": "Poás in Costa Rica: its state in the observatory’s bulletin of November 27, 2026, the eruption that began in 2025, the acid crater lake and the park.",
+ "h1": "Poás Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1828
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "on and off, by the Smithsonian's list",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**No eruption in the observatory’s newest weekly bulletin.** Costa Rica’s volcano observatory, OVSICORI-UNA, reports no eruptions at Poás in its bulletin of November 27, 2026, and gives the activity level as “Advertencia” (warning).[[ovs]] The Smithsonian’s list still has the eruption that began on {cur_since} as continuing; the last date it gives for it is {cur_last}.[[gvp]]",
+ "lede": "Poás is one of the most active volcanoes in Costa Rica, and its summit crater lakes can be reached by vehicle from the capital, San José. After an eruption began on January 5, 2025, the park service closed the national park that March. The Smithsonian’s list still counts that eruption as continuing, while the observatory’s bulletin of November 27, 2026 reports no eruption that week. Below: its state now, what has happened since 2025, what is known about visiting, the crater and its acid lake, the dangers, how often it erupts, its height and every eruption on record.",
+ "answer": "**Poás is in an eruption that began on {cur_since}, by the Smithsonian’s list,** which has it as continuing, with {cur_last} as its last date.[[gvp]] In its bulletin of November 27, 2026, Costa Rica’s observatory reports **no eruptions that week** and the activity level “Advertencia” (warning).[[ovs]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1820,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1953.5,
+    "label": "1953"
+   },
+   {
+    "year": 1910.07,
+    "label": "1910"
+   },
+   {
+    "year": 1828.5,
+    "label": "1828"
+   },
+   {
+    "year": 2017.28,
+    "label": "2017"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1828, the first eruption in the national seismic network’s account; 1910, the eruption it calls major; 1953, when the lake dried up and a lava dome formed; and 2017, when explosions destroyed most of that dome.[[gvp]][[rsn]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "acid lake in the crater",
+  "crater": "main crater",
+  "crater_depth_m": 320,
+  "crater_depth_ft": 1049,
+  "crater_share": 0.14,
+  "caption": "Poás cut open. The summit height, the depth of the main crater and the land around the volcano are to scale; the outline and the crater’s width are schematic.[[gvp]][[sinac]][[etopo]] The main crater is about 4,330 ft (1,320 m) across and 1,049 ft (320 m) deep, by Costa Rica’s park service.[[sinac]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "map_label": "above",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Poás volcano?",
+   "map": true,
+   "paras": [
+    "In central [Costa Rica](/volcanoes-in-costa-rica), at {coords} by the Smithsonian’s record. The capital, San José, is nearby: the Smithsonian describes the summit crater lakes as easily reached by vehicle from the city.[[gvp]]",
+    "Grecia lies 11 miles (17 km) southwest of the crater.[[w0416]] Ash from the eruption of April 21, 2025 fell there and on Zarcero, Alajuela, Heredia and San José.[[gvp]]",
+    "Poás is one of {n_country} volcanoes in Costa Rica on the Smithsonian’s list, with [Arenal](/volcano/arenal), [Irazú](/volcano/irazu), [Turrialba](/volcano/turrialba) and [Rincón de la Vieja](/volcano/rincon-de-la-vieja).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Poás volcano erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "The newest statement read for this page is the weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026. It reports no eruptions at Poás that week: tremor of moderate strength with little change, one small earthquake near the crater and no significant deformation of the ground.[[ovs]]",
+    "The volcano was still releasing gas. The bulletin gives an average of 146 metric tons of sulfur dioxide a day, about the same as the week before, and says the level of the hyperacid crater lake varied widely, with a tendency to fall.[[ovs]]",
+    "The bulletin names the activity level “Advertencia”, which means warning, and does not explain the scale.[[ovs]] The Smithsonian’s reports give numbers: level 3, the second highest of four, from March 7 to June 13, 2025, and level 2, the second lowest, from then on, still in its report for April 16 to 22, 2026.[[gvp]][[w0416]]"
+   ]
+  },
+  {
+   "id": "2025",
+   "h": "What has happened in the eruption that began in 2025?",
+   "aside": "callouts",
+   "paras": [
+    "The first event was small: at 6:10 a.m. on January 5, 2025, an eruptive event in the south part of the lake threw dark material several yards above the water. In early March steam-driven eruptions became frequent, and at 1:30 p.m. on March 7 the alert level was raised to 3. Costa Rica’s park service, SINAC, closed the national park on March 25.[[gvp]]",
+    "The highest plumes in the reports read for this page came in April 2025. At 9:44 p.m. on April 8 an eruption that mixed water and magma lasted 15 to 20 minutes and sent an ash plume 0.9 mile (1.5 km) above the crater. At 2:14 p.m. on April 21 a strong explosive phase of five minutes sent a dense ash plume from the vent called Boca A 2.8 miles (4.5 km) above the crater rim; the ash drifted southwest and fell on Zarcero, Grecia, Alajuela, Heredia and San José. Two more plumes followed on April 23, the higher at least 1.9 miles (3 km) above the rim.[[gvp]]",
+    "The level went back to 2 on June 13, 2025, and the eruptions continued. At 2:44 a.m. on July 27 a moderate eruption of three minutes threw glowing blocks 0.6 mile (1 km) above the crater floor; three days earlier a drone with an infrared camera had measured 1,506°F (819°C) at Boca A. At 10:48 a.m. on September 9 an explosion sent ash and blocks 1,000 ft (300 m) above the crater rim.[[gvp]]",
+    "The newest Smithsonian report that opened for this page covers April 16 to 22, 2026. An eruption signal was recorded at 10:44 p.m. on April 10, with clouds hiding the crater. By the report, a section of the crater’s inner west wall, estimated at 92,000 cubic yards (70,000 cubic meters), collapsed into the lake, and the sudden release of gas produced a plume of gas and ash; a little ash fell on Grecia and neighboring San Pedro, with a smell of sulfur.[[w0416]]",
+    "This page has no report for mid-September 2025 to early April 2026, or for late April to mid-November 2026: those reports could not be opened."
+   ]
+  },
+  {
+   "id": "park",
+   "h": "Can you visit Poás volcano?",
+   "note": "A park’s opening can change from one week to the next during an eruption. Check the park service’s own notice before you go.[[sinac]]",
+   "paras": [
+    "This page cannot say whether the park is open today. The park service closed Poás Volcano National Park on March 25, 2025, and the Smithsonian’s report for June 18 to 24, 2025 says it remained closed.[[gvp]]",
+    "Costa Rica’s national emergency commission, the CNE, had an alert on the park and the neighboring district of Toro Amarillo: orange in early April 2025, yellow from June 18, then green, and lifted on July 23, 2025.[[gvp]] The reports read for this page do not say whether or when the park reopened after that.",
+    "The park service’s English page for Poás gives no hours, prices or opening status. It lists the services on site (secure parking, sanitary facilities, non-potable water, first aid) and marks the Botos lagoon “(Currently closed)”, without a date.[[sinac]]",
+    "The park has closed for an eruption before: in 2017 it closed on April 9, twelve days after the first explosion.[[rsn]]"
+   ]
+  },
+  {
+   "id": "lake",
+   "h": "How big is the Poás crater, and how acid is its lake?",
+   "paras": [
+    "The main crater is circular, about 4,330 ft (1,320 m) across and 1,049 ft (320 m) deep, by Costa Rica’s park service, which calls it one of the largest craters in the world.[[sinac]]",
+    "The lake at its bottom, Laguna Caliente, is one of the most acidic natural lakes in the world, with a pH near zero, by the Smithsonian’s description.[[gvp]] Costa Rica’s national seismic network gives about 86°F (30°C) and a pH of 0.28 to 0.4 for 2014 to 2016; the park service gives the water a range of 68 to 122°F (20 to 50°C).[[rsn]][[sinac]]",
+    "The lake has disappeared more than once: it dried up between 1953 and 1955, when a lava dome formed, was gone again in April 1989 and was almost gone on June 1, 2017.[[rsn]] Eruptions often throw its water up like a geyser.[[gvp]] In November 2026 the observatory described its level as highly variable and tending to fall.[[ovs]]",
+    "A second lake, Botos, fills an old crater to the south. It is cold and about 1,300 ft (400 m) across, and its crater last erupted about 7,500 years ago.[[gvp]][[sinac]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Poás volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow OVSICORI-UNA and Costa Rica’s national emergency commission, the CNE.[[ovs]]",
+   "paras": [
+    "The observatory’s bulletin carries a general warning: active volcanoes can produce eruptions, landslides and lahars suddenly, and the observatory cannot watch them 24 hours a day, every day of the year.[[ovs]]",
+    "Close to the crater, glowing blocks went 0.6 mile (1 km) above the crater floor on July 27, 2025. Around April 11, 2025, residents of the Poás, Grecia and Zarcero area reported headaches and nausea.[[gvp]]",
+    "Farther away the hazards are ash, which fell on San José on April 21, 2025, and lahars: on April 12, 2017 an eruption of 40 minutes sent one down the Desagüe river, which rose about 10 ft (3 m).[[gvp]][[rsn]]",
+    "NOAA’s database of significant eruptions has no entry for Poás, and none of the sources read for this page reports a death.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Poás erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] None is rated above VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index): {n_vei2} have a 2 and {n_vei1} a 1, two of those ratings with a question mark.[[gvp]]",
+    "The longest listed eruptions ran from {long1_span} and from {long2_span}.[[gvp]] From {counted_month_year} on, the list gives every eruption a start and an end: in those {span_years} years Poás was erupting on about {share} percent of the days, with {n_pauses_word} pauses between eruptions, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "Costa Rica’s national seismic network describes the eruption of 1910 as a major one, of mud, gas, blocks and ash. In 1953 to 1955 the lake dried up and a lava dome grew; in 2017 a column rose almost 2.5 miles (4 km) on April 14, and explosions destroyed about 90 percent of that dome.[[rsn]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Poás volcano, and what type is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)** above sea level; Costa Rica’s national seismic network gives 8,885 ft (2,708 m).[[gvp]][[rsn]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "Poás is a broad [stratovolcano](/types-of-volcanoes); the Smithsonian lists its rock as {rock}.[[gvp]] It has three craters in a north-south line: the active main crater with its hot lake, the Botos crater with its cold lake, and the Von Frantzius cone.[[gvp]][[rsn]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Poás’ full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Poás has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first of them in 1747, and seven dated from deposits, {n_rc_word} by radiocarbon and {n_tephra_word} by ash layers; the oldest is from about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "April and July 2025 in two numbers",
+ "callouts": [
+  {
+   "number": "2.8",
+   "unit": "miles",
+   "text": "Height of the ash plume of April 21, 2025 above the crater rim (4.5 km). Ash fell on San José and four other towns.",
+   "source": "Source: Smithsonian, weekly report on Poás.[[gvp]]"
+  },
+  {
+   "number": "1,506",
+   "unit": "°F",
+   "text": "Measured at the vent Boca A on July 24, 2025 by a drone with an infrared camera (819°C).",
+   "source": "Source: Smithsonian, weekly report on Poás.[[gvp]]"
+  }
+ ],
+ "faq_h": "Poás volcano questions and answers",
+ "faq": [
+  [
+   "Is Poás volcano erupting now?",
+   "The Smithsonian’s list has an eruption that began on {cur_since} as continuing, with {cur_last} as its last date. The observatory’s bulletin of November 27, 2026 reports no eruptions that week."
+  ],
+  [
+   "When did Poás last erupt?",
+   "The last date on the Smithsonian’s list is {cur_last}, in an eruption it counts as continuing. The eruption before it ran from {prev_start} to {prev_end}."
+  ],
+  [
+   "What is the alert level of Poás?",
+   "“Advertencia” (warning) in OVSICORI-UNA’s bulletin of November 27, 2026. The Smithsonian’s report for April 16 to 22, 2026 numbers it 2, the second lowest of four."
+  ],
+  [
+   "Is Poás Volcano National Park open?",
+   "This page cannot say. The park service closed it on March 25, 2025. The emergency commission lifted its alert for the park on July 23, 2025, and the reports read for this page do not say whether it reopened. Check the park service’s own notice."
+  ],
+  [
+   "How tall is Poás volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. Costa Rica’s national seismic network gives 8,885 ft (2,708 m)."
+  ],
+  [
+   "How big is the crater of Poás?",
+   "About 4,330 ft (1,320 m) across and 1,049 ft (320 m) deep, by Costa Rica’s park service."
+  ],
+  [
+   "How acid is the lake in Poás?",
+   "Its pH is near zero, by the Smithsonian’s description; Costa Rica’s national seismic network gives 0.28 to 0.4 for 2014 to 2016."
+  ],
+  [
+   "Has Poás volcano killed anyone?",
+   "NOAA’s database of significant eruptions has no entry for Poás, and none of the sources read for this page reports a death."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Poás record, eruption list and weekly report narratives to September 2025",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=345040"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "w0416",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report for April 16 to 22, 2026: Poás",
+   "url": "https://volcano.si.edu/reports_weekly.cfm?weekstart=20260416"
+  },
+  {
+   "id": "ovs",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "rsn",
+   "publisher": "Red Sismológica Nacional (RSN), Universidad de Costa Rica",
+   "title": "Volcán Poás (in Spanish)",
+   "url": "https://rsn.ucr.ac.cr/index.php/component/content/article/poas?catid=20"
+  },
+  {
+   "id": "sinac",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Poás Volcano National Park (undated; read November 29, 2026)",
+   "url": "https://www.sinac.go.cr/en-us/ac/accvc/pnvp/pages/default.aspx"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, cubic yards and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "January 5, 2025",
+  "cur_last": "September 2, 2026",
+  "n_all": "63",
+  "n_since": "55",
+  "since_year": "1828",
+  "n_written": "56",
+  "n_rc": "5",
+  "n_tephra": "2",
+  "n_dated": "7",
+  "n_unconfirmed": "2",
+  "n_vei1": "35",
+  "n_vei2": "19",
+  "n_vei_marked": "2",
+  "max_vei": "2",
+  "oldest": "7920 BCE",
+  "long1_span": "1898 to 1907",
+  "long2_span": "1952 to 1957",
+  "counted_from": "February 9, 1972",
+  "counted_month_year": "February 1972",
+  "span_years": "55",
+  "share": "33",
+  "n_pauses_word": "28",
+  "longest_gap_from_year": "1996",
+  "longest_gap_to_year": "2006",
+  "prev_start": "December 1, 2023",
+  "prev_end": "May 5, 2024",
+  "noaa_n": "0",
+  "summit_m": "2,697",
+  "summit_ft": "8,848",
+  "ground_m": "1,300",
+  "rise_m": "1,400",
+  "coords": "10.2°N, 84.233°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "10"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
