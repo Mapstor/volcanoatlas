@@ -68,8 +68,8 @@
    "h": "Where is Fuego?",
    "map": true,
    "paras": [
-    "In [Guatemala](/volcanoes-in-guatemala), above Antigua, the country’s former capital. Fuego is one of three large stratovolcanoes that overlook the city, and the Smithsonian places it at {coords}.[[gvp]] Antigua lies about 11 miles (18 km) to the northeast and the town of Alotenango about 5 miles (8 km) to the east-northeast, by the distances in the Smithsonian’s reports.[[gvp]]",
-    "Its summit and that of Acatenango, the next volcano to the north, are only about 2 miles (3 km) apart.[[gvp]] The third volcano near Antigua is Agua.[[usgs]]",
+    "In [Guatemala](/volcanoes-in-guatemala), above Antigua, the country’s former capital. Fuego is one of three large stratovolcanoes that overlook the city, and the Smithsonian places it at {coords}.[[gvp]] Antigua lies about 11 miles (18 km) to the northeast and the town of Alotenango about 5 miles (8 km) to the east-northeast, by the distances in the Smithsonian’s reports.[[gvp]] INSIVUMEH’s profile puts Fuego 28 miles (45 km) west-southwest of Guatemala City in a straight line.[[insprofile]]",
+    "Its summit and that of Acatenango, the next volcano to the north, are only about 2 miles (3 km) apart.[[gvp]] The line between the departments of Sacatepéquez and Chimaltenango runs across the two summits.[[insprofile]] The third volcano near Antigua is Agua.[[usgs]]",
     "Fuego is one of {n_country} volcanoes in Guatemala on the Smithsonian’s Holocene list; [Pacaya](/volcano/pacaya) and [Santa María](/volcano/santa-maria) are two others.[[gvp]]"
    ]
   },
@@ -141,6 +141,7 @@
    "paras": [
     "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, when the written reports begin.[[gvp]]",
     "It rates seven of them VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index), the highest on Fuego’s record: 1581, 1717, 1737, 1857, 1880, 1932 and 1974. Only the last two carry no question mark.[[gvp]]",
+    "INSIVUMEH’s profile has the ash of 1717 reaching El Petén and El Salvador in an eruption that lasted four months. In 1932 ash fell on Honduras, El Salvador and Guatemala City, where 28 lb per square foot (138 kg per square meter) was measured.[[insprofile]]",
     "From {counted_month_year} on, the list dates every eruption to the day, or nearly so. In those {span_years} years Fuego was erupting on about {share} percent of the days, and the longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]] Most of that share is the eruption under way, which has run for {cur_number} of those {span_years} years."
    ]
   },
@@ -166,7 +167,7 @@
    "id": "tall",
    "h": "How tall is Fuego, and what type of volcano is it?",
    "paras": [
-    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] INSIVUMEH’s profile has 12,346 ft (3,763 m).[[insprofile]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
     "The Smithsonian lists Fuego as a [stratovolcano](/types-of-volcanoes) of {rock}. The cone grew inside the scar left when an older volcano, Meseta, collapsed. That collapse may be the source of a debris-avalanche deposit that reaches about 30 miles (50 km) onto the Pacific coastal plain. Fuego’s lavas have become more basaltic with time.[[gvp]]",
     "Fuego is Spanish for fire. NASA renders Volcán de Fuego as Guatemala’s Volcano of Fire.[[nasa2]]"
    ]
@@ -211,7 +212,7 @@
   ],
   [
    "How tall is Fuego?",
-   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian."
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. INSIVUMEH’s profile gives 12,346 ft (3,763 m)."
   ],
   [
    "Where is Fuego?",
@@ -248,6 +249,12 @@
    "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
    "title": "Home page and news, read November 29, 2026",
    "url": "https://insivumeh.gob.gt/"
+  },
+  {
+   "id": "insprofile",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Volcán de Fuego: ubicación, forma y estructura, actividad volcánica (profile, undated)",
+   "url": "http://historico.insivumeh.gob.gt/volcan-de-fuego/"
   },
   {
    "id": "insmon",
@@ -372,7 +379,7 @@
   "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
   "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
   "**Sunday, August 2, 2026:** INSIVUMEH’s item of Monday, August 3 says the change was detected on Sunday afternoon.",
-  "Feet, miles, acres and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+  "Feet, miles, acres, pounds per square foot and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
  ],
  "expect": {
   "cur_since": "January 4, 2002",
