@@ -1,0 +1,305 @@
+{
+ "slug": "tolima-nevado-del",
+ "volcano_number": 351030,
+ "name": "Nevado del Tolima",
+ "country": "Colombia",
+ "title": "Nevado del Tolima Volcano: Height, Last Eruption, Glacier",
+ "description": "Nevado del Tolima, Colombia: 17,110 ft high, last eruption on record in 1943. Its state now, its shrinking glacier and the mudflow risk to Ibagué.",
+ "h1": "Nevado del Tolima",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1800
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "a 1995 study doubts it",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Colombia’s alert state: green (Alerta Verde).** The Colombian Geological Survey’s page for the volcano showed the green state when it was read on {read_date}.[[sgc]] Green is the state for an active volcano at rest.[[sgc23]] The survey’s monthly bulletin for July 2026, issued on August 31, 2026, is the newest that could be read for this page; it kept the volcano at green.[[b0726]] The Smithsonian’s list has no eruption after {last_year}.[[gvp]]",
+ "lede": "Nevado del Tolima is a steep, ice-capped stratovolcano in Colombia’s Central Cordillera, 17 miles (28 km) northwest of the city of Ibagué. The Smithsonian’s list has {n_all} eruptions, the last in {last_year}; a study by Colombia’s own survey says that one is in doubt. The ice on the summit has shrunk from about 2,100 acres in the 19th century to about 110 acres in 2024, and one of the rivers that rise on it, the Combeima, runs through Ibagué. Below: its state now, the last eruption, the large ones before it, the ice, the dangers, its height and the record.",
+ "answer": "**Nevado del Tolima is not erupting.** The last eruption on the Smithsonian’s list was in **{last_year}**, {quiet_span} ago, and is rated VEI {last_vei}.[[gvp]] Colombia’s Geological Survey showed the volcano at **Alerta Verde (green)** on {read_date}.[[sgc]] Its summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1800,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1824.6,
+    "label": "1822 to 1826"
+   },
+   {
+    "year": 1943.2,
+    "label": "1943"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Only the eruption of 1826 has an end date on the list; the other three are drawn as single strokes at their start."
+ },
+ "section": {
+  "kind": "land",
+  "note": "about 5% of its ice is left",
+  "ice_from_m": 5000,
+  "ice_label": "ice",
+  "caption": "Nevado del Tolima cut open. The summit height, the lower edge of the ice and the land around the volcano are to scale; the outline is schematic.[[gvp]][[ideam]][[etopo]] The ice is drawn down to 16,400 ft (5,000 m), the height above which Colombia’s environmental institute places it.[[ideam]] The summit crater is not drawn. The slab of land under the volcano is cut short at the break mark."
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": null,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Nevado del Tolima?",
+   "map": true,
+   "paras": [
+    "In the department of Tolima, [Colombia](/volcanoes-in-colombia), in the Central Cordillera of the Andes and inside Los Nevados National Natural Park.[[sgc]][[cm88]]",
+    "The Colombian Geological Survey places it 17 miles (28 km) northwest of Ibagué, 27 miles (43 km) southeast of Manizales and 88 miles (142 km) west of Bogotá.[[sgc]] The Smithsonian gives its position as {coords}.[[gvp]]",
+    "[Nevado del Ruiz](/volcano/ruiz-nevado-del) stands to the north; the Smithsonian contrasts Tolima’s steep sides with the broad profile of Ruiz.[[gvp]] The Totare and the Combeima rise on Tolima; the Combeima joins the Coello, and their water ends in the Magdalena.[[sgc]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Nevado del Tolima active?",
+   "paras": [
+    "Yes. The Colombian Geological Survey monitors it as one of the country’s 25 active volcanic structures, and its page showed the volcano at Alerta Verde, the lowest of four alert states, on {read_date}.[[sgc]][[sgc23]]",
+    "Green means an active volcano at rest: changes stay below the base levels of what the survey measures, with weak degassing, hot springs and now and then a small earthquake. For a volcano at green the survey publishes one bulletin a month.[[sgc23]]",
+    "The newest monthly bulletin that could be read for this page covers July 2026 and was issued in Manizales on August 31, 2026. It records earthquakes from rock breaking inside the volcano, more of them than in June and with more energy, most under the north-northwest flank and up to 3 miles (5 km) from the center. The largest, of magnitude 1.5, came on July 15 at 7:53 a.m., 1.2 miles (2 km) north of the crater and 1.2 miles (2 km) deep.[[b0726]]",
+    "Signals from the glacier on the upper part of the volcano rose too, as did those of small avalanches or rockfalls. The survey’s measurements of the ground showed no change tied to volcanic deformation, and the state stayed at green.[[b0726]]",
+    "White fumaroles belong to this state. When a video of fumaroles at the summit spread on social networks in March 2021, the survey answered that it showed water vapor and gases, that its seismic, chemical and deformation data had recorded no important change in the months before, and that such activity falls within the green level.[[sgc21]] The survey’s glacier study, from fieldwork in 1991 and 1992, describes the crater as active with fumaroles and measured water at 183 °F (84 °C) in a fumarole field south of it.[[mora95]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Nevado del Tolima last erupt?",
+   "paras": [
+    "In **{last_year}**, by the Smithsonian’s list, which rates the eruption VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index) and gives no end date for it.[[gvp]] The survey’s table of historical activity has it as an explosive eruption in March 1943, also VEI 2.[[sgchist]]",
+    "The same table lists four earlier explosive eruptions, each VEI 2: November 1822, March 2, 1825, May 1826 and June 17, 1826.[[sgchist]] The Smithsonian counts the two of 1826 as one eruption that began in May and lasted to June 17 or later.[[gvp]]",
+    "The eruption of 1943 is not beyond doubt. A glacier study the survey published in 1995 says the date had been taken as the last eruption from a work of 1966, that doubts exist about it, and that none of its possible deposits had been found. Aerial photographs of 1939 and 1946 showed no change between the two years, which the study counts as a reason to doubt an eruption in 1943.[[mora95]]",
+    "The study also records claims that newspapers printed photographs of the eruption of March 1943.[[mora95]]"
+   ]
+  },
+  {
+   "id": "big",
+   "h": "Nevado del Tolima’s large eruptions",
+   "paras": [
+    "Before the reported eruptions the Smithsonian lists {n_rc_word} that are dated by radiocarbon, the oldest about {oldest}.[[gvp]] The largest on the list came about {largest_year} and is rated VEI {max_vei}{max_vei_note}.[[gvp]]",
+    "Its summary describes explosive eruptions from moderate to Plinian in size, thick flows of blocky lava on the north and east flanks, and lava domes whose collapse sent flows of blocks and ash mainly to the northeast and southeast.[[gvp]]",
+    "The survey’s hazard study of 1988 worked from three major Plinian layers of the last 14,000 years. It calculated columns 6 to 11 miles (10 to 18 km) high above the crater, 0.02 to 0.23 cubic miles (0.08 to 0.94 km³) of material from each eruption and durations between about a quarter of an hour and an hour and three quarters, and it rated them VEI 3 to 4.[[cm88]]"
+   ]
+  },
+  {
+   "id": "ice",
+   "h": "How much ice is left on Nevado del Tolima?",
+   "aside": "callouts",
+   "paras": [
+    "About **110 acres (0.45 km²)** in 2024, by IDEAM, Colombia’s institute of hydrology, meteorology and environmental studies, which gives a margin of 0.04 km² either way. In 2022 it measured about 120 acres (0.49 km²).[[ideam]]",
+    "The institute’s series starts in the second half of the 19th century at about 2,100 acres (8.6 km²). It gives about 670 acres (2.70 km²) for the 1950s, 400 acres (1.60 km²) for the 1980s, 290 acres (1.18 km²) for the 1990s and 190 acres (0.76 km²) for 2010.[[ideam]]",
+    "It counts seven glaciers on the one summit, places the ice above 16,400 ft (5,000 m) and calls Tolima the second-smallest mass of ice in Colombia after Santa Isabel.[[ideam]]",
+    "The Colombian Geological Survey measured the ice on the ground in 1991 and 1992. Its study gives about 330 acres (1.34 km²) in December 1991, in seven glaciers and the platform of ice on the summit, holding about 2.4 billion cubic feet (69 million m³). It describes the glaciers as on their way to extinction and names no date.[[mora95]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Nevado del Tolima dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Servicio Geológico Colombiano and Colombia’s disaster agency, the UNGRD.",
+   "paras": [
+    "The danger the survey’s hazard study puts first is the lahar, a flow of mud and debris. Ash and hot flows falling on the glacier would melt part of the ice, and the water would run down the valleys that begin at it: the Combeima, the Toche, the Totare and the San Rumualdo.[[cm88]]",
+    "The Combeima is the one it singles out. The river runs through part of Ibagué; the study of 1988 put more than 50,000 people along its banks, most of them in the city, and estimated that lahars would reach Ibagué in less than an hour.[[cm88]][[mora95]]",
+    "The survey’s hazard-map page puts the summit and the city 17 miles (27 km) apart, the summit at 17,100 ft (5,200 m) and Ibagué at 3,900 ft (1,200 m). Along the canyon above the city it names Juntas, Pastales, Villarestrepo, Llanitos and Chapetón, and it says old lahars form part of the fan of debris that Ibagué stands on.[[sgcmap]]",
+    "By the same sources, blocks thrown from the crater could land up to 5 miles (8 km) away, and the farthest old lava flow reached 3.4 miles (5.5 km).[[cm88]][[sgcmap]] The Smithsonian’s report of 2013 adds that an earthquake or magma moving in could set off rock avalanches and lahars, which the deep Combeima gorge would channel.[[gvp]]",
+    "The study’s figure for people dates from 1988, and the survey’s map is still the preliminary one.[[cm88]][[sgcmap]] NOAA’s database of significant eruptions has no entry for Nevado del Tolima.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Nevado del Tolima erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**: {n_rc} dated by radiocarbon and {n_written} known from reports of the time.[[gvp]] The survey’s table puts four of its five reported eruptions between November 1822 and June 1826 and the fifth in March 1943.[[sgchist]]",
+    "That is too few dated eruptions to read an interval from."
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Nevado del Tolima?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian.[[gvp]] The Colombian sources agree within a few meters: the survey’s page prints both 5,215 m and 5,220 m, and the environmental institute gives 5,215 m as an estimate from an elevation model.[[sgc]][[ideam]]",
+    "The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]] The survey’s hazard study describes the cone itself as 0.75 miles (1.2 km) high, with slopes of 38 percent.[[cm88]]",
+    "The Smithsonian lists it as a [stratovolcano](/types-of-volcanoes) of {rock}.[[gvp]] The cone seen today, which the survey calls the modern Tolima, grew in the last 40,000 years over a caldera about 2 miles (3 km) wide left by an older volcano.[[gvp]][[sgc]]",
+    "The Smithsonian’s summary gives the summit a funnel-shaped crater 650 to 1,000 ft (200 to 300 m) deep.[[gvp]] When the survey measured it in the early 1990s, the crater was an open chimney in the ice about 390 ft (120 m) deep.[[mora95]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Nevado del Tolima’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Nevado del Tolima has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The ice in two numbers",
+ "callouts": [
+  {
+   "number": "110",
+   "unit": "acres",
+   "text": "Area of the glacier in 2024: 0.45 km², give or take 0.04.",
+   "source": "Source: IDEAM, Colombia’s environmental institute.[[ideam]]"
+  },
+  {
+   "number": "2,100",
+   "unit": "acres",
+   "text": "Its area in the second half of the 19th century: about 8.6 km².",
+   "source": "Source: IDEAM, Colombia’s environmental institute.[[ideam]]"
+  }
+ ],
+ "faq_h": "Nevado del Tolima questions and answers",
+ "faq": [
+  [
+   "Is Nevado del Tolima erupting now?",
+   "No. The last eruption on the Smithsonian’s list was in {last_year}. The Colombian Geological Survey showed the volcano at Alerta Verde (green), the state for an active volcano at rest, on {read_date}."
+  ],
+  [
+   "Is Nevado del Tolima active or extinct?",
+   "Active. The Colombian Geological Survey monitors it as one of the country’s 25 active volcanic structures. Its bulletin for July 2026 records small earthquakes under the volcano, and the survey has described white fumaroles of water vapor and gases at the summit."
+  ],
+  [
+   "When did Nevado del Tolima last erupt?",
+   "In March 1943, by the Colombian Geological Survey’s table and the Smithsonian’s list: a small explosive eruption rated VEI 2. A study the survey published in 1995 says the date is in doubt, because none of its possible deposits had been found."
+  ],
+  [
+   "How tall is Nevado del Tolima?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. The summit stands about {rise_ft} ft ({rise_m} m) above the land around the volcano."
+  ],
+  [
+   "Where is Nevado del Tolima?",
+   "In the department of Tolima, Colombia, in the Central Cordillera and Los Nevados National Natural Park, 17 miles (28 km) northwest of Ibagué."
+  ],
+  [
+   "Does Nevado del Tolima still have a glacier?",
+   "Yes, a small one: about 110 acres (0.45 km²) in 2024, by Colombia’s environmental institute IDEAM, against about 2,100 acres (8.6 km²) in the second half of the 19th century."
+  ],
+  [
+   "Is Nevado del Tolima a danger to Ibagué?",
+   "The Colombian Geological Survey’s hazard study names lahars down the Combeima river as the main threat. In 1988 it put more than 50,000 people along the river, most of them in Ibagué, and estimated that a lahar would reach the city in less than an hour."
+  ],
+  [
+   "Can you climb Nevado del Tolima?",
+   "Routes lead up from Ibagué, Salento and Anzoátegui. The Colombian Geological Survey says a certified guide is required and that visitors should check the entry rules of Los Nevados National Natural Park with Colombia’s national parks agency."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Nevado del Tolima record, eruption list and Bulletin reports 13:10 (1988) and 38:06 (2013)",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=351030"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "sgc",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Generalidades volcán Nevado del Tolima: the survey’s page for the volcano, with its alert state (in Spanish)",
+   "url": "https://www2.sgc.gov.co/sgc/volcanes/VolcanNevadoTolima/Paginas/generalidades-volcan-nevado-tolima.aspx"
+  },
+  {
+   "id": "b0726",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Boletín Informativo No. 3018: actividad volcánica del Segmento Norte de Colombia, julio de 2026 (issued August 31, 2026; PDF, in Spanish)",
+   "url": "https://www2.sgc.gov.co/Noticias/boletinesDocumentos/Boletin_Informativo_No_3018_julio_2026.pdf"
+  },
+  {
+   "id": "sgc23",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Colombia cambia su esquema de medición de la actividad volcánica (September 14, 2023; in Spanish)",
+   "url": "https://www2.sgc.gov.co/Noticias/Paginas/Colombia-cambia-su-esquema-de-medicion-de-la-actividad-volcanica.aspx"
+  },
+  {
+   "id": "sgc21",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Nota aclaratoria: actividad volcán Nevado del Tolima (March 31, 2021; in Spanish)",
+   "url": "https://www2.sgc.gov.co/Noticias/Paginas/Nota-aclaratoria---Actividad-Volc%C3%A1n-Nevado-del-Tolima.aspx"
+  },
+  {
+   "id": "sgchist",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Actividad histórica volcán Nevado del Tolima (in Spanish)",
+   "url": "https://www2.sgc.gov.co/sgc/volcanes/VolcanNevadoTolima/Paginas/Actividad-Hist%C3%B3rica.aspx"
+  },
+  {
+   "id": "sgcmap",
+   "publisher": "Servicio Geológico Colombiano",
+   "title": "Mapa preliminar de amenaza volcánica, volcán Nevado del Tolima (in Spanish)",
+   "url": "https://www2.sgc.gov.co/sgc/volcanes/VolcanNevadoTolima/Paginas/Mapa-amenaza.aspx"
+  },
+  {
+   "id": "cm88",
+   "publisher": "Servicio Geológico Colombiano, Boletín Geológico",
+   "title": "Mapa preliminar de amenaza volcánica potencial. Nevado del Tolima, Colombia: Boletín Geológico 29(3), 33–75 (1988), abstract, doi:10.32685/0120-1425/bolgeol29.3.1988.242 (in Spanish)",
+   "url": "https://revistas.sgc.gov.co/index.php/boletingeo/article/view/242?articlesBySimilarityPage=3"
+  },
+  {
+   "id": "mora95",
+   "publisher": "Servicio Geológico Colombiano, Boletín Geológico",
+   "title": "Volcán nevado del Tolima: generalidades y consideraciones glaciológicas: Boletín Geológico 35(2-3), 59–149 (1995), doi:10.32685/0120-1425/bolgeol35.2-3.1995.319 (in Spanish)",
+   "url": "https://revistas.sgc.gov.co/index.php/boletingeo/article/view/319"
+  },
+  {
+   "id": "ideam",
+   "publisher": "IDEAM, Instituto de Hidrología, Meteorología y Estudios Ambientales (Colombia)",
+   "title": "Glaciares: Nevado del Tolima, with the glacier’s area by year to 2024 (in Spanish)",
+   "url": "https://ideam.gov.co/nuestra-entidad/ecosistemas-e-informacion-ambiental/glaciares/nevado-del-tolima"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_span} ago:** counted from {last_year}, the year of the last eruption on the Smithsonian’s list, to today. The list gives the start as March 1943, within 15 days either way, and no end.",
+  "**About 5% of the ice:** 0.45 km² in 2024 divided by 8.6 km² in the second half of the 19th century, both from IDEAM’s page.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "The Colombian Geological Survey’s list of bulletins showed newer monthly bulletins, for August and September 2026, on the day this page was written. They could not be opened for it, so the bulletin for July 2026 is the newest one used here.",
+  "Miles, feet, acres, cubic feet and cubic miles are converted from the metric figures in the sources and rounded. IDEAM’s table labels three of its entries by decade (“años 50”, “años 80”, “años 90”); this page reads them as the 1950s, 1980s and 1990s."
+ ],
+ "expect": {
+  "last_year": "1943",
+  "last_vei": "2",
+  "quiet_unit": "years",
+  "n_all": "12",
+  "n_rc": "8",
+  "n_rc_word": "eight",
+  "n_written": "4",
+  "n_since": "4",
+  "since_year": "1800",
+  "max_vei": "5",
+  "max_vei_note": " (uncertain)",
+  "largest_year": "1990 BCE",
+  "oldest": "7800 BCE",
+  "noaa_n": "0",
+  "summit_m": "5,215",
+  "summit_ft": "17,110",
+  "ground_m": "3,450",
+  "rise_m": "1,750",
+  "coords": "4.658°N, 75.33°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
