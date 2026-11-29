@@ -1,0 +1,323 @@
+{
+ "slug": "taal",
+ "volcano_number": 273070,
+ "name": "Taal",
+ "country": "Philippines",
+ "title": "Taal Volcano: Status Now, Alert Level, 2020 Eruption, Deaths",
+ "description": "Taal in the Philippines: listed as erupting since April 2024, at Alert Level 1 as read in November 2026. The 2020 eruption, the deaths on record, the lake.",
+ "h1": "Taal Volcano",
+ "facts": {
+  "count_from": 1572
+ },
+ "vents": {
+  "tabaro": "Tabaro"
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "short bursts of steam and ash",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Alert Level 1.** PHIVOLCS’s monitoring page, read on {read_date}, showed Taal at Alert Level 1 on a scale from 0 to 5: low-level unrest.[[phivolcs]][[gvp]][[pna1021]] On October 21, 2026 the agency called Taal’s small eruptions normal since 2021 and kept the level.[[pna1021]] It treats the whole of Volcano Island as a permanent danger zone.[[gvp]]",
+ "lede": "Taal is a volcano inside a lake. Its active part, Volcano Island, is a cluster of small cones and craters about 3 miles (5 km) wide in Lake Taal, and the lake fills a caldera about 9 by 12 miles (15 by 20 km) across on Luzon in the Philippines. The Smithsonian’s list has Taal erupting since April 12, 2024, in short bursts of steam and ash, with the alert at Level 1. Its large eruptions are of another size: in January 2020 an ash column rose 6 to 9 miles (10 to 15 km), and an evacuation was ordered for the high-risk areas within 8.7 miles (14 km). Below: its status now, the bursts since 2024, the eruption of 2020, the deaths on record, the dangers, the lake and the island, the older eruptions and every eruption on record.",
+ "answer": "**Taal is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update; it is a string of short bursts of steam and ash.[[gvp]] The Philippine volcano agency, PHIVOLCS, had the volcano at **Alert Level 1**, on a scale from 0 to 5, when its page was read on {read_date}.[[phivolcs]][[gvp]] Taal is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1550,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1754.4,
+    "label": "1754"
+   },
+   {
+    "year": 1911.1,
+    "label": "1911"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The oldest eruption lies off the left edge. The raised stretch at the right edge is the eruption the list has as continuing since {cur_since}."
+ },
+ "section": {
+  "kind": "land",
+  "rows": 5,
+  "baseline": "Lake Taal",
+  "baseline_at_sea": true,
+  "note": "an island of small cones",
+  "caption": "Volcano Island drawn as a low island of small cones in Lake Taal. One height is to scale, the highest point; the outline is schematic.[[gvp]] The lake’s surface lies about 10 ft (3 m) above sea level, too little to show at this size, and the lake is up to 525 ft (160 m) deep.[[gvp]] The red marks the eruption the Smithsonian lists as continuing, which at Taal has meant short bursts of steam and ash.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "map_label": "left",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Taal Volcano?",
+   "map": true,
+   "paras": [
+    "In Batangas province in the southwest of Luzon, in the [Philippines](/volcanoes-in-philippines).[[noaa]][[gvp]] The Smithsonian places it at {coords}.[[gvp]] Volcano Island stands in the north-central part of Lake Taal; Tagaytay stands on the caldera’s northern edge, about 5.6 miles (9 km) north of the island, and Manila’s main airport is 35 miles (56 km) north of the volcano.[[gvp]]",
+    "It is one of {n_country} volcanoes in the Philippines on the Smithsonian’s Holocene list; [Mayon](/volcano/mayon), [Pinatubo](/volcano/pinatubo), [Kanlaon](/volcano/kanlaon) and [Bulusan](/volcano/bulusan) are four others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Taal erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]]",
+    "It is an eruption of short bursts. The most recent one in the sources used here came on October 21, 2026: two minutes long, at the Main Crater, with a plume 820 ft (250 m) high. PHIVOLCS said that day that small eruptions of this kind, several a day, have been normal at Taal since 2021.[[pna1021]]",
+    "PHIVOLCS had the volcano at **Alert Level 1** when its page was read on {read_date}. The scale runs from 0 to 5.[[gvp]] The page’s wording for Level 1 is “Magmatic, tectonic or hydrothermal disturbance; no eruption imminent,” and the Philippine News Agency calls it low-level unrest.[[phivolcs]][[pna1021]]",
+    "The level stood at 1 in the Smithsonian’s weekly reports from April 2024 to July 2025, and at 1 again in October 2026.[[gvp]][[pna1021]] It can change at any time; the agency’s page has the one in force.[[phivolcs]]"
+   ]
+  },
+  {
+   "id": "bursts",
+   "h": "What has happened at Taal since April 2024?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption on the Smithsonian’s list began with a steam-driven blast from 5:11 to 5:24 a.m. on April 12, 2024. Its plume rose 1.5 miles (2.4 km), and four smaller blasts followed the same day.[[gvp]]",
+    "Two weeks earlier, on March 28, the volcano had given off 18,638 metric tons of sulfur dioxide in a day, the highest figure of 2024 up to then.[[gvp]]",
+    "From September 22 to October 5, 2024 PHIVOLCS counted 30 steam-driven bursts. On October 2 and October 5 it also recorded two eruptions in which magma met water, with plumes 1.5 miles (2.4 km) and 1.2 miles (2 km) high.[[gvp]]",
+    "At 5:58 a.m. on December 3, 2024 a four-minute eruption threw dark jets 2,000 ft (600 m) up and a plume 1.7 miles (2.8 km) above the island. Short bursts were reported again on January 6 and 10, on February 12, 15 and 16 and on May 29, 2025.[[gvp]]",
+    "At 6:06 p.m. on October 8, 2026 a five-minute eruption sent a dark ash plume 2.5 miles (4 km) above the crater rim, with glowing material and lightning in it. By the next morning at least 120 people, 32 families, had gone to evacuation centers, a news report said.[[gvp]]",
+    "On October 21, 2026 came the two-minute burst at the Main Crater, with its plume of 820 ft (250 m).[[pna1021]]"
+   ]
+  },
+  {
+   "id": "2020",
+   "h": "What happened in Taal’s 2020 eruption?",
+   "paras": [
+    "Taal had been quiet for 43 years, by NASA’s count, when a swarm of earthquakes began at 11 a.m. on January 12, 2020. A steam-driven eruption followed at 1 p.m., and later that day the plume rose 6 to 9 miles (10 to 15 km).[[nasa20a]][[gvp]]",
+    "PHIVOLCS raised the alert step by step to Level 4 by about 5:30 p.m. and ordered a total evacuation of the high-risk areas within 8.7 miles (14 km) of the Main Crater, an order that affected around half a million people.[[gvp]][[nasa20a]]",
+    "In the night the eruption turned to lava. Between 2:49 and 4:28 a.m. on January 13, fountains from new vents on the island’s north flank rose about 1,600 ft (500 m).[[gvp]] Ash fell on Manila, Quezon City and towns across the region, and flights at Manila’s main airport were canceled.[[gvp]][[noaa]]",
+    "By January 15 the lake in the Main Crater was gone, parts of the Pansipit River had dried up, and cracks had opened in the ground in Lemery, Agoncillo, Talisay and San Nicolas.[[gvp]] Water had returned to the crater by mid-March.[[nasa20b]]",
+    "The ash fell wet and heavy: it took on the texture of mud, then dried hard like cement. It killed or stripped most of the vegetation on Volcano Island, and about 30 percent of the fish cages in the lake were destroyed.[[nasa20b]]",
+    "The Smithsonian dates the eruption from January 12 to 22, 2020 and rates it VEI 4.[[gvp]] The alert came down to Level 3 on January 26, to 2 on February 14 and to 1 on March 19.[[gvp]] NOAA’s entry has 39 deaths; its note counts 4,573 houses destroyed and 9,509 damaged in Batangas province and 736,802 people affected, as of March 6, 2020.[[noaa]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Taal killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n_word} entries** for Taal, from about {noaa_first} to {noaa_last}. {noaa_fatal_word} give a count of deaths, {noaa_deaths} in all, and {noaa_described_word} more record deaths without a number.[[noaa]]",
+    "The deadliest is the eruption of {worst_date}: {worst_deaths} dead and {worst_injuries} injured, most of the dead killed by pyroclastic flows on Volcano Island and on the lake’s western shore. Only 732 bodies were found, and a medical officer of the time put the dead at about 2,000.[[noaa]]",
+    "The count for 1965 is 355. NOAA’s note gives a range of 150 to 355, people who drowned among them: many died when waves on the lake capsized boats full of residents trying to get away.[[noaa]]",
+    "NOAA marks five of the nine entries with a tsunami: 1716, 1749, 1754, 1911 and 1965.[[noaa]]",
+    "The 12 deaths of 1754 were counted in the town of Taal alone, some from the waves and others under collapsing houses. Four villages around the lake were destroyed, and several on the shore were abandoned for good.[[noaa]]",
+    "The 39 deaths of 2020 were recorded during the evacuation and the weeks after it. By NOAA’s note no one died in the eruption of January 12 itself, and a number of evacuees died of heart attacks.[[noaa]]",
+    "For 1716, 1749 and 1874 NOAA records deaths without a number. In 1874, its note says, gas and ash killed all the livestock on Volcano Island.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Taal dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow PHIVOLCS and the local disaster offices in Batangas.",
+   "paras": [
+    "Yes. The Smithsonian calls Taal one of the most active volcanoes in the Philippines, says it has produced some powerful eruptions, and notes that its pyroclastic flows and surges have killed many people.[[gvp]]",
+    "PHIVOLCS treats the whole of Volcano Island as a permanent danger zone. The Smithsonian’s weekly report for October 8 to 14, 2026 repeats that, says the Main Crater and the Daang Kastila fissure should stay off limits, and has pilots warned not to fly over the island.[[gvp]]",
+    "In the eruption of 1965, clouds loaded with ash, mud and blocks spread outward from the base of the eruption column at hurricane speed and left coarse debris about 2.5 miles (4 km) from the new crater in every direction.[[noaa]]",
+    "Its gas reaches the towns as well: in early June 2024, with 11,072 metric tons of sulfur dioxide measured on June 6, haze from the gas, called vog, was reported in several of them.[[gvp]]"
+   ]
+  },
+  {
+   "id": "lake",
+   "h": "What are Taal Lake and Volcano Island?",
+   "paras": [
+    "Lake Taal fills most of a caldera about 9 by 12 miles (15 by 20 km) across. The lake covers 103 square miles (267 km²), its surface lies only about 10 ft (3 m) above sea level, and it is up to 525 ft (160 m) deep, with several drowned vents on its floor.[[gvp]]",
+    "Volcano Island stands in the north-central part of the lake. It is about 3 miles (5 km) wide, made of small stratovolcanoes, tuff rings and scoria cones that have grown into one another, and every eruption seen at Taal has come from it.[[gvp]]",
+    "The island has a lake of its own, in the Main Crater at its center. In 2015 NASA described a rocky remnant, Vulcan Point, rising from that crater lake: an island inside a lake inside an island inside a lake.[[nasa15]] The crater lake mostly evaporated or drained in the eruption of 2020, and water had returned by mid-March of that year.[[nasa20b]]",
+    "The largest of the side cones, Binintiang Malaki, stands at the end of a neck of land on the island’s northwest side. It is 863 ft (263 m) high and formed in the eruption of 1707.[[nasa15]][[gvp]]"
+   ]
+  },
+  {
+   "id": "past",
+   "h": "What happened in Taal’s earlier eruptions?",
+   "paras": [
+    "The largest on the Smithsonian’s list is an eruption of about {largest_year}, dated by radiocarbon and rated VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] NOAA ties it to the collapse of the caldera.[[noaa]]",
+    "Five later eruptions are rated VEI 4: 1716, with a question mark, 1749, 1754, 1965 and 2020.[[gvp]]",
+    "The eruption of 1754 ran from May 15 to December 4.[[gvp]] A priest stationed in the town of Taal wrote that ash and stones lay more than 18 inches (45 cm) deep there, and that the lake rose and flooded Lipa and Tanauan after the mouth of the Pansipit River was blocked.[[noaa]]",
+    "In 1911 the main blast came shortly after 2 a.m. on January 30, and its roar was heard more than 300 miles (500 km) away.[[noaa]]",
+    "From 1965 to 1977 the island erupted eight times from its southwest flank near Mount Tabaro, the last time from {vent_last_tabaro}.[[gvp]] The first of the eight, in September 1965, opened a crater about a mile (1.5 km) long, and early reports had as much as 13 ft (4 m) of debris falling at the southwest shore.[[noaa]][[nasa15]]",
+    "After 1977 the list has nothing until 2020. PHIVOLCS raised the alert to Level 3 twice in the years that followed: on July 1, 2021, after a plume rose 0.6 miles (1 km), and for the eruption of March 26, 2022, a morning of as many as 66 explosions with plumes up to 1.9 miles (3 km) high. The level came back to 1 on July 11, 2022.[[gvp]]",
+    "The eruption before the present one ran from {prev_start} to {prev_end}, by the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Taal erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, the year its written record begins.[[gvp]]",
+    "The quiet spells vary widely. The longest since {since_year} is the 62 years from 1645 to 1707; nothing is listed between the eruptions of 1911 and 1965 either, a gap of {longest_gap_years} years, or between 1977 and 2020. Since January 2020 the list has eruptions again, the present one among them.[[gvp]]",
+    "From {counted_from} to the list’s last update the volcano was erupting on {share} percent of the days, by the list’s dates.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Taal, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives Taal’s height as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] Lake Taal’s surface lies about 10 ft (3 m) above the sea, so that height is about 1,010 ft (308 m) above the water.[[gvp]]",
+    "The Smithsonian lists Taal as a caldera whose main rocks are {rock}.[[gvp]] The part that erupts is Volcano Island, the cluster of small cones inside the caldera’s lake.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Taal’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Taal has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, about {oldest}.[[gvp]] The {n_unconfirmed_word} entry it does not count as confirmed is not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The bursts in two numbers",
+ "callouts": [
+  {
+   "number": "2.5",
+   "unit": "miles",
+   "text": "Height of the ash plume above the crater rim on October 8, 2026 (4 km).",
+   "source": "Source: Smithsonian / USGS weekly report for October 8–14, 2026.[[gvp]]"
+  },
+  {
+   "number": "30",
+   "unit": "bursts",
+   "text": "Steam-driven bursts PHIVOLCS counted from September 22 to October 5, 2024.",
+   "source": "Source: Smithsonian / USGS weekly report, relaying PHIVOLCS.[[gvp]]"
+  }
+ ],
+ "faq_h": "Taal questions and answers",
+ "faq": [
+  [
+   "Is Taal erupting now?",
+   "By the Smithsonian’s list, yes: an eruption of short bursts began on {cur_since} and was continuing at the list’s last update, on {cur_last}. PHIVOLCS had the volcano at Alert Level 1 on {read_date}."
+  ],
+  [
+   "What is Taal’s alert level?",
+   "Alert Level 1, on a scale from 0 to 5, when PHIVOLCS’s page was read on {read_date}. The page describes it as a disturbance with no eruption imminent. The level can change at any time; the agency’s page has the one in force."
+  ],
+  [
+   "When was Taal’s last big eruption?",
+   "In January 2020. An ash column rose 6 to 9 miles (10 to 15 km) on January 12, lava fountains followed early on January 13, and the alert reached Level 4. The Smithsonian rates the eruption VEI 4."
+  ],
+  [
+   "How many people died in Taal’s 1911 eruption?",
+   "1,335 by NOAA’s count, with 199 injured. Only 732 bodies were found, and a medical officer of the time put the dead at about 2,000."
+  ],
+  [
+   "Is Volcano Island open to visitors?",
+   "PHIVOLCS treats the whole island as a permanent danger zone. The Smithsonian’s weekly report for October 8 to 14, 2026 repeats that and says the Main Crater and the Daang Kastila fissure should stay off limits."
+  ],
+  [
+   "How deep is Taal Lake?",
+   "Up to 525 ft (160 m), by the Smithsonian. The lake covers 103 square miles (267 km²), and its surface lies about 10 ft (3 m) above sea level."
+  ],
+  [
+   "How tall is Taal?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. That is about 1,010 ft (308 m) above the lake around Volcano Island."
+  ],
+  [
+   "Where is Taal?",
+   "In Batangas province in the southwest of Luzon, in the Philippines. Manila’s main airport is 35 miles (56 km) north of the volcano."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Taal record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=273070"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "phivolcs",
+   "publisher": "DOST-PHIVOLCS, GeoRisk Philippines",
+   "title": "HazardHunterPH: volcano monitoring, alert levels",
+   "url": "https://hazardhunter.georisk.gov.ph/monitoring/volcano"
+  },
+  {
+   "id": "pna1021",
+   "publisher": "Philippine News Agency",
+   "title": "Minor phreatomagmatic eruption recorded at Taal Volcano (October 21, 2026)",
+   "url": "https://www.pna.gov.ph/article/minor-phreatomagmatic-eruption-recorded-at-taal-volcano"
+  },
+  {
+   "id": "nasa20a",
+   "publisher": "NASA Earth Observatory",
+   "title": "Sulfur Spews from Taal (January 14, 2020)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/sulfur-spews-from-taal-146142/"
+  },
+  {
+   "id": "nasa20b",
+   "publisher": "NASA Earth Observatory",
+   "title": "An Ash-Damaged Island in the Philippines (March 18, 2020)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/an-ash-damaged-island-in-the-philippines-146444/"
+  },
+  {
+   "id": "nasa15",
+   "publisher": "NASA Earth Observatory",
+   "title": "Volcano Island of Taal (April 9, 2015)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/volcano-island-of-taal-85670/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "**{noaa_deaths} deaths:** 12 + 1,335 + 355 + 39, the four NOAA entries that give a count (1754, 1911, 1965 and 2020).",
+  "**About 1,010 ft (308 m) above the lake:** the Smithsonian’s height for Taal, {summit_m} m above sea level, minus its height for the surface of Lake Taal, 3 m.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time. Earlier eruptions on the list often lack an end date.",
+  "Feet, miles and square miles are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "April 12, 2024",
+  "cur_last": "October 21, 2026",
+  "prev_start": "October 5",
+  "prev_end": "October 29, 2022",
+  "n_all": "39",
+  "n_since": "38",
+  "since_year": "1572",
+  "n_written": "38",
+  "n_rc": "1",
+  "n_unconfirmed": "1",
+  "max_vei": "6",
+  "largest_year": "3580 BCE",
+  "n_vei4": "5",
+  "n_vent_tabaro": "8",
+  "vent_last_tabaro": "October 3, 1977",
+  "longest_gap_years": "54",
+  "noaa_n": "9",
+  "noaa_first": "3580 BCE",
+  "noaa_last": "2020",
+  "noaa_deaths": "1,741",
+  "noaa_fatal_count": "4",
+  "noaa_described_count": "3",
+  "noaa_tsu": "5",
+  "worst_deaths": "1,335",
+  "worst_date": "January 30, 1911",
+  "worst_injuries": "199",
+  "counted_from": "April 1904",
+  "share": "3",
+  "summit_m": "311",
+  "summit_ft": "1,020",
+  "coords": "14.0106°N, 120.9975°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Caldera",
+  "oldest": "3580 BCE"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
