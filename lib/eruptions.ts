@@ -362,7 +362,7 @@ export function eruptionStats(volcanoNumber: number | string): EruptionStats {
       openStart,
       continuing: isCurrent,
       startText: openStart ? `${start[0]} (or earlier)` : marked(dateText(start, startPrecision), e.sdmod),
-      endText: isCurrent ? 'continuing' : marked(dateText(end, endPrecision), e.edmod),
+      endText: isCurrent ? 'continuing' : marked(dateText(end, endPrecision), endMark(e)),
       startPrecision,
       endPrecision,
       length,
@@ -424,7 +424,7 @@ export function eruptionStats(volcanoNumber: number | string): EruptionStats {
     lastStartPrecision: over ? precisionOf(over.sdunc) : 'day',
     lastEndPrecision: over ? precisionOf(over.edunc) : 'day',
     lastEndUncertaintyDays: over?.edunc ?? null,
-    lastEndQuestioned: Boolean(over && over.edmod === '?' && precisionOf(over.edunc) === 'day'),
+    lastEndQuestioned: Boolean(over && (over.edmod === '?' || over.emod === '?') && precisionOf(over.edunc) === 'day'),
     lastYearOnly: newest && !over && !newest.emod && !newest.smod && newest.sy > 0 && !newest.sunc ? (newest.ey || newest.sy) : null,
     lastYearMargin: newest && !over && !newest.emod && !newest.smod && (!newest.sm || precisionOf(newest.sdunc) === 'year') && !newest.ey && newest.sunc ? { year: newest.sy, margin: newest.sunc } : null,
     // a questioned year the list stores with a mid-year placeholder date and a day uncertainty of half a year counts too (Taranaki: "1800 ?")
@@ -463,6 +463,15 @@ function marked(text: string, modifier: string | null): string {
   return modifier === '?' ? `${text} (uncertain)` : modifier === '<' ? `${text} (or earlier)` : modifier === '>' ? `${text} (or later)` : text;
 }
 
+/**
+ * The mark on an eruption's end. The Smithsonian puts it on the day or on the year: a question mark on the end year of
+ * a date given in full ("2024 Jun 11 (?)", Ubinas; "1894 ?", Planchon-Peteroa) says the end is uncertain, and was not
+ * printed until 2026-11-29. A ">" on the year means "continuing" and is handled before this is asked.
+ */
+function endMark(e: Eruption): string | null {
+  return e.edmod ?? (e.emod === '?' || e.emod === '<' ? e.emod : null);
+}
+
 /** How the Smithsonian's record gives an eruption's start. */
 export function startLabel(e: Eruption): string {
   if (e.sm && e.sd) {
@@ -493,7 +502,7 @@ export function endLabel(e: Eruption): string {
     const precision = precisionOf(e.edunc);
     const text = precision === 'year' ? yearText(e.ey) : dateText([e.ey, e.em, e.ed], precision);
     // an end the Smithsonian gives as "on or after" a day keeps that mark ("Oct 2000 (or later)"); a continuing eruption was returned above
-    return marked(text, e.edmod);
+    return marked(text, endMark(e));
   }
   // an end the record gives only to the month or to the year is printed that far ("May 1768", "1390"), not as missing
   if (e.ey && e.em) return marked(dateText([e.ey, e.em, 1], 'month'), e.edmod ?? e.emod);
