@@ -1,0 +1,332 @@
+{
+ "slug": "piton-de-la-fournaise",
+ "volcano_number": 233020,
+ "name": "Piton de la Fournaise",
+ "country": "France",
+ "title": "Piton de la Fournaise, Réunion: Alert Level, Last Eruption",
+ "description": "Piton de la Fournaise on Réunion: not erupting, at Vigilance on November 27, 2026. The 2026 eruption that cut the coast road, the 2007 collapse, how often.",
+ "h1": "Piton de la Fournaise",
+ "facts": {
+  "count_from": 1948
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "swelling again since August 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Alert phase: Vigilance.** The observatory’s daily bulletin for November 27, 2026 gives the alert level as Vigilance and records the volcano swelling, at the summit and farther out.[[daily]] Its bulletin for October 2026 has that phase in force since October 26, after magma moved toward the surface on October 24 without reaching it. The bulletin says the pressure building in the shallow reservoir can go on for weeks to months, and can end with or without an eruption.[[b1026]]",
+ "lede": "Piton de la Fournaise, on the French island of Réunion in the Indian Ocean, erupts about twice a year on average, by its observatory’s count since 1998. Its last eruption ran from {last_span} and sent lava across the island’s coast road and into the sea. It is quiet now, at the Vigilance phase of the island’s emergency plan, and swelling again. Below: the state now, what the alert phases mean, the eruptions of 2026, the collapse of 2007, the dangers, how often it erupts, who watches it, its height and the record.",
+ "answer": "**Piton de la Fournaise is not erupting.** Its last eruption ended on **{last_end}**, {quiet_span} ago.[[gvp]][[b0426]] The observatory’s daily bulletin for November 27, 2026 gives the alert level as **Vigilance** and records the volcano swelling.[[daily]] It is a shield volcano on Réunion, **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1945,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1977.28,
+    "label": "1977"
+   },
+   {
+    "year": 1986.22,
+    "label": "1986"
+   },
+   {
+    "year": 2007.3,
+    "label": "2007"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The marks at 1977 and 1986 are eruptions that sent lava outside the Enclos Fouqué, and the mark at 2007 is the eruption that ended with the collapse of the summit crater.[[gvp]][[b1026]] The last spike is the eruption of February to April 2026."
+ },
+ "section": {
+  "kind": "land",
+  "note": "its floor fell 1,100 ft in 2007",
+  "crater": "Dolomieu crater",
+  "crater_depth_m": 340,
+  "crater_depth_text": "1,100 ft deep in 2007",
+  "crater_share": 0.16,
+  "caption": "Piton de la Fournaise as a simple outline rising from the sea. The summit height and the depth of the Dolomieu crater after its collapse in April 2007 are to scale; the outline and the crater’s width are schematic.[[gvp]][[ipgp2019]] The real volcano is a broad shield, far wider than this sketch. The Smithsonian’s list places two later eruptions inside the crater, in 2008 to 2010, so the depth drawn is the one of 2007, not a measurement of today.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 10,
+  "gap_label": "Quiet time that followed",
+  "calc_note": "Lengths and gaps are calculated from its dates. The list has no row for the eruption of January 18 to 20, 2026, which the observatory reports."
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Piton de la Fournaise?",
+   "map": true,
+   "paras": [
+    "Piton de la Fournaise stands in the southeast of Réunion, a French island in the western Indian Ocean.[[gvp]][[b1026]] The Smithsonian places it at {coords}.[[gvp]]",
+    "It is a broad shield of basalt with more than 530,000 years of history, much of it shared with Piton des Neiges, the deeply eroded shield volcano to its northwest.[[gvp]]",
+    "The east side of the volcano has slid toward the sea three times, leaving three great scarps open to the east. Most eruptions come from the summit and flanks of Dolomieu, a lava shield about 1,300 ft (400 m) high that grew inside the youngest scarp, the Enclos Fouqué. That hollow is about 5.6 miles (9 km) wide and about 8 miles (13 km) long from its western wall to the ocean.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Piton de la Fournaise erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. The last eruption began on {last_start} and ended on **{last_end}**, on the Smithsonian’s list and in the observatory’s bulletin.[[gvp]][[b0426]]",
+    "The observatory’s daily bulletin for November 27, 2026, the newest read for this page, gives the alert level as **Vigilance**. It counts 10 earthquakes under the summit and 3 deep ones that day, and has nothing on an eruption.[[daily]]",
+    "The ground is swelling. The same bulletin records inflation at the satellite-positioning stations on the summit, which it reads as pressure building in a shallow source, and at stations farther out, which it reads as a deep source.[[daily]] The observatory’s bulletin for October 2026 dates the swelling from early August 2026 and places the shallow source under the summit, about 4,300 ft (1.3 km) above sea level.[[b1026]]",
+    "On October 24, 2026 magma moved. The observatory recorded 146 shallow earthquakes between 4:09 and 5:03 p.m. as magma left the shallow reservoir toward the surface, which it did not reach. The alert stood at Alert 1 from that day until 1 p.m. on October 26, then went back to Vigilance.[[b1026]]",
+    "What comes next is open. The bulletin says this build-up of pressure in the shallow reservoir can last from several weeks to several months before magma breaks through, and that it can also stop without an eruption in the short term.[[b1026]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What do Vigilance, Alert 1 and Alert 2 mean?",
+   "paras": [
+    "They are phases of the volcano section of Réunion’s emergency plan, known as ORSEC, and the prefect of the island decides which one is in force.[[pref0507]] The observatory’s bulletin sets them out.[[b1026]]",
+    "**Vigilance:** an eruption is possible in the medium term, within days or weeks, or there are hazards in the area; the Enclos and the summit stay open with restrictions. **Alert 1:** an eruption is probable or imminent, and the Enclos is closed. **Alert 2:** an eruption is under way, in three grades: 2-1 inside the Enclos with no threat to people, property or the environment, 2-2 inside the Enclos with a threat, and 2-3 outside the Enclos with a threat. **Sauvegarde** (safeguard): the eruption has ended and the Enclos may partly reopen.[[b1026]]",
+    "During the eruption of 2026 the alert stood at 2-2 from March 12, the day before lava reached the coast road, to May 5.[[b0426]] The prefect returned the volcano to Vigilance on May 7 and reopened part of the Enclos, with the warning that a new intrusion of magma could bring Alert 1 back.[[pref0507]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Piton de la Fournaise last erupt?",
+   "aside": "callouts",
+   "paras": [
+    "From **{last_span}**.[[gvp]] The observatory times the start at 10 a.m. on February 13 and the end at 11:10 p.m. on April 12, and counts 50.1 days of eruptive activity between them, with two pauses, from March 25 to 28 and from April 3 to 8. Its recent eruptions have averaged 20 days.[[b0426]]",
+    "Four fissures opened on February 13, on the east and southeast edge of the Dolomieu crater and on the east-southeast flank. From the next day the eruption came from the lowest of them, at 6,745 ft (2,056 m).[[b0426]]",
+    "The lava went a long way. Its southern arm reached the island’s coast road, national road 2, at 8:02 a.m. on March 13, more than 4.3 miles (7 km) from the vent, and reached the ocean in the night of March 16. Lava cut the road again on April 1 and 2. Where it met the sea it built a platform of about 21 acres (8.5 hectares), which the waves are wearing away.[[b0426]]",
+    "The observatory puts the lava at 39 to 48 million cubic yards (29.9 to 36.7 million cubic meters), with wide margins of error, and the peak flow at 2,200 cubic feet (63 cubic meters) a second in the first hours.[[b0426]]",
+    "It was the second eruption of the year. On January 18, 2026 four fissures opened on the north flank inside the Enclos between 7:45 and 8:54 p.m.; the next day the fountains were no higher than 65 ft (20 m).[[ipgp0126]] The observatory dates that eruption January 18 to 20.[[b0426]] The Smithsonian’s list has no row for it.[[gvp]]",
+    "Before 2026 the last eruption on the list ran from {prev_start} to {prev_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "y2007",
+   "h": "What happened in April 2007?",
+   "paras": [
+    "The institute that runs the observatory, IPGP, calls the eruption of April 2007 historic for the volume of lava it sent out.[[ipgp2019]] The Smithsonian’s report of May 2007 puts that volume at 157 million cubic yards (120 million cubic meters).[[gvp]]",
+    "It began with a nine-hour eruption on the southeast flank on March 30. On April 2 a fissure about 0.6 mile (1 km) long opened far lower, at about 1,970 ft (600 m), and lava reached the sea the same day. The eruption ended on May 1.[[gvp]]",
+    "Then the summit fell in. The Dolomieu crater, until then filled to its rim with lava from earlier eruptions, began to collapse on April 5, in 48 steps over nine days. IPGP has it 1,100 ft (340 m) deep four days after the first step.[[ipgp2019]][[ipgp2018]] The Smithsonian’s report of May 2007 gives 350 to 360 m, and another IPGP page about 300 m.[[gvp]][[ipgp2018]]",
+    "The collapse left the crater’s rim unstable. The path that had let visitors walk around the crater was closed by order of the prefect, and a new route leads to a viewing platform.[[ipgp2018]]",
+    "The Smithsonian’s list does not show this eruption as a row of its own: it has one eruption from July 20, 2006 to May 1, 2007.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Piton de la Fournaise dangerous?",
+   "note": "This page is a record, not a safety guide. For the alert phase in force and the paths that are open, follow the prefecture of La Réunion and the observatory (OVPF-IPGP).",
+   "paras": [
+    "Most of its eruptions stay inside the Enclos Fouqué: 97 percent of the activity of the last 300 years, by the observatory. The last three that broke out beyond it were in 1977, 1986 and 1998.[[b1026]]",
+    "In April 1977, the Smithsonian’s report has lava destroying 12 houses at Sainte-Rose on April 9 and 21 houses at Piton Sainte-Rose on April 13, and reaching the sea both times. About 1,000 people were evacuated and no casualties were reported.[[gvp]]",
+    "In March 1986 lava left the Enclos for the first time since 1977. Flows cut the island’s ring road and reached the sea, about 250 people were evacuated, and 8 houses were destroyed, leaving 51 people homeless. One of the fissures built 74 acres (30 hectares) of new land at the coast.[[gvp]]",
+    "In 1998 an eruption that began inside the Enclos on March 9 later opened fissures north of it. One flow ran 7.5 miles (12 km) and stopped about 10 ft (3 m) short of the national road.[[gvp]]",
+    "Lava inside the Enclos can do damage too: in 2026 it cut the coast road twice.[[b0426]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for the volcano: in August 1972 three visitors died after 48 hours in cold mists on the lava fields.[[noaa]] The Smithsonian’s weekly report for late April 2021 adds two students found dead in the caldera on April 22, near the active cones; it says the cause was not known at the time.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Piton de la Fournaise erupt?",
+   "paras": [
+    "About twice a year on average since 1998, by the observatory: effusive eruptions, with lava fountains and lava flows. Larger explosive eruptions are far rarer; it puts them about a century apart.[[b1026]]",
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** and {n_unconfirmed_word} uncertain ones, {n_since} of them since {since_year}.[[gvp]] Its rows are not the observatory’s eruptions: the Smithsonian keeps an eruption as one for as long as activity returns without a break of three months or more, so one row can hold several of them.[[gvpcur]] The row from July 20, 2006 to May 1, 2007 holds the eruption of April 2007 and the activity before it.[[gvp]]",
+    "By the list’s dates the volcano was erupting on {share} percent of the days from {counted_month_year} to its last update. The longest quiet in that time is the {longest_gap_years} years from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The quiet that ended in January 2026 had lasted about two years and five months, since {prev_end}.[[gvp]][[ipgp0126]]",
+    "The list rates {n_vei0} of the confirmed eruptions VEI 0, {n_vei1} VEI 1 and {n_vei2} VEI 2 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), and gives {n_vei_none} no rating. One stands far above them: an eruption of about {largest_year}, rated VEI {max_vei} with a question mark.[[gvp]]"
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who monitors Piton de la Fournaise?",
+   "paras": [
+    "The Observatoire volcanologique du Piton de la Fournaise (OVPF), part of France’s Institut de physique du globe de Paris, has monitored the volcano since late 1979.[[b1026]] The Smithsonian’s report of March 1998 says it was built after the devastation of the 1977 eruption.[[gvp]]",
+    "It publishes a preliminary bulletin every day and a validated one every month.[[daily]][[b1026]] The prefect of La Réunion decides the alert phase.[[pref0507]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Piton de la Fournaise?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian’s record; the observatory’s bulletins give the same height.[[gvp]][[b1026]]",
+    "The Smithsonian classes it as a shield volcano of {rock}.[[gvp]] The observatory describes a basaltic hot-spot volcano that first erupted about 500,000 years ago.[[b1026]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Piton de la Fournaise’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Piton de la Fournaise has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 2026 eruption in two numbers",
+ "callouts": [
+  {
+   "number": "50.1",
+   "unit": "days",
+   "text": "Of eruptive activity between February 13 and April 12, 2026. Recent eruptions have averaged 20 days.",
+   "source": "Source: OVPF-IPGP, bulletin for April 2026.[[b0426]]"
+  },
+  {
+   "number": "21",
+   "unit": "acres",
+   "text": "Of new shore (8.5 hectares) built where the lava reached the ocean in March 2026.",
+   "source": "Source: OVPF-IPGP, bulletin for April 2026.[[b0426]]"
+  }
+ ],
+ "faq_h": "Piton de la Fournaise: questions and answers",
+ "faq": [
+  [
+   "Is Piton de la Fournaise erupting now?",
+   "No. Its last eruption ended on {last_end}. The observatory’s daily bulletin for November 27, 2026 gives the alert level as Vigilance and records the volcano swelling."
+  ],
+  [
+   "When did Piton de la Fournaise last erupt?",
+   "From {last_span}. Lava crossed the island’s coast road on March 13 and reached the ocean on March 16. A shorter eruption came before it, on January 18 to 20, 2026."
+  ],
+  [
+   "What is the alert level at Piton de la Fournaise?",
+   "Vigilance, in the observatory’s bulletin for November 27, 2026. It is the first of the phases in Réunion’s volcano emergency plan: an eruption is possible within days or weeks. The prefect of the island decides the phase."
+  ],
+  [
+   "How often does Piton de la Fournaise erupt?",
+   "About twice a year on average since 1998, by its observatory. The Smithsonian’s list, which joins eruptions that follow each other closely, has {n_since} since {since_year}."
+  ],
+  [
+   "Is Piton de la Fournaise dangerous?",
+   "Most eruptions stay inside the Enclos Fouqué. Lava left it in 1977, 1986 and 1998; in 1977 it destroyed 33 houses and about 1,000 people were evacuated. In 2026 lava inside the Enclos cut the coast road."
+  ],
+  [
+   "Can you visit Piton de la Fournaise?",
+   "It depends on the alert phase. Under Vigilance the Enclos and the summit are open with restrictions; under Alert 1 and during an eruption they are closed. The prefecture of La Réunion publishes which paths are open."
+  ],
+  [
+   "What happened at Piton de la Fournaise in 2007?",
+   "An eruption in April 2007 sent out about 157 million cubic yards (120 million cubic meters) of lava, which reached the sea, and the Dolomieu crater at the summit collapsed to a depth of about 1,100 ft (340 m)."
+  ],
+  [
+   "How tall is Piton de la Fournaise?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian’s record and the observatory’s bulletins."
+  ],
+  [
+   "Where is Piton de la Fournaise?",
+   "In the southeast of Réunion, a French island in the western Indian Ocean, at {coords}."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Piton de la Fournaise record, eruption list, weekly reports and Bulletin reports of 1977, 1986, 1998 and 2007",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=233020"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "daily",
+   "publisher": "Observatoire volcanologique du Piton de la Fournaise (OVPF), Institut de physique du globe de Paris",
+   "title": "Bulletin préliminaire d’activité du 27-11-2026 (the daily bulletin, replaced every day under the same address; in French)",
+   "url": "https://www.ipgp.fr/volcanoweb/reunion/Bulletin_quotidien/bulletin.html"
+  },
+  {
+   "id": "b1026",
+   "publisher": "Observatoire volcanologique du Piton de la Fournaise (OVPF), Institut de physique du globe de Paris",
+   "title": "Monthly Bulletin, October 2026 (issued November 2, 2026; PDF)",
+   "url": "https://www.ipgp.fr/volcanoweb/reunion/Bulletins-Communiques/2026/Bulletins/OVPF_20261102_bullmensu_en.pdf"
+  },
+  {
+   "id": "b0426",
+   "publisher": "Observatoire volcanologique du Piton de la Fournaise (OVPF), Institut de physique du globe de Paris",
+   "title": "Bulletin mensuel, avril 2026 (issued May 7, 2026; PDF, in French)",
+   "url": "https://www.ipgp.fr/volcanoweb/reunion/Bulletins-Communiques/2026/Bulletins/OVPF_20260507_bullmensu.pdf"
+  },
+  {
+   "id": "pref0507",
+   "publisher": "Préfecture de La Réunion",
+   "title": "Piton de la Fournaise : réouverture partielle de l’enclos (May 7, 2026; in French)",
+   "url": "https://www.reunion.gouv.fr/Actualites/Communiques-de-presse/Piton-de-la-Fournaise-reouverture-partielle-de-l-enclos"
+  },
+  {
+   "id": "ipgp0126",
+   "publisher": "Institut de physique du globe de Paris (IPGP)",
+   "title": "Piton de la Fournaise: an eruption underway on the northern flank of the volcano (January 23, 2026)",
+   "url": "https://www.ipgp.fr/en/news-and-agenda/news/%F0%9F%8C%8B-piton-de-la-fournaise-an-eruption-underway-on-the-northern-flank-of-the-volcano/"
+  },
+  {
+   "id": "ipgp2019",
+   "publisher": "Institut de physique du globe de Paris (IPGP)",
+   "title": "Very long-period and ultra-long-period seismic signals detected before and during the formation of the Dolomieu caldera on Reunion Island in 2007 (June 7, 2019)",
+   "url": "https://www.ipgp.fr/en/news-and-agenda/news/very-long-period-and-ultra-long-period-seismic-signals-detected-before-and-during-the-formation-of-the-dolomieu-caldera-on-reunion-island-in-2007/"
+  },
+  {
+   "id": "ipgp2018",
+   "publisher": "Institut de physique du globe de Paris (IPGP)",
+   "title": "Study of the unstable zones around the Dolomieu crater and assessment of the risks for visitors (October 30, 2018)",
+   "url": "https://www.ipgp.fr/en/news-and-agenda/news/study-of-the-unstable-zones-around-the-dolomieu-crater-and-assessment-of-the-risks-for-visitors/"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**{last_length} and 50.1 days:** the list’s dates for the last eruption span {last_length}; the observatory counts 50.1 days of eruptive activity, leaving out the two pauses.",
+  "**33 houses in 1977:** 12 on April 9 and 21 on April 13, the two counts in the Smithsonian’s report of April 1977.",
+  "**About two years and five months of quiet:** from {prev_end}, the end of the previous eruption on the list, to January 18, 2026.",
+  "**Three depths for the collapse of 2007:** 340 m and “around 300 metres” on two IPGP pages, 350 to 360 m in the Smithsonian’s report of May 2007. The drawing uses 340 m.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to the list’s last update, divided by all the days in that time.",
+  "The Smithsonian’s list has no row for the eruption of January 18 to 20, 2026, so its counts on this page leave that eruption out.",
+  "Feet, miles, acres, cubic feet and cubic yards are converted from the metric figures in the sources and rounded. Times of day are local time on Réunion, four hours ahead of UTC; the observatory’s bulletins give UTC."
+ ],
+ "expect": {
+  "last_end": "April 12, 2026",
+  "last_span": "February 13 to April 12, 2026",
+  "last_start": "February 13",
+  "last_length": "58 days",
+  "last_year": "2026",
+  "prev_start": "July 2",
+  "prev_end": "August 10, 2023",
+  "n_all": "198",
+  "n_unconfirmed_word": "six",
+  "n_since": "66",
+  "since_year": "1948",
+  "counted_from": "February 14, 1948",
+  "counted_month_year": "February 1948",
+  "longest_gap_years": "6",
+  "longest_gap_from_year": "1966",
+  "longest_gap_to_year": "1972",
+  "share": "21",
+  "max_vei": "5",
+  "largest_year": "2765 BCE",
+  "oldest": "2795 BCE",
+  "n_vei0": "84",
+  "n_vei1": "16",
+  "n_vei2": "87",
+  "n_vei_none": "10",
+  "noaa_n": "1",
+  "noaa_n_word": "one",
+  "noaa_deaths": "3",
+  "summit_m": "2,632",
+  "summit_ft": "8,635",
+  "coords": "21.244°S, 55.708°E",
+  "rock": "basalt to picro-basalt"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
