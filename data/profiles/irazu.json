@@ -1,0 +1,312 @@
+{
+ "slug": "irazu",
+ "volcano_number": 345060,
+ "name": "Irazú",
+ "country": "Costa Rica",
+ "title": "Irazú Volcano: Is It Active? Last Eruption, Height, Craters",
+ "description": "Irazú, Costa Rica’s highest volcano: calm in the observatory’s bulletin of November 27, 2026. Its last eruptions, the ash of 1963 to 1965, the crater lake.",
+ "h1": "Irazú Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1723
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "Costa Rica's highest volcano",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Calm, by the observatory’s newest weekly bulletin.** OVSICORI-UNA’s bulletin of November 27, 2026 gives Irazú’s activity level as “Calma” (calm), with stable seismicity and a slight short-term uplift of the ground.[[ovs]] The Smithsonian’s list has no confirmed eruption after {last_year}.[[gvp]]",
+ "lede": "Irazú is the highest volcano in Costa Rica and stands immediately east of the capital, San José. In its last major eruption, from 1963 to 1965, ash reached the capital again and again and mudflows ran into Cartago. The observatory’s bulletin of November 27, 2026 rates it calm. Below: its state now, its last eruptions, the ash years of 1963 to 1965, the deaths on record, the crater lake that comes and goes, the landslides of 2019 and 2020, visiting, its height and every eruption on record.",
+ "answer": "**Irazú is not erupting.** Costa Rica’s volcano observatory, OVSICORI-UNA, gives its activity level as **“Calma” (calm)** in its bulletin of November 27, 2026.[[ovs]] The last confirmed eruption on the Smithsonian’s list is from {last_year}; an explosion on December 8, 1994 is listed as uncertain.[[gvp]] The summit is **{summit_ft} ft ({summit_m} m)** high, the highest of Costa Rica’s volcanoes.[[gvp]][[rsn]]",
+ "timeline": {
+  "from": 1700,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1917.74,
+    "label": "1917"
+   },
+   {
+    "year": 1723.13,
+    "label": "1723"
+   },
+   {
+    "year": 1977.17,
+    "label": "1977"
+   },
+   {
+    "year": 1963.2,
+    "label": "1963"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption; many have only a start date. The marks are 1723, the first well-documented eruption; 1917, the start of the eruptions of 1917 to 1921; 1963, the ash eruption that lasted until 1965; and 1977, the last confirmed one.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "ash to San Jose in 1963-65",
+  "crater": "main crater",
+  "crater_share": 0.1,
+  "caption": "Irazú cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater’s depth is not drawn to scale, because no source read for this page gives it.[[gvp]][[etopo]] The lake in the main crater was about 640 to 690 ft (195 to 210 m) across in 1991 to 1993 and has dried out more than once since.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Irazú volcano?",
+   "map": true,
+   "paras": [
+    "In central [Costa Rica](/volcanoes-in-costa-rica), at {coords} by the Smithsonian’s record, immediately east of the capital, San José.[[gvp]] The national seismic network places it 19 miles (30 km) northeast of the city of Cartago.[[rsn]]",
+    "It is a massive volcano: it covers about 190 square miles (500 square km), and vegetation reaches to within a few hundred yards of its broad summit crater complex.[[gvp]]",
+    "[Turrialba](/volcano/turrialba) stands less than 6 miles (10 km) to the east-northeast.[[gvp]] Irazú is one of {n_country} volcanoes in Costa Rica on the Smithsonian’s list, with [Poás](/volcano/poas), [Arenal](/volcano/arenal) and [Rincón de la Vieja](/volcano/rincon-de-la-vieja).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Irazú volcano erupting now?",
+   "paras": [
+    "No. The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 gives Irazú’s activity level as “Calma”, which means calm: the seismicity was stable, and the ground over the volcano had risen slightly in the short term.[[ovs]] Its gas instrument on the north flank read less than 500 parts per million of carbon dioxide that week.[[ovs]]",
+    "Fumaroles on the north flank stayed above 176°F (80°C) for almost 40 years, by a Smithsonian report that covers 2010 and early 2011; they were at 187°F (86°C) in 2010.[[gvp]]",
+    "The newest reports on the Smithsonian’s page for Irazú date from 2020 and describe landslides, not eruptions.[[gvp]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Irazú last erupt?",
+   "paras": [
+    "The last confirmed eruption on the Smithsonian’s list is a small one of {last_year}, rated VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index); the list gives it a start, March 3, and no end.[[gvp]] The national seismic network records that the crater lake disappeared in 1977 and 1978.[[rsn]]",
+    "The sources disagree about a later event. At 10:48 p.m. on December 8, 1994, an explosion burst from a long-established fumarole on the upper northwest flank. It left an irregular crater 200 to 260 ft (60 to 80 m) across, ash fell at least 14 miles (22 km) to the west, and landslides and mudflows ran down the Río Sucio; forest was destroyed down to 8,200 ft (2,500 m), and nobody was killed, because nobody lived there.[[gvp]]",
+    "The Smithsonian’s list has it as uncertain, and its summary says the event may have been a landslide from the fumarole area; the national seismic network calls it a moderate phreatic eruption, one driven by steam.[[gvp]][[rsn]] The park service adds that the avalanche ran down the Río Sucio past the bridge of the Braulio Carrillo highway.[[sinac]]"
+   ]
+  },
+  {
+   "id": "1963",
+   "h": "What happened in the eruption of 1963 to 1965?",
+   "aside": "callouts",
+   "paras": [
+    "It began on March 13, 1963 with a series of great explosions that threw out ash, blocks and bombs, and it went on, in explosive spells between quiet ones of steam, until February 13, 1965.[[usgs1966]][[gvp]] It produced no lava, only ash and other fragments, like every eruption of Irazú in historical time.[[usgs1966]]",
+    "The ash fell mostly in a band running west from the summit to San José, 15 miles (24 km) away, and beyond. It severely damaged dairy, vegetable and coffee farms and for a while made daily life in the cities under it extremely difficult.[[usgs1966]]",
+    "The climax probably came in December 1963 and January 1964, when magma rose to within 330 ft (100 m) of the vent’s lip. Collapsing walls widened the vent from 660 to 1,720 ft (200 to 525 m).[[usgs1966]]",
+    "Rain then turned the ash into mudflows. Runoff from the ash-covered slopes caused floods, mudflows and landslides, and 46 mudflows swept down the valley of the Río Reventado during the eruption.[[usgs1966]][[gvp]] In December 1963 a large debris flow in that valley destroyed more than 300 homes and killed more than 20 people at Cartago, by a U.S. Geological Survey report; Costa Rica’s seismic network and park service name the place as Taras.[[usgs2001]][[rsn]][[sinac]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Irazú killed?",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Irazú, two of them with deaths: {noaa_deaths} in all.[[noaa]]",
+    "The first, dated March 17, 1963, has 15 deaths, from a study that gives a range of 5 to 15.[[noaa]] The second, dated {worst_date}, has {worst_deaths} deaths and 400 houses destroyed. Its note gathers several counts: more than 20 killed in the mudflows by one account, with other estimates from “only a few” to 30; two people killed and ten injured by a shower of ash and stones on the crater rim in mid-April; and five dead and many wounded in April and August 1964.[[noaa]]",
+    "The third entry is not an eruption, and NOAA says so. At 12:53 p.m. on May 2, 2019 a landslide fell into the crater lake and raised a wave, a seiche, which changed the color of the water.[[noaa]]"
+   ]
+  },
+  {
+   "id": "lake",
+   "h": "Does Irazú have a crater lake?",
+   "paras": [
+    "It comes and goes. The lake in the main crater disappeared in 1977 and 1978 and was empty in April 1990.[[rsn]][[gvp]] In 1991 to 1993 it was about 640 to 690 ft (195 to 210 m) across and at most 46 to 52 ft (14 to 16 m) deep, with an acidity between pH 2.8 and 5.6.[[gvp]]",
+    "It dried out again from May to August 2010, long enough for plants to grow on the crater floor, and water returned that November, turquoise to blue.[[gvp]] On April 21, 2020 the observatory’s scientists confirmed that the lake was gone again.[[gvp]] No source read for this page says whether the crater holds water today.",
+    "East of the main crater lies the inactive Diego de la Haya crater, which carries the name of the governor of Cartago who documented the eruption of 1723. South of both, a flat volcanic terrace called Playa Hermosa separates them from the remains of an older caldera rim.[[rsn]][[sinac]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Irazú volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow OVSICORI-UNA and Costa Rica’s national emergency commission, the CNE.[[ovs]]",
+   "paras": [
+    "The national seismic network lists the hazards: lahars and ashfall toward the Central Valley, landslides mainly toward the Caribbean side and the southwest flank, and the possible opening of new craters.[[rsn]]",
+    "The newest events on record are landslides. In 2020 the observatory measured ground moving 0.75 mile (1.2 km) southwest of the crater rim, in a high area used for radio and television antennas: by August 24 it was moving at about 66 ft (20 m) a year horizontally and 82 ft (25 m) a year vertically, and on the morning of August 26 a large block collapsed to the northwest into the Río Sucio drainage.[[gvp]] On November 4, 2020 a significant landslide on the west side came with a lahar.[[gvp]]",
+    "The observatory’s bulletin carries a general warning that active volcanoes can produce eruptions, landslides and lahars suddenly.[[ovs]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you visit Irazú volcano?",
+   "note": "Opening can change with the weather or the volcano. The park service announces temporary closures through its own channels.[[sinacres]]",
+   "paras": [
+    "Irazú Volcano National Park was created in 1955 and covers about 4,900 acres (2,000 hectares).[[sinac]]",
+    "Entrance tickets for its two sectors, the crater sector and the Prusia sector, are sold through the park service’s online reservation system, for a time slot the visitor has to keep.[[sinacres]] The system’s page says parks stay open on legal holidays unless weather, infrastructure or another risk affects safety, that there is no refund for bad weather, and that a visit lost to an emergency closure can be rescheduled.[[sinacres]]",
+    "The pages read for this article give no hours or prices and no opening status for today.",
+    "The name comes from Iztarú, an Indigenous village that stood on the volcano; the park service gives its meaning as hill of tremor and thunder.[[sinac]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Irazú erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first on February 16, 1723, and {n_rc_word} dated by radiocarbon.[[gvp]] It rates {n_vei3} of them VEI 3, {n_vei2} VEI 2 and one VEI 1; four of the VEI 2 ratings carry a question mark.[[gvp]]",
+    "Its pauses have been long before. No eruption on the list falls between 1886 and 1917, or between 1940 and 1963; the present one has lasted since {last_year}.[[gvp]]",
+    "The eruptions the national seismic network names as its strongest are those of 1723, 1917 to 1921, 1928, 1930, 1933, 1939 to 1940 and 1963 to 1965.[[rsn]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Irazú volcano, and what type is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)** above sea level; Costa Rica’s national seismic network gives 11,260 ft (3,432 m) and calls Irazú the highest volcano in the country.[[gvp]][[rsn]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]] By the network’s figures the volcano rises 6,200 ft (1,900 m) above the valley of Cartago and 9,800 ft (3,000 m) above its Caribbean side.[[rsn]]",
+    "The Smithsonian classes Irazú as a [stratovolcano](/types-of-volcanoes) of {rock}; the seismic network calls it a complex volcanic shield.[[gvp]][[rsn]] At least 10 smaller cones stand on its south flank. No lava is known to have flowed since the Cervantes flows from south-flank vents about 14,000 years ago: every known eruption since has been explosive.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Irazú’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Irazú has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, the explosion of 1994 among them, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "1963 to 1965 in two numbers",
+ "callouts": [
+  {
+   "number": "15",
+   "unit": "miles",
+   "text": "How far west the band of ash reached: to San José (24 km) and beyond.",
+   "source": "Source: U.S. Geological Survey, record of the 1966 article.[[usgs1966]]"
+  },
+  {
+   "number": "46",
+   "unit": "mudflows",
+   "text": "Swept down the valley of the Río Reventado during the eruption.",
+   "source": "Source: Smithsonian, Bulletin report on Irazú.[[gvp]]"
+  }
+ ],
+ "faq_h": "Irazú volcano questions and answers",
+ "faq": [
+  [
+   "Is Irazú volcano erupting now?",
+   "No. The observatory’s bulletin of November 27, 2026 gives its activity level as “Calma” (calm)."
+  ],
+  [
+   "Is Irazú volcano active?",
+   "It is watched as an active volcano: the observatory reports on it every week, and fumaroles on its north flank were at 187°F (86°C) in 2010. Its last confirmed eruption on the Smithsonian’s list is from {last_year}."
+  ],
+  [
+   "When did Irazú last erupt?",
+   "The last confirmed eruption on the Smithsonian’s list began on March 3, {last_year}. An explosion on December 8, 1994 is listed as uncertain and may have been a landslide."
+  ],
+  [
+   "How tall is Irazú volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian; Costa Rica’s national seismic network gives 11,260 ft (3,432 m) and calls it the highest volcano in the country."
+  ],
+  [
+   "What happened at Irazú in 1963?",
+   "It erupted ash from March 13, 1963 to February 13, 1965. The ash fell west as far as San José and beyond, and in December 1963 a debris flow destroyed more than 300 homes and killed more than 20 people at Cartago."
+  ],
+  [
+   "How many people died in Irazú’s eruptions?",
+   "NOAA’s database counts {noaa_deaths} deaths in two entries for 1963. Its notes give differing counts for the mudflows, from a few people to 30."
+  ],
+  [
+   "Does Irazú have a crater lake?",
+   "At times. It was dry from May to August 2010, refilled that November and was confirmed gone again on April 21, 2020. No source read for this page says whether it holds water today."
+  ],
+  [
+   "Do you need tickets for Irazú Volcano National Park?",
+   "Entrance tickets for both sectors of the park are sold through the park service’s online reservation system, for a set time slot."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Irazú record, eruption list, Bulletin reports and reports of 2020",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=345060"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "ovs",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "rsn",
+   "publisher": "Red Sismológica Nacional (RSN), Universidad de Costa Rica",
+   "title": "Irazú (profile, updated June 14, 2017; in Spanish)",
+   "url": "https://rsn.ucr.ac.cr/index.php/component/content/article/irazu?catid=22"
+  },
+  {
+   "id": "usgs1966",
+   "publisher": "U.S. Geological Survey",
+   "title": "Publications Warehouse record: The 1963–65 eruption of Irazú volcano, Costa Rica (the period of March 1963 to October 1964), Bulletin Volcanologique, 1966, doi:10.1007/BF02597194",
+   "url": "https://pubs.usgs.gov/publication/70035198"
+  },
+  {
+   "id": "usgs2001",
+   "publisher": "U.S. Geological Survey",
+   "title": "Open-File Report 01-0276: Socioeconomic and environmental impacts of landslides in the Western Hemisphere",
+   "url": "https://pubs.usgs.gov/of/2001/ofr-01-0276/"
+  },
+  {
+   "id": "sinac",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Irazú Volcano National Park (undated; read November 29, 2026)",
+   "url": "https://www.sinac.go.cr/EN-US/ac/accvc/pnvi/Pages/default.aspx"
+  },
+  {
+   "id": "sinacres",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Online reservation and payment system: frequently asked questions (undated; read November 29, 2026)",
+   "url": "https://serviciosenlinea.sinac.go.cr/?indice=0"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the last confirmed eruption on the Smithsonian’s list, in {last_year}, to today. The list gives that eruption no end date.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, acres, square miles and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_year": "1977",
+  "last_vei": "1",
+  "n_all": "24",
+  "n_since": "19",
+  "since_year": "1723",
+  "n_written": "19",
+  "n_rc": "5",
+  "n_unconfirmed": "7",
+  "n_vei1": "1",
+  "n_vei2": "15",
+  "n_vei3": "8",
+  "n_vei_marked": "4",
+  "max_vei": "3",
+  "oldest": "640 BCE",
+  "noaa_n": "3",
+  "noaa_deaths": "55",
+  "noaa_fatal_count": "2",
+  "noaa_described_count": "0",
+  "worst_deaths": "40",
+  "worst_date": "December 10, 1963",
+  "summit_m": "3,436",
+  "summit_ft": "11,273",
+  "ground_m": "1,300",
+  "rise_m": "2,150",
+  "coords": "9.979°N, 83.852°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "10"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}

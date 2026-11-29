@@ -103,6 +103,7 @@
     "This page cannot say whether the park is open today. The park service closed Poás Volcano National Park on March 25, 2025, and the Smithsonian’s report for June 18 to 24, 2025 says it remained closed.[[gvp]]",
     "Costa Rica’s national emergency commission, the CNE, had an alert on the park and the neighboring district of Toro Amarillo: orange in early April 2025, yellow from June 18, then green, and lifted on July 23, 2025.[[gvp]] The reports read for this page do not say whether or when the park reopened after that.",
     "The park service’s English page for Poás gives no hours, prices or opening status. It lists the services on site (secure parking, sanitary facilities, non-potable water, first aid) and marks the Botos lagoon “(Currently closed)”, without a date.[[sinac]]",
+    "Entrance tickets for Poás are sold through the park service’s online reservation system, for a time slot the visitor has to keep. The system’s page says a visit lost to an emergency closure can be rescheduled, and that temporary closures are announced through the park service’s own channels.[[sinacres]]",
     "The park has closed for an eruption before: in 2017 it closed on April 9, twelve days after the first explosion.[[rsn]]"
    ]
   },
@@ -246,6 +247,12 @@
    "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
    "title": "Poás Volcano National Park (undated; read November 29, 2026)",
    "url": "https://www.sinac.go.cr/en-us/ac/accvc/pnvp/pages/default.aspx"
+  },
+  {
+   "id": "sinacres",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Online reservation and payment system: frequently asked questions (undated; read November 29, 2026)",
+   "url": "https://serviciosenlinea.sinac.go.cr/?indice=0"
   },
   {
    "id": "noaa",
