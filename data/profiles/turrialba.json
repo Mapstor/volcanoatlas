@@ -1,0 +1,312 @@
+{
+ "slug": "turrialba",
+ "volcano_number": 345070,
+ "name": "Turrialba",
+ "country": "Costa Rica",
+ "title": "Turrialba Volcano: Erupting Now? Last Eruption, Park, Height",
+ "description": "Turrialba in Costa Rica: its state in the observatory’s bulletin of November 27, 2026, the eruptions of 2010 to 2022, the ash of 2015 and 2016, the park.",
+ "h1": "Turrialba Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1853
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "Costa Rica's second highest volcano",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**At “Advertencia” (warning), with no eruption mentioned.** The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 gives Turrialba that activity level, with stable seismicity and an average of 102 metric tons of sulfur dioxide a day, and mentions no eruption.[[ovs]] The last eruption on the Smithsonian’s list is a brief ash emission on {last_end}.[[gvp]]",
+ "lede": "Turrialba is the easternmost of Costa Rica’s volcanoes and the second highest. It erupted in January 2010 after a pause of more than {longest_gap_years} years, and in 2015 and 2016 its ash closed Juan Santamaría International Airport. The last eruption on the Smithsonian’s list is a brief ash emission in July 2022; the reports read since then describe small collapses inside the crater. Below: its state now, its last eruption, the eruptions of 2010 to 2019, the dangers, visiting, how often it erupts, its height and every eruption on record.",
+ "answer": "**Turrialba is not erupting.** The last eruption on the Smithsonian’s list is a brief ash emission on **{last_end}**.[[gvp]] Costa Rica’s volcano observatory, OVSICORI-UNA, gives its activity level as “Advertencia” (warning) in its bulletin of November 27, 2026 and mentions no eruption.[[ovs]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1840,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1853.5,
+    "label": "1853"
+   },
+   {
+    "year": 1866.04,
+    "label": "1866"
+   },
+   {
+    "year": 2022.54,
+    "label": "2022"
+   },
+   {
+    "year": 2010.01,
+    "label": "2010"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1853, the first eruption in written reports; 1866, the last eruption before the long pause; 2010, the first after it; and 2022, the last on the list.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "three craters at the top",
+  "crater": "West Crater",
+  "crater_share": 0.1,
+  "caption": "Turrialba cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater’s depth is not drawn to scale, because no source read for this page gives it.[[gvp]][[etopo]] Three craters sit at the southwest end of a summit depression about 0.5 by 1.4 miles (800 by 2,200 m) that is open to the northeast; most of the eruptions since 2010 came from the West Crater.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Turrialba volcano?",
+   "map": true,
+   "paras": [
+    "In central [Costa Rica](/volcanoes-in-costa-rica), at {coords} by the Smithsonian’s record. It is the easternmost of the country’s young volcanoes and stands across a broad saddle northeast of [Irazú](/volcano/irazu), overlooking the city of Cartago.[[gvp]]",
+    "The national seismic network places it 15 miles (24 km) northwest of the city of Turrialba and notes that it shares its base with Irazú.[[rsn]] The volcano covers about 190 square miles (500 square km).[[gvp]]",
+    "Turrialba is one of {n_country} volcanoes in Costa Rica on the Smithsonian’s list, with [Poás](/volcano/poas), [Arenal](/volcano/arenal) and [Rincón de la Vieja](/volcano/rincon-de-la-vieja).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Turrialba volcano erupting now?",
+   "paras": [
+    "No eruption is reported. The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 gives Turrialba’s activity level as “Advertencia”, which means warning, and does not explain the scale. It describes stable seismicity, an average of 102 metric tons of sulfur dioxide a day, about the same as the week before, and a slow contraction of the ground around the crater.[[ovs]]",
+    "The newest Smithsonian reports read for this page date from 2025 and describe collapses, not eruptions. On August 21, 2025 three small landslides came off the inner walls of the West Crater, and the first raised a small plume of ash and gas. On March 3, 2025 a collapse of 15 seconds raised a plume 330 ft (100 m) high; the report first called it an ash eruption and then corrected itself.[[gvp]]",
+    "Fumaroles at the bottom of the West Crater measured at least 235°F (113°C) in a Smithsonian report of September 2022.[[gvp]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Turrialba last erupt?",
+   "paras": [
+    "On {last_end}, by the Smithsonian’s list. At 7:49 that morning a brief ash emission rose 660 ft (200 m) above the crater and drifted southwest, and a little ash fell in Irazú Volcano National Park.[[w220713]] The list rates it VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]",
+    "The eruption before it ran from {prev_start} to {prev_end}.[[gvp]] Its highest plume in the reports read came at 9:32 p.m. on January 17, 2022: a plume of ash and gas rose about 0.6 mile (1 km) above the crater, and ash and a smell of sulfur were reported in Coronado, Tres Ríos, Alajuela and Santa Ana.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2010",
+   "h": "What happened in the eruptions of 2010 to 2019?",
+   "aside": "callouts",
+   "paras": [
+    "Gas damage came before any ash. From the middle of 2007 the gas burned vegetation and killed trees on the northwest, west and southwest flanks, by 2009 as far as 2.2 to 2.5 miles (3.5 to 4 km) from the crater, and the fumaroles heated from 280°F (138°C) in July 2007 to 536°F (280°C) that December. Access to the national park was closed on September 30, 2008, and the last settlers of the affected area moved away in September 2009.[[gvp]]",
+    "The first eruption began at 2 p.m. on January 5, 2010. Driven by steam, it opened a vent on the inner wall of the southwest crater and threw out ash for more than 22 hours; fine ash reached the east of San José, about 19 miles (30 km) away, and about 60 people left the nearby farms.[[gvp]] A second vent opened on January 12, 2012, and more ash followed on May 21, 2013.[[gvp]]",
+    "At 11:10 p.m. on October 29, 2014 an eruption that mixed water and magma lasted about 25 minutes. Its ash cloud reached 19,000 ft (5.8 km) above sea level and fell on many towns of the Central Valley, parts of San José among them; eleven people were evacuated from Santa Cruz de Turrialba, and the wall between the West and Central craters was destroyed. The Smithsonian’s report notes that magma had not reached the surface since the eruption of 1866.[[gvp]]",
+    "On March 12, 2015 an explosion rose 1.6 miles (2.5 km), ash fell on the capital’s metropolitan area, and Juan Santamaría International Airport closed until the evening of March 13.[[rsn]][[gvp]] The park service counts three large eruptions that day and the first magma to come out.[[sinac]]",
+    "The highest columns came in 2016. From April 30 to May 27 the eruptions affected crops, livestock, electricity and drinking water on the south flank; on May 20 a collapsing column sent pyroclastic flows as far as La Silva and La Picada, and on May 24 ash rose 2.2 miles (3.5 km) above the crater.[[rsn]][[gvp]] On September 19 the columns reached 2.5 miles (4 km); by news reports the Smithsonian cites, flights were canceled and the airport stayed closed through the next morning.[[rsn]][[gvp]] Ash that year reached Puntarenas and San Isidro de El General, more than 50 miles (80 km) away.[[rsn]]",
+    "The Smithsonian’s list ends that eruption on October 28, 2019.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Turrialba volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow OVSICORI-UNA and Costa Rica’s national emergency commission, the CNE.[[ovs]]",
+   "paras": [
+    "The national seismic network names falling ash and rock near the craters and acid rain as the main hazards, and says larger eruptions would drop ash mainly toward the Central Valley. It also lists earthquakes, landslides, directed explosions, lahars and lava flows, and estimates that about 2,145,000 people could be affected to some degree by an eruption of the Strombolian to Vulcanian kind.[[rsn]]",
+    "Mudflows ran down the Paredes gully in November 2014, in October 2015 and twice in late 2016; the largest reached the Toro Amarillo and Sucio rivers.[[rsn]] The eruptions of 1864 to 1866 produced ash and pyroclastic surges.[[gvp]]",
+    "NOAA’s database of significant eruptions has no entry for Turrialba, and none of the sources read for this page reports a death.[[noaa]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you visit Turrialba volcano?",
+   "note": "Opening can change with the volcano and the weather. Nothing on this page replaces the park service’s own notice.[[ict]]",
+   "paras": [
+    "Only with a guide, by the tourism board’s account. Costa Rica’s tourism board says guided tours are required and must be booked in advance, gives the hours as 5 to 10 a.m. in the dry season and 6 to 10 a.m. in the green season, and lists the entrance fee as ₡1,000 for local adults and US$12 for nonresident adults. It warns that the park may be closed for landslides and other hazards, and that hiking to the summit is prohibited.[[ict]] Its page carries no date.",
+    "It calls Turrialba the least accessible of the country’s major volcanoes, reached only by vehicle or a hard hike on rough trails.[[ict]]",
+    "The park was closed for years. Access was closed on September 30, 2008 because toxic gas was blowing toward the visitor area, and the park closed again with the eruptions of 2011, 2012 and 2014.[[gvp]] A release of the tourism institute, which carries no date of its own, announces a reopening on a December 4, after eight years of closure that began when activity increased in 2012: by an alternate route through Finca Montecalas, with a remodeled gate and visitor booth and with railings at the lookout and in seven protection areas.[[ictnews]]",
+    "Turrialba is not among the parks whose tickets are sold through the park service’s online reservation system; for parks outside it, the system’s page says tickets are sold at the park’s booth and paid by card.[[sinacres]] The park dates from 1955 and covers about 3,100 acres (1,256 hectares) around the active crater.[[sinac]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Turrialba erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] The largest is one of about 40 CE, dated by radiocarbon and rated VEI {max_vei}; two are rated VEI 3, the eruption of 1866 and the one of 2015 to 2019.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years Turrialba was erupting on about {share} percent of the days, and one pause, from {longest_gap_from_year} to {longest_gap_to_year}, lasted more than {longest_gap_years} years.[[gvp]]",
+    "The eruptions of 1864 to 1866 were of several kinds, from Strombolian and Vulcanian to steam-driven, and their products fell in six provinces, across at least 40 cantons.[[rsn]] The Smithsonian counts five major explosive eruptions in the past 3,500 years.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Turrialba volcano, and what type is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)** above sea level, and the national seismic network gives about the same.[[gvp]][[rsn]] Costa Rica’s tourism board calls it the second highest volcano in the country.[[ict]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it; the seismic network puts the height of the edifice at 6,200 ft (1,900 m).[[etopo]][[rsn]]",
+    "Turrialba is a [stratovolcano](/types-of-volcanoes); the Smithsonian lists its rock as {rock}.[[gvp]] Its summit is a depression about 0.5 by 1.4 miles (800 by 2,200 m), open to the northeast, with three well-defined craters at its southwest end and two pyroclastic cones on the southwest flank.[[gvp]] The seismic network reads the summit as the scar of a volcanic avalanche.[[rsn]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Turrialba’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Turrialba has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first in 1853, {n_rc_word} dated by radiocarbon and {n_tephra_word} by ash layers; the oldest is from about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "2016 and 1866 in two numbers",
+ "callouts": [
+  {
+   "number": "2.5",
+   "unit": "miles",
+   "text": "Height of the ash columns of September 19, 2016 above the crater (4 km).",
+   "source": "Source: Costa Rica’s national seismic network, profile of Turrialba.[[rsn]]"
+  },
+  {
+   "number": "40",
+   "unit": "cantons",
+   "text": "Reached by the ash and rock of 1864 to 1866, at the least, in six provinces.",
+   "source": "Source: Costa Rica’s national seismic network, profile of Turrialba.[[rsn]]"
+  }
+ ],
+ "faq_h": "Turrialba volcano questions and answers",
+ "faq": [
+  [
+   "Is Turrialba volcano erupting now?",
+   "No eruption is reported. The observatory’s bulletin of November 27, 2026 gives its activity level as “Advertencia” (warning) and mentions no eruption."
+  ],
+  [
+   "When did Turrialba last erupt?",
+   "On {last_end}, by the Smithsonian’s list: a brief ash emission that rose 660 ft (200 m) above the crater."
+  ],
+  [
+   "What is the alert level of Turrialba?",
+   "“Advertencia” (warning) in OVSICORI-UNA’s bulletin of November 27, 2026. The bulletin does not explain the scale."
+  ],
+  [
+   "Can you visit Turrialba volcano?",
+   "Costa Rica’s tourism board says guided tours are required and must be booked in advance, with visits from 5 or 6 a.m. to 10 a.m.; its page carries no date and warns that the park may be closed for landslides and other hazards."
+  ],
+  [
+   "How tall is Turrialba volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. The tourism board calls it the second highest volcano in Costa Rica."
+  ],
+  [
+   "Why did Turrialba close the airport?",
+   "Its ash fell on the capital’s metropolitan area. Juan Santamaría International Airport closed on March 12, 2015 until the evening of March 13, and again on September 19, 2016 through the next morning."
+  ],
+  [
+   "How long was Turrialba quiet before 2010?",
+   "More than {longest_gap_years} years, by the Smithsonian’s list: from the eruption of {longest_gap_from_year} to January {longest_gap_to_year}."
+  ],
+  [
+   "Has Turrialba volcano killed anyone?",
+   "NOAA’s database of significant eruptions has no entry for Turrialba, and none of the sources read for this page reports a death."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Turrialba record, eruption list, weekly reports to August 2025 and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=345070"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "w220713",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report for July 13 to 19, 2022: Turrialba",
+   "url": "https://volcano.si.edu/reports_weekly.cfm?weekstart=20220713"
+  },
+  {
+   "id": "ovs",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "rsn",
+   "publisher": "Red Sismológica Nacional (RSN), Universidad de Costa Rica",
+   "title": "Turrialba (profile, updated March 17, 2018; in Spanish)",
+   "url": "https://rsn.ucr.ac.cr/index.php/component/content/article/turrialba?catid=20"
+  },
+  {
+   "id": "ict",
+   "publisher": "Instituto Costarricense de Turismo (ICT)",
+   "title": "Volcanoes in Costa Rica (Visit Costa Rica; undated; read November 29, 2026)",
+   "url": "https://www.visitcostarica.com/things-to-do/volcanoes"
+  },
+  {
+   "id": "ictnews",
+   "publisher": "Instituto Costarricense de Turismo (ICT)",
+   "title": "Parque Nacional Volcán Turrialba reabrirá tras 8 años de cierre (news release, in Spanish; no date of publication)",
+   "url": "https://www.ict.go.cr/es/noticias-principales/1811-parque-nacional-volc%C3%A1n-turrialba-reabrir%C3%A1-tras-8-a%C3%B1os-de-cierre.html"
+  },
+  {
+   "id": "sinac",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Turrialba Volcano National Park (undated; read November 29, 2026)",
+   "url": "https://www.sinac.go.cr/EN-US/ac/accvc/tvnp/Pages/default.aspx"
+  },
+  {
+   "id": "sinacres",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Online reservation and payment system: frequently asked questions (undated; read November 29, 2026)",
+   "url": "https://serviciosenlinea.sinac.go.cr/?indice=0"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, acres, square miles and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "July 17, 2022",
+  "last_year": "2022",
+  "last_vei": "1",
+  "prev_start": "November 3, 2021",
+  "prev_end": "February 28, 2022",
+  "n_all": "21",
+  "n_since": "14",
+  "since_year": "1853",
+  "n_written": "14",
+  "n_rc": "6",
+  "n_tephra": "1",
+  "n_unconfirmed": "4",
+  "n_vei3": "2",
+  "n_vei4": "1",
+  "max_vei": "4",
+  "largest_year": "40",
+  "oldest": "7260 BCE",
+  "long1_span": "2015 to 2019",
+  "counted_from": "August 17, 1864",
+  "counted_month_year": "August 1864",
+  "span_years": "158",
+  "share": "4",
+  "longest_gap_years": "143",
+  "longest_gap_from_year": "1866",
+  "longest_gap_to_year": "2010",
+  "noaa_n": "0",
+  "summit_m": "3,340",
+  "summit_ft": "10,958",
+  "ground_m": "850",
+  "rise_m": "2,500",
+  "coords": "10.025°N, 83.767°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "10"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}

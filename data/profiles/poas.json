@@ -100,8 +100,9 @@
    "h": "Can you visit Poás volcano?",
    "note": "A park’s opening can change from one week to the next during an eruption. Check the park service’s own notice before you go.[[sinac]]",
    "paras": [
-    "This page cannot say whether the park is open today. The park service closed Poás Volcano National Park on March 25, 2025, and the Smithsonian’s report for June 18 to 24, 2025 says it remained closed.[[gvp]]",
-    "Costa Rica’s national emergency commission, the CNE, had an alert on the park and the neighboring district of Toro Amarillo: orange in early April 2025, yellow from June 18, then green, and lifted on July 23, 2025.[[gvp]] The reports read for this page do not say whether or when the park reopened after that.",
+    "Costa Rica’s tourism board describes the park as open daily from 8 a.m. to 4 p.m., with advance reservations required, a limit on how many visitors may be at the crater at one time and a strict 20-minute maximum there. It tells visitors to wear safety helmets on the trail to the main crater overlook and to watch for closures, Botos Lagoon and certain paths among them.[[ict]] Its page carries no date, so it cannot settle whether the park is open on a given day.",
+    "The park service closed Poás Volcano National Park on March 25, 2025, during the eruption, and the Smithsonian’s report for June 18 to 24, 2025 says it remained closed.[[gvp]]",
+    "Costa Rica’s national emergency commission, the CNE, had an alert on the park and the neighboring district of Toro Amarillo: orange in early April 2025, yellow from June 18, then green, and lifted on July 23, 2025.[[gvp]] No dated source read for this page gives the day the park reopened.",
     "The park service’s English page for Poás gives no hours, prices or opening status. It lists the services on site (secure parking, sanitary facilities, non-potable water, first aid) and marks the Botos lagoon “(Currently closed)”, without a date.[[sinac]]",
     "Entrance tickets for Poás are sold through the park service’s online reservation system, for a time slot the visitor has to keep. The system’s page says a visit lost to an emergency closure can be rescheduled, and that temporary closures are announced through the park service’s own channels.[[sinacres]]",
     "The park has closed for an eruption before: in 2017 it closed on April 9, twelve days after the first explosion.[[rsn]]"
@@ -186,7 +187,7 @@
   ],
   [
    "Is Poás Volcano National Park open?",
-   "This page cannot say. The park service closed it on March 25, 2025. The emergency commission lifted its alert for the park on July 23, 2025, and the reports read for this page do not say whether it reopened. Check the park service’s own notice."
+   "Costa Rica’s tourism board describes it as open daily from 8 a.m. to 4 p.m., with advance reservations and a 20-minute limit at the crater; its page carries no date. The park service closed the park on March 25, 2025 for the eruption, and no dated source read for this page gives the day it reopened. Check the park service’s own notice."
   ],
   [
    "How tall is Poás volcano?",
@@ -253,6 +254,12 @@
    "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
    "title": "Online reservation and payment system: frequently asked questions (undated; read November 29, 2026)",
    "url": "https://serviciosenlinea.sinac.go.cr/?indice=0"
+  },
+  {
+   "id": "ict",
+   "publisher": "Instituto Costarricense de Turismo (ICT)",
+   "title": "Volcanoes in Costa Rica (Visit Costa Rica; undated; read November 29, 2026)",
+   "url": "https://www.visitcostarica.com/things-to-do/volcanoes"
   },
   {
    "id": "noaa",
