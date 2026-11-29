@@ -1,0 +1,310 @@
+{
+ "slug": "santa-ana",
+ "volcano_number": 343020,
+ "name": "Santa Ana",
+ "country": "El Salvador",
+ "title": "Santa Ana Volcano (Ilamatepec): Hike, Crater Lake, Eruptions",
+ "description": "Santa Ana (Ilamatepec) is El Salvador’s tallest volcano: its state in November 2026, hike hours and fees, the acid crater lake and the eruption of 2005.",
+ "h1": "Santa Ana Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1521
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "El Salvador's tallest volcano",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list.** The page of special reports of El Salvador’s environment ministry (MARN), read on {read_date}, had none on Santa Ana: its newest, of August 22, 2023, is about San Miguel and describes the country’s other main active volcanoes as normal.[[marn]] The tourism site El Salvador Travel lists ascents to the crater every day, in hours it last changed on November 1, 2026.[[hours]]",
+ "lede": "Santa Ana, also called Ilamatepec, is the tallest volcano in El Salvador. An acid lake lies at the bottom of its crater, and ascents to the rim leave every day. It last erupted on October 1, 2005: blocks a yard across fell more than a mile from the crater, and two people died on its northeast flank, possibly in landslides caused by heavy rain. It is not erupting now. Below: its state now, the hike with its hours and fees, the eruption of 2005, its hazards, its height and every eruption on record.",
+ "answer": "**Santa Ana, also called Ilamatepec, is not erupting.** The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] The newest special report of El Salvador’s environment ministry, of August 22, 2023, describes the country’s volcanoes other than San Miguel as normal.[[marn]] The summit is **{summit_ft} ft ({summit_m} m)** high, the highest of the country’s volcanoes.[[gvp]][[nasa2026]]",
+ "timeline": {
+  "from": 1500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1722.2,
+    "label": "1722"
+   },
+   {
+    "year": 1904.04,
+    "label": "1904"
+   },
+   {
+    "year": 1521.5,
+    "label": "1521"
+   },
+   {
+    "year": 2005.6,
+    "label": "2005"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; most have only a start date. The marks are the first eruption on the list, 1521; 1722, when the San Marcelino cone on the southeast flank sent lava 8 miles (13 km) east; 1904; and 2005, the last.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "also called Ilamatepec",
+  "crater": "acid crater lake",
+  "crater_share": 0.14,
+  "caption": "Santa Ana cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater’s depth is not drawn to scale, because no source read for this page gives it.[[gvp]][[etopo]] The crater is about 0.9 mile (1.5 km) wide, and the lake at its bottom is 43 to 89 ft (13 to 27 m) deep, depending on the season.[[snetmap]]"
+ },
+ "map_zoom": 10,
+ "map_label": "above",
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Santa Ana volcano?",
+   "map": true,
+   "paras": [
+    "In western [El Salvador](/volcanoes-in-el-salvador), in the departments of Santa Ana and Sonsonate.[[marnmon]] SNET, El Salvador’s service for territorial studies, places it about 9 miles (15 km) southeast of the city of Santa Ana, and NASA about 40 miles (65 km) west of San Salvador.[[snetmap]][[nasa2005]] The Smithsonian gives the summit as {coords}.[[gvp]]",
+    "The volcano stands at the western edge of the Coatepeque caldera, whose lake lies at the foot of its east flank.[[gvp]][[nasa2026]] Two other volcanoes rise on its south side: Cerro Verde, about 1.2 miles (2 km) south of the crater, and [Izalco](/volcano/izalco).[[gvp]][[snetmap]]",
+    "Santa Ana is one of {n_country} volcanoes in El Salvador on the Smithsonian’s Holocene list; [San Miguel](/volcano/san-miguel), in the east, is the one MARN calls the most active.[[gvp]][[marn]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Santa Ana volcano erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from **{last_span}**; the question mark the list puts on that end date is printed here as “date uncertain”.[[gvp]]",
+    "The activity took months to fade. The Smithsonian’s last weekly report on Santa Ana, for March 24 to 31, 2006, found it down to low levels after four months of moderate activity, with steam rising about 660 ft (200 m) and 500 to 1,000 tons of sulfur dioxide a day; the alert was still red within 3 miles (5 km).[[gvp]] The last item on its page is a visit to the crater in June and July 2007, when the lake measured up to 135.5°F (57.5°C) at its north shore.[[gvp]]",
+    "El Salvador’s environment ministry, MARN, writes a special report when a volcano’s activity rises. Its page of special reports, read on {read_date}, had none on Santa Ana; the newest, of August 22, 2023, is about San Miguel and says the measurements at the country’s other main active volcanoes were normal.[[marn]] MARN’s monitoring page still gives October 1, 2005 as Santa Ana’s last eruption, but it carries no date of its own.[[marnmon]]",
+    "The tourism site El Salvador Travel lists ascents to the crater every day, in a table of hours it last changed on November 1, 2026.[[hours]]"
+   ]
+  },
+  {
+   "id": "hike",
+   "h": "Can you hike Santa Ana volcano?",
+   "note": "Hours and prices change. They are given here as the tourism site showed them on the day it was read, and nothing on this page replaces the rules at the park gate.[[travel]]",
+   "paras": [
+    "Yes. The tourism site El Salvador Travel describes the climb as one that suits intermediate hikers, in weather that can change.[[travel]] The views it promises from the top are the hills around and the turquoise water of Lake Coatepeque.[[travel]]",
+    "Its table of hours, last changed on November 1, 2026, lists ascents from the San Blas entrance of Los Volcanes National Park every day from 7:30 to 11:30 a.m., and sunrise ascents on Saturdays and Sundays from 4:00 to 5:00 a.m.[[hours]] Its page on Cerro Verde park gives a Santa Ana hike leaving from there at 8:30 a.m., with limited space.[[cerroverde]]",
+    "The entrance costs $1.50 for Salvadorans and $3.00 for foreigners; children under 6 and adults over 60 enter free. The site tells hikers to bring comfortable clothing, water, sunglasses, sunblock, a hat and good hiking shoes.[[travel]] The pages read for this article do not say how long the climb takes or whether a guide is required.",
+    "The lake at the bottom of the crater is acid. Scientists who sampled it from a small boat in January 2000 measured an acidity of about pH 1, a diameter of about 660 ft (200 m) and a greatest depth of 89 ft (27 m); its water was 66°F (18.9°C) that month and 86°F (30°C) six months later.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2005",
+   "h": "What happened in the eruption of October 1, 2005?",
+   "aside": "callouts",
+   "paras": [
+    "Gas had poured from the crater since June 2004, an ash emission came on June 16, 2005, and from July 27 the gas increased and the alert stood at yellow. In late August plumes rose 1,600 to 3,300 ft (500 to 1,000 m), glowing rocks were seen among the fumaroles, and access to the crater was restricted.[[gvp]]",
+    "At 8:05 a.m. on October 1 the volcano erupted suddenly; between 8:20 and 8:40 a seismic station recorded up to 30 times the normal energy.[[snet2006]] The column rose about 6 miles (10 km) above the volcano, and the Washington ash advisory center saw ash by satellite at about 46,000 ft (14 km).[[gvp]] Blocks up to 3 ft (1 m) across fell as far as 1.2 miles (2 km) south of the crater and left craters in the road to Cerro Verde.[[gvp]][[snet2006]]",
+    "Ash fell on Los Naranjos, Nahuizalco, Juayúa and Ahuachapán, and as far as La Hachadura, about 25 miles (40 km) west on the Guatemalan border.[[gvp]] Near the crater the deposits were up to 3 ft (1 m) thick, and the heat burned most of the vegetation on the east slope. SNET classed the eruption as phreatic, that is, driven by steam.[[snet2006]] NASA reported a flood of boiling mud and water as well, with the crater lake as its likely source.[[nasa2005]]",
+    "The alert went to red, first within 2.5 miles (4 km) and then within 3 miles (5 km), and more than 2,000 people were evacuated; many of them grew coffee on the slopes.[[gvp]][[noaa]][[nasa2005]] The first official reports counted two deaths: two people killed at the settlement of Palo de Campana, on the northeast flank, possibly by landslides in heavy rain. Several people were injured.[[noaa]][[gvp]]",
+    "Then tropical storm Stan brought six days of rain: a station 3 miles (5 km) west of the crater measured 33 inches (833.6 mm) in ten days, about 39 percent of what it gets in an average year.[[snet2006]] The first lahar came on the night of October 2, carrying blocks up to 6.5 ft (2 m) across down the La Mina gully to the shore of Lake Coatepeque at El Javillal and Agua Caliente, where several houses were destroyed; another on October 4 raised the main street by up to 16 inches (40 cm).[[snet2006]] More lahars followed on October 12 and 22.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Santa Ana volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow MARN and El Salvador’s civil protection authorities.[[marn]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Santa Ana, the eruption of 2005, with two deaths, the ones at Palo de Campana.[[noaa]] No other death appears in the sources read for this page.",
+    "In the hazard map that SNET drew with the USGS in 2004, a year before the eruption, rocks thrown from the vents can land more than 1.2 miles (2 km) away; in 2005 they fell as far as that.[[snetmap]][[gvp]] The map’s three lahar scenarios run from 100,000 to 1,000,000 cubic meters (about 130,000 to 1,300,000 cubic yards).[[snetmap]]",
+    "Gas does damage without any eruption. SNET records strong gas emissions in 1992, 2000 and 2004 that hurt coffee and forest, mostly on the southwest flank, and bothered the people of San Blas; the volcano usually gave off 130 to 390 tons of sulfur dioxide a day, and about 600 in those episodes.[[snetmap]]",
+    "Vents and cones line a fissure system 12 miles (20 km) long across the volcano, and in 1722 the San Marcelino cone on the southeast flank sent a flow 8 miles (13 km) east.[[gvp]] SNET’s map counts historical flows of up to 9 miles (15 km) to the north and south.[[snetmap]]",
+    "Long before any written record, the volcano collapsed. In the late Pleistocene its flank gave way, and the debris ran to the Pacific, where it forms the Acajutla Peninsula; SNET measures the run at about 25 miles (40 km) and rates a repeat as very unlikely.[[gvp]][[snetmap]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Santa Ana erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since {since_year}, and rates six of them VEI 3 on the [Volcanic Explosivity Index](/volcanic-explosivity-index): those of 1521, 1524, 1576, 1874, 1880 and 2005.[[gvp]] Six others are rated VEI 2, and one has no rating.[[gvp]]",
+    "They come in clusters with long pauses. The list has four eruptions in the 1500s, two in the 1700s and four between 1874 and 1884, then 1904.[[gvp]] NASA calls the eruption of 2005 the first since 1904, and SNET, writing in 2004, gave 1904 as the last: a pause of 101 years. The Smithsonian’s list also carries an entry for about 1954, dated by radiocarbon.[[nasa2005]][[snetmap]][[gvp]]",
+    "SNET, writing in 2004, counted five minor eruptions in 500 years, all moderately explosive and driven by steam or by water meeting magma.[[snetmap]] MARN’s monitoring page describes the volcano’s activity in the same way, as phreatomagmatic.[[marnmon]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Santa Ana volcano, and what type is it?",
+   "paras": [
+    "The summit is **{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian, SNET and MARN alike.[[gvp]][[snetmap]][[marnmon]] NASA calls it El Salvador’s tallest volcano, and SNET the country’s highest active stratovolcano.[[nasa2026]][[snetmap]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "Santa Ana is a [stratovolcano](/types-of-volcanoes); the Smithsonian lists its rock as {rock}.[[gvp]] Its broad top holds four craters, one inside the other, in a summit crater about 0.9 mile (1.5 km) across; the acid lake lies in the innermost.[[gvp]][[snetmap]]",
+    "The lake is 43 to 89 ft (13 to 27 m) deep, depending on the season.[[snetmap]] In February 2006, after the eruption, its level dropped far enough to show an island in the middle.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Santa Ana’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Santa Ana has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, in 1520, 1621, 1878, 1882 and 1920, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "October 2005 in two numbers",
+ "callouts": [
+  {
+   "number": "46,000",
+   "unit": "ft",
+   "text": "How high the ash of October 1, 2005 was seen by satellite (about 14 km).",
+   "source": "Source: Smithsonian, Bulletin report on Santa Ana.[[gvp]]"
+  },
+  {
+   "number": "33",
+   "unit": "inches",
+   "text": "Rain in ten days at a station 3 miles from the crater as tropical storm Stan passed (833.6 mm).",
+   "source": "Source: SNET, report of January 2006.[[snet2006]]"
+  }
+ ],
+ "faq_h": "Santa Ana volcano questions and answers",
+ "faq": [
+  [
+   "Is Santa Ana volcano erupting now?",
+   "No. The last eruption on the Smithsonian’s list was in 2005, and the page of special reports of El Salvador’s environment ministry had none on Santa Ana when it was read in November 2026."
+  ],
+  [
+   "When did Santa Ana volcano last erupt?",
+   "On October 1, 2005, in an eruption the Smithsonian’s list runs from {last_span}. It was the first since 1904, by NASA’s account."
+  ],
+  [
+   "Is Ilamatepec the same volcano as Santa Ana?",
+   "Yes. Ilamatepec is the other name of Santa Ana volcano; the Smithsonian, NASA and El Salvador’s own institutes use both."
+  ],
+  [
+   "Where is Santa Ana volcano?",
+   "In western El Salvador, about 9 miles (15 km) southeast of the city of Santa Ana and about 40 miles (65 km) west of San Salvador, beside Lake Coatepeque."
+  ],
+  [
+   "How tall is Santa Ana volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level. NASA calls it El Salvador’s tallest volcano."
+  ],
+  [
+   "When can you hike Santa Ana volcano, and what does it cost?",
+   "The tourism site El Salvador Travel lists ascents from the San Blas entrance every day from 7:30 to 11:30 a.m. (hours last changed on November 1, 2026) and an entrance fee of $1.50 for Salvadorans and $3.00 for foreigners."
+  ],
+  [
+   "What is in the crater of Santa Ana volcano?",
+   "An acid lake. Scientists who sampled it in 2000 measured about pH 1, a width of about 660 ft (200 m) and a depth of up to 89 ft (27 m); in 2007 its water reached 135.5°F (57.5°C) at the north shore."
+  ],
+  [
+   "Has Santa Ana volcano killed anyone?",
+   "Two people died at Palo de Campana on the northeast flank in October 2005, possibly in landslides brought on by heavy rain, by NOAA’s record. No other death appears in the sources read for this page."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Santa Ana record, eruption list, weekly and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=343020"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "marn",
+   "publisher": "Ministerio de Medio Ambiente y Recursos Naturales (MARN), El Salvador",
+   "title": "Informes especiales: the page of special reports, with Informe Especial No. 38 of August 22, 2023 (in Spanish)",
+   "url": "https://www.snet.gob.sv/ver/vulcanologia/informes+especiales/"
+  },
+  {
+   "id": "marnmon",
+   "publisher": "Ministerio de Medio Ambiente y Recursos Naturales (MARN), El Salvador",
+   "title": "Monitoreo volcánico: the volcanoes the ministry monitors (in Spanish)",
+   "url": "https://www.snet.gob.sv/ver/vulcanologia/monitoreo/"
+  },
+  {
+   "id": "snetmap",
+   "publisher": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
+   "title": "Mapa preliminar de amenaza volcánica, Complejo Volcánico de Santa Ana: text of the hazard map, 2004 (PDF, in Spanish)",
+   "url": "https://www.snet.gob.sv/Geologia/Vulcanologia/amenazas/MAPAVSA.pdf"
+  },
+  {
+   "id": "snet2006",
+   "publisher": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
+   "title": "Flujos de escombros en la ladera oriente del volcán Ilamatepec: perfil de obras de mitigación, January 2006 (PDF, in Spanish)",
+   "url": "https://www.snet.gob.sv/Geologia/PerfilObrasIlamatepec.pdf"
+  },
+  {
+   "id": "nasa2005",
+   "publisher": "NASA Earth Observatory",
+   "title": "Santa Ana Volcano, El Salvador (Image of the Day for October 6, 2005)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/santa-ana-volcano-el-salvador-5907/"
+  },
+  {
+   "id": "nasa2026",
+   "publisher": "NASA Earth Observatory",
+   "title": "Lake Coatepeque (March 9, 2026)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/lake-coatepeque/"
+  },
+  {
+   "id": "travel",
+   "publisher": "El Salvador Travel",
+   "title": "Santa Ana - Ilamatepec Volcano (published March 8, 2025, modified September 14, 2026)",
+   "url": "https://elsalvador.travel/esp/en/volcan-de-santa-ana-ilamatepec/"
+  },
+  {
+   "id": "hours",
+   "publisher": "El Salvador Travel",
+   "title": "Horarios especiales: hours of parks and sites, last modified November 1, 2026 (in Spanish)",
+   "url": "https://elsalvador.travel/esp/agenda/horarios-especiales/"
+  },
+  {
+   "id": "cerroverde",
+   "publisher": "El Salvador Travel",
+   "title": "Cerro Verde Recreational Park (published March 8, 2025)",
+   "url": "https://elsalvador.travel/esp/en/parque-recreativo-cerro-verde/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**101 years:** from the eruption of January 1904 to the eruption of 2005.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, inches, cubic yards and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_span": "June 16 to October 1, 2005 (date uncertain)",
+  "last_end": "October 1, 2005 (date uncertain)",
+  "last_year": "2005",
+  "last_vei": "3",
+  "n_all": "13",
+  "n_since": "13",
+  "since_year": "1521",
+  "n_written": "12",
+  "n_rc": "1",
+  "n_unconfirmed": "5",
+  "n_vei2": "6",
+  "n_vei3": "6",
+  "n_vei_none": "1",
+  "max_vei": "3",
+  "n_max_vei_firm": "6",
+  "oldest": "1521 CE",
+  "noaa_n": "1",
+  "noaa_deaths": "2",
+  "noaa_fatal_count": "1",
+  "noaa_described_count": "0",
+  "summit_m": "2,381",
+  "summit_ft": "7,812",
+  "ground_m": "700",
+  "rise_m": "1,700",
+  "coords": "13.853°N, 89.63°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "15"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
