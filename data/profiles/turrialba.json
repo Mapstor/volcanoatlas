@@ -73,7 +73,7 @@
    "id": "now",
    "h": "Is Turrialba volcano erupting now?",
    "paras": [
-    "No eruption is reported. The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 gives Turrialba’s activity level as “Advertencia”, which means warning, and does not explain the scale. It describes stable seismicity, an average of 102 metric tons of sulfur dioxide a day, about the same as the week before, and a slow contraction of the ground around the crater.[[ovs]]",
+    "No eruption is reported. The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 gives Turrialba’s activity level as “Advertencia”, which means warning, and does not explain the scale.[[ovs]] The level sits below “Precaución” (caution): on October 30, 2026 the observatory lowered [Rincón de la Vieja](/volcano/rincon-de-la-vieja) from that level to this one.[[ovscom]] The bulletin describes stable seismicity, an average of 102 metric tons of sulfur dioxide a day, about the same as the week before, and a slow contraction of the ground around the crater.[[ovs]]",
     "The newest Smithsonian reports read for this page date from 2025 and describe collapses, not eruptions. On August 21, 2025 three small landslides came off the inner walls of the West Crater, and the first raised a small plume of ash and gas. On March 3, 2025 a collapse of 15 seconds raised a plume 330 ft (100 m) high; the report first called it an ash eruption and then corrected itself.[[gvp]]",
     "Fumaroles at the bottom of the West Crater measured at least 235°F (113°C) in a Smithsonian report of September 2022.[[gvp]]"
    ]
@@ -174,7 +174,7 @@
   ],
   [
    "What is the alert level of Turrialba?",
-   "“Advertencia” (warning) in OVSICORI-UNA’s bulletin of November 27, 2026. The bulletin does not explain the scale."
+   "“Advertencia” (warning) in OVSICORI-UNA’s bulletin of November 27, 2026. The bulletin does not explain the scale; the level sits below “Precaución” (caution)."
   ],
   [
    "Can you visit Turrialba volcano?",
@@ -221,6 +221,12 @@
    "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
    "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
    "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "ovscom",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Comunicado: Volcán Rincón de la Vieja, actualización al 30 de octubre de 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/informes-tecnicos?download=1439:comunicado-del-ovsicori-una-volcan-rincon-de-la-vieja-actualizacion-al-30-de-octubre-de-2026"
   },
   {
    "id": "rsn",

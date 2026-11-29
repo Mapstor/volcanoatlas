@@ -80,7 +80,7 @@
     "By the Smithsonian’s list, yes. An eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
     "The newest statement read for this page is the weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026. It reports no eruptions at Poás that week: tremor of moderate strength with little change, one small earthquake near the crater and no significant deformation of the ground.[[ovs]]",
     "The volcano was still releasing gas. The bulletin gives an average of 146 metric tons of sulfur dioxide a day, about the same as the week before, and says the level of the hyperacid crater lake varied widely, with a tendency to fall.[[ovs]]",
-    "The bulletin names the activity level “Advertencia”, which means warning, and does not explain the scale.[[ovs]] The Smithsonian’s reports give numbers: level 3, the second highest of four, from March 7 to June 13, 2025, and level 2, the second lowest, from then on, still in its report for April 16 to 22, 2026.[[gvp]][[w0416]]"
+    "The bulletin names the activity level “Advertencia”, which means warning, and does not explain the scale.[[ovs]] The level sits below “Precaución” (caution): on October 30, 2026 the observatory lowered [Rincón de la Vieja](/volcano/rincon-de-la-vieja) from that level to this one.[[ovscom]] The Smithsonian’s reports give numbers: level 3, the second highest of four, from March 7 to June 13, 2025, and level 2, the second lowest, from then on, still in its report for April 16 to 22, 2026.[[gvp]][[w0416]]"
    ]
   },
   {
@@ -236,6 +236,12 @@
    "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
    "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
    "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "ovscom",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Comunicado: Volcán Rincón de la Vieja, actualización al 30 de octubre de 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/informes-tecnicos?download=1439:comunicado-del-ovsicori-una-volcan-rincon-de-la-vieja-actualizacion-al-30-de-octubre-de-2026"
   },
   {
    "id": "rsn",

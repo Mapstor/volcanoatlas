@@ -1,0 +1,319 @@
+{
+ "slug": "rincon-de-la-vieja",
+ "volcano_number": 345020,
+ "name": "Rincón de la Vieja",
+ "country": "Costa Rica",
+ "title": "Rincón de la Vieja Volcano: Erupting Now? Lahars and Park",
+ "description": "Rincón de la Vieja in Costa Rica: two small eruptions in the week of the observatory’s bulletin of November 27, 2026, its mudflows, the park’s hours.",
+ "h1": "Rincón de la Vieja Volcano",
+ "facts": {
+  "summit_m": 1916,
+  "summit_ft": 6286,
+  "summit_source": "rsn",
+  "summit_source_name": "RSN",
+  "ground": "etopo",
+  "count_from": 1853
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "steam blasts from its crater lake",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting: two small eruptions in the week of the newest bulletin.** The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 counts two small eruptions at Rincón de la Vieja that week and gives the activity level as “Advertencia” (warning), the level the observatory lowered it to from “Precaución” (caution) on October 30, 2026.[[ovs]][[ovscom]] The Smithsonian’s list has the eruption that began on {cur_since} as continuing, with {cur_last} as its last date.[[gvp]]",
+ "lede": "Rincón de la Vieja is the only active volcano of the Guanacaste range in northwestern Costa Rica. Its acid crater lake produces steam-driven eruptions again and again, and the larger ones send mudflows down the rivers of its north flank. The Smithsonian’s list has it erupting since March 26, 2026. Below: its state now, what its eruptions are like, the mudflows, visiting the national park, how often it erupts, its height and every eruption on record.",
+ "answer": "**Rincón de la Vieja is erupting, by the Smithsonian’s list:** the eruption began on {cur_since}, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] Costa Rica’s volcano observatory counted **two small eruptions** in the week of its bulletin of November 27, 2026 and gives the activity level as “Advertencia” (warning).[[ovs]] The highest point of the massif is **{summit_ft} ft ({summit_m} m)**.[[rsn]]",
+ "timeline": {
+  "from": 1840,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1863.6,
+    "label": "1863"
+   },
+   {
+    "year": 1912.45,
+    "label": "1912"
+   },
+   {
+    "year": 2021.49,
+    "label": "2021"
+   },
+   {
+    "year": 1966.85,
+    "label": "1966"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1863, the end of nine years of eruptions; 1912 and 1966, the two eruptions rated VEI 3; and 2021, the start of the longest eruption of this century.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "mudflows run to the north",
+  "crater": "acid crater lake",
+  "crater_share": 0.1,
+  "caption": "Rincón de la Vieja cut open. The height of the massif and the land around it are to scale; the outline is schematic, and the crater’s depth is not drawn to scale, because no source read for this page gives it.[[rsn]][[etopo]] The real volcano is a ridge of craters and cones about 12 miles (20 km) long; the active crater, near its center, holds an acid lake about 1,000 ft (300 m) across.[[gvp]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 10,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Rincón de la Vieja volcano?",
+   "map": true,
+   "paras": [
+    "In northwestern [Costa Rica](/volcanoes-in-costa-rica), in the Guanacaste Range, at {coords} by the Smithsonian’s record.[[gvp]] The national seismic network places it about 16 miles (25 km) north-northwest of the city of Liberia, between the provinces of Alajuela and Guanacaste.[[rsn]]",
+    "It is a ridge 12 miles (20 km) long, with 12 craters and cones, built inside a caldera 9 miles (15 km) wide. The Smithsonian estimates its volume at 31 cubic miles (130 cubic km) and records the nickname Colossus of Guanacaste.[[gvp]]",
+    "Rincón de la Vieja is one of {n_country} volcanoes in Costa Rica on the Smithsonian’s list, with [Arenal](/volcano/arenal), [Poás](/volcano/poas), [Irazú](/volcano/irazu) and [Turrialba](/volcano/turrialba).[[gvp]] It is the largest volcanic center of the Guanacaste range and the only active one.[[rsn]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Rincón de la Vieja erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "The weekly bulletin of Costa Rica’s volcano observatory, OVSICORI-UNA, of November 27, 2026 counts two small eruptions that week and eight pulses of vapor and gas picked up by its sound sensors. It reports a banded tremor that continues and is weakening, an average of 182 metric tons of sulfur dioxide a day, a gas output in gradual decline over several weeks, and a slight stretching of the volcano.[[ovs]]",
+    "The bulletin names the activity level “Advertencia”, which means warning.[[ovs]]",
+    "A month earlier, in a communiqué updated to October 30, 2026, the observatory lowered the level from “Precaución” (caution) to “Advertencia”, because the activity and its trend no longer met the higher level. It counted seven eruptions that week, none above moderate strength, and gave September 9 as the date of the last moderate eruption that produced a mudflow. It added that at this level the volcano can still erupt without warning, strongly enough to send mudflows.[[ovscom]]"
+   ]
+  },
+  {
+   "id": "like",
+   "h": "What are its eruptions like?",
+   "paras": [
+    "Most are short blasts of steam from the acid lake in the active crater, a lake about 1,000 ft (300 m) across near the center of the ridge. Every eruption since the last major magmatic one, about 3,500 years ago, has come from that crater.[[gvp]]",
+    "The eruption before the present one ran from {prev_start} to {prev_end}.[[gvp]] At 3:46 p.m. on May 31, 2025 an explosive event sent a white plume 1.9 miles (3 km) above the crater rim, and at 7:44 p.m. on September 21 an eruption threw glowing blocks above the rim.[[gvp]]",
+    "The longest eruption of this century on the list ran from June 28, 2021 to October 22, 2024.[[gvp]] It opened at 5:42 a.m. with a plume of steam and ash 1.2 miles (2 km) above the rim, by the Smithsonian’s weekly report, and with mudflows down several drainages of the north flank; a summary line of its Bulletin gives the plume as 3 miles (5 km).[[gvp]]",
+    "On April 21, 2023 a dense plume rose 1,640 ft (500 m) and collapsed into a pyroclastic flow, while steam and gas with a little ash climbed 2.5 to 3 miles (4 to 5 km). On May 27, 2023 an energetic eruption sent a plume of mostly water vapor 2.2 to 2.5 miles (3.5 to 4 km) high and a significant mudflow down the Pénjamo River.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Rincón de la Vieja?",
+   "aside": "callouts",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow OVSICORI-UNA and Costa Rica’s national emergency commission, the CNE.[[ovs]]",
+   "paras": [
+    "The danger that reaches people is the lahar, a volcanic mudflow. Eruptions throw material onto the north flank, and mudflows run down the Pénjamo, Azul and Azufrada rivers; the eruptions of May and June 2017 sent hot ones down all three.[[gvp]][[rsn]]",
+    "They arrive quickly. On January 30, 2020 the mudflows reached populated areas 4 to 6 miles (7 to 10 km) downriver about 40 minutes after the eruption, and on January 5, 2022 they reached residential areas within 50 minutes.[[w200129]][[gvp]]",
+    "On May 8, 1991 an eruption of ash, bombs, blocks and mud raised an ash cloud 3 miles (5 km) high and sent mudflows north that destroyed two small bridges and cut off the villages of Buenos Aires and Gavilán; the deposits were 6.5 ft (2 m) thick 9 miles (15 km) away.[[gvp]] On June 5, 2023 Costa Rica’s emergency commission reminded the public to stay away from the three rivers.[[gvp]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Rincón de la Vieja, the eruption that began on November 6, 1966, with no deaths. Its note records acid gas that irritated the eyes and skin of people nearby, and gray, acid water, with a pH of 3.2, in the Colorado, Tempisque and Blanco rivers.[[noaa]] None of the sources read for this page reports a death."
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you visit Rincón de la Vieja?",
+   "note": "Hours, fees and access to the crater change. Nothing on this page replaces the park service’s own notice.[[sinac]]",
+   "paras": [
+    "Yes: the national park has two sectors, Las Pailas and Santa María. Costa Rica’s tourism board gives Las Pailas as open Tuesday to Sunday from 8 a.m. to 3 p.m. and Santa María as open Thursday to Monday from 8 a.m. to 3:30 p.m. It says reservations must be made in advance and warns that access to the crater area may be restricted depending on volcanic conditions.[[ict]] Its page carries no date.",
+    "The park service lists the entrance fee as ₡1,000 for nationals and residents, ₡500 for their children, US$15 for foreign adults and US$5 for foreign children.[[sinac]] Tickets are sold through its online reservation system, for a time slot the visitor has to keep.[[sinacres]]",
+    "For the crater itself, the park service’s page tells visitors to ask the administration about tour schedules and whether the trail is available. The trails to the La Cangreja and Escondida waterfalls have to be started by noon.[[sinac]]",
+    "The park service describes a walk from dry forest to cloud forest in about two hours, past vents of boiling mud, boiling water and steam, with hot springs in the Santa María sector, the only one with a camping area.[[sinac]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Rincón de la Vieja erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] The largest is dated to about {largest_year} and rated VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index). Two are rated VEI 3: the eruption of 1912 and the one of 1966 to 1967.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The national seismic network’s history begins with a doubtful reference of 1765. It has the strong activity of 1966 and 1967 opening with a large eruption of gas and rock on November 6, 1966, and counts 28 eruptions in half an hour on February 23, 1967.[[rsn]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Rincón de la Vieja, and what type is it?",
+   "paras": [
+    "The highest point of the massif is **{summit_ft} ft ({summit_m} m)**, by Costa Rica’s national seismic network.[[rsn]] The Smithsonian’s database lists {gvp_summit_ft} ft ({gvp_summit_m} m), although its own summary names the Santa María cone, on the east side of the ridge, as the highest peak of the complex.[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the top stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian classes it as a [complex volcano](/types-of-volcanoes) of {rock}, with at least nine major eruptive centers.[[gvp]] The seismic network calls it a complex stratovolcano, built and partly destroyed over more than a million years.[[rsn]] The Santa María cone holds a lake in a crater 1,300 ft (400 m) across.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Rincón de la Vieja’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Rincón de la Vieja has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first in 1765; {n_rc_word} dated by radiocarbon; and two, of 1844 and 1849, for which the list names no method and notes that they may belong to the neighboring volcano Orosí.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Its mudflows and plumes in two numbers",
+ "callouts": [
+  {
+   "number": "40",
+   "unit": "minutes",
+   "text": "How soon the mudflows of January 30, 2020 reached populated areas 4 to 6 miles (7 to 10 km) downriver.",
+   "source": "Source: Smithsonian / USGS weekly report.[[w200129]]"
+  },
+  {
+   "number": "3",
+   "unit": "miles",
+   "text": "How high the tallest plumes in the reports read for this page rose: 5 km on May 8, 1991, and 4 to 5 km on April 21, 2023.",
+   "source": "Source: Smithsonian, reports on Rincón de la Vieja.[[gvp]]"
+  }
+ ],
+ "faq_h": "Rincón de la Vieja questions and answers",
+ "faq": [
+  [
+   "Is Rincón de la Vieja erupting now?",
+   "By the Smithsonian’s list, yes: since {cur_since}, with {cur_last} as its last date. The observatory’s bulletin of November 27, 2026 counts two small eruptions that week."
+  ],
+  [
+   "What is the alert level of Rincón de la Vieja?",
+   "“Advertencia” (warning) in OVSICORI-UNA’s bulletin of November 27, 2026. The observatory lowered it from “Precaución” (caution) on October 30, 2026."
+  ],
+  [
+   "Can you hike to the crater of Rincón de la Vieja?",
+   "The park service’s page tells visitors to ask the administration about tour schedules and whether the trail is available. The tourism board warns that access to the crater area may be restricted depending on volcanic conditions."
+  ],
+  [
+   "What are the hours and fees of Rincón de la Vieja National Park?",
+   "The tourism board gives Las Pailas as open Tuesday to Sunday, 8 a.m. to 3 p.m., and Santa María as open Thursday to Monday, 8 a.m. to 3:30 p.m.; its page carries no date. The park service lists US$15 for foreign adults and ₡1,000 for nationals and residents."
+  ],
+  [
+   "What is a lahar, and why is this volcano known for them?",
+   "A lahar is a volcanic mudflow. Here eruptions throw material onto the north flank, and mudflows run down the Pénjamo, Azul and Azufrada rivers; on January 30, 2020 they reached populated areas in about 40 minutes."
+  ],
+  [
+   "How tall is Rincón de la Vieja?",
+   "{summit_ft} ft ({summit_m} m) at its highest point, by Costa Rica’s national seismic network. The Smithsonian’s database lists {gvp_summit_ft} ft ({gvp_summit_m} m)."
+  ],
+  [
+   "When was its last big eruption?",
+   "The Smithsonian calls an eruption of about 3,500 years ago the last major magmatic one. The tallest plumes in the reports read for this page rose about 3 miles (5 km), on May 8, 1991 and on April 21, 2023."
+  ],
+  [
+   "Has Rincón de la Vieja killed anyone?",
+   "NOAA’s database has one entry for it, the eruption of 1966, with no deaths, and none of the sources read for this page reports a death."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Rincón de la Vieja record, eruption list, weekly reports to September 2025 and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=345020"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "w200129",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report for January 29 to February 4, 2020: Rincón de la Vieja",
+   "url": "https://volcano.si.edu/reports_weekly.cfm?weekstart=20200129"
+  },
+  {
+   "id": "ovs",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Boletín Semanal de Vigilancia Volcánica, November 27, 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/boletin-semanal-vigilancia-volcanica/85-boletines-semanales-vulcanologia-2026?download=1452:boletin-semanal-de-vigilancia-volcanica-del-ovsicori-una-27-de-noviembre-de-2026"
+  },
+  {
+   "id": "ovscom",
+   "publisher": "Observatorio Vulcanológico y Sismológico de Costa Rica, Universidad Nacional (OVSICORI-UNA)",
+   "title": "Comunicado: Volcán Rincón de la Vieja, actualización al 30 de octubre de 2026 (PDF, in Spanish)",
+   "url": "https://www.ovsicori.una.ac.cr/index.php/vulcanologia/informes-y-boletines/informes-tecnicos?download=1439:comunicado-del-ovsicori-una-volcan-rincon-de-la-vieja-actualizacion-al-30-de-octubre-de-2026"
+  },
+  {
+   "id": "rsn",
+   "publisher": "Red Sismológica Nacional (RSN), Universidad de Costa Rica",
+   "title": "Rincón de la Vieja (profile, updated March 17, 2018; in Spanish)",
+   "url": "https://rsn.ucr.ac.cr/index.php/component/content/article/rincon-de-la-vieja?catid=20"
+  },
+  {
+   "id": "ict",
+   "publisher": "Instituto Costarricense de Turismo (ICT)",
+   "title": "Volcanoes in Costa Rica (Visit Costa Rica; undated; read November 29, 2026)",
+   "url": "https://www.visitcostarica.com/things-to-do/volcanoes"
+  },
+  {
+   "id": "sinac",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Rincón de la Vieja National Park (undated; read November 29, 2026)",
+   "url": "https://www.sinac.go.cr/EN-US/ac/acg/pnrv/Pages/default.aspx"
+  },
+  {
+   "id": "sinacres",
+   "publisher": "Sistema Nacional de Áreas de Conservación (SINAC), Costa Rica",
+   "title": "Online reservation and payment system: frequently asked questions (undated; read November 29, 2026)",
+   "url": "https://serviciosenlinea.sinac.go.cr/?indice=0"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the seismic network’s height for the massif minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, cubic miles and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "March 26, 2026",
+  "cur_last": "November 11, 2026",
+  "prev_start": "March 12",
+  "prev_end": "September 21, 2025",
+  "n_all": "32",
+  "n_since": "27",
+  "since_year": "1853",
+  "n_written": "28",
+  "n_rc": "2",
+  "n_dated": "4",
+  "n_unconfirmed": "4",
+  "n_vei3": "2",
+  "n_vei4": "1",
+  "max_vei": "4",
+  "largest_year": "1820 BCE",
+  "oldest": "1820 BCE",
+  "long1_span": "1854 to 1863",
+  "long2_span": "2021 to 2024",
+  "counted_from": "April 11, 1922",
+  "counted_month_year": "April 1922",
+  "span_years": "105",
+  "share": "12",
+  "n_pauses_word": "23",
+  "longest_gap_from_year": "1922",
+  "longest_gap_to_year": "1966",
+  "noaa_n": "1",
+  "noaa_deaths": "0",
+  "noaa_fatal_count": "0",
+  "noaa_described_count": "0",
+  "summit_m": "1,916",
+  "summit_ft": "6,286",
+  "gvp_summit_m": "1,729",
+  "ground_m": "400",
+  "rise_m": "1,500",
+  "coords": "10.8314°N, 85.3364°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Complex volcano",
+  "n_country": "10"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
