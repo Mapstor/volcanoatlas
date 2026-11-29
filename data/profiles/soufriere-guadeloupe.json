@@ -1,0 +1,296 @@
+{
+ "slug": "soufriere-guadeloupe",
+ "volcano_number": 360060,
+ "name": "La Soufrière de Guadeloupe",
+ "country": "France",
+ "title": "La Soufrière de Guadeloupe: Alert Level, Last Eruption",
+ "description": "La Soufrière de Guadeloupe: not erupting, alert level yellow in the bulletins of 2026. The 1976 eruption and its 72,000 evacuees, the summit rules, height.",
+ "h1": "La Soufrière de Guadeloupe",
+ "facts": {
+  "count_from": 1690
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "alert level yellow in 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Alert level: yellow (vigilance).** The Martinique observatory’s bulletin for September 2026, issued on October 17, 2026, gives La Soufrière de Guadeloupe’s current alert level as yellow.[[ovsm0926]] The Guadeloupe observatory’s own bulletin for March 2026, the newest of its bulletins found for this page, counts 123 very small earthquakes under the summit dome that month and keeps the level at yellow.[[ovsg0326]]",
+ "lede": "La Soufrière de Guadeloupe stands above Basse-Terre, the capital of the French island of Guadeloupe in the Caribbean. Its last eruption, a run of steam explosions from {last_span}, sent 72,000 people from their homes for months. Since then it has not erupted, but it has grown restless: the alert level is yellow, and part of the summit is closed to hikers. Below: the state now, what yellow means, the summit rules, the eruption of 1976, the dangers, how often it erupts, who watches it, its height and the record.",
+ "answer": "**La Soufrière de Guadeloupe is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago.[[gvp]] The alert level was **yellow**, the second of four, in the Martinique observatory’s bulletin issued on October 17, 2026.[[ovsm0926]] The volcano stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1680,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1690.3,
+    "label": "1690"
+   },
+   {
+    "year": 1797.9,
+    "label": "1797"
+   },
+   {
+    "year": 1836.95,
+    "label": "1836"
+   },
+   {
+    "year": 1956.8,
+    "label": "1956"
+   },
+   {
+    "year": 1976.8,
+    "label": "1976"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] All six were steam explosions. After the eruption that ended in {longest_gap_from_year} the list has none for {longest_gap_years} years, the longest pause between them.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the top is a lava dome",
+  "caption": "La Soufrière de Guadeloupe as a simple outline rising from the sea. Only the summit height is to scale.[[gvp]] The real summit is a flat-topped lava dome, which the Smithsonian’s page calls 500 years old; the list has a large eruption there about {largest_year}. It grew inside a crater left when part of the volcano collapsed about 3,100 years ago.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": null,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is La Soufrière de Guadeloupe?",
+   "map": true,
+   "paras": [
+    "La Soufrière de Guadeloupe stands at the southern end of Basse-Terre, the western half of the island of Guadeloupe, a French island in the Lesser Antilles.[[gvp]] The Smithsonian places it at {coords}.[[gvp]]",
+    "The city of Basse-Terre, the island’s capital, lies immediately below the volcano.[[gvp]]",
+    "It is one of several Caribbean volcanoes on the Smithsonian’s list with Soufrière in their names. [Soufrière St. Vincent](/volcano/soufriere-st-vincent) and the [Soufrière Hills](/volcano/soufriere-hills) of Montserrat are two others."
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is La Soufrière de Guadeloupe erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. Its last eruption ended on **{last_end}**, on the Smithsonian’s list.[[gvp]]",
+    "The alert level is **yellow**, the second of four. The Martinique observatory’s bulletin for September 2026, issued on October 17, gives La Soufrière de Guadeloupe’s current level as yellow, and the Guadeloupe observatory’s own bulletin for March 2026 keeps it there.[[ovsm0926]][[ovsg0326]]",
+    "That March bulletin counts 123 earthquakes of magnitude below zero, less than 0.6 mile (1 km) under the summit dome, and no eruption, steam blast or projection during the month. Small vents in one sector of the summit were heating up, at about 175 °F (80 °C).[[ovsg0326]]",
+    "The volcano has been restless for decades. Since 1992, the observatory writes, its earthquakes, fumaroles, heat and surface movement have fluctuated but risen overall. An earthquake of magnitude 4.1 on April 27, 2018 was the strongest since 1976.[[ovsg0326]]",
+    "Since May 2021 the active part of the summit has become more dangerous than before, the bulletin says, because of toxic gas, jets of steam and hot matter, and ground that can give way. Fumaroles at one crater have passed 390 °F (200 °C).[[ovsg0326]]",
+    "The observatory does not tie these signs to rising magma: it writes that they are not, for now, clearly linked to the other measurements that would point to it. It adds that stronger activity in the coming months or years cannot be ruled out.[[ovsg0326]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What does the yellow alert level mean?",
+   "paras": [
+    "The scale has four colors. Green is the reference level. Yellow, called vigilance, means unusual or increasing activity has been detected in a few of the measurements, on a time scale of years, months or weeks. Orange, pre-alert, means strongly increased activity. Red, alert, means an eruption is imminent or under way.[[ovsg0326]]",
+    "The observatory reports what it measures; its table gives the decision on the level to the prefecture.[[ovsg0326]]",
+    "The prefecture’s volcano plan, updated in 2018, works with four scenarios. Its page of January 2019 called the situation then scenario zero: no eruption, but more fumaroles, mud projections and toxic gas. In the other three an eruption is under way, and nine communes could be evacuated in phases set by the prefecture: Baillif, Basse-Terre, Bouillante, Capesterre-Belle-Eau, Gourbeyre, Saint-Claude, Trois-Rivières, Vieux-Fort and Vieux-Habitants.[[orsec]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Is the summit of La Soufrière open to hikers?",
+   "paras": [
+    "Only in part. An order of the prefect published on May 3, 2024 closes one sector of the summit to the public altogether, around the crater called Cratère Sud, and lets visitors into the area around it only with a guide.[[ipgp24]]",
+    "Restrictions were already in place: by January 2019 the authorities had widened the safety perimeter on the dome to protect hikers.[[orsec]]",
+    "The reasons are the ones the observatory lists for the active part of the summit: gas that irritates eyes, skin and airways, jets of steam and hot matter that burn, and ground that can collapse.[[ovsg0326]]",
+    "The rules follow the volcano and can change. The prefecture of Guadeloupe publishes the order in force."
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did La Soufrière de Guadeloupe last erupt?",
+   "aside": "callouts",
+   "paras": [
+    "From **{last_span}**, in a long series of steam explosions.[[gvp]]",
+    "It began at 8:56 a.m. on July 8, 1976, when the volcano threw out a column of fine sand and dust that left the country around it in darkness for 40 minutes. A fracture 1,000 to 1,300 ft (300 to 400 m) long opened down the southeast side of the summit dome.[[gvp]]",
+    "In August 72,000 people were evacuated; the evacuation was complete on August 15. The last of them could go home on December 1.[[gvp]]",
+    "The explosions went on for months. An ash cloud rose 11,500 ft (3,500 m) on September 22. The largest explosion of the whole episode came at 7:11 p.m. on January 29, 1977, and was heard 6 miles (10 km) from the summit. The last was on March 1, 1977.[[gvp]]",
+    "No new magma came out. The Smithsonian’s report of September 1976 found no confirmed evidence that fresh magma had reached the surface, which makes the eruption phreatic: driven by steam.[[gvp]]",
+    "The Smithsonian’s reports name no deaths. At the end of August 1976 a party of seven volcanologists was showered with blocks of rock; four were hurt, none seriously.[[gvp]] Its summary speaks of severe economic disruption from the evacuation of Basse-Terre.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is La Soufrière de Guadeloupe dangerous?",
+   "note": "This page is a record, not a safety guide. For the alert level and the summit rules in force, follow the prefecture of Guadeloupe and the observatory (OVSG-IPGP).",
+   "paras": [
+    "Its eruptions since {since_year} have all been steam explosions, {n_since} of them on the Smithsonian’s list, and the list rates none above VEI 2 on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]",
+    "It can do far more. About {largest_year} a magmatic eruption at the summit reached VEI {max_vei}, the largest on the list.[[gvp]] Twice, about 11,500 and 3,100 years ago, part of the volcano collapsed in great avalanches of debris.[[gvp]]",
+    "Basse-Terre, the capital of Guadeloupe, lies immediately below the volcano.[[gvp]] The prefecture’s plan names nine communes that could be evacuated.[[orsec]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry filed under this volcano, and it is not an eruption of La Soufrière itself: on February 17, 1843 jets of blackish water and steam rose from the sea between Guadeloupe and Marie-Galante for about half an hour.[[noaa]] NOAA’s tsunami database lists a wave for that day and rates the report very doubtful.[[noaatsu]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does La Soufrière de Guadeloupe erupt?",
+   "paras": [
+    "Rarely. The Smithsonian’s list has **{n_all} confirmed eruptions** and {n_unconfirmed_word} uncertain ones, from about {oldest} on. People of the time reported {n_written} of the confirmed ones, all since {since_year}; the rest are dated by radiocarbon.[[gvp]]",
+    "The dated pauses between the reported eruptions run from about 14 years to {longest_gap_years} years, the gap from {longest_gap_from_year} to {longest_gap_to_year}. The last eruption ended {quiet_span} ago.[[gvp]]"
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who monitors La Soufrière de Guadeloupe?",
+   "paras": [
+    "The Observatoire volcanologique et sismologique de Guadeloupe (OVSG), part of France’s Institut de physique du globe de Paris, at Le Houëlmont in Gourbeyre. It publishes a bulletin every month.[[ovsg0326]]",
+    "The Smithsonian has no weekly reports on this volcano; the newest report on its page dates from March 1983.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is La Soufrière de Guadeloupe?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian’s record.[[gvp]]",
+    "The summit is a flat-topped lava dome, and several other domes stand on the southern flanks.[[gvp]]",
+    "The Smithsonian classes the volcano as a stratovolcano of {rock}. Its history goes back about 200,000 years, to an older volcano on the same ground.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "La Soufrière de Guadeloupe’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for La Soufrière de Guadeloupe has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 1976 eruption in two numbers",
+ "callouts": [
+  {
+   "number": "72,000",
+   "unit": "people",
+   "text": "Evacuated by August 15, 1976. The last could go home on December 1.",
+   "source": "Source: Smithsonian Global Volcanism Program, reports of 1976.[[gvp]]"
+  },
+  {
+   "number": "8",
+   "unit": "months",
+   "text": "Of steam explosions, from July 8, 1976 to March 1, 1977, with no new magma at the surface.",
+   "source": "Source: Smithsonian Global Volcanism Program, reports of 1976 and 1977.[[gvp]]"
+  }
+ ],
+ "faq_h": "La Soufrière de Guadeloupe: questions and answers",
+ "faq": [
+  [
+   "Is La Soufrière de Guadeloupe erupting now?",
+   "No. Its last eruption ended on {last_end}. The alert level was yellow, the second of four, in the bulletins read for this page: the Guadeloupe observatory’s for March 2026 and the Martinique observatory’s for September 2026."
+  ],
+  [
+   "When did La Soufrière de Guadeloupe last erupt?",
+   "From {last_span}: months of steam explosions with no new magma at the surface. 72,000 people were evacuated in August 1976, and the last could go home on December 1."
+  ],
+  [
+   "What is the alert level at La Soufrière de Guadeloupe?",
+   "Yellow (vigilance), the second of four colors, in the Martinique observatory’s bulletin issued on October 17, 2026 and in the Guadeloupe observatory’s bulletin for March 2026. The prefecture decides the level."
+  ],
+  [
+   "Can you hike to the top of La Soufrière de Guadeloupe?",
+   "Only in part. An order of the prefect published on May 3, 2024 closes the sector around Cratère Sud to the public and allows the area around it only with a guide. The prefecture of Guadeloupe publishes the order in force."
+  ],
+  [
+   "What happened at La Soufrière de Guadeloupe in 1976?",
+   "A steam eruption began on July 8, 1976 with a column of sand and dust that darkened the area for 40 minutes. 72,000 people were evacuated by August 15. Explosions went on until March 1, 1977, and no new magma reached the surface."
+  ],
+  [
+   "Is La Soufrière de Guadeloupe dangerous?",
+   "Its eruptions since {since_year} have been steam explosions, but about {largest_year} it had a magmatic eruption rated VEI {max_vei}. Basse-Terre, the capital, lies immediately below it, and the prefecture’s plan names nine communes that could be evacuated."
+  ],
+  [
+   "How tall is La Soufrière de Guadeloupe?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian’s record."
+  ],
+  [
+   "Where is La Soufrière de Guadeloupe?",
+   "At the southern end of Basse-Terre, the western half of Guadeloupe, a French island in the Lesser Antilles, at {coords}."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Soufrière Guadeloupe record, eruption list and Bulletin reports of 1976 and 1977",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=360060"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "ovsm0926",
+   "publisher": "Observatoire volcanologique et sismologique de Martinique (OVSM), Institut de physique du globe de Paris",
+   "title": "Bulletin mensuel, septembre 2026 (issued October 17, 2026; PDF, in French): section on the region’s active volcanoes",
+   "url": "https://www.ipgp.fr/wp-content/uploads/2026/10/OVSM_2026_09_fra.pdf"
+  },
+  {
+   "id": "ovsg0326",
+   "publisher": "Observatoire volcanologique et sismologique de Guadeloupe (OVSG), Institut de physique du globe de Paris",
+   "title": "Bulletin mensuel, mars 2026 (PDF, in French)",
+   "url": "https://www.ipgp.fr/wp-content/uploads/2026/04/OVSG_2026-03_fra.pdf"
+  },
+  {
+   "id": "orsec",
+   "publisher": "Préfecture de la Guadeloupe",
+   "title": "Le plan ORSEC Volcan (updated January 22, 2019; in French)",
+   "url": "https://guadeloupe.gouv.fr/Actions-de-l-Etat/Risques-naturels-technologiques-et-sanitaires/Les-risques-telluriques-en-Guadeloupe/Activite-volcanique-de-la-Soufriere-de-Guadeloupe-et-sismicite-regionale/Le-plan-ORSEC-Volcan"
+  },
+  {
+   "id": "ipgp24",
+   "publisher": "Institut de physique du globe de Paris (IPGP)",
+   "title": "Nouvel arrêté préfectoral réglementant l’accès au sommet de la Soufrière (May 6, 2024; in French)",
+   "url": "https://www.ipgp.fr/actus-et-agenda/actualites/nouvel-arrete-prefectoral-reglementant-lacces-au-sommet-de-la-soufriere/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaatsu",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7: Marie-Galante, February 17, 1843 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/731"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
+  "**The alert level and its dates:** the Guadeloupe observatory’s bulletins after March 2026 did not come up in searches when this page was written. The level for September 2026 comes from the Martinique observatory’s bulletin, which reports on its neighbor.",
+  "**Two lengths for the fracture of July 8, 1976:** 300 m in the Smithsonian’s first report, 400 m in its next.",
+  "**About 14 years:** from the end of the eruption of 1797 and 1798, which the list dates April 26, 1798 with a question mark, to the eruption of April 1812.",
+  "**Very doubtful:** NOAA grades each tsunami report for validity; this one has grade 1, its “very doubtful” grade.",
+  "Feet and miles are converted from the metric figures in the sources, and degrees Fahrenheit from degrees Celsius, and rounded. Times of day are local time in Guadeloupe."
+ ],
+ "expect": {
+  "last_end": "March 1, 1977",
+  "last_span": "July 8, 1976 to March 1, 1977",
+  "last_year": "1977",
+  "last_length": "8 months",
+  "n_all": "16",
+  "n_unconfirmed_word": "three",
+  "n_written": "6",
+  "n_since": "6",
+  "since_year": "1690",
+  "longest_gap_years": "119",
+  "longest_gap_from_year": "1837",
+  "longest_gap_to_year": "1956",
+  "max_vei": "4",
+  "largest_year": "1530",
+  "oldest": "7490 BCE",
+  "noaa_n": "1",
+  "noaa_n_word": "one",
+  "noaa_deaths": "0",
+  "summit_m": "1,467",
+  "summit_ft": "4,813",
+  "coords": "16.044°N, 61.664°W",
+  "rock": "andesite to basaltic andesite"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
