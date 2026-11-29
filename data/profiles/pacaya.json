@@ -1,0 +1,340 @@
+{
+ "slug": "pacaya",
+ "volcano_number": 342110,
+ "name": "Pacaya",
+ "country": "Guatemala",
+ "title": "Pacaya Volcano: Is It Erupting? Last Eruption, Hike & Height",
+ "description": "Pacaya in Guatemala is not erupting: only gas in October 2026, its longest quiet since 1961. The lava flows of 2021, the 2010 eruption, the hike, height.",
+ "h1": "Pacaya Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1565
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "longest quiet since 1961",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting: weak degassing.** CONRED’s bulletin of October 29, 2026, read on {read_date}, relays the bulletins that Guatemala’s volcano institute, INSIVUMEH, issued that day: Pacaya was giving off weak plumes of water vapor and other magmatic gases, with no glow and no sounds reported.[[conred369]] The Smithsonian’s list ends its last eruption on {last_end}.[[gvp]]",
+ "lede": "Pacaya stands about an hour’s drive south of Guatemala City, and its eruptions are often visible from the capital. From 1961 to 2021 it was erupting on four days out of five, by the Smithsonian’s dates. That ended on August 13, 2021. The list has no eruption since then, which makes this the longest quiet since 1961, and the bulletins of fall 2026 report only gas. Pacaya is also a national park with a visitor center and two trails. Below: its state now, the lava flows of 2021, the eruption of 2010, the deaths on record, the dangers, how often it erupts, the hike, its height and every eruption on record.",
+ "answer": "**Pacaya is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago, by the Smithsonian’s list.[[gvp]] Guatemala’s disaster agency, relaying the volcano institute’s bulletins of October 29, 2026, reported weak degassing with no glow.[[conred369]] Pacaya is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1550,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1565.6,
+    "label": "1565"
+   },
+   {
+    "year": 1775.5,
+    "label": "1775"
+   },
+   {
+    "year": 1885.96,
+    "label": "1885"
+   },
+   {
+    "year": 1961.2,
+    "label": "1961"
+   },
+   {
+    "year": 2010.4,
+    "label": "2010"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; most of the older ones have only a start date. Between 1885 and 1961 the list has no eruption. The long bars after 1961 are the eruptions of {long1_span}, 1990 to 2000 and those that followed, to August 2021."
+ },
+ "section": {
+  "kind": "land",
+  "note": "the Mackenney cone",
+  "caption": "Pacaya as a simple outline. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The real mountain is a cluster of cones: the active Mackenney cone grew inside the scar of an older, collapsed one.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 11,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Pacaya?",
+   "map": true,
+   "paras": [
+    "In [Guatemala](/volcanoes-in-guatemala), south of the capital. The national park around it lies in two municipalities, San Vicente Pacaya in the department of Escuintla and Amatitlán in the department of Guatemala.[[inguat]] The Smithsonian places the volcano at {coords}.[[gvp]]",
+    "How far south depends on the source. INSIVUMEH’s profile says 25 miles (40 km) south-southwest of Guatemala City, the Smithsonian has the capital only 19 miles (30 km) to the north, and NASA measures about 16 miles (25 km) from the city’s center.[[insprofile]][[gvp]][[nasa2014]] The drive takes about an hour.[[inguat]]",
+    "Eruptions from Pacaya are often visible from Guatemala City.[[gvp]] It is one of {n_country} volcanoes in Guatemala on the Smithsonian’s Holocene list; [Fuego](/volcano/fuego) and [Santa María](/volcano/santa-maria) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Pacaya erupting now?",
+   "paras": [
+    "No. The Smithsonian’s list ends Pacaya’s last eruption on **{last_end}** and has none since.[[gvp]]",
+    "The newest dated statement found for this page is a bulletin of Guatemala’s disaster agency, CONRED, of October 29, 2026. It relays the bulletins that the volcano institute, INSIVUMEH, issued that day: Pacaya was giving off weak plumes of water vapor and other magmatic gases, blown south, with no glow and no sounds reported.[[conred369]] A bulletin of September 1, 2026 has the same picture, degassing at the Mackenney crater.[[conred280]]",
+    "INSIVUMEH keeps working on the volcano. In April 2026 its staff measured sulfur dioxide on the south flank, on the lava flows of 2021.[[inso2]] Its daily bulletin could not be opened for this page, so the statements above come through CONRED.",
+    "By the list’s dates this is Pacaya’s longest pause since {counted_year}: {quiet_span} so far, against {longest_gap_years} years at most between the eruptions from {counted_year} to 2021.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2021",
+   "h": "What happened in Pacaya’s last eruption?",
+   "aside": "callouts",
+   "paras": [
+    "The Smithsonian’s list runs it from {last_start} to {last_end} and rates it VEI {last_vei}.[[gvp]] Its lava flows of 2021 are the part that reached toward the villages.",
+    "A flow began on January 2, 2021 from a vent 660 ft (200 m) below the crater on the southwest flank and was about 1 mile (1.5 km) long by January 10. A second began on March 18. By April 13 it was 2.4 miles (3.8 km) long and within 1,200 ft (370 m) of houses in El Patrocinio, and the day before it had burned coffee and avocado plantations at La Breña. The lava stopped on April 23.[[gvp]]",
+    "Ash was the other problem. On March 23 it fell on La Aurora, Guatemala’s international airport, which closed; incoming flights were sent to El Salvador.[[gvp]]",
+    "On April 29 a new fissure opened on the north flank. Its flow was about 1.5 miles (2.4 km) long in mid-May, and that activity ended on May 17. The Smithsonian’s Bulletin dates the last ash explosion to August 13, 2021.[[gvp]]",
+    "NASA counted about 4,000 people living within 3 miles (5 km) of Pacaya and about 2.5 million within 20 miles (30 km). In early March, it wrote, people close to the volcano mostly refused the recommendation to leave.[[nasa2021]] NOAA’s record has 24 families affected and about 8.6 acres (3.5 hectares) of avocado and coffee crops lost.[[noaa]]"
+   ]
+  },
+  {
+   "id": "2010",
+   "h": "What happened in the eruption of May 27, 2010?",
+   "paras": [
+    "The national park had been closed two weeks earlier, on May 13.[[insprofile]] On the afternoon of Thursday, May 27, Pacaya began throwing out lava and rocks. Ash covered Guatemala City, and the international airport closed.[[noaa]]",
+    "A television reporter who had gone close to the volcano was killed by falling rocks, and news reports had three children missing. About 1,600 people were evacuated from six towns 2 to 2.5 miles (3 to 4 km) from the volcano, and blocks fell as far as 7.5 miles (12 km) to the northeast.[[noaa]]",
+    "INSIVUMEH’s profile adds that the west rim of the Mackenney cone collapsed and that more than 800 houses were affected.[[insprofile]] Two days later lava came out. NOAA’s note has the flow 300 ft (90 m) wide, moving about 330 ft (100 m) an hour and burning three houses; INSIVUMEH gives it a length of 3.7 miles (6 km).[[noaa]][[insprofile]]",
+    "The airport stayed closed for nearly five days, by the USGS’s account.[[usgs]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "Has Pacaya killed anyone?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n_word} entries** for Pacaya, from {noaa_first} to {noaa_last}. {noaa_fatal_word} of them record a death, one each.[[noaa]]",
+    "On April 7, 1995 a lahar, a volcanic mudflow, covered a house in Los Ríos and killed a girl inside. Many of the villagers had been moved out earlier, after a hazard study. On May 27, 2010 the television reporter died.[[noaa]]",
+    "The entry for January 25, 1987 has no deaths and at least 15 injuries, one of them needing a hospital. An explosion sent a column to an altitude of 5 miles (8 km), blocks 10 in (25 cm) across hit houses in El Caracol, El Patrocinio and Los Pocitos, and as many as 3,000 people left.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Pacaya?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow CONRED and INSIVUMEH.[[conred369]][[insmon]]",
+   "paras": [
+    "INSIVUMEH names five hazards for Pacaya: ash fall, ballistic rocks, pyroclastic flows, lava flows and lahars.[[insprofile]] The Smithsonian adds that the usual Strombolian activity has been broken by larger explosive eruptions that partly destroyed the summit.[[gvp]]",
+    "Its ash has closed Guatemala’s international airport at least three times: for three days in 1998, for nearly five days in 2010 and on March 23, 2021.[[insprofile]][[usgs]][[gvp]]",
+    "About 2.5 million people live within 20 miles (30 km), by NASA’s count of 2021.[[nasa2021]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Pacaya erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, when the written reports begin.[[gvp]]",
+    "The modern run began in {counted_month_year}. From then to August 2021 Pacaya was erupting on about {share} percent of the days, by the list’s dates; one eruption alone ran from {long1_span}.[[gvp]]",
+    "The pauses in that run were short. The longest, from {longest_gap_from_year} to {longest_gap_to_year}, lasted {longest_gap_years} years.[[gvp]] The present quiet has already lasted {quiet_span}.",
+    "A long quiet is not new for Pacaya, though. The list has no eruption between 1885 and 1961.[[gvp]] INSIVUMEH’s profile has only short spells of fumarole activity in those years, in 1902, 1917 and 1935.[[insprofile]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you hike Pacaya?",
+   "paras": [
+    "Guatemala’s tourism institute, INGUAT, describes the visit on a page dated October 6, 2026. Pacaya is a national park. Its visitor center stands at the fork between San Vicente Pacaya and San Francisco de Sales, about an hour from Guatemala City by the CA-9 highway, with the turn at kilometer 37. The main trail starts at the visitor center and a second one, La Corona, in Concepción El Cedro. The page gives no fees and no opening hours.[[inguat]]",
+    "The park has been closed when the volcano grew more active: it was shut on May 13, 2010, two weeks before the eruption in which the reporter died.[[insprofile]][[noaa]] CONRED’s bulletin of October 29, 2026 tells people to stay away from the craters and the restricted areas.[[conred369]]",
+    "Visitors who come for flowing lava should know what the reports say. The Smithsonian’s reports end the lava flows on May 17, 2021, and CONRED’s bulletins of September and October 2026 report gas, with no glow.[[gvp]][[conred369]][[conred280]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Pacaya, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives the summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] INSIVUMEH’s profile has 8,406 ft (2,562 m) and the tourism institute 8,373 ft (2,552 m). NASA put the Mackenney crater at 8,200 ft (2,500 m) in 2021.[[insprofile]][[inguat]][[nasa2021]]",
+    "The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Pacaya as a [complex volcano](/types-of-volcanoes) of {rock}. It was built just outside the southern rim of the Amatitlán caldera, which measures 9 by 10 miles (14 by 16 km). An older cone, Pacaya Viejo, collapsed between 600 and 1,500 years ago; the debris reached 16 miles (25 km) onto the Pacific coastal plain, and the active Mackenney cone grew inside the scar. Cerro Chino, a crater on the northwest flank, was last active in the 19th century.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Pacaya’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Pacaya has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_rc_word} dated by radiocarbon, the oldest about {oldest}, and {n_tephra_word} dated by its ash layer.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The lava flows of 2021 in two numbers",
+ "callouts": [
+  {
+   "number": "1,200",
+   "unit": "ft",
+   "text": "How close the lava came to houses in El Patrocinio by April 13, 2021 (370 m).",
+   "source": "Source: Smithsonian weekly reports.[[gvp]]"
+  },
+  {
+   "number": "2.4",
+   "unit": "miles",
+   "text": "Length of that flow on the same day (3.8 km). It stopped ten days later.",
+   "source": "Source: Smithsonian weekly reports.[[gvp]]"
+  }
+ ],
+ "faq_h": "Pacaya questions and answers",
+ "faq": [
+  [
+   "Is Pacaya erupting now?",
+   "No. Its last eruption ended on {last_end}, by the Smithsonian’s list, and CONRED’s bulletin of October 29, 2026 reports only weak degassing, with no glow."
+  ],
+  [
+   "When did Pacaya last erupt?",
+   "From {last_start} to {last_end}, by the Smithsonian’s list. Its lava flows of 2021 came within 1,200 ft (370 m) of houses in El Patrocinio."
+  ],
+  [
+   "Can you see lava at Pacaya?",
+   "Not by the reports read for this page. The Smithsonian’s reports end the lava flows on May 17, 2021, and CONRED’s bulletins of September and October 2026 report gas, with no glow."
+  ],
+  [
+   "Can you hike Pacaya?",
+   "It is a national park with a visitor center and marked trails, about an hour from Guatemala City. The park has been closed when the volcano grew more active, as on May 13, 2010. CONRED tells people to stay away from the craters and the restricted areas."
+  ],
+  [
+   "How tall is Pacaya?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. INSIVUMEH gives 8,406 ft (2,562 m)."
+  ],
+  [
+   "How far is Pacaya from Guatemala City?",
+   "Between about 16 and 25 miles (25 and 40 km), depending on the source, and about an hour by road."
+  ],
+  [
+   "Has Pacaya killed anyone?",
+   "NOAA’s record has two deaths: a girl killed when a lahar covered a house in 1995, and a television reporter killed by falling rocks on May 27, 2010."
+  ],
+  [
+   "How often does Pacaya erupt?",
+   "From {counted_month_year} to August 2021 it was erupting on about {share} percent of the days, by the Smithsonian’s dates. The quiet since then is its longest since {counted_year}."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Pacaya record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=342110"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "conred369",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 369-2026: Sistema CONRED mantiene monitoreo de la actividad de los volcanes de Fuego, Santiaguito y Pacaya (October 29, 2026)",
+   "url": "https://conred.gob.gt/sistema-conred-mantiene-monitoreo-de-la-actividad-de-los-volcanes-de-fuego-santiaguito-y-pacaya/"
+  },
+  {
+   "id": "conred280",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 280-2026: Fuego y Santiaguito registran explosiones; Pacaya mantiene desgasificación (September 1, 2026)",
+   "url": "https://conred.gob.gt/fuego-y-santiaguito-registran-explosiones-pacaya-mantiene-desgasificacion/"
+  },
+  {
+   "id": "insprofile",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Volcán Pacaya: descripción general, forma y estructura, actividad volcánica, peligros volcánicos (profile, undated)",
+   "url": "http://historico.insivumeh.gob.gt/volcan-pacaya/"
+  },
+  {
+   "id": "inso2",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "INSIVUMEH realiza monitoreo de dióxido de azufre en el volcán de Pacaya (April 16, 2026)",
+   "url": "https://insivumeh.gob.gt/insivumeh-realiza-monitoreo-de-dioxido-de-azufre-en-el-volcan-de-pacaya/"
+  },
+  {
+   "id": "insmon",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Vulcanología: ¿Qué hacemos? (how the volcanoes are monitored)",
+   "url": "https://insivumeh.gob.gt/vulca_about-acerca-de/"
+  },
+  {
+   "id": "nasa2021",
+   "publisher": "NASA Earth Observatory",
+   "title": "Pacaya Heats Up (Image of the Day for April 7, 2021)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/pacaya-heats-up-148150/"
+  },
+  {
+   "id": "nasa2014",
+   "publisher": "NASA Earth Observatory",
+   "title": "Pacaya Volcano (March 5, 2014)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/pacaya-volcano-83278/"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey, Hawaiian Volcano Observatory",
+   "title": "Volcano Watch: Hawaii represented at the Cities on Volcanoes conference in Antigua, Guatemala (March 7, 2024)",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-hawaii-represented-cities-volcanoes-conference-antigua"
+  },
+  {
+   "id": "inguat",
+   "publisher": "INGUAT (Instituto Guatemalteco de Turismo), Visit Guatemala",
+   "title": "San Vicente Pacaya: qué ver y hacer junto al volcán Pacaya (October 6, 2026)",
+   "url": "https://visitguatemala.gt/blog/san-vicente-pacaya-pueblo-guia/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**Longest quiet since {counted_year}:** between the eruptions the list dates from {counted_from} to {last_end}, the longest pause is {longest_gap_years} years ({longest_gap_from_year} to {longest_gap_to_year}); the time since {last_end} is longer.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, inches and acres are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "August 13, 2021",
+  "last_start": "about June 7, 2015",
+  "last_vei": "1",
+  "n_all": "32",
+  "n_since": "28",
+  "since_year": "1565",
+  "n_written": "28",
+  "n_rc": "3",
+  "n_tephra": "1",
+  "n_unconfirmed": "4",
+  "max_vei": "3",
+  "counted_month_year": "March 1961",
+  "counted_year": "1961",
+  "span_years": "60",
+  "share": "80",
+  "longest_gap_years": "4",
+  "longest_gap_from_year": "1961",
+  "longest_gap_to_year": "1965",
+  "long1_span": "1965 to 1989",
+  "noaa_n": "5",
+  "noaa_first": "1565",
+  "noaa_last": "2021",
+  "noaa_deaths": "2",
+  "noaa_fatal_count": "2",
+  "noaa_tsu": "0",
+  "summit_m": "2,569",
+  "summit_ft": "8,428",
+  "ground_m": "1,050",
+  "rise_m": "1,500",
+  "coords": "14.382°N, 90.601°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Complex volcano",
+  "oldest": "400 CE",
+  "n_country": "13"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
