@@ -16,9 +16,9 @@
   "note": "alert level yellow in 2026",
   "note_weekly": "in the {period} weekly report"
  },
- "since_check": "**Not erupting. Alert level: yellow (vigilance).** The Martinique observatory’s bulletin for September 2026, issued on October 17, 2026, gives La Soufrière de Guadeloupe’s current alert level as yellow.[[ovsm0926]] The Guadeloupe observatory’s own bulletin for March 2026, the newest of its bulletins found for this page, counts 123 very small earthquakes under the summit dome that month and keeps the level at yellow.[[ovsg0326]]",
+ "since_check": "**Not erupting. Alert level: yellow (vigilance).** The Guadeloupe observatory’s bulletin for October 2026, the newest read for this page, keeps the volcanic alert level at yellow. It counts 490 very small earthquakes under the summit dome that month, 399 of them in a swarm from October 18 to 23.[[ovsg1026]]",
  "lede": "La Soufrière de Guadeloupe stands above Basse-Terre, the capital of the French island of Guadeloupe in the Caribbean. Its last eruption, a run of steam explosions from {last_span}, sent 72,000 people from their homes for months. Since then it has not erupted, but it has grown restless: the alert level is yellow, and part of the summit is closed to hikers. Below: the state now, what yellow means, the summit rules, the eruption of 1976, the dangers, how often it erupts, who watches it, its height and the record.",
- "answer": "**La Soufrière de Guadeloupe is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago.[[gvp]] The alert level was **yellow**, the second of four, in the Martinique observatory’s bulletin issued on October 17, 2026.[[ovsm0926]] The volcano stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "answer": "**La Soufrière de Guadeloupe is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago.[[gvp]] The alert level was **yellow**, the second of four, in the Guadeloupe observatory’s bulletin for October 2026.[[ovsg1026]] The volcano stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
  "timeline": {
   "from": 1680,
   "to": 2030,
@@ -75,10 +75,10 @@
    "table": "periods",
    "paras": [
     "No. Its last eruption ended on **{last_end}**, on the Smithsonian’s list.[[gvp]]",
-    "The alert level is **yellow**, the second of four. The Martinique observatory’s bulletin for September 2026, issued on October 17, gives La Soufrière de Guadeloupe’s current level as yellow, and the Guadeloupe observatory’s own bulletin for March 2026 keeps it there.[[ovsm0926]][[ovsg0326]]",
-    "That March bulletin counts 123 earthquakes of magnitude below zero, less than 0.6 mile (1 km) under the summit dome, and no eruption, steam blast or projection during the month. Small vents in one sector of the summit were heating up, at about 175 °F (80 °C).[[ovsg0326]]",
+    "The alert level is **yellow**, the second of four. The Guadeloupe observatory’s bulletin for October 2026 keeps it there, as its bulletin for March 2026 did.[[ovsg1026]][[ovsg0326]]",
+    "The October bulletin counts 490 earthquakes under the summit dome, most of magnitude below zero and less than 0.6 mile (1 km) deep; 399 of them came in a swarm from October 18 to 23. They released 2.75 megajoules of energy, up from 1.0 in September, and the swelling of the dome slowed slightly.[[ovsg1026]] In March the count was 123, with no eruption, steam blast or projection during the month, and small vents in one sector of the summit were heating up, at about 175 °F (80 °C).[[ovsg0326]]",
     "The volcano has been restless for decades. Since 1992, the observatory writes, its earthquakes, fumaroles, heat and surface movement have fluctuated but risen overall. An earthquake of magnitude 4.1 on April 27, 2018 was the strongest since 1976.[[ovsg0326]]",
-    "Since May 2021 the active part of the summit has become more dangerous than before, the bulletin says, because of toxic gas, jets of steam and hot matter, and ground that can give way. Fumaroles at one crater have passed 390 °F (200 °C).[[ovsg0326]]",
+    "Since May 2021 the active part of the summit has become more dangerous than before, the March bulletin says, because of toxic gas, jets of steam and hot matter, and ground that can give way. Fumaroles at one crater have passed 390 °F (200 °C).[[ovsg0326]]",
     "The observatory does not tie these signs to rising magma: it writes that they are not, for now, clearly linked to the other measurements that would point to it. It adds that stronger activity in the coming months or years cannot be ruled out.[[ovsg0326]]"
    ]
   },
@@ -178,7 +178,7 @@
  "faq": [
   [
    "Is La Soufrière de Guadeloupe erupting now?",
-   "No. Its last eruption ended on {last_end}. The alert level was yellow, the second of four, in the bulletins read for this page: the Guadeloupe observatory’s for March 2026 and the Martinique observatory’s for September 2026."
+   "No. Its last eruption ended on {last_end}. The alert level was yellow, the second of four, in the Guadeloupe observatory’s bulletin for October 2026, the newest read for this page."
   ],
   [
    "When did La Soufrière de Guadeloupe last erupt?",
@@ -186,7 +186,7 @@
   ],
   [
    "What is the alert level at La Soufrière de Guadeloupe?",
-   "Yellow (vigilance), the second of four colors, in the Martinique observatory’s bulletin issued on October 17, 2026 and in the Guadeloupe observatory’s bulletin for March 2026. The prefecture decides the level."
+   "Yellow (vigilance), the second of four colors, in the Guadeloupe observatory’s bulletin for October 2026. The prefecture decides the level."
   ],
   [
    "Can you hike to the top of La Soufrière de Guadeloupe?",
@@ -223,10 +223,10 @@
    "url": "https://volcano.si.edu/reports_weekly.cfm"
   },
   {
-   "id": "ovsm0926",
-   "publisher": "Observatoire volcanologique et sismologique de Martinique (OVSM), Institut de physique du globe de Paris",
-   "title": "Bulletin mensuel, septembre 2026 (issued October 17, 2026; PDF, in French): section on the region’s active volcanoes",
-   "url": "https://www.ipgp.fr/wp-content/uploads/2026/10/OVSM_2026_09_fra.pdf"
+   "id": "ovsg1026",
+   "publisher": "Observatoire volcanologique et sismologique de Guadeloupe (OVSG), Institut de physique du globe de Paris",
+   "title": "Bulletin mensuel, octobre 2026 (PDF, in French)",
+   "url": "https://www.ipgp.fr/wp-content/uploads/2026/11/OVSG_2026-10_fra.pdf"
   },
   {
    "id": "ovsg0326",
@@ -261,7 +261,7 @@
  ],
  "calc": [
   "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
-  "**The alert level and its dates:** the Guadeloupe observatory’s bulletins after March 2026 did not come up in searches when this page was written. The level for September 2026 comes from the Martinique observatory’s bulletin, which reports on its neighbor.",
+  "**The alert level and its date:** from the Guadeloupe observatory’s bulletin for October 2026, the newest read for this page. The bulletin prints no issue date; its figures run to November 1, 2026.",
   "**Two lengths for the fracture of July 8, 1976:** 300 m in the Smithsonian’s first report, 400 m in its next.",
   "**About 14 years:** from the end of the eruption of 1797 and 1798, which the list dates April 26, 1798 with a question mark, to the eruption of April 1812.",
   "**Very doubtful:** NOAA grades each tsunami report for validity; this one has grade 1, its “very doubtful” grade.",

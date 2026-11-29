@@ -17,7 +17,7 @@
   "note": "a 1995 study doubts it",
   "note_weekly": "in the {period} weekly report"
  },
- "since_check": "**Not erupting. Colombia’s alert state: green (Alerta Verde).** The Colombian Geological Survey’s page for the volcano showed the green state when it was read on {read_date}.[[sgc]] Green is the state for an active volcano at rest.[[sgc23]] The survey’s monthly bulletin for July 2026, issued on August 31, 2026, is the newest that could be read for this page; it kept the volcano at green.[[b0726]] The Smithsonian’s list has no eruption after {last_year}.[[gvp]]",
+ "since_check": "**Not erupting. Colombia’s alert state: green (Alerta Verde).** The Colombian Geological Survey’s page for the volcano showed the green state when it was read on {read_date}.[[sgc]] Green is the state for an active volcano at rest.[[sgc23]] The survey’s monthly bulletin for September 2026, issued on October 30, 2026, was the newest on its list that day; it kept the volcano at green.[[b0926]] The Smithsonian’s list has no eruption after {last_year}.[[gvp]]",
  "lede": "Nevado del Tolima is a steep, ice-capped stratovolcano in Colombia’s Central Cordillera, 17 miles (28 km) northwest of the city of Ibagué. The Smithsonian’s list has {n_all} eruptions, the last in {last_year}; a study by Colombia’s own survey says that one is in doubt. The ice on the summit has shrunk from about 2,100 acres in the 19th century to about 110 acres in 2024, and one of the rivers that rise on it, the Combeima, runs through Ibagué. Below: its state now, the last eruption, the large ones before it, the ice, the dangers, its height and the record.",
  "answer": "**Nevado del Tolima is not erupting.** The last eruption on the Smithsonian’s list was in **{last_year}**, {quiet_span} ago, and is rated VEI {last_vei}.[[gvp]] Colombia’s Geological Survey showed the volcano at **Alerta Verde (green)** on {read_date}.[[sgc]] Its summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
  "timeline": {
@@ -66,8 +66,8 @@
    "paras": [
     "Yes. The Colombian Geological Survey monitors it as one of the country’s 25 active volcanic structures, and its page showed the volcano at Alerta Verde, the lowest of four alert states, on {read_date}.[[sgc]][[sgc23]]",
     "Green means an active volcano at rest: changes stay below the base levels of what the survey measures, with weak degassing, hot springs and now and then a small earthquake. For a volcano at green the survey publishes one bulletin a month.[[sgc23]]",
-    "The newest monthly bulletin that could be read for this page covers July 2026 and was issued in Manizales on August 31, 2026. It records earthquakes from rock breaking inside the volcano, more of them than in June and with more energy, most under the north-northwest flank and up to 3 miles (5 km) from the center. The largest, of magnitude 1.5, came on July 15 at 7:53 a.m., 1.2 miles (2 km) north of the crater and 1.2 miles (2 km) deep.[[b0726]]",
-    "Signals from the glacier on the upper part of the volcano rose too, as did those of small avalanches or rockfalls. The survey’s measurements of the ground showed no change tied to volcanic deformation, and the state stayed at green.[[b0726]]",
+    "The newest monthly bulletin on the survey’s list covers September 2026 and was issued in Manizales on October 30, 2026. It records earthquakes from rock breaking inside the volcano, fewer than in August and with less energy, all below magnitude 1.0, under the west-northwest flank, up to 2.5 miles (4 km) from the center and less than 3.7 miles (6 km) deep.[[b0926]]",
+    "Signals from the glacier on the upper part of the volcano fell as well, while those of small avalanches or rockfalls rose slightly. The survey’s measurements of the ground showed no change tied to volcanic deformation, and the state stayed at green.[[b0926]]",
     "White fumaroles belong to this state. When a video of fumaroles at the summit spread on social networks in March 2021, the survey answered that it showed water vapor and gases, that its seismic, chemical and deformation data had recorded no important change in the months before, and that such activity falls within the green level.[[sgc21]] The survey’s glacier study, from fieldwork in 1991 and 1992, describes the crater as active with fumaroles and measured water at 183 °F (84 °C) in a fumarole field south of it.[[mora95]]"
    ]
   },
@@ -163,7 +163,7 @@
   ],
   [
    "Is Nevado del Tolima active or extinct?",
-   "Active. The Colombian Geological Survey monitors it as one of the country’s 25 active volcanic structures. Its bulletin for July 2026 records small earthquakes under the volcano, and the survey has described white fumaroles of water vapor and gases at the summit."
+   "Active. The Colombian Geological Survey monitors it as one of the country’s 25 active volcanic structures. Its bulletin for September 2026 records small earthquakes under the volcano, and the survey has described white fumaroles of water vapor and gases at the summit."
   ],
   [
    "When did Nevado del Tolima last erupt?",
@@ -210,10 +210,10 @@
    "url": "https://www2.sgc.gov.co/sgc/volcanes/VolcanNevadoTolima/Paginas/generalidades-volcan-nevado-tolima.aspx"
   },
   {
-   "id": "b0726",
+   "id": "b0926",
    "publisher": "Servicio Geológico Colombiano",
-   "title": "Boletín Informativo No. 3018: actividad volcánica del Segmento Norte de Colombia, julio de 2026 (issued August 31, 2026; PDF, in Spanish)",
-   "url": "https://www2.sgc.gov.co/Noticias/boletinesDocumentos/Boletin_Informativo_No_3018_julio_2026.pdf"
+   "title": "Boletín Informativo No. 3020: actividad volcánica del Segmento Norte de Colombia, septiembre de 2026 (issued October 30, 2026; PDF, in Spanish)",
+   "url": "https://www2.sgc.gov.co/Noticias/boletinesDocumentos/Boletin_Informativo_No_3020_septiembre_2026.pdf"
   },
   {
    "id": "sgc23",
@@ -274,7 +274,7 @@
   "**{quiet_span} ago:** counted from {last_year}, the year of the last eruption on the Smithsonian’s list, to today. The list gives the start as March 1943, within 15 days either way, and no end.",
   "**About 5% of the ice:** 0.45 km² in 2024 divided by 8.6 km² in the second half of the 19th century, both from IDEAM’s page.",
   "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
-  "The Colombian Geological Survey’s list of bulletins showed newer monthly bulletins, for August and September 2026, on the day this page was written. They could not be opened for it, so the bulletin for July 2026 is the newest one used here.",
+  "The bulletin for September 2026 was the newest monthly bulletin on the Colombian Geological Survey’s list on November 29, 2026.",
   "Miles, feet, acres, cubic feet and cubic miles are converted from the metric figures in the sources and rounded. IDEAM’s table labels three of its entries by decade (“años 50”, “años 80”, “años 90”); this page reads them as the 1950s, 1980s and 1990s."
  ],
  "expect": {
