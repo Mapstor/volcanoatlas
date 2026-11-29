@@ -1,0 +1,296 @@
+{
+ "slug": "izalco",
+ "volcano_number": 343030,
+ "name": "Izalco",
+ "country": "El Salvador",
+ "title": "Izalco Volcano: Lighthouse of the Pacific, Hike, Eruptions",
+ "description": "Izalco was born in 1770 and erupted until 1966: why sailors called it the Lighthouse of the Pacific, its state now, the hike from Cerro Verde, its height.",
+ "h1": "Izalco Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1770
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "a volcano born in 1770",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting since 1966.** The page of special reports of El Salvador’s environment ministry (MARN), read on {read_date}, had none on Izalco: its newest, of August 22, 2023, is about San Miguel and describes the country’s other main active volcanoes as normal.[[marn]] MARN’s monitoring page lists Izalco among the volcanoes it watches, with 1966 as its last eruption; that page carries no date.[[marnmon]]",
+ "lede": "Izalco began growing on February 23, 1770 on the southern flank of Santa Ana volcano, in western El Salvador. For the next two centuries it erupted so often that ships used its glow as a beacon, and it became known as the Lighthouse of the Pacific. Its last eruption, a lava flow from the flank, ended in November 1966; the Smithsonian’s later reports describe only warm ground and fumaroles. Below: its state now, how it grew, the hike, its dangers, how often it erupted, its height and every eruption on record.",
+ "answer": "**Izalco is not erupting.** Its last eruption ran from {last_span}, {quiet_number} {quiet_unit} ago.[[gvp]] The Smithsonian’s last report on it, of December 1999, found only fumaroles of water vapor in the crater.[[gvp]] The summit is **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1760,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1948.84,
+    "label": "1948"
+   },
+   {
+    "year": 1770.15,
+    "label": "1770"
+   },
+   {
+    "year": 1926.85,
+    "label": "1926"
+   },
+   {
+    "year": 1966.82,
+    "label": "1966"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption; many of the older ones have only a start year. The marks are 1770, when the volcano began to grow; 1926, the date the Smithsonian’s table gives for fatalities; 1948, the start of nine years of almost continuous eruption; and 1966, the last eruption.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "Lighthouse of the Pacific",
+  "crater": "summit crater",
+  "crater_share": 0.06,
+  "caption": "Izalco cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater’s depth is not drawn to scale, because no source read for this page gives it.[[gvp]][[etopo]] The crater is about 820 ft (250 m) wide. The cone itself is about 2,100 ft (650 m) high: it stands on the flank of Santa Ana, which accounts for the rest of the height above the surrounding land.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Izalco volcano?",
+   "map": true,
+   "paras": [
+    "In western [El Salvador](/volcanoes-in-el-salvador), in the department of Sonsonate, on the southern flank of [Santa Ana](/volcano/santa-ana) volcano.[[marnmon]][[gvp]] The Smithsonian places the summit at {coords}; the Pacific Ocean is about 25 miles (40 km) to the south.[[gvp]]",
+    "Cerro Verde, a cone with a park on it, stands beside it. Izalco rises about 1,000 ft (300 m) above the saddle between the two.[[gvp]][[cerroverde]]",
+    "Izalco is one of {n_country} volcanoes in El Salvador on the Smithsonian’s Holocene list; [San Miguel](/volcano/san-miguel), in the east, is the one MARN calls the most active.[[gvp]][[marn]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Izalco volcano still active?",
+   "paras": [
+    "It is not erupting, and the Smithsonian’s list has no eruption after the one that ran from **{last_span}**.[[gvp]] El Salvador’s environment ministry, MARN, still lists it among the volcanoes it monitors.[[marnmon]]",
+    "Seven years after the last eruption a patch of warm ground appeared near the summit. Between July 7 and November 24, 1973 it grew from about 11,000 sq ft (1,000 m²) to about 54,000 sq ft (5,000 m²), and its temperature rose from 59°F (15°C) to 66°F (19°C); the report read it as a change in the volcano’s heat.[[gvp]]",
+    "The Smithsonian’s last report on Izalco, of December 1999, describes a visit to the summit crater: the fumaroles that scientists had studied in the 1960s and 1970s gave off only water vapor, at no more than 187°F (86°C).[[gvp]]",
+    "MARN writes a special report when a volcano’s activity rises. Its page of special reports, read on {read_date}, had none on Izalco; the newest, of August 22, 2023, is about San Miguel and says the measurements at the country’s other main active volcanoes were normal.[[marn]]"
+   ]
+  },
+  {
+   "id": "born",
+   "h": "How did Izalco form, and why is it called the Lighthouse of the Pacific?",
+   "aside": "callouts",
+   "paras": [
+    "The Smithsonian’s list dates its first eruption to February 23, 1770, with explosions, a lava flow, ash, blocks and earthquakes, on the southern flank of Santa Ana.[[gvp]] NASA calls it El Salvador’s newest volcano.[[nasa2005]]",
+    "Frequent Strombolian eruptions, bursts of glowing lava fragments, piled up a steep cone about 2,100 ft (650 m) high in two centuries, with a crater about 820 ft (250 m) wide at the top.[[gvp]] The glow at night served ships as a beacon, and the volcano became known as El Faro, the Lighthouse of the Pacific.[[gvp]]",
+    "Most of its lava came from vents on the flanks and ran as far as about 4 miles (7 km) south, down the slopes of Santa Ana.[[gvp]] The saddle between Izalco and Cerro Verde rose 330 ft (100 m) in the century after 1866.[[gvp]]",
+    "The longest eruptions on the list came last: one from February 1939 to February 1948, and one from November 4, 1948 to December 1957, when Strombolian activity was almost continuous and lava poured from the northeast flank from 1955.[[gvp]] A hotel was built on the summit of Cerro Verde for the view of the eruptions; it was finished after they had ended.[[gvp]]",
+    "The last eruption began on October 28, 1966: a lava flow from a vent on the south-southeast flank, 1,800 ft (550 m) below the summit, rated VEI 0, the lowest on the scale.[[gvp]] NASA’s image of 2001 still shows the cone dark with lava and bare of vegetation.[[nasa2005]]"
+   ]
+  },
+  {
+   "id": "hike",
+   "h": "Can you climb Izalco volcano?",
+   "note": "Hours and prices change. They are given here as the tourism site showed them on the day it was read, and nothing on this page replaces the rules at the park gate.[[cerroverde]]",
+   "paras": [
+    "Yes, from Cerro Verde park. The tourism site El Salvador Travel gives an Izalco hike leaving the park at 10:30 a.m., with limited space, in a page it published in March 2025.[[cerroverde]]",
+    "The park’s entrance costs $1.50 for Salvadorans and $3.00 for foreigners.[[cerroverde]] The site’s table of hours, last changed on November 1, 2026, has Cerro Verde park open Monday to Sunday from 8 a.m. to 8 p.m.[[hours]]",
+    "The pages read for this article do not say how long the climb takes or whether a guide is required. They list Izalco at 6,496 ft (1,980 m), about 100 ft (30 m) more than the Smithsonian and MARN.[[cerroverde]][[gvp]][[marnmon]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Izalco volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow MARN and El Salvador’s civil protection authorities.[[marn]]",
+   "paras": [
+    "The two records of its deaths do not match. NOAA’s database of significant eruptions has {noaa_n_word} entry for Izalco, dated October 29, 1920: it gives no number and says the deaths probably occurred in a pyroclastic flow.[[noaa]] The Smithsonian’s table lists no deaths for the eruption that began that day; it marks fatalities on November 5, 1926, during a later eruption, also without a number.[[gvp]]",
+    "The sources read for this page do not say whether those are one event or two. No other death appears in them.",
+    "The record is mostly of lava: flows from the flanks reached about 4 miles (7 km) from the summit.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often did Izalco erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** between 1770 and 1966.[[gvp]] It rates 41 of them VEI 2 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), seven VEI 0 and two VEI 3, one of those with a question mark; one has no rating.[[gvp]]",
+    "The two longest, from {long2_span} and from {long1_span}, lasted about nine years each.[[gvp]] From {counted_month_year} on, the list gives every eruption a start and an end: in those {span_years} years Izalco was erupting on about {share} percent of the days.[[gvp]]",
+    "The pause before the last eruption, from {longest_gap_from_year} to {longest_gap_to_year}, was the longest in that stretch, and the list has nothing after 1966.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Izalco volcano, and what type is it?",
+   "paras": [
+    "The Smithsonian and MARN give the summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]][[marnmon]] The cone itself is about 2,100 ft (650 m) high, because it stands on the flank of Santa Ana.[[gvp]]",
+    "The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it; Santa Ana’s flank accounts for the difference from the cone’s own height.[[etopo]][[gvp]]",
+    "Izalco is a [stratovolcano](/types-of-volcanoes) of {rock}; the Smithsonian describes its lava and ash as mostly basaltic andesite, chemically distinct from Santa Ana’s.[[gvp]] MARN describes its activity as Strombolian and effusive.[[marnmon]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Izalco’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Izalco has **{n_all} confirmed eruptions**, all known from written reports, from {since_year} to {last_year}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, in 1870 and 1874, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "A volcano built in two centuries",
+ "callouts": [
+  {
+   "number": "196",
+   "unit": "years",
+   "text": "From its first eruption in 1770 to its last in 1966.",
+   "source": "Source: Smithsonian, eruption list for Izalco.[[gvp]]"
+  },
+  {
+   "number": "2,100",
+   "unit": "ft",
+   "text": "The height of the cone it built in that time (about 650 m).",
+   "source": "Source: Smithsonian, description of Izalco.[[gvp]]"
+  }
+ ],
+ "faq_h": "Izalco volcano questions and answers",
+ "faq": [
+  [
+   "Is Izalco volcano still active?",
+   "It has not erupted since {last_end}. El Salvador’s environment ministry still lists it among the volcanoes it monitors, and the Smithsonian’s last report, of December 1999, found only fumaroles of water vapor in the crater."
+  ],
+  [
+   "When did Izalco last erupt?",
+   "From {last_span}, by the Smithsonian’s list: a lava flow from a vent on the south-southeast flank."
+  ],
+  [
+   "Why is Izalco called the Lighthouse of the Pacific?",
+   "Because its frequent eruptions glowed at night and served ships as a beacon for about two centuries, by the Smithsonian’s description. In Spanish it was El Faro."
+  ],
+  [
+   "How old is Izalco volcano?",
+   "It began to grow on February 23, 1770, by the Smithsonian’s list. NASA calls it El Salvador’s newest volcano."
+  ],
+  [
+   "Where is Izalco volcano?",
+   "In the department of Sonsonate, western El Salvador, on the southern flank of Santa Ana volcano and beside Cerro Verde."
+  ],
+  [
+   "How tall is Izalco volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian and MARN. The cone itself is about 2,100 ft (650 m) high."
+  ],
+  [
+   "Can you climb Izalco volcano?",
+   "The tourism site El Salvador Travel gives a hike that leaves Cerro Verde park at 10:30 a.m., with limited space. The pages read for this article do not say how long it takes or whether a guide is required."
+  ],
+  [
+   "Has Izalco volcano killed anyone?",
+   "Yes, but the records give no number and do not agree on the date: NOAA’s entry is dated October 29, 1920, and the Smithsonian’s table marks fatalities on November 5, 1926."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Izalco record, eruption list, Bulletin reports and photo captions",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=343030"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "marn",
+   "publisher": "Ministerio de Medio Ambiente y Recursos Naturales (MARN), El Salvador",
+   "title": "Informes especiales: the page of special reports, with Informe Especial No. 38 of August 22, 2023 (in Spanish)",
+   "url": "https://www.snet.gob.sv/ver/vulcanologia/informes+especiales/"
+  },
+  {
+   "id": "marnmon",
+   "publisher": "Ministerio de Medio Ambiente y Recursos Naturales (MARN), El Salvador",
+   "title": "Monitoreo volcánico: the volcanoes the ministry monitors (in Spanish)",
+   "url": "https://www.snet.gob.sv/ver/vulcanologia/monitoreo/"
+  },
+  {
+   "id": "nasa2005",
+   "publisher": "NASA Earth Observatory",
+   "title": "Santa Ana Volcano, El Salvador (Image of the Day for October 6, 2005)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/santa-ana-volcano-el-salvador-5907/"
+  },
+  {
+   "id": "cerroverde",
+   "publisher": "El Salvador Travel",
+   "title": "Cerro Verde Recreational Park (published March 8, 2025)",
+   "url": "https://elsalvador.travel/esp/en/parque-recreativo-cerro-verde/"
+  },
+  {
+   "id": "hours",
+   "publisher": "El Salvador Travel",
+   "title": "Horarios especiales: hours of parks and sites, last modified November 1, 2026 (in Spanish)",
+   "url": "https://elsalvador.travel/esp/agenda/horarios-especiales/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**196 years:** from the first eruption on the list, in 1770, to the last, in 1966.",
+  "**{share} percent of the days:** the days inside the five listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, square feet and degrees Fahrenheit are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_span": "October 28, 1966 to November 1966",
+  "last_end": "November 1966",
+  "last_year": "1966",
+  "last_vei": "0",
+  "n_all": "51",
+  "n_since": "51",
+  "since_year": "1770",
+  "n_written": "51",
+  "n_unconfirmed": "2",
+  "n_vei0": "7",
+  "n_vei2": "41",
+  "n_vei3": "2",
+  "n_vei_marked": "2",
+  "n_vei_none": "1",
+  "max_vei": "3",
+  "oldest": "1770 CE",
+  "long1_span": "1948 to 1957",
+  "long2_span": "1939 to 1948",
+  "counted_from": "November 30, 1933",
+  "counted_month_year": "November 1933",
+  "span_years": "33",
+  "share": "58",
+  "longest_gap_from_year": "1957",
+  "longest_gap_to_year": "1966",
+  "n_pauses_word": "four",
+  "noaa_n": "1",
+  "noaa_deaths": "0",
+  "noaa_fatal_count": "0",
+  "noaa_described_count": "1",
+  "summit_m": "1,950",
+  "summit_ft": "6,398",
+  "ground_m": "700",
+  "rise_m": "1,250",
+  "coords": "13.813°N, 89.633°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "15"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
