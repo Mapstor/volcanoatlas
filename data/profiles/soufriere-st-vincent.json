@@ -1,0 +1,417 @@
+{
+ "slug": "soufriere-st-vincent",
+ "volcano_number": 360150,
+ "name": "La Soufrière St. Vincent",
+ "country": "Saint Vincent and the Grenadines",
+ "title": "La Soufrière St. Vincent: Alert Level, Last Eruption, Height",
+ "description": "La Soufrière on St. Vincent is not erupting: alert level green since March 2022. The 2021 eruption day by day, the 1902 disaster, the trail and its height.",
+ "h1": "La Soufrière, St. Vincent",
+ "facts": {
+  "count_from": 1718
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "green alert since 2022",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Alert level: green.** The UWI Seismic Research Centre, which monitors the volcano, showed La Soufrière at alert level green on its home page on {read_date}.[[src]] The Government of St. Vincent and the Grenadines lowered the level from yellow to green on March 16, 2022, when activity had returned to what was recorded before the eruption of 2020 and 2021.[[nemog]]",
+ "lede": "La Soufrière fills the northern third of St. Vincent, in the eastern Caribbean. Its last eruption began quietly in December 2020, with lava piling up inside the crater, and turned explosive on April 9, 2021, the morning after the north of the island was ordered to leave. In 1902 the same volcano killed more than 1,500 people. Below: the state now, the alert levels, the eruption of 2020 and 2021 day by day, the deadly eruptions, how often it erupts, who watches it, the trail to the crater, its height and the full record.",
+ "answer": "**La Soufrière on St. Vincent is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago.[[gvp]] The alert level is **green**, the lowest of four, on the monitoring center’s page read on {read_date}.[[src]] The volcano stands **{summit_ft} ft ({summit_m} m)** above sea level in the Smithsonian’s record.[[gvp]]",
+ "timeline": {
+  "from": 1700,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1812.32,
+    "label": "1812"
+   },
+   {
+    "year": 1902.35,
+    "label": "1902"
+   },
+   {
+    "year": 1979.28,
+    "label": "1979"
+   },
+   {
+    "year": 2021.27,
+    "label": "2021"
+   },
+   {
+    "year": 1718.23,
+    "label": "1718"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The marks are the five explosive eruptions that the UWI Seismic Research Centre counts in the historical period: 1718, 1812, 1902, 1979 and 2021.[[srcfact]] The longest pause between eruptions on the list is {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the top is a wide crater",
+  "caption": "La Soufrière as a simple outline rising from the sea. Only the summit height is to scale.[[gvp]] The real summit is a crater 1 mile (1.6 km) wide, set on the edge of an older caldera.[[gvp]] The explosions of 2021 left a new crater on its floor, about 2,950 ft (900 m) long and at least 330 ft (100 m) deep.[[srcupd]]"
+ },
+ "map_zoom": 10,
+ "map_label": "above",
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is La Soufrière?",
+   "map": true,
+   "paras": [
+    "La Soufrière fills the northern third of the island of St. Vincent, in St. Vincent and the Grenadines, part of the Lesser Antilles in the eastern Caribbean.[[srcisl]][[gvp]] The Smithsonian places it at {coords} and calls it the northernmost and youngest volcano on the island.[[gvp]] For the UWI Seismic Research Centre it is the island’s only live volcano, one that could erupt again.[[srcfact]]",
+    "The villages nearest the volcano lie around the north of the island. NEMO’s evacuation bulletin of April 8, 2021 names the communities from Fancy to Georgetown, and Fitz-Hughes, Chateaubelair and Petit Bordel.[[nemo50]]",
+    "It is the only volcano of St. Vincent and the Grenadines on the Smithsonian’s list.[[gvp]] Three other volcanoes of the Lesser Antilles have pages here: [La Soufrière de Guadeloupe](/volcano/soufriere-guadeloupe), [Soufrière Hills](/volcano/soufriere-hills) on Montserrat and [Mount Pelée](/volcano/pelee) on Martinique, which erupted in the same days of May 1902.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is La Soufrière erupting now?",
+   "paras": [
+    "No. Its last eruption ended on **{last_end}**, on the Smithsonian’s list.[[gvp]]",
+    "The alert level is **green**, the lowest of four. The UWI Seismic Research Centre, which monitors the volcano, showed it at green on its home page on {read_date}.[[src]]",
+    "The Government lowered the level from yellow to green on March 16, 2022. Its release says that earthquakes and steam vents were by then at or below their historical level, that the gas had returned to its chemistry of before the eruption, and that the ground had shown no significant change since May 2021.[[nemog]]",
+    "Gas still comes from the volcano at green: the Centre’s fact sheet lists sulfur gases, halides and carbon dioxide.[[srcfact]]",
+    "No dated bulletin newer than 2022 was found for this page. The newest news items on the Centre’s home page on {read_date} were about other subjects.[[src]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What do the alert levels at La Soufrière mean?",
+   "paras": [
+    "St. Vincent uses four alert levels. The Government sets the level on the scientific advice of the UWI Seismic Research Centre.[[srcfact]]",
+    "**Green:** the volcano is quiet, with earthquakes and steam vents at or below their historical level. **Yellow:** it is restless, with activity above that level. **Orange:** activity is highly elevated and an eruption may come with less than 24 hours’ notice, so the authorities coordinate evacuation by hazard zone. **Red:** an eruption is in progress or may begin without further warning.[[srcbro]][[nemog]][[nemoy]][[govor]]",
+    "The last eruption ran through the whole scale. The level went to orange when the growing lava dome was found at the end of December 2020, and to red with the evacuation order on April 8, 2021.[[nemoor]][[nemo50]] It came back to orange between May 5 and May 7, 2021, to yellow on September 15, 2021 and to green on March 16, 2022.[[srcupd]][[nemoy]][[nemog]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did La Soufrière last erupt?",
+   "aside": "callouts",
+   "paras": [
+    "In **{last_year}**. The Smithsonian’s list dates the eruption {last_span} and rates it VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]",
+    "It began without explosions. A dome of lava started to grow inside the crater on December 27, 2020, beside the older dome left by the eruption of 1979, and observers confirmed it two days later.[[srcmedia]][[noaa]][[gvp]] By March 19, 2021 the new dome was 344 ft (105 m) high and about 3,000 ft (912 m) long.[[srcfact]] In those months the danger was limited to gas near the summit, and by mid-February no one had been evacuated.[[uwi0119]][[srcmedia]]",
+    "On April 8, 2021 the scientists recorded seven bands of tremor about two and a half hours apart, with more steam and gas from the vent, and briefed the Government.[[uwi0409]] At 5:30 p.m. NEMO announced an evacuation order for the red hazard zone and the alert level went to red.[[nemo50]]",
+    "The first explosion came the next morning. At 8:41 a.m. on April 9 a column of ash began to rise, to a height the lead scientist put at 6 miles (10 km).[[uwi0409]] The Centre counted 32 explosions between April 9 and April 22.[[srcar]] On April 10 part of the plume reached about 12 miles (20 km), into the stratosphere, and ash reached Barbados, 120 miles (190 km) away.[[nasa2]][[nasa1]]",
+    "By April 12 the explosions had destroyed both lava domes, and pyroclastic flows, which are fast currents of hot gas, ash and rock, ran down several valleys to the sea. On April 13 more of them reached the sea at the mouth of the Wallibou River, about 4 miles (6 km) from the volcano, and others went east toward the Rabacca River.[[srcupd]]",
+    "The last explosion came on April 22, with a plume about 5 miles (8 km) high. The eruption left a new crater about 2,950 ft (900 m) from north to south and at least 2,460 ft (750 m) from east to west, thought to be at least 330 ft (100 m) deep.[[srcupd]]",
+    "About 22,000 people were displaced and 88 shelters opened.[[srcfact]] NOAA’s record of the eruption counts no deaths and puts the damage at about 325 million dollars.[[noaa]] Sandy Bay, in the red zone in the north-east, was the community hit hardest. Rain on the fresh ash sent lahars (mudflows) down the valleys, carrying boulders up to 15 ft (5 m) across.[[srcfact]][[govor]]",
+    "People from the orange zone could go home when the level came down in May 2021. The last evacuees were cleared to return on September 15, 2021.[[govor]][[nemoy]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is La Soufrière?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the alert level and what to do, follow NEMO and the UWI Seismic Research Centre.[[src]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for this volcano. {noaa_fatal_word} of them count deaths, {noaa_deaths} in all, and nearly all of those belong to May 1902.[[noaa]]",
+    "The eruption of 1902 began on May 6 and reached its height on May 7, when pyroclastic flows swept down the main valleys to the west and east coasts.[[gvp]][[noaa]][[noaatsu]] NOAA’s figure is {worst_deaths} dead, the number in official documents. Its note gives the other counts: 1,565 in most accounts (1,295 killed outright, 70 who died in hospital and 200 missing, by the Governor’s report of May 23), 1,327 deaths registered in the colonial reports, and a range from 1,351 to more than 2,000.[[noaa]] The Centre’s own table says more than 1,565.[[srcbro]]",
+    "The Smithsonian’s summary says much of the northern end of the island was devastated, in the same days as the eruption of Mount Pelée on Martinique.[[gvp]] Outbursts went on in May, September and October 1902, with a last explosion in March 1903.[[noaa]]",
+    "For 1812 NOAA counts 56 dead. One source in its note says most were workers killed by falling hot stones and collapsing huts; another says no details are known.[[noaa]]",
+    "For the eruption of April 1979 NOAA lists two deaths and calls the report uncertain. The Centre’s table shows no deaths and more than 14,000 people evacuated.[[noaa]][[srcbro]]",
+    "NOAA’s tsunami database has {noaa_tsu} records for this volcano and grades both definite. On May 7, 1902 waves of up to 3 ft (1 m) were reported in the harbors of Grenada, Barbados and Saint Lucia, though its note says their origin is not certain and may have been Mount Pelée. On April 19, 2021 a tide gauge on the south coast of St. Vincent recorded a wave of 4 inches (10 cm) after pyroclastic flows reached the sea.[[noaatsu]]",
+    "The Centre lists four main hazards for the island: pyroclastic flows down the valleys, ash that can cover the whole island and bring down roofs, hot rocks thrown from the vent, and lahars in heavy rain.[[srcbro]] Lahars outlast an eruption: the release that set the level to green in 2022 still warned people near the river valleys by the volcano.[[nemog]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does La Soufrière erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** and {n_unconfirmed_word} uncertain one, from about {oldest} to {last_year}. Radiocarbon dates {n_other} of the confirmed ones, and people of the time reported the other {n_written}.[[gvp]]",
+    "Since the first reported eruption, in {since_year}, the list has {n_since} eruptions: in 1718, 1784, 1812, 1814, 1902 to 1903, 1971 to 1972, 1979 and 2020 to 2021.[[gvp]]",
+    "They come in two kinds. In 1971 and 1972 lava built a dome quietly. In 1718, 1812, 1902, 1979 and 2021 the volcano exploded.[[srcfact]] The Centre’s profile of the island finds an average of one explosive eruption about every 100 years over the past 4,000 years.[[srcisl]]",
+    "From {counted_month_year} on, the list dates every eruption to the day, or nearly so. In those {span_years} years La Soufrière was in eruption about {share}% of the time, and the longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]] The quiet since {last_year} has lasted {quiet_span}.",
+    "By size, the list rates {n_vei4} eruptions VEI 4 (1812, 1902 and 2021, the second with a question mark), {n_vei3} VEI 3, {n_vei1} VEI 1 and {n_vei0} VEI 0. The {n_vei_none} dated by radiocarbon have no rating.[[gvp]]",
+    "The Centre expects more. In the short term, which it puts at under 100 years, it says activity could be explosive, effusive or both, with explosions anywhere between those of 1979 and 1902 in size.[[srcisl]]"
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who monitors La Soufrière?",
+   "paras": [
+    "The UWI Seismic Research Centre, based in Trinidad. It monitors earthquakes and volcanoes in the English-speaking Eastern Caribbean, from St. Kitts and Nevis to Trinidad and Tobago. It was set up in 1953 and has been part of the University of the West Indies since 1962.[[uwi0409]]",
+    "On St. Vincent it works with the Soufrière Monitoring Unit of NEMO, the national emergency office.[[uwi0119]][[srcbro]] During the eruption its scientists staffed an observatory at Belmont around the clock.[[uwi0409]]",
+    "Its brochure on the volcano, printed before the eruption, lists eight seismic stations and GPS measurements at eight sites.[[srcbro]] The counts it reported for the eruption show what such a network records: 10,165 volcanic events before the first explosion and at least 16,150 during the explosive phase.[[srcar]]",
+    "The Government sets the alert level on the Centre’s advice, and NEMO issues the bulletins.[[srcfact]][[nemo50]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you hike to the crater of La Soufrière?",
+   "paras": [
+    "The La Soufrière Cross Country Trail crosses the island over the volcano, about 9 miles (15 km) from coast to coast. The usual walk is the return trip to the crater from Rabacca, near Georgetown on the windward (east) side: about 4 miles (6 km) in all and about two hours uphill. The National Parks, Rivers and Beaches Authority rates it moderately difficult and the approach from the leeward side longer and harder.[[parks]]",
+    "Whether the trail was open in November 2026 could not be confirmed from a dated official notice. It was closed after the eruption: the release of March 2022 says it remained closed because of uneven and dangerous terrain, and the Centre’s fact sheet still tells the public to stay away because the trail is unstable.[[nemog]][[srcfact]]",
+    "An undated notice from the Authority advises hikers to use a certified tour guide, and its trail page requires one for foreign visitors who are not with Vincentians.[[parksn]][[parks]] Ask the Authority before going. The summit is often in thick cloud, which hides the edge of the crater.[[parks]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is La Soufrière?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level in the Smithsonian’s record.[[gvp]] The UWI Seismic Research Centre and NASA give 3,864 ft (1,178 m).[[srcfact]][[nasa1]]",
+    "The summit is a crater 1 mile (1.6 km) wide. Its north-east rim is cut by a smaller crater formed in 1812, and the whole sits on the edge of an older caldera 1.4 miles (2.2 km) wide, open to the south-west where the slope once failed.[[gvp]]",
+    "What lies inside the crater has changed with each eruption. A lava dome grew there in 1971 as an island in a crater lake. The explosions of 1979 destroyed it and threw out the lake, and a new dome followed.[[gvp]] The eruption of 2021 destroyed that dome and the one that had grown beside it.[[srcupd]]",
+    "The Smithsonian classes La Soufrière as a [stratovolcano](/types-of-volcanoes) of {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "The full eruption record of La Soufrière",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for La Soufrière has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]] It rates {n_max_vei} of them VEI {max_vei}, the largest size on its list for this volcano, and {n_max_vei_firm} of those without a question mark. The table prints a questioned rating as “4?”.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The eruption of 2021 in two numbers",
+ "callouts": [
+  {
+   "number": "22,000",
+   "unit": "people",
+   "text": "Displaced by the eruption. 88 shelters opened.",
+   "source": "Source: UWI Seismic Research Centre, fact sheet on the eruption.[[srcfact]]"
+  },
+  {
+   "number": "32",
+   "unit": "explosions",
+   "text": "Recorded between April 9 and April 22, 2021.",
+   "source": "Source: UWI Seismic Research Centre, annual report 2020–2021.[[srcar]]"
+  }
+ ],
+ "faq_h": "La Soufrière, St. Vincent: questions and answers",
+ "faq": [
+  [
+   "Is La Soufrière on St. Vincent still active?",
+   "Yes. The UWI Seismic Research Centre calls it the island’s only live volcano. It last erupted in {last_year}, and the alert level is green, the lowest of four."
+  ],
+  [
+   "Is La Soufrière erupting now?",
+   "No. Its last eruption ended on {last_end}. The alert level was green on the monitoring center’s page on {read_date}, and it has been green since March 16, 2022."
+  ],
+  [
+   "When did La Soufrière last erupt?",
+   "From {last_span}. A lava dome grew quietly for three months, then 32 explosions followed between April 9 and April 22, 2021."
+  ],
+  [
+   "What is the alert level at La Soufrière?",
+   "Green, the lowest of four (green, yellow, orange and red), on the UWI Seismic Research Centre’s page read on {read_date}. The Government sets the level on the Centre’s advice."
+  ],
+  [
+   "Did anyone die in the 2021 eruption of La Soufrière?",
+   "NOAA’s record of the eruption counts no deaths. The red zone was ordered to leave on April 8, 2021, the day before the first explosion, and about 22,000 people were displaced."
+  ],
+  [
+   "How many people died in the 1902 eruption of La Soufrière?",
+   "NOAA’s figure is {worst_deaths}, the number in official documents. Most accounts give 1,565, and the counts in NOAA’s note range from 1,351 to more than 2,000."
+  ],
+  [
+   "Can you hike La Soufrière?",
+   "The trail to the crater starts at Rabacca on the windward side and takes about two hours uphill. Whether it was open in November 2026 could not be confirmed from a dated notice; ask the National Parks, Rivers and Beaches Authority first."
+  ],
+  [
+   "How tall is La Soufrière on St. Vincent?",
+   "{summit_ft} ft ({summit_m} m) above sea level in the Smithsonian’s record. The UWI Seismic Research Centre and NASA give 3,864 ft (1,178 m)."
+  ],
+  [
+   "Where is La Soufrière?",
+   "On the island of St. Vincent, in St. Vincent and the Grenadines in the eastern Caribbean. It fills the northern third of the island, at {coords}."
+  ],
+  [
+   "Will La Soufrière erupt again?",
+   "The UWI Seismic Research Centre expects so. Its profile of the island finds about one explosive eruption every 100 years over the past 4,000, and says the next activity could be explosive, effusive or both."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Soufrière St. Vincent record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=360150"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "src",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "Home page: volcanic activity box with La Soufrière’s alert level (read November 29, 2026)",
+   "url": "https://uwiseismic.com/"
+  },
+  {
+   "id": "srcfact",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "La Soufrière Eruption 2020-2021 Fact Sheet",
+   "url": "https://uwiseismic.com/volcanoes/la-soufriere-eruption-2020-2021-hub/la-soufri%D1%90re-eruption-2020-2021-factsheet/"
+  },
+  {
+   "id": "srcisl",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "Island profile: St. Vincent and the Grenadines",
+   "url": "https://uwiseismic.com/island-profiles/st-vincent-and-the-grenadines/"
+  },
+  {
+   "id": "srcbro",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "Brochure on the volcano of St. Vincent: alert level table, past eruptions, monitoring network (PDF)",
+   "url": "https://uwiseismic.com/wp-content/uploads/2021/10/ESP_SRC_SVG-volcano-Brochure_spreads_updated2016.pdf"
+  },
+  {
+   "id": "srcupd",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "La Soufrière Volcano: scientific updates for April 9 to October 19, 2021 (PDF)",
+   "url": "https://uwiseismic.com/wp-content/uploads/2021/10/20211027-LSAdvisory.pdf"
+  },
+  {
+   "id": "srcmedia",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "La Soufrière media fact sheet of February 15, 2021 (PDF)",
+   "url": "https://uwiseismic.com/wp-content/uploads/2021/09/LS_2021_Media-Fact-Sheet_Final_15022021.pdf"
+  },
+  {
+   "id": "srcar",
+   "publisher": "The University of the West Indies Seismic Research Centre (UWI-SRC)",
+   "title": "Annual Report 2020-2021 (PDF)",
+   "url": "https://uwiseismic.com/wp-content/uploads/2022/10/AR_2020_2021_UWI_Mark_Com_Final.pdf"
+  },
+  {
+   "id": "uwi0409",
+   "publisher": "The University of the West Indies",
+   "title": "The UWI Seismic Research Centre provides ongoing support to Saint Vincent as La Soufrière volcano moves to explosive phase (April 9, 2021)",
+   "url": "https://global.uwi.edu/news/uwi-seismic-research-centre-provides-ongoing-support-saint-vincent-la-soufriere-volcano-moves"
+  },
+  {
+   "id": "uwi0119",
+   "publisher": "The University of the West Indies",
+   "title": "Be vigilant, be prepared: UWI Seismic Research Centre on La Soufrière (January 19, 2021)",
+   "url": "https://sta.uwi.edu/news/releases/release.asp?id=22203"
+  },
+  {
+   "id": "nemoor",
+   "publisher": "National Emergency Management Organisation (NEMO), St. Vincent and the Grenadines",
+   "title": "Effusive eruption at the La Soufrière volcano: alert level raised to orange (release in a file dated December 29, 2020)",
+   "url": "https://nemo.gov.vc/nemo/index.php/news-events/news-release/568-volcano-alert-level-raised-to-orange"
+  },
+  {
+   "id": "nemo50",
+   "publisher": "National Emergency Management Organisation (NEMO), St. Vincent and the Grenadines",
+   "title": "La Soufrière Bulletin #50, April 8, 2021, 5:30 PM: evacuation order, alert level red",
+   "url": "https://nemo.gov.vc/nemo/index.php/news-events/news-release/638-la-soufriere-bulletin-50-april-08-2021-5-30-pm1"
+  },
+  {
+   "id": "govor",
+   "publisher": "Government of Saint Vincent and the Grenadines",
+   "title": "Volcano alert level changes from red to orange (May 2021)",
+   "url": "https://www.gov.vc/index.php/media-center/1933-volcano-alert-level-changes-from-red-to-orange"
+  },
+  {
+   "id": "nemoy",
+   "publisher": "National Emergency Management Organisation (NEMO), St. Vincent and the Grenadines",
+   "title": "Volcano alert level changed from orange to yellow (September 15, 2021)",
+   "url": "https://nemo.gov.vc/nemo/index.php/news-events/news-release/682-volcano-alert-level-changed-from-orange-to-yellow"
+  },
+  {
+   "id": "nemog",
+   "publisher": "National Emergency Management Organisation (NEMO), St. Vincent and the Grenadines",
+   "title": "Volcano alert level lowered from yellow to green (March 16, 2022)",
+   "url": "https://nemo.gov.vc/nemo/index.php/news-events/news-release/692-volcano-alert-level-lowered-from-yellow-to-green"
+  },
+  {
+   "id": "nasa1",
+   "publisher": "NASA Earth Observatory",
+   "title": "Eruption at La Soufrière (April 14, 2021)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/eruption-at-la-soufriere-148176/"
+  },
+  {
+   "id": "nasa2",
+   "publisher": "NASA Earth Observatory",
+   "title": "Tracking La Soufrière’s Plume (April 16, 2021)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/tracking-la-soufrieres-plume-148190/"
+  },
+  {
+   "id": "parks",
+   "publisher": "National Parks, Rivers and Beaches Authority, St. Vincent and the Grenadines",
+   "title": "La Soufrière Cross Country Trail",
+   "url": "https://nationalparks.gov.vc/nationalparks/index.php/sites/15-hiking-and-adventure/14-la-soufriere-cross-country-trail"
+  },
+  {
+   "id": "parksn",
+   "publisher": "National Parks, Rivers and Beaches Authority, St. Vincent and the Grenadines (on the Government’s site)",
+   "title": "La Soufrière Windward Trail Notice (undated)",
+   "url": "https://www.gov.vc/index.php/media-center/3801-la-soufriere-windward-trail-notice-2"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaatsu",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7: records of May 7, 1902 and April 19, 2021",
+   "url": "https://doi.org/10.7289/V5PN93H7"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
+  "**Green since 2022:** the level is given as the UWI Seismic Research Centre’s home page showed it on {read_date}. The page carries no date of its own; the last dated change found is the lowering to green on March 16, 2022.",
+  "**About {share}% of the time:** the days inside the listed eruptions from {counted_month_year} to the end of the last one, divided by all the days in that time. Earlier eruptions on the list lack a day for their start or their end.",
+  "**The height:** {summit_m} m is the Smithsonian’s figure. Its own photo caption, the UWI Seismic Research Centre and NASA give 1,178 m.",
+  "**Deaths in 1902 and 1979:** each figure is printed as its source gives it. NOAA’s total of {noaa_deaths} uses {worst_deaths} for 1902 and includes the two uncertain deaths of 1979.",
+  "**People displaced in 2021:** about 22,000 is the UWI Seismic Research Centre’s figure. NASA wrote of more than 20,000 at the time, and NOAA’s note of close to 20,000 expected.",
+  "**The lahar boulders:** 15 ft and 5 m are the two figures printed in the Government’s release.",
+  "Feet, miles and inches are converted from the metric figures in the sources and rounded. Times of day are local time."
+ ],
+ "expect": {
+  "last_end": "April 22, 2021",
+  "last_span": "December 27, 2020 to April 22, 2021",
+  "last_year": "2021",
+  "last_vei": "4",
+  "n_all": "22",
+  "n_unconfirmed_word": "one",
+  "n_written": "8",
+  "n_other": "14",
+  "n_since": "8",
+  "since_year": "1718",
+  "counted_month_year": "April 1812",
+  "span_years": "209",
+  "share": "1",
+  "longest_gap_years": "88",
+  "longest_gap_from_year": "1814",
+  "longest_gap_to_year": "1902",
+  "max_vei": "4",
+  "n_max_vei": "3",
+  "n_max_vei_firm": "2",
+  "n_vei4": "3",
+  "n_vei3": "2",
+  "n_vei1": "1",
+  "n_vei0": "2",
+  "n_vei_none": "14",
+  "oldest": "2380 BCE",
+  "noaa_n_word": "four",
+  "noaa_fatal_word": "Three",
+  "noaa_deaths": "1,738",
+  "noaa_described_count": "0",
+  "noaa_tsu": "2",
+  "worst_deaths": "1,680",
+  "summit_m": "1,220",
+  "summit_ft": "4,003",
+  "coords": "13.33°N, 61.18°W",
+  "rock": "andesite to basaltic andesite",
+  "n_country": "1"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
