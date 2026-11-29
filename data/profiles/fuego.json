@@ -1,0 +1,419 @@
+{
+ "slug": "fuego",
+ "volcano_number": 342090,
+ "name": "Fuego",
+ "country": "Guatemala",
+ "title": "Fuego Volcano: Eruption Now, 2018 Disaster, Deaths & Height",
+ "description": "Volcán de Fuego in Guatemala has been erupting since 2002: its state in November 2026, the eruption of August 2026, the 2018 disaster, deaths and height.",
+ "h1": "Volcán de Fuego",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1524
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "small explosions, many times a day",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting: 1 to 8 explosions an hour.** That is the count in the Smithsonian’s report for November 12 to 18, 2026, which relays Guatemala’s volcano institute, INSIVUMEH; ash plumes rose as high as 3,900 ft (1.2 km) above the summit.[[gvp]] INSIVUMEH’s home page, read on {read_date}, listed no stronger phase after the one of August 3 to 5, 2026, which lasted 50 hours.[[insivumeh]][[conred245]]",
+ "lede": "Volcán de Fuego stands above Antigua, Guatemala’s former capital, and it has been erupting since January 4, 2002, by the Smithsonian’s list. Most days that means small explosions at the summit. On June 3, 2018 it meant pyroclastic flows that buried the village of San Miguel Los Lotes; NOAA’s record counts 201 dead and 229 missing. An eruptive phase on August 3 to 5, 2026 lasted 50 hours and put more than 1,500 people in shelters. Below: its state now, the phase of August 2026, the disaster of 2018, the deaths on record, the dangers, who watches it, the view from Acatenango, its height and every eruption on record.",
+ "answer": "**Volcán de Fuego is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update.[[gvp]] In the week of November 12 to 18, 2026 it made 1 to 8 explosions an hour.[[gvp]] A stronger phase ran from August 3 to 5, 2026.[[conred245]] Fuego is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1581.93,
+    "label": "1581"
+   },
+   {
+    "year": 1717.65,
+    "label": "1717"
+   },
+   {
+    "year": 1880.49,
+    "label": "1880"
+   },
+   {
+    "year": 1974.78,
+    "label": "1974"
+   },
+   {
+    "year": 1932.06,
+    "label": "1932"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; many of the older ones have only a start date. The marks are five of the seven eruptions the list rates VEI {max_vei}; 1737 and 1857 are the other two. The raised stretch at the right edge is the eruption the list has as continuing since {cur_since}."
+ },
+ "section": {
+  "kind": "land",
+  "note": "explodes many times a day",
+  "caption": "Fuego cut open. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The red stands for the eruption the list has as continuing: explosions at the summit, several an hour in the newest report.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "map_label": "left",
+ "table": {
+  "rows": 10,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Fuego?",
+   "map": true,
+   "paras": [
+    "In [Guatemala](/volcanoes-in-guatemala), above Antigua, the country’s former capital. Fuego is one of three large stratovolcanoes that overlook the city, and the Smithsonian places it at {coords}.[[gvp]] Antigua lies about 11 miles (18 km) to the northeast and the town of Alotenango about 5 miles (8 km) to the east-northeast, by the distances in the Smithsonian’s reports.[[gvp]]",
+    "Its summit and that of Acatenango, the next volcano to the north, are only about 2 miles (3 km) apart.[[gvp]] The third volcano near Antigua is Agua.[[usgs]]",
+    "Fuego is one of {n_country} volcanoes in Guatemala on the Smithsonian’s Holocene list; [Pacaya](/volcano/pacaya) and [Santa María](/volcano/santa-maria) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Fuego erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. Its current eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}; the list rates it VEI {last_vei}.[[gvp]]",
+    "The newest report read for this page is the Smithsonian’s for November 12 to 18, 2026, which relays Guatemala’s volcano institute, INSIVUMEH. It has 1 to 8 explosions an hour and ash plumes as high as 3,900 ft (1.2 km) above the summit that drifted as far as 25 miles (40 km). Glowing blocks rolled down the Seca, Ceniza, El Jute and Las Lajas ravines, and a little ash fell on Alotenango, Ciudad Vieja and Antigua on November 12 and 13.[[gvp]]",
+    "INSIVUMEH’s home page, read on {read_date}, listed no stronger phase after the one of August 3 to 5, 2026.[[insivumeh]] The institute also puts out a bulletin every day and special bulletins when the activity rises.[[insmon]][[ins0804]] The daily bulletin could not be opened for this page, so the counts above are more than a week old.",
+    "Two ways of counting Fuego’s eruptions are in use. INSIVUMEH and Guatemala’s disaster agency, CONRED, call a short, stronger phase an eruption: on August 5, 2026 CONRED wrote that the eruption had ended, after 50 hours.[[conred245]] The Smithsonian’s list has all of the activity since {cur_since} as one eruption.[[gvp]]",
+    "That makes it one of the longer eruptions under way. The list dates only {older_count_word} of its {n_cont} continuing eruptions to an earlier start: {older}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2026",
+   "h": "What happened in Fuego’s eruptive phase of August 2026?",
+   "aside": "callouts",
+   "paras": [
+    "INSIVUMEH detected a change on the afternoon of Sunday, August 2, 2026. Its item of August 3 names a special bulletin issued at 12:30 a.m. and updated at 11:50 a.m. By noon on August 3 a new eruptive phase had been going for about three and a half hours. Pyroclastic density currents, which are fast clouds of hot gas, ash and rock, ran down the west flank. The ash column reached 16,400 ft (5,000 m) above sea level and drifted about 25 miles (40 km) west.[[ins0803]]",
+    "CONRED’s bulletin of August 3 reports that its executive secretariat had declared an Orange institutional alert.[[conred238]] People were moved out of El Porvenir and Las Lajitas, two communities in San Juan Alotenango, as a precaution.[[conred239]]",
+    "Early on August 4 the currents also ran down the Las Lajas and Honda ravines, in addition to the Seca, Taniluyá and Ceniza ravines.[[conred240]] INSIVUMEH’s bulletin of 7:30 a.m. described continuous gas, lava and ash from the crater and said the currents could run 3 to 4.3 miles (5 to 7 km) down any of the ravines. By 4 p.m. ash was drifting west and northwest as far as 75 miles (120 km).[[ins0804]]",
+    "On August 4 CONRED counted 1,522 people in shelters in Alotenango, Santa Lucía Cotzumalguapa and Escuintla.[[conred212]] Police stood at the entrance to Acatenango to keep tourists from going up.[[conred211]]",
+    "The phase ended after 50 hours. CONRED’s bulletin of August 5, citing INSIVUMEH, has the volcano back at its normal activity of 4 to 6 weak and moderate explosions an hour, with ash and lahars (volcanic mudflows) still a threat.[[conred245]]",
+    "INSIVUMEH’s field teams then walked the Seca ravine, the main path of the currents.[[ins0821]] They measured up to 384 °F (195.6 °C) in the deposits.[[ins0826]] The institute warned of a high risk of lahars in the Seca ravine and the Mineral and Pantaleón rivers once rain reached the loose material.[[ins0821]]",
+    "None of the INSIVUMEH and CONRED pages read for this page reports a death in this phase."
+   ]
+  },
+  {
+   "id": "2018",
+   "h": "What happened at Fuego on June 3, 2018?",
+   "paras": [
+    "The eruption of June 3, 2018 has the highest death count of the {noaa_n} entries NOAA keeps for Fuego.[[noaa]] INSIVUMEH noted stronger activity in a special bulletin at 6 a.m.[[gvp]] Just before noon an explosive eruption began.[[nasa1]] Pyroclastic flows ran down the Seca, Cenizas, Mineral, Taniluyá, Las Lajas and Honda ravines.[[gvp]]",
+    "The Washington Volcanic Ash Advisory Center reported the plume at 30,000 ft (9 km) at 11:30 a.m. and put its greatest height at 9 miles (15 km).[[gvp]][[nasa1]] Ash fell on Guatemala City.[[nasa1]] La Aurora airport closed at 2:15 p.m. and reopened at 9:30 the next morning.[[gvp]]",
+    "Most of the dead were in one village on the southeast flank, San Miguel Los Lotes, and the USGS puts their number in the hundreds. A golf resort, La Reunión, had been evacuated before the flows arrived; much of it was destroyed.[[usgs]] A news report relayed by the Smithsonian has the flows traveling at least 5 miles (8 km) at about 1,300 °F (700 °C).[[gvp]]",
+    "The last pyroclastic flow was recorded at 6:45 p.m., and the activity waned about 16 and a half hours after it began.[[gvp]]",
+    "The count of the dead rose for months. On June 6 it stood at 75 dead and 192 missing, with 12,089 people evacuated and 3,319 in 13 shelters. On August 22 it was 169 dead and 256 missing.[[gvp]] NOAA’s record has 201 dead, 229 missing, 27 injured and 186 houses destroyed, with 1,714,387 people affected, 12,823 evacuated and losses of about 120 million dollars.[[noaa]]",
+    "The counts do not all agree. NOAA’s note relays a volunteer group’s report of more than 2,900 dead and missing in San Miguel Los Lotes, and another reference with 461 deaths, a figure that includes later rain events.[[noaa]]",
+    "The USGS calls it Fuego’s “largest eruption in more than 40 years”.[[usgs]] A volcanologist quoted by NASA said a satellite instrument had measured the highest load of sulfur dioxide of any eruption of Fuego in the satellite era.[[nasa1]]",
+    "Three weeks later a Landsat satellite still found the deposits in the Las Lajas ravine warmer than the land around them.[[nasa2]] In March 2024, by the USGS’s account, most buildings of San Miguel Los Lotes were still buried and no one was allowed to stay there overnight.[[usgs]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Fuego killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n} entries** for Fuego, from {noaa_first} to {noaa_last}. {noaa_fatal_word} give a count of deaths, {noaa_deaths} in all: 7 in 1963, 10 in 1971 and 201 in 2018.[[noaa]]",
+    "NOAA records deaths without a number for {noaa_described_word} more: 1932, 1974 and 1717, where its figure also covers the earthquakes that followed the eruption.[[noaa]]",
+    "The seven deaths of 1963 came from a lahar set off by ashfall. For 1971 NOAA’s note has two sources: one gives 10 killed, the other 2 killed in San Pedro Yepocapa under about 1 ft (30 cm) of ash. In October 1974 a shower of volcanic bombs killed people and two or three more died in hot water and mud. Thousands left their houses, and many of the houses were destroyed by the weight of the ash.[[noaa]]",
+    "NOAA’s tables tie one entry, that of August 27, 1717, to a tsunami. Its tsunami record gives an earthquake as the cause, rates the report as very doubtful and notes that it may belong to another year.[[noaatsu]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Fuego?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow CONRED and INSIVUMEH.[[conred]][[insivumeh]]",
+   "paras": [
+    "The Smithsonian calls Fuego one of Central America’s most active volcanoes. Vigorous eruptions have been recorded since 1524, with heavy ashfall and, at times, pyroclastic flows and lava flows.[[gvp]]",
+    "The pyroclastic currents follow the ravines that run down the cone, the barrancas: Seca, Taniluyá, Ceniza, Trinidad, El Jute, Las Lajas and Honda.[[ins0804]] In August 2026 INSIVUMEH put their possible reach at 3 to 4.3 miles (5 to 7 km).[[ins0804]] In 2018 they went at least 5 miles (8 km), by the news report the Smithsonian relays.[[gvp]]",
+    "Lahars come with the rain. On October 7, 2026 they ran down the Mineral and Seca channels carrying blocks as large as 10 ft (3 m) across.[[gvp]] For June 2017 NOAA’s record has 13 of them, which damaged roads and river crossings.[[noaa]]",
+    "Ash reaches the cities. In 2018 it fell on Guatemala City, and the international airport was closed for about 19 hours.[[nasa1]][[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Fuego erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, when the written reports begin.[[gvp]]",
+    "It rates seven of them VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index), the highest on Fuego’s record: 1581, 1717, 1737, 1857, 1880, 1932 and 1974. Only the last two carry no question mark.[[gvp]]",
+    "From {counted_month_year} on, the list dates every eruption to the day, or nearly so. In those {span_years} years Fuego was erupting on about {share} percent of the days, and the longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]] Most of that share is the eruption under way, which has run for {cur_number} of those {span_years} years."
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who watches Fuego, and is there an alert?",
+   "paras": [
+    "INSIVUMEH, Guatemala’s National Institute of Seismology, Volcanology, Meteorology and Hydrology. It monitors six volcanoes in real time. Fuego has nine of its multi-sensor stations and one of its four local observatories, and a team of 20 keeps watch around the clock.[[insmon]]",
+    "Warnings to the public come from CONRED, the national disaster agency. In August 2026 its executive secretariat declared an Orange institutional alert. The bulletin says the step strengthens the coordination and the actions of the CONRED system, and it carries advice for the public: stay away from the ravines, wear a mask against the ash, cover water tanks and keep a 72-hour bag ready.[[conred238]]",
+    "CONRED’s home page showed no alert status when it was read on {read_date}, and no notice ending the Orange alert was found on its site.[[conred]] This page therefore cannot say which alert is in force."
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Fuego or watch it from Acatenango?",
+   "paras": [
+    "Tourists climb Acatenango, the volcano next door, whose summit is about 2 miles (3 km) north of Fuego’s.[[conred211]][[gvp]] Acatenango is a municipal regional park of 2,200 acres (890.55 hectares), run by the municipality of Acatenango.[[conap]]",
+    "During the eruptive phase of August 2026 the way up was shut. Police kept a permanent presence at the entrance to Acatenango to stop tourists from going up, and CONRED’s bulletin of August 4 says the restrictions on access to both Acatenango and Fuego stayed in place.[[conred211]][[conred240]]",
+    "No dated notice lifting those restrictions was found for this page. Check with CONRED or the municipality of Acatenango before a trip. From Antigua the ash plumes of the small explosions can be seen without a climb.[[usgs]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Fuego, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Fuego as a [stratovolcano](/types-of-volcanoes) of {rock}. The cone grew inside the scar left when an older volcano, Meseta, collapsed. That collapse may be the source of a debris-avalanche deposit that reaches about 30 miles (50 km) onto the Pacific coastal plain. Fuego’s lavas have become more basaltic with time.[[gvp]]",
+    "Fuego is Spanish for fire. NASA renders Volcán de Fuego as Guatemala’s Volcano of Fire.[[nasa2]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Fuego’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Fuego has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_rc_word} dated by radiocarbon, the oldest about {oldest}, and two, in 1541 and 1685, whose volcano the list marks as uncertain.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The eruptive phase of August 2026 in two numbers",
+ "callouts": [
+  {
+   "number": "50",
+   "unit": "hours",
+   "text": "Length of the eruptive phase of August 3 to 5, 2026, by INSIVUMEH’s special bulletin.",
+   "source": "Source: CONRED, bulletin 245-2026.[[conred245]]"
+  },
+  {
+   "number": "1,522",
+   "unit": "people",
+   "text": "In shelters on August 4, 2026, in Alotenango, Santa Lucía Cotzumalguapa and Escuintla.",
+   "source": "Source: CONRED, press note 212-2026.[[conred212]]"
+  }
+ ],
+ "faq_h": "Fuego questions and answers",
+ "faq": [
+  [
+   "Is Fuego erupting now?",
+   "By the Smithsonian’s list, yes: its current eruption began on {cur_since} and was continuing at the list’s last update, on {cur_last}. The Smithsonian’s report for November 12 to 18, 2026 has 1 to 8 explosions an hour."
+  ],
+  [
+   "When was Fuego’s last big eruption?",
+   "The last stronger phase on the INSIVUMEH and CONRED pages read for this page ran from August 3 to 5, 2026 and lasted 50 hours. The eruption with the most deaths on record is that of June 3, 2018."
+  ],
+  [
+   "How many people died in the Fuego eruption of 2018?",
+   "NOAA’s record has 201 dead and 229 missing. Counts from the first months were lower, and a volunteer group reported more than 2,900 dead and missing for the village of San Miguel Los Lotes."
+  ],
+  [
+   "How tall is Fuego?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian."
+  ],
+  [
+   "Where is Fuego?",
+   "In Guatemala, about 11 miles (18 km) southwest of Antigua, the former capital. Its summit is about 2 miles (3 km) south of Acatenango’s."
+  ],
+  [
+   "Can you hike Fuego?",
+   "Tourists climb Acatenango, next door, to watch it. During the eruptive phase of August 2026 police kept tourists off Acatenango and access to both volcanoes was restricted. No dated notice lifting the restrictions was found for this page."
+  ],
+  [
+   "How often does Fuego erupt?",
+   "The Smithsonian lists {n_all} confirmed eruptions, {n_since} of them since {since_year}. Since {counted_month_year} Fuego has been erupting on about {share} percent of the days, by the list’s dates."
+  ],
+  [
+   "What does Fuego mean?",
+   "Fire. Volcán de Fuego is Spanish for Volcano of Fire."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Fuego record, eruption list and weekly reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=342090"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "insivumeh",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Home page and news, read November 29, 2026",
+   "url": "https://insivumeh.gob.gt/"
+  },
+  {
+   "id": "insmon",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Vulcanología: ¿Qué hacemos? (how the volcanoes are monitored)",
+   "url": "https://insivumeh.gob.gt/vulca_about-acerca-de/"
+  },
+  {
+   "id": "ins0803",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "INSIVUMEH mantiene monitoreo permanente ante fase eruptiva del volcán de Fuego (August 3, 2026)",
+   "url": "https://insivumeh.gob.gt/insivumeh-mantiene-monitoreo-permanente-ante-fase-eruptiva-del-volcan-de-fuego/"
+  },
+  {
+   "id": "ins0804",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Actualización de la actividad del volcán de Fuego hoy 04 de agosto (August 4, 2026)",
+   "url": "https://insivumeh.gob.gt/actualizacion-de-la-actividad-del-volcan-de-fuego-hoy-04-de-agosto/"
+  },
+  {
+   "id": "ins0821",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "INSIVUMEH evalúa depósitos volcánicos y amenaza de lahares tras reciente erupción del volcán de Fuego (August 21, 2026)",
+   "url": "https://insivumeh.gob.gt/insivumeh-instala-estacion-multiparametrica-fg18-en-el-volcan-de-fuego-2/"
+  },
+  {
+   "id": "ins0826",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "INSIVUMEH realiza evaluación técnica de depósitos piroclásticos en el Volcán de Fuego (August 26, 2026)",
+   "url": "https://insivumeh.gob.gt/insivumeh-realiza-evaluacion-tecnica-de-depositos-piroclasticos-en-el-volcan-de-fuego/"
+  },
+  {
+   "id": "conred",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Home page, read November 29, 2026",
+   "url": "https://conred.gob.gt/"
+  },
+  {
+   "id": "conred238",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 238-2026: SE-CONRED fortalece acciones bajo Alerta Anaranjada Institucional por actividad del volcán de Fuego (August 3, 2026)",
+   "url": "https://conred.gob.gt/se-conred-fortalece-acciones-bajo-alerta-anaranjada-institucional-por-actividad-del-volcan-de-fuego/"
+  },
+  {
+   "id": "conred239",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 239-2026: Sistema CONRED realiza evacuaciones preventivas por actividad del volcán de Fuego (August 3, 2026)",
+   "url": "https://conred.gob.gt/sistema-conred-realiza-evacuaciones-preventivas-por-actividad-del-volcan-de-fuego/"
+  },
+  {
+   "id": "conred240",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 240-2026: Volcán de Fuego mantiene descenso de corrientes piroclásticas (August 4, 2026)",
+   "url": "https://conred.gob.gt/volcan-de-fuego-mantiene-descenso-de-corrientes-piroclasticas/"
+  },
+  {
+   "id": "conred211",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Nota de Prensa 211-2026: Sistema CONRED resguarda ingreso al volcán Acatenango (August 4, 2026)",
+   "url": "https://conred.gob.gt/sistema-conred-resguarda-ingreso-al-volcan-acatenango/"
+  },
+  {
+   "id": "conred212",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Nota de Prensa 212-2026: Sistema CONRED brinda atención a familias albergadas por la actividad del volcán de Fuego (August 4, 2026)",
+   "url": "https://conred.gob.gt/sistema-conred-brinda-atencion-a-familias-albergadas-por-la-actividad-del-volcan-de-fuego/"
+  },
+  {
+   "id": "conred245",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 245-2026: Tras 50 horas de actividad, volcán de Fuego retorna a sus parámetros normales (August 5, 2026)",
+   "url": "https://conred.gob.gt/tras-50-horas-de-actividad-volcan-de-fuego-retorna-a-sus-parametros-normales/"
+  },
+  {
+   "id": "nasa1",
+   "publisher": "NASA Earth Observatory",
+   "title": "A Deadly Eruption Rocks Guatemala (Image of the Day for June 5, 2018)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-deadly-eruption-rocks-guatemala-92235/"
+  },
+  {
+   "id": "nasa2",
+   "publisher": "NASA Earth Observatory",
+   "title": "Heat Lingers from Fuego’s Deadly Pyroclastic Debris Flows (June 28, 2018)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/heat-lingers-from-fuegos-deadly-pyroclastic-debris-flows-92354/"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey, Hawaiian Volcano Observatory",
+   "title": "Volcano Watch: Hawaii represented at the Cities on Volcanoes conference in Antigua, Guatemala (March 7, 2024)",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-hawaii-represented-cities-volcanoes-conference-antigua"
+  },
+  {
+   "id": "conap",
+   "publisher": "CONAP (Consejo Nacional de Áreas Protegidas), Guatemala",
+   "title": "Ficha informativa 2022: Parque Regional Municipal Volcán de Acatenango",
+   "url": "https://conap.gob.gt/wp-content/uploads/2022/02/Ficha-informativa-POA-2022-Volcan-de-Acatenango.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaatsu",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7",
+   "url": "https://doi.org/10.7289/V5PN93H7"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "**{noaa_deaths} deaths:** 7 + 10 + 201, the three NOAA entries that give a count (1963, 1971 and 2018). The count for 2018 leaves out the 229 people NOAA lists as missing.",
+  "**1,522 people in shelters:** CONRED’s total for August 4, 2026. The five shelters its note lists add up to 1,421, and the note does not explain the difference.",
+  "**About 19 hours:** from 2:15 p.m. on June 3, 2018, when La Aurora airport closed, to 9:30 a.m. on June 4, when it reopened.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "**Sunday, August 2, 2026:** INSIVUMEH’s item of Monday, August 3 says the change was detected on Sunday afternoon.",
+  "Feet, miles, acres and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "January 4, 2002",
+  "cur_last": "November 4, 2026",
+  "last_vei": "3",
+  "n_all": "61",
+  "n_since": "57",
+  "since_year": "1524",
+  "n_written": "55",
+  "n_rc": "4",
+  "n_unconfirmed": "18",
+  "max_vei": "4",
+  "n_vei4": "7",
+  "n_max_vei_firm": "2",
+  "n_cont": "48",
+  "older_count_word": "seven",
+  "noaa_n": "11",
+  "noaa_first": "1581",
+  "noaa_last": "2018",
+  "noaa_deaths": "218",
+  "noaa_fatal_count": "3",
+  "noaa_described_count": "3",
+  "noaa_tsu": "1",
+  "worst_deaths": "201",
+  "worst_date": "June 3, 2018",
+  "counted_month_year": "February 1957",
+  "span_years": "70",
+  "share": "43",
+  "longest_gap_years": "12",
+  "longest_gap_from_year": "1987",
+  "longest_gap_to_year": "1999",
+  "summit_m": "3,799",
+  "summit_ft": "12,464",
+  "ground_m": "1,250",
+  "rise_m": "2,550",
+  "coords": "14.4748°N, 90.8806°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Stratovolcano",
+  "oldest": "1580 BCE",
+  "n_country": "13"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
