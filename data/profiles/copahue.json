@@ -1,0 +1,334 @@
+{
+ "slug": "copahue",
+ "volcano_number": 357090,
+ "name": "Copahue",
+ "country": "Chile-Argentina",
+ "title": "Copahue Volcano: Alert Level Now, Last Eruption, Crater Lake",
+ "description": "Copahue on the Chile–Argentina border: Argentina’s green alert level in October 2026, the eruption of October 2024 and the crater lake that comes and goes.",
+ "h1": "Copahue Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1750
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "green alert in October 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Argentina’s alert level: green.** The report of Argentina’s volcano observatory (OAVV) for October 2026, the newest when this page was checked on {read_date}, keeps Copahue at green and records no activity at the surface that month.[[oavv10]] Chile’s geological survey, SERNAGEOMIN, also monitors the volcano; its website could not be read for this page.",
+ "lede": "Copahue is a stratovolcano on the border between Chile and Argentina, with an acid lake in its active crater and two Argentine towns, Caviahue and Copahue, within 5 miles (8 km) of it. The Smithsonian lists {n_all} confirmed eruptions, nine of them since July 2012 and none above VEI {max_vei}; the last ended in October 2024. In May 2013 a red alert led to the evacuation of Caviahue and of more than 2,200 people on the Chilean side. Below: its state now, the last eruption, the alarms of 2012 and 2013, the lake that comes and goes, the dangers, the older eruptions and every eruption on record.",
+ "answer": "**Copahue is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Argentina’s volcano observatory kept it at **green** in its report for October 2026, a level it describes as active but stable.[[oavv10]] Its summit stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1740,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1992.56,
+    "label": "1992"
+   },
+   {
+    "year": 2012.97,
+    "label": "2012"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The {n_rc_word} oldest eruptions, dated by radiocarbon, lie off the left edge. Eruptions before 1992 are known only by their year and show as a single spike."
+ },
+ "section": {
+  "kind": "land",
+  "note": "an acid lake in its crater",
+  "caption": "Copahue as a simple outline. Two heights are to scale: the summit, from the Smithsonian’s record, and the land around the volcano, from NOAA’s elevation grid; the outline is schematic.[[gvp]][[etopo]] The volcano page of Argentina’s observatory gives a lower summit, 9,636 ft (2,937 m); its monthly report gives the Smithsonian’s figure.[[oavv]][[oavv10]]"
+ },
+ "map_zoom": 11,
+ "map_label": "left",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Copahue?",
+   "map": true,
+   "paras": [
+    "On the border between [Chile](/volcanoes-in-chile) and [Argentina](/volcanoes-in-argentina); the Smithsonian places it at {coords}.[[gvp]]",
+    "On the Argentine side it lies in the province of Neuquén. The towns of Caviahue and Copahue are within 5 miles (8 km) of the crater, and Argentina’s observatory also names Loncopué and El Huecú among the nearby places.[[oavv]]",
+    "The cone stands on the western edge of the basin that holds Lake Caviahue.[[oavv]] Copahue village and its spa sit at the volcano’s northeast foot, among hot pools, mud pots and steam vents.[[nasa16]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Copahue erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Argentina’s volcano observatory (OAVV) kept the volcano at **green** in its report for October 1 to 31, 2026, the newest when this page was checked.[[oavv10]]",
+    "Its cameras saw no activity at the surface all month, and satellites picked up no heat. The largest rock-breaking earthquake, magnitude 1.6, lay 7.3 miles (11.8 km) northeast of the volcano. The one gas measurement of the month, 111 metric tons of sulfur dioxide a day on October 28, is low for Copahue, the report says.[[oavv10]]",
+    "A satellite image showed the crater still under snow, with no water in its lake.[[oavv10]]",
+    "The observatory says green means the volcano is active but behaving steadily. It counts the ground within 1,600 ft (500 m) of the crater as the zone that could be affected, advises people to go on with normal activities, and works with Chile’s volcano observatory, OVDAS, part of SERNAGEOMIN.[[oavv10]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Copahue last erupt?",
+   "paras": [
+    "From **{last_span}**, by the Smithsonian’s list, which rates the eruption VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index) and gives both dates to within a day.[[gvp]]",
+    "The weeks before it were restless. On October 8, 2024 Argentina’s geological survey said Copahue’s activity had risen in recent weeks; its technical alert was green then, as it had been for several years.[[seg24]]",
+    "By November 6, 2024 the observatory had restored a camera that films the active crater from the east and the seismometer of one of its stations, repairs it tied to the increase in activity at the surface.[[seg1106]]",
+    "The eruption before it ran from {prev_start} to {prev_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2012",
+   "h": "What happened in 2012 and 2013?",
+   "aside": "callouts",
+   "paras": [
+    "Copahue had been quiet for more than {longest_gap_years} years when it erupted for two days in July 2012.[[gvp]]",
+    "On December 22, 2012, five minutes of tremor gave way to two explosions. The plume rose 0.6 to 0.9 miles (1 to 1.5 km) and drifted southeast, and a camera caught glowing material up to 650 ft (200 m) above the crater. Chile’s geological survey raised its alert from orange to red that day and had it back at yellow by December 28.[[gvp]]",
+    "The next day, newspapers reported ash and a smell of sulfur in Zapala and Cutral Co, about 93 and 130 miles (150 and 210 km) to the southeast.[[gvp]]",
+    "On May 27, 2013, during a swarm of earthquakes, the alert went to red again. Chilean authorities ordered everyone living within 16 miles (25 km) of the volcano to leave: more than 2,200 people, most of them in Alto Bío Bío.[[gvp]] On the Argentine side, Caviahue was evacuated the same day, and most of its people went to Loncopué.[[seg13]]",
+    "The crisis committee in Neuquén extended its red alert by three days on May 30.[[seg13]] Chile’s alert was back at orange by June 3 and at yellow on June 12, and people there were allowed home on June 6, local news reported.[[gvp]]",
+    "The Smithsonian’s list runs that eruption from December 22, 2012 to December 10, 2013.[[gvp]]"
+   ]
+  },
+  {
+   "id": "lake",
+   "h": "Why does Copahue’s crater lake disappear?",
+   "paras": [
+    "The active crater is the easternmost of nine in a line about 1.2 miles (2 km) long. It holds a salty, acid lake about 1,000 ft (300 m) wide.[[gvp]]",
+    "The lake comes and goes. Argentina’s geological survey explained in October 2024 that the volcano’s hot-water system feeds it; in winter, when snow keeps water from getting in, the heat left in the crater evaporates what is there. The effect is strongest in July and August.[[seg24]]",
+    "A dry crater carries a risk of its own: sulfur can seal the surface, pressure can build underneath, and a steam-driven explosion can follow with no warning.[[seg24]]",
+    "The lake was gone by late November 2015, dropped in 2019 and was back by mid-December of that year, and lost much of its volume between June 30 and July 2, 2021.[[gvp]] In October 2026 a satellite image again showed the crater under snow and the lake empty.[[oavv10]]",
+    "A study of the years 2018 to 2022 by the observatory and Argentina’s research council, CONICET, published in the Bulletin of Volcanology, linked the lake’s seasonal changes to the emissions of gas and ash, the heat seen from satellites, the glow at night and the volcanic tremor, and found that the activity at the surface runs in cycles.[[seg25]]",
+    "Acid hot springs below the lake’s eastern outlet add to the acidity of the Río Agrio.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Copahue dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow Argentina’s OAVV and Chile’s SERNAGEOMIN.",
+   "paras": [
+    "Argentina ranks it first among its volcanoes for risk, because Caviahue and Copahue lie within 5 miles (8 km) of the crater and visitors to the hot springs and the ski center swell both towns in summer and winter.[[oavv]]",
+    "Its eruptions on record have been small. None on the Smithsonian’s list is rated above VEI {max_vei}, and NOAA’s database of significant eruptions has no entry for Copahue.[[gvp]][[noaa]]",
+    "Small eruptions still reach the towns. On July 2, 2000, bombs 6 inches (15 cm) across fell on Caviahue, 5 to 6 miles (8 to 9 km) east of the crater, and ash lay 1 to 2 inches (3 to 5 cm) deep in and around the town.[[gvp]]",
+    "In 1992 four small debris flows ran off the volcano, one east toward the Agrio stream and three south into Chile, leaving deposits up to 3 ft (1 m) deep.[[gvp]]",
+    "A hazard map by Argentina’s geological survey, published in 2023, has been handed to the mayor of Caviahue-Copahue for land-use and emergency planning, the survey reported on October 29, 2024.[[segmap]]"
+   ]
+  },
+  {
+   "id": "past",
+   "h": "What happened in Copahue’s earlier eruptions?",
+   "paras": [
+    "The eruption that began on July 1, 2000 was Copahue’s most vigorous activity in a century, by the Smithsonian’s Bulletin. Ash mixed with snow fell in the early hours; the next day ash spread as far as 60 miles (100 km) and cut Caviahue’s power for several hours.[[gvp]]",
+    "Copahue village’s emergency committee helped move 200 people out on July 1, and on July 4 a dark gray plume rose 1.2 miles (2 km) above the summit. The list ends the eruption on October 18, 2000.[[gvp]]",
+    "In 1992, explosions began on the morning of July 31 and the largest came at 3:30 a.m. on August 2. Fine fragments fell on Caviahue half an hour later, and some of the 300 tourists at a hotel there had headaches and were advised to leave. The eruption threw out sulfur along with rock.[[gvp]] The Smithsonian’s list starts it on July 22, 1992.[[gvp]]",
+    "During the eruptions of the mid-2010s a cone of fragments grew on the floor of the crater; it was destroyed when the lake came back.[[oavvfaq]] In January 2016, with a plume of steam, gas and ash blowing south and southeast past Caviahue, Chile’s survey raised its alert to yellow and advised staying at least 1 mile (1.5 km) from the crater. The thermal baths in Copahue village were still open days later, a news report said.[[nasa16]]",
+    "The {n_rc_word} oldest eruptions on the list, about {oldest} and about 250 BCE, are dated by radiocarbon.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Copahue erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since about {since_year}, where its written record begins.[[gvp]] Argentina’s observatory counts 12 eruptions in the last 250 years, most of them steam-driven.[[oavv]]",
+    "Nine of the listed eruptions began in July 2012 or later, after the quiet of more than {longest_gap_years} years that followed the eruption of 2000.[[gvp]]",
+    "From {counted_from} to the end of the last eruption the volcano was erupting on {share} percent of the days, by the list’s dates.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Copahue, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level, and the monthly report of Argentina’s observatory gives the same figure; the observatory’s volcano page has 9,636 ft (2,937 m).[[gvp]][[oavv10]][[oavv]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Copahue as a stratovolcano whose main rocks are {rock}.[[gvp]] It is a long cone built inside the Trapa-Trapa caldera, 4 by 5.3 miles (6.5 by 8.5 km) wide, which formed between 600,000 and 400,000 years ago near the northwest edge of the larger Caviahue caldera.[[gvp]]",
+    "Nine craters line its summit, and only the easternmost is active.[[gvp]][[oavv]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Copahue’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Copahue has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entry it does not count as confirmed, for 1759, is not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The alarm of May 2013 in two numbers",
+ "callouts": [
+  {
+   "number": "16",
+   "unit": "miles",
+   "text": "Radius of the zone Chilean authorities ordered cleared on May 27, 2013 (25 km).",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin report.[[gvp]]"
+  },
+  {
+   "number": "2,200+",
+   "unit": "people",
+   "text": "Lived inside that zone. One Smithsonian report gives about 2,240, another 2,440.",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin and weekly reports.[[gvp]]"
+  }
+ ],
+ "faq_h": "Copahue questions and answers",
+ "faq": [
+  [
+   "Is Copahue erupting now?",
+   "No. Its last eruption on the Smithsonian’s list ended {last_end}. Argentina’s volcano observatory kept it at green in its report for October 2026 and saw no activity at the surface that month."
+  ],
+  [
+   "What is Copahue’s alert level?",
+   "Green in the report of Argentina’s volcano observatory for October 1 to 31, 2026, which describes green as active but stable. The level can change; the observatory’s reports have the one in force."
+  ],
+  [
+   "When did Copahue last erupt?",
+   "From {last_span}, by the Smithsonian’s list, which rates the eruption VEI 1."
+  ],
+  [
+   "Why does Copahue’s crater lake disappear?",
+   "The volcano’s hot-water system feeds the lake. In winter, snow keeps water from getting in and the heat left in the crater evaporates what is there, most of all in July and August, Argentina’s geological survey says."
+  ],
+  [
+   "Was anyone evacuated because of Copahue?",
+   "Yes. On May 27, 2013, under a red alert, Chilean authorities ordered more than 2,200 people within 16 miles (25 km) to leave, and Caviahue in Argentina was evacuated the same day. In July 2000, 200 people were moved out of Copahue village."
+  ],
+  [
+   "Is Copahue dangerous?",
+   "Argentina ranks it first among its volcanoes for risk, because two towns lie within 5 miles (8 km) of the crater. Its eruptions on record have been small, none above VEI 2, and NOAA’s database of significant eruptions has no entry for it."
+  ],
+  [
+   "Can people visit Copahue now?",
+   "The observatory’s report for October 2026 advises going on with normal activities and counts only the ground within 1,600 ft (500 m) of the crater as the zone that could be affected. This page is a record, not a travel or safety guide; the observatory’s newest report has the advice in force."
+  ],
+  [
+   "How tall is Copahue?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian and by the monthly report of Argentina’s volcano observatory. The observatory’s volcano page has 9,636 ft (2,937 m)."
+  ],
+  [
+   "Where is Copahue?",
+   "On the border between Chile and Argentina. On the Argentine side it is in the province of Neuquén, with the towns of Caviahue and Copahue within 5 miles (8 km) of the crater."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Copahue record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=357090"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "oavv",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Copahue: volcano page (in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/monitoreo-volcanico/copahue/"
+  },
+  {
+   "id": "oavv10",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Volcanic activity report, Copahue, October 1–31, 2026 (PDF, in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/scripts/show_reporte.php?id_volcan=2&popup=0&anio=2026&mes=10"
+  },
+  {
+   "id": "oavvfaq",
+   "publisher": "Argentine Volcano Monitoring Observatory (OAVV), SEGEMAR",
+   "title": "Frequently asked questions about volcanoes (in Spanish)",
+   "url": "https://oavv.segemar.gob.ar/preguntas-frecuentes-sobre-los-volcanes/"
+  },
+  {
+   "id": "seg24",
+   "publisher": "Servicio Geológico Minero Argentino (SEGEMAR)",
+   "title": "Volcán Copahue, entre Neuquén y Chile: ¿Hay riesgo de una explosión freática? (October 8, 2024, in Spanish)",
+   "url": "https://www.argentina.gob.ar/noticias/volcan-copahue-entre-neuquen-y-chile-hay-riesgo-de-una-explosion-freatica"
+  },
+  {
+   "id": "seg1106",
+   "publisher": "Servicio Geológico Minero Argentino (SEGEMAR)",
+   "title": "Se realizaron tareas de mantenimiento sobre la red de monitoreo del volcán Copahue (November 6, 2024, in Spanish)",
+   "url": "https://www.argentina.gob.ar/noticias/se-realizaron-tareas-de-mantenimiento-sobre-la-red-de-monitoreo-del-volcan-copahue"
+  },
+  {
+   "id": "segmap",
+   "publisher": "Servicio Geológico Minero Argentino (SEGEMAR)",
+   "title": "Nuevo mapa de peligrosidad volcánica del volcán Copahue en Neuquén (October 29, 2024, in Spanish)",
+   "url": "https://www.argentina.gob.ar/noticias/nuevo-mapa-de-peligrosidad-volcanica-del-volcan-copahue-en-neuquen"
+  },
+  {
+   "id": "seg25",
+   "publisher": "Servicio Geológico Minero Argentino (SEGEMAR)",
+   "title": "Nuevas investigaciones revelan evidencias sobre el comportamiento de la laguna cratérica del volcán Copahue (May 27, 2025, in Spanish)",
+   "url": "https://www.argentina.gob.ar/noticias/nuevas-investigaciones-llevadas-adelante-por-el-segemar-revelan-evidencias-sobre-el"
+  },
+  {
+   "id": "seg13",
+   "publisher": "Ministerio de Seguridad, Argentina",
+   "title": "Berni recorrió zona evacuada por Volcán Copahue, con alerta rojo (May 30, 2013, in Spanish)",
+   "url": "https://www.argentina.gob.ar/noticias/gberni-recorri%C3%B3-zona-evacuada-por-volc%C3%A1n-copahue-con-alerta-rojo"
+  },
+  {
+   "id": "nasa16",
+   "publisher": "NASA Earth Observatory",
+   "title": "A Fresh Plume from Copahue (January 20, 2016)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/a-fresh-plume-from-copahue-87338/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**Nine eruptions since July 2012:** the eruptions on the Smithsonian’s list that began on July 17, 2012 or later.",
+  "**More than 2,200 people:** the Smithsonian’s Bulletin gives about 2,240 residents inside the zone of May 2013, its weekly report 2,440.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time. Earlier eruptions on the list lack an end date.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "**Two heights:** the Smithsonian and the monthly report of Argentina’s observatory give {summit_m} m, the observatory’s volcano page 2,937 m; this page uses {summit_m} m.",
+  "Feet, miles and inches are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "about October 27, 2024",
+  "last_span": "about October 16, 2024 to about October 27, 2024",
+  "last_vei": "1",
+  "prev_start": "July 2",
+  "prev_end": "November 6, 2021",
+  "n_all": "21",
+  "n_since": "19",
+  "since_year": "1750",
+  "n_written": "19",
+  "n_rc": "2",
+  "n_unconfirmed": "1",
+  "n_pauses_word": "nine",
+  "max_vei": "2",
+  "longest_gap_years": "11",
+  "longest_gap_from_year": "2000",
+  "longest_gap_to_year": "2012",
+  "counted_from": "July 1, 2000",
+  "share": "23",
+  "noaa_n": "0",
+  "summit_m": "2,953",
+  "summit_ft": "9,688",
+  "ground_m": "1,600",
+  "rise_m": "1,350",
+  "coords": "37.856°S, 71.183°W",
+  "rock": "trachybasalt to tephrite basanite",
+  "type": "Stratovolcano",
+  "oldest": "6820 BCE"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}

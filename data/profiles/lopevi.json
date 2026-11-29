@@ -1,0 +1,299 @@
+{
+ "slug": "lopevi",
+ "volcano_number": 257050,
+ "name": "Lopevi",
+ "country": "Vanuatu",
+ "title": "Lopevi Volcano: Alert Level Now, Last Eruption, Evacuations",
+ "description": "Lopevi in Vanuatu: at Alert Level 2, major unrest, as read in November 2026. Its last listed eruption (2007), the ash of 2001 on Paama, the empty island.",
+ "h1": "Lopevi",
+ "facts": {
+  "count_from": 1863
+ },
+ "big": {
+  "line": "Last listed eruption ended in May 2007",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "Alert Level 2 since 2017",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 2, “major unrest”.** The page of Vanuatu’s geohazards department for Lopevi, read on {read_date}, showed Level 2 on its scale of 0 to 5.[[vmgd]][[vmgdval]] The department’s bulletin of October 31, 2024 says the level has held since September 23, 2017 and puts the danger zone on Lopevi Island itself.[[vmgd24]]",
+ "lede": "Lopevi is a cone-shaped island about 4 miles (7 km) wide in Vanuatu, and one of the country’s most active volcanoes. No one lives on it: the island was evacuated after major eruptions in 1939 and 1960. Its last eruption on the Smithsonian’s list ended in May 2007, but Vanuatu’s geohazards department has kept it at Alert Level 2, major unrest, since September 2017. When Lopevi erupts, the ash falls on its neighbors: in June 2001 it turned the open water supplies of Paama acid. Below: its status now, the unrest since 2017, the last eruptions, the ash of 2001 and 2003, the empty island, the dangers, its height and every eruption on record.",
+ "answer": "**Lopevi is not erupting on the Smithsonian’s list.** Its last confirmed eruption there ran from {last_span}.[[gvp]] Vanuatu’s geohazards department had the volcano at **Alert Level 2**, which it calls major unrest, when its page was read on {read_date}.[[vmgd]] The island rises **{summit_ft} ft ({summit_m} m)** above the sea.[[gvp]]",
+ "timeline": {
+  "from": 1850,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1939.1,
+    "label": "1939"
+   },
+   {
+    "year": 1960.5,
+    "label": "1960"
+   },
+   {
+    "year": 2001.4,
+    "label": "2001"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "no one lives on it",
+  "crater": "summit crater",
+  "crater_share": 0.08,
+  "caption": "Lopevi as a simple outline rising from the sea. Only the summit height is to scale; the outline is schematic.[[gvp]] The real island is about 4 miles (7 km) wide, and its small summit crater is open to the northwest.[[gvp]]"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Lopevi?",
+   "map": true,
+   "paras": [
+    "In [Vanuatu](/volcanoes-in-vanuatu), in the southwestern Pacific. The Smithsonian places it at {coords}, and the island is about 4 miles (7 km) wide.[[gvp]]",
+    "Paama is the nearest inhabited island. The Smithsonian’s reports put it 4 miles (6 km) away in one place and about 6 miles (10 km) to the west-northwest in another; Epi lies about 11 miles (17 km) to the southwest and Ambrym about 11 miles (18 km) to the north-northwest.[[gvp]]",
+    "It is one of {n_country} volcanoes of Vanuatu on the Smithsonian’s Holocene list; [Ambae](/volcano/ambae), [Gaua](/volcano/gaua), [East Epi](/volcano/east-epi), [Yasur](/volcano/yasur) and [Ambrym](/volcano/ambrym) are among the others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Lopevi erupting now?",
+   "paras": [
+    "Not by the Smithsonian’s list. Its last confirmed eruption there ran from {last_span}.[[gvp]]",
+    "Vanuatu’s geohazards department had Lopevi at **Volcanic Alert Level 2**, major unrest, when its page was read on {read_date}. The scale runs from 0 to 5.[[vmgd]][[vmgdval]] Its bulletin of October 31, 2024 says Level 2 has held since September 23, 2017, with the unrest confined to the active craters near the summit crater.[[vmgd24]]",
+    "The Smithsonian’s weekly report for December 24 to 30, 2025 passes on the department’s account of that month: continuous seismic activity, small steam plumes from the summit crater on seven days and low-level heat in satellite images on three.[[gvpw25]]",
+    "The department’s warnings page, read on {read_date}, had no warning for Lopevi.[[vmgdwarn]]",
+    "The two sources file the volcano’s last eruption differently. The department’s page begins its “most recent eruptions” with a short-lived column of steam and gas on January 12 and 13, 2017.[[vmgd]] The Smithsonian’s list counts nothing after 2007 as confirmed; its two later entries, for February 24, 2008 and December 2014, are marked uncertain.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2017",
+   "h": "What happened at Lopevi in 2017?",
+   "paras": [
+    "At 5 a.m. on January 13, 2017 a plume of steam and gas began to rise from Lopevi, to an altitude of no more than 1.9 miles (3 km). The observatory raised the alert to Level 3 that day, lowered it to 2 on January 17 and to 1 on February 20.[[gvp]]",
+    "On September 23, 2017 steam plumes showed on a web camera, and the alert went back to Level 2. Flights on September 30 and in the first week of October found activity only in the active craters below the summit crater, where photos and thermal images showed hot gas and steam.[[gvp]]",
+    "The unrest continued in December 2017 with the level still at 2; on December 20 a low plume drifted northwest at an altitude of 5,000 ft (1.5 km).[[gvp]] The level has not come down since, by the department’s bulletin of October 2024.[[vmgd24]]"
+   ]
+  },
+  {
+   "id": "2007",
+   "h": "When did Lopevi last erupt?",
+   "paras": [
+    "The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] From April 21 to 24 ash plumes rose to altitudes of 1.5 to 2.9 miles (2.4 to 4.6 km).[[gvp]] On May 3 a NASA satellite caught a small gray-beige plume and, around it, a much larger haze of volcanic smog, which the U.S. Air Force Weather Agency had reported.[[nasa07]]",
+    "The eruption before it ran from {prev_start} to {prev_end}, both dates marked uncertain.[[gvp]] In late January 2006 pilots reported plumes to 1.3 to 1.7 miles (2.1 to 2.7 km), and lava flowed down the south flank. On May 11, 2006 a plume reached 2.9 miles (4.6 km), and on May 15, by a news report, heavy ash fell on Paama and southeastern Ambrym.[[gvp]]",
+    "A United Nations report cited by the Smithsonian said the ash badly damaged vanilla and pepper crops; Paama then had 1,572 people in 23 villages.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2001",
+   "h": "What happened in the eruptions of 2001 and 2003?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption of June 8, 2001 opened a crater low on the northwest flank, at about 660 ft (200 m), along a crack running southeast to northwest. The ash plume rose to about 4.7 miles (7.5 km).[[gvp]]",
+    "Lava from the new vent spread along the northwest coast. Two more flows on June 15, from about 1,300 ft (400 m) up, added to a delta about 1,150 ft (350 m) wide. Two debris avalanches came down the west flank, and the larger reached the sea.[[gvp]]",
+    "The ash lay about 1.6 to 5 ft (0.5 to 1.5 m) thick on Lopevi.[[gvp]] On Paama up to about 3 in (7 cm) fell on the east coast and the middle of the island, the sky went dark from about 3 p.m. on June 8, and open water supplies turned acid, to a pH of 3 to 4.[[gvp]]",
+    "By the Smithsonian’s reports 4,000 to 5,000 people on Paama and southeastern Ambrym were directly affected, and 105 students and five teachers from Paama were moved to schools on other islands; most residents stayed and cleared the ash from roofs, tanks and gardens.[[gvp]] Hundreds of people on Paama had throat, chest and lung problems from the ash and gas, a disaster-office officer reported.[[wvar20]]",
+    "Two years later to the day, at 12:55 a.m. on June 8, 2003, an ash cloud rose above 7.5 miles (12 km). A plume reached about 4.7 miles (7.5 km) on June 11, and on June 14 a thin lava flow showed on the west flank.[[gvp]]",
+    "The geohazards department’s page calls both eruptions Plinian.[[vmgd]] The Smithsonian rates each VEI 3 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), the highest on Lopevi’s record.[[gvp]]"
+   ]
+  },
+  {
+   "id": "people",
+   "h": "Does anyone live on Lopevi?",
+   "paras": [
+    "No. The Smithsonian’s reports describe Lopevi as an uninhabited island with no permanent residents.[[gvp]] Its summary says the island was evacuated following major eruptions in 1939 and 1960.[[gvp]]",
+    "The eruption of 1960 came from a fissure vent on the northwest flank. It produced a pyroclastic flow that swept to the sea and a lava flow that formed a new peninsula on the western coast.[[gvp]]",
+    "In December 2014, when the observatory reported a sharp increase in activity and raised the alert to Level 1, access to the island was banned.[[gvp]]",
+    "No deaths at Lopevi appear in the sources used here, and NOAA’s database of significant eruptions has no entry for the volcano.[[noaa]] The people who feel its eruptions live on Paama, which had 1,633 inhabitants at the census of 1999.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Lopevi dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow Vanuatu’s geohazards department.",
+   "paras": [
+    "The department’s bulletin of October 31, 2024 puts the danger zone on Lopevi Island itself and asks the communities of Paama and Epi, travel agencies and the public to take its notice into account before visiting or approaching the island.[[vmgd24]]",
+    "When the level went to 2 in September 2017, the observatory’s wording for it was danger around the crater rim and in specific areas, a considerable possibility of an eruption and a chance of an eruption on the flank.[[gvp]]",
+    "Lopevi’s flows reach the sea. The pyroclastic flow of 1960 did; on February 19, 2000 another traveled 1.6 miles (2.5 km) southwest to the shore; in 2001 a debris avalanche did the same.[[gvp]] The department notes that landslides or debris avalanches entering the sea around an island volcano such as Lopevi can raise a tsunami.[[vmgdval]]",
+    "For the neighboring islands the record shows ash: on Paama in 2001, and on Paama and southeastern Ambrym in 2006.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Lopevi erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since {since_year}, eight of them rated VEI {max_vei}.[[gvp]]",
+    "Between the eruptions of November 1939 and July 1960 the list has nothing for 20 years 8 months.[[gvp]]",
+    "From {counted_from} to the end of the last listed eruption the volcano was erupting on {share} percent of the days, by the list’s dates. The longest gap between eruptions in that time ran from {longest_gap_from_year} to {longest_gap_to_year}, more than {longest_gap_years} years.[[gvp]]",
+    "The quiet on the list since May 2007 has lasted {quiet_span}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Lopevi, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] The geohazards department prints the same height in meters and 4,635 ft.[[vmgd]]",
+    "The Smithsonian lists Lopevi as a stratovolcano of {rock}.[[gvp]] A small summit crater, open to the northwest, holds a cinder cone and sits on an older cone that is rimmed by the remnant of a larger crater.[[gvp]]",
+    "Its eruptions come from the summit and from vents on the flanks, mostly along a fissure that cuts across the island from northwest to southeast.[[gvp]] The Smithsonian’s reports put the summit crater at 4,485 ft (1,367 m) and a second one, known as the 1963 crater, on the northwest flank at about 3,000 to 3,300 ft (900 to 1,000 m).[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Lopevi’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Lopevi has **{n_all} confirmed eruptions**, all known from written reports, the first in {since_year}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "Two eruptions, two numbers",
+ "callouts": [
+  {
+   "number": "105",
+   "unit": "students",
+   "text": "Moved from Paama to schools on other islands, with five teachers, in June 2001.",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin report.[[gvp]]"
+  },
+  {
+   "number": "7.5",
+   "unit": "miles",
+   "text": "The ash cloud of June 8, 2003 rose above this height (12 km).",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin report.[[gvp]]"
+  }
+ ],
+ "faq_h": "Lopevi questions and answers",
+ "faq": [
+  [
+   "Is Lopevi erupting now?",
+   "Not by the Smithsonian’s list: its last confirmed eruption there ended in May 2007. Vanuatu’s geohazards department had the volcano at Alert Level 2, major unrest, on {read_date}."
+  ],
+  [
+   "What is Lopevi’s alert level?",
+   "Volcanic Alert Level 2, major unrest, on a scale from 0 to 5, when the geohazards department’s page was read on {read_date}. Its bulletin of October 31, 2024 says the level has held since September 23, 2017."
+  ],
+  [
+   "When did Lopevi last erupt?",
+   "The Smithsonian’s last confirmed eruption ran from {last_span}. The geohazards department also lists a short-lived column of steam and gas on January 12 and 13, 2017 among its most recent eruptions."
+  ],
+  [
+   "Does anyone live on Lopevi?",
+   "No. The Smithsonian describes it as uninhabited; the island was evacuated following major eruptions in 1939 and 1960. Paama is the nearest inhabited island."
+  ],
+  [
+   "How tall is Lopevi?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. The island is about 4 miles (7 km) wide."
+  ],
+  [
+   "Where is Lopevi?",
+   "In Vanuatu, in the southwestern Pacific, near the islands of Paama, Epi and Ambrym."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Lopevi record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=257050"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "gvpw25",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report for December 24–30, 2025",
+   "url": "https://volcano.si.edu/reports%5Fweekly.cfm?weekstart=20251224"
+  },
+  {
+   "id": "wvar20",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "20th Anniversary of the Smithsonian / USGS Weekly Volcanic Activity Report: Lopevi, 2001",
+   "url": "https://volcano.si.edu/projects/wvar20/"
+  },
+  {
+   "id": "vmgd",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Lopevi: current alert level and most recent eruptions",
+   "url": "https://www.vmgd.gov.vu/geohazards/volcanoes/lopevi"
+  },
+  {
+   "id": "vmgdwarn",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Warnings",
+   "url": "https://www.vmgd.gov.vu/warnings"
+  },
+  {
+   "id": "vmgdval",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Volcanic Alert Level",
+   "url": "https://www.vmgd.gov.vu/vmgd/index.php/geohazards/volcano/volcano-info/volcanic-alert-level"
+  },
+  {
+   "id": "vmgd24",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Vanuatu Volcano Alert Bulletin No. 10, Lopevi Activity (October 31, 2024)",
+   "url": "https://vmgd.gov.vu/vmgd/index.php/geohazards/volcano/volcano-info/current-volcanic-activity"
+  },
+  {
+   "id": "nasa07",
+   "publisher": "NASA Earth Observatory",
+   "title": "Eruption on Lopevi, Vanuatu (May 4, 2007)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/eruption-on-lopevi-vanuatu-18332/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end_short}, the end of the last eruption on the Smithsonian’s list, to today. The list marks that date as uncertain.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end_short}, divided by all the days in that time. Before {counted_year}, many eruptions on the list lack an end date.",
+  "**Seven days and three:** the dates the weekly report names for December 2025: steam plumes on December 1, 3, 6 and 8 to 11, heat in satellite images on December 14, 16 and 21.",
+  "Feet, inches and miles are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "May 14, 2007 (date uncertain)",
+  "last_end_short": "May 14, 2007",
+  "last_span": "April 21 to May 14, 2007 (date uncertain)",
+  "last_year": "2007",
+  "prev_start": "October 27, 2005",
+  "prev_end": "August 1, 2006",
+  "n_all": "30",
+  "n_since": "30",
+  "since_year": "1863",
+  "n_written": "30",
+  "n_unconfirmed": "2",
+  "max_vei": "3",
+  "n_max_vei": "8",
+  "counted_from": "July 10, 1960",
+  "counted_year": "1960",
+  "share": "25",
+  "longest_gap_from_year": "1982",
+  "longest_gap_to_year": "1998",
+  "longest_gap_years": "15",
+  "noaa_n": "0",
+  "summit_m": "1,413",
+  "summit_ft": "4,636",
+  "coords": "16.507°S, 168.346°E",
+  "rock": "basalt to picro-basalt",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}
