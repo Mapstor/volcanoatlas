@@ -1,0 +1,380 @@
+{
+ "slug": "santa-maria",
+ "volcano_number": 342030,
+ "name": "Santa María",
+ "country": "Guatemala",
+ "title": "Santa María Volcano: Santiaguito Eruption Now, 1902, Height",
+ "description": "Santa María in Guatemala has been erupting since 1922 at its Santiaguito lava domes: its state in November 2026, the 1902 eruption, deaths, hike, height.",
+ "h1": "Santa María Volcano",
+ "facts": {
+  "ground": "etopo"
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "at the Santiaguito lava domes",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting: 1 to 3 explosions an hour at the Caliente dome.** That is the count in the Smithsonian’s report for November 12 to 18, 2026, which relays Guatemala’s volcano institute, INSIVUMEH; gas and ash rose as high as 3,300 ft (1 km) above the dome.[[gvp]] The bulletin of October 29, 2026 from Guatemala’s disaster agency, CONRED, also relays INSIVUMEH: constant degassing and moderate explosions.[[conred369]]",
+ "lede": "Santa María stands above the city of Quetzaltenango in western Guatemala. In October 1902 it tore a crater into its own southwest flank, in one of the largest eruptions of the 20th century. Lava domes named Santiaguito began to grow in that crater on June 22, 1922, and by the Smithsonian’s list they have not stopped: the active dome, Caliente, exploded one to three times an hour in the newest report. Below: its state now, what Santiaguito is, the eruption of 1902, the deaths on record, the dangers, the climb, how often it erupts, its height and every eruption on record.",
+ "answer": "**Santa María is erupting, by the Smithsonian’s list.** The eruption is at the Santiaguito lava domes on its southwest flank: it began on {cur_since} and was continuing at the list’s last update.[[gvp]] In the week of November 12 to 18, 2026 the active dome made 1 to 3 explosions an hour.[[gvp]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1890,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1929.84,
+    "label": "1929"
+   },
+   {
+    "year": 1902.81,
+    "label": "1902"
+   },
+   {
+    "year": 2014.35,
+    "label": "2014"
+   },
+   {
+    "year": 1922.47,
+    "label": "1922"
+   }
+  ],
+  "note": "{n_all} eruptions on the Smithsonian’s list",
+  "note_at": 0.62,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The spike at 1902 is the eruption that made the crater. The short bar after it is the eruption of {long1_span}, which the list dates only by its years. The long bar is Santiaguito, which the list has as continuing since {cur_since}. The marks at 1929 and 2014 are the dome collapse of November 2, 1929 and the pyroclastic flows of May 9, 2014.[[noaa]][[insprofile]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the Santiaguito domes",
+  "flank": {
+   "m": 2500,
+   "label": "Santiaguito"
+  },
+  "caption": "Santa María cut open. The summit height, the height of the Santiaguito domes and the land around the volcano are to scale; the outline and the size of the dome are schematic.[[gvp]][[insprofile]][[etopo]] The red stands for the eruption the list has as continuing. It comes out at the domes on the southwest flank, not at the summit.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Santa María volcano?",
+   "map": true,
+   "paras": [
+    "In western [Guatemala](/volcanoes-in-guatemala), in the department of Quetzaltenango.[[insprofile]] The Smithsonian places the summit at {coords}.[[gvp]] The city of Quetzaltenango, also called Xela, sits below it.[[nasa2002]][[inguat2]] The usual trail to the top starts at Llano del Pinal, about 6 miles (10 km) south of the city’s center.[[inguat]]",
+    "The Santiaguito domes stand low on the southwest flank, at the base of the crater of 1902.[[gvp]] INSIVUMEH’s profile names four rivers below them, the Nimá I, Nimá II, Tambor and Samalá, and three towns, El Palmar, San Felipe Retalhuleu and Retalhuleu.[[insprofile]] By the distances in the Smithsonian’s reports, Santa María de Jesús is about 3 miles (5 km) southeast of the active dome and Zunil about 6 miles (10 km) northeast.[[gvp]]",
+    "Santa María is one of {n_country} volcanoes in Guatemala on the Smithsonian’s Holocene list; [Fuego](/volcano/fuego) and [Pacaya](/volcano/pacaya) are two others.[[gvp]] INGUAT, the national tourism institute, puts Guatemala City about 125 miles (200 km) away.[[inguat]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Santa María erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. The eruption at the Santiaguito domes began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}; the list rates it VEI {last_vei}.[[gvp]] The summit is not the part that erupts: all {n_all_word} eruptions on the list, 1902 included, came from the southwest flank.[[gvp]]",
+    "The newest report read for this page is the Smithsonian’s for November 12 to 18, 2026, which relays Guatemala’s volcano institute, INSIVUMEH. Lava was still coming out at the Caliente dome, which glowed at night. Blocks of hot lava broke off every day and rolled down several sides. On November 12 and 13 the collapses made short pyroclastic flows, fast clouds of hot gas, ash and rock, that reached the base of the cone. Explosions came 1 to 3 times an hour on the days with a count and sent gas and ash as high as 3,300 ft (1 km) above the dome. Ash fell on Santa María de Jesús and Zunil.[[gvp]]",
+    "The report for October 8 to 14 adds mudflows. On October 7 lahars ran down the Nimá I and Tambor channels, carrying tree trunks and blocks up to 3 ft (1 m) across.[[gvp]]",
+    "Guatemala’s disaster agency, CONRED, relays INSIVUMEH’s bulletins. Its bulletin of October 29, 2026 has constant degassing and moderate explosions, with columns of gas and ash up to 2,600 ft (800 m) above the dome, and warns that rain could send weak to moderate lahars down the Nimá I, Tambor and Cabello de Ángel rivers.[[conred369]] On September 1 it reported 1 to 4 explosions an hour in the early morning and said that long pyroclastic flows could not be ruled out.[[conred280]]",
+    "INSIVUMEH puts out a bulletin every day.[[insmon]] It could not be opened for this page, so the counts above are more than a week old.",
+    "At {cur_number} years, this is one of the longest eruptions under way. The list dates only {older_count_word} of its {n_cont} continuing eruptions to an earlier start: {older}.[[gvp]] A USGS article of 2006, when the eruption was 84 years old, called it the longest dome-building eruption in recorded history.[[usgs2006]]"
+   ]
+  },
+  {
+   "id": "santiaguito",
+   "h": "What is Santiaguito?",
+   "paras": [
+    "Santiaguito is a cluster of four lava domes that has been growing inside the crater of 1902 since June 1922.[[gvp]][[insprofile]] A lava dome forms when lava is too stiff to flow away and piles up around its vent.[[usgs2006]]",
+    "INSIVUMEH lists the domes in the order they were born: Caliente, La Mitad, El Monje and El Brujo. Caliente, the first, is also the one that is active now.[[insprofile]] The Smithsonian’s bulletin of April 2023 says that Caliente has produced the explosions, pyroclastic flows and lava flows for more than 40 years.[[gvp]]",
+    "The domes sit far below the summit. INSIVUMEH gives Santiaguito’s height as about {flank_ft} ft ({flank_m} m) above sea level, against 12,375 ft (3,772 m) for the summit of Santa María.[[insprofile]] A climber on the summit looks down on the eruption.[[inguat]]",
+    "By January 1923 the Caliente dome was 820 ft (250 m) high. In 1973 a lava flow from El Brujo filled 1.5 miles (2.4 km) of the Concepción ravine.[[insprofile]] A new dome appeared in Caliente’s crater in October 2016 and was still growing in 2023. In the winter of 2022 to 2023 a lava flow from Caliente ran down the west and southwest flanks; its longest arm measured 2.7 miles (4.4 km) on January 15, 2023.[[gvp]]",
+    "A USGS article of 2009 had an ash plume every half hour to two hours, and a NASA page of 2018 counted 15 to 20 small explosions a day.[[usgs2009]][[nasa2018]] The reports of fall 2026 have up to four an hour.[[gvp]][[conred280]]"
+   ]
+  },
+  {
+   "id": "1902",
+   "h": "What happened in the Santa María eruption of 1902?",
+   "paras": [
+    "The Smithsonian’s list has no eruption of Santa María before 1902.[[gvp]] INSIVUMEH’s profile has the volcano active over the last 28,000 years and then at rest for some thousands of years.[[insprofile]] The eruption that ended the rest began on **{counted_from}**. The list rates it VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index), with a question mark; nothing else on Santa María’s record is rated above VEI 3.[[gvp]]",
+    "On October 24 and 25 the explosion threw out about 4.8 cubic miles (20 km³) of dacite pumice, by INSIVUMEH’s figure.[[insprofile]] It left a crater in the southwest flank that the Smithsonian describes as about 1 mile (1.5 km) wide, running from just below the summit to the lower flank.[[gvp]]",
+    "NOAA’s note collects the reports of the damage: hundreds killed when houses collapsed; 10 villages of 50 to 5,000 people buried; 105 of 112 laborers dead at one plantation 7 miles (11 km) from the volcano; more than 350 dead in one village, suffocated by fumes.[[noaa]]",
+    "The note also reproduces a newspaper report of December 1902. It has ashes 7 ft deep in the plantations and towns and the coffee districts destroyed. It quotes the report of the U.S. consul-general: the eruption came after the earthquakes of April 18, which had ruined Quetzaltenango, and ash was falling 30 miles from the crater.[[noaa]]",
+    "How many died is not settled. NOAA’s record has 2,500 deaths from the eruption itself and 10,000 in all, with the deaths that followed it.[[noaa]] Its note shows the spread behind those figures. One author put the dead at 2,000 to 3,000, with more than 2,000 more in an outbreak of malaria afterward: the ashfall had killed the birds and spared the mosquitoes. Two authors give 6,000 killed. Another puts the deaths from disease at 5,000 to 10,000. The newspaper of 1902 relays an estimate from Guatemala City of 15,000.[[noaa]] USGS articles have said more than 1,000 and at least 5,000.[[usgs2006]][[usgs2009]]",
+    "NASA and the USGS both count it among the largest eruptions of the 20th century.[[nasa2002]][[usgs2009]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Santa María killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n_word} entries** for Santa María, from {noaa_first} to {noaa_last}, and all {noaa_n_word} give a count of deaths: {noaa_deaths} in all.[[noaa]] Nearly all of that is the 10,000 of 1902, a figure that includes the deaths from disease after the eruption.",
+    "The second entry is November 2, 1929. Part of the Caliente dome collapsed, and pyroclastic flows ran down the Tambor river.[[insprofile]] NOAA’s figure is 200 dead, and its note shows how far apart the sources are. One catalog lists 23 deaths. A bulletin of the time gave 45, with 21 bodies found at El Palmar, 6 miles (10 km) from the crater, and later added 26 killed by hot mud at a plantation on the Tambor. One study suggests the collapse killed several hundred to as many as 5,000.[[noaa]] NASA’s page says about 5,000.[[nasa2002]] INSIVUMEH’s profile says only that the dead were numerous.[[insprofile]]",
+    "The other two entries are small. On September 2, 1978 a mudflow killed one person when dams of ash and blocks on the rivers broke. On {last_death_date}, by NOAA’s date, explosions killed four hikers on a filming expedition at the east rim of the 1902 crater.[[noaa]] INSIVUMEH’s profile puts those four deaths in July 1989, when the east half of the Caliente crater collapsed and surges swept the forest as far as 2.5 miles (4 km) to the southeast.[[insprofile]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Santiaguito?",
+   "aside": "callouts",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow CONRED and INSIVUMEH.[[conred]][[insivumeh]]",
+   "paras": [
+    "INSIVUMEH describes Santiaguito as the most dangerous volcano in Guatemala.[[insmon]] Its profile names the hazards: lahars, collapse of the dome, pyroclastic flows, ashfall and blocky lava flows.[[insprofile]]",
+    "The institute’s hazard map for pyroclastic flows has three scenarios. Small, frequent flows like those of February 2022 reach up to 3 miles (5 km). An intermediate case, modeled on the partial collapse of the dome in May 2014, reaches 5 miles (8 km). The largest and rarest, modeled on the collapse of November 1929, reaches 9 miles (14 km).[[insmaps]] On May 9, 2014 the flows ran about 4.6 miles (7.4 km) down the Nimá I river.[[insprofile]]",
+    "Lahars are mudflows that rain makes from loose ash and rock. In 1983 lahars of the Nimá II river destroyed 35 percent of the houses of El Palmar, and in 1984 the share reached 50 percent, a loss put at 4 million dollars. The town was moved; the new one is Nuevo Palmar.[[insprofile]]",
+    "INSIVUMEH’s profile also lists stronger eruptions. On April 26, 2010 a violent one lasted about five hours, with ash columns 2.5 miles (4 km) high and flows 1.9 miles (3 km) down the Nimá II. In November 2012 the south rim of Caliente collapsed; the ash rose above 19,700 ft (6,000 m) above sea level and fell on Retalhuleu, Champerico and Coatepeque.[[insprofile]]",
+    "Santiaguito has 13 of INSIVUMEH’s multi-sensor stations, the largest network on any volcano in Guatemala, and a local observatory.[[insmon]] In 2006 a USGS article still described Santa María as not intensely monitored.[[usgs2006]]",
+    "The institute also runs an early-warning system for lahars in the basin of the Samalá river, in Retalhuleu. Its seismic stations pick up a lahar on its way down; the institute issues a special bulletin and sends an alert by Telegram to officials and community leaders. A lahar takes two to three hours to arrive.[[inslahar]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Santa María or see Santiaguito?",
+   "paras": [
+    "Yes. People climb to the summit of Santa María, which is not the part that erupts. INGUAT describes the standard route from Llano del Pinal, where the ascent starts at about 8,270 ft (2,520 m). It takes 3 to 4 hours at a brisk pace and up to 6 at an easy one; the descent takes about 4 hours, and the round trip 7 to 10.[[inguat]]",
+    "INGUAT’s page gives the length of the route as about 3 miles (4.91 km) in one place and 6 miles (10 km) in another, with 3,960 to 4,270 ft (1,208 to 1,300 m) of climbing. It rates the climb difficult but not technical. A guide is not required; the page recommends one for a first climb or a night climb. Entry is free. It recommends the dry season, November to April, and says groups usually start around 5 a.m.[[inguat]]",
+    "From the summit Santiaguito lies just below, to the southwest.[[inguat]] For the domes themselves INGUAT names a viewpoint, the Mirador Santiaguito, as the usual way to see them, and advises against going up close or into areas not meant for visitors.[[inguat2]]",
+    "INGUAT’s advice is to check INSIVUMEH’s bulletins before setting off.[[inguat]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Santa María erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has only **{n_all_word} eruptions** for Santa María, all since {counted_month_year}.[[gvp]] The first is the eruption of 1902. The second ran from {prev_start} to {prev_end} at the east end of the new crater and is rated VEI 2. The third is Santiaguito, which began on {cur_since} and has not ended.[[gvp]]",
+    "The {n_pauses_word} pauses on the list came early: one between the eruption of 1902 and the next, in {prev_start}, and one of about 9 years between {prev_end} and 1922.[[gvp]] Since {counted_month_year} Santa María has been erupting on about nine days in ten, by the list’s dates."
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Santa María, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives the summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]] INSIVUMEH’s profile, NASA and INGUAT give 12,375 ft (3,772 m).[[insprofile]][[nasa2002]][[inguat]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "Santiaguito is far lower: INSIVUMEH’s profile and the Smithsonian’s bulletin both put it at about {flank_ft} ft ({flank_m} m).[[insprofile]][[gvp]]",
+    "The Smithsonian lists Santa María as a [stratovolcano](/types-of-volcanoes) of {rock}: a symmetrical, forest-covered cone in the chain of large volcanoes above Guatemala’s Pacific coastal plain.[[gvp]] Santiaguito is a complex of dacite lava domes.[[gvp]][[insprofile]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Santa María’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Santa María has **{n_all_word} confirmed eruptions**, all {n_all_word} known from written reports, and no entry that it leaves unconfirmed.[[gvp]] The oldest is the eruption of {largest_year}."
+   ]
+  }
+ ],
+ "callout_note": "The reach of Santiaguito in two numbers",
+ "callouts": [
+  {
+   "number": "9",
+   "unit": "miles",
+   "text": "Reach of pyroclastic flows in the largest scenario on INSIVUMEH’s hazard map (14 km), modeled on the collapse of November 1929.",
+   "source": "Source: INSIVUMEH, hazard maps.[[insmaps]]"
+  },
+  {
+   "number": "2 to 3",
+   "unit": "hours",
+   "text": "Time a lahar from Santiaguito takes to reach the communities of the Samalá basin in Retalhuleu.",
+   "source": "Source: INSIVUMEH, May 14, 2026.[[inslahar]]"
+  }
+ ],
+ "faq_h": "Santa María questions and answers",
+ "faq": [
+  [
+   "Is Santa María volcano erupting now?",
+   "By the Smithsonian’s list, yes, at the Santiaguito lava domes on its southwest flank. The eruption began on {cur_since} and was continuing at the list’s last update, on {cur_last}. The report for November 12 to 18, 2026 has 1 to 3 explosions an hour."
+  ],
+  [
+   "What is Santiaguito?",
+   "A complex of four lava domes that has been growing since June 1922 in the crater that the eruption of 1902 left in Santa María’s southwest flank. The active dome is called Caliente."
+  ],
+  [
+   "How long has Santiaguito been erupting?",
+   "Since {cur_since}: {cur_number} years, by the Smithsonian’s list. A USGS article of 2006 called it the longest dome-building eruption in recorded history."
+  ],
+  [
+   "How big was the Santa María eruption of 1902?",
+   "The Smithsonian rates it VEI {max_vei}, with a question mark. INSIVUMEH puts the pumice thrown out on October 24 and 25, 1902 at about 4.8 cubic miles (20 km³). NASA and the USGS count it among the largest eruptions of the 20th century."
+  ],
+  [
+   "How many people died in the Santa María eruption of 1902?",
+   "The sources do not agree. NOAA’s record has 2,500 deaths from the eruption and 10,000 in all, counting the deaths that followed it. USGS articles have said more than 1,000 and at least 5,000."
+  ],
+  [
+   "How tall is Santa María volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian. INSIVUMEH, NASA and INGUAT give 12,375 ft (3,772 m). The Santiaguito domes are at about {flank_ft} ft ({flank_m} m)."
+  ],
+  [
+   "Can you hike Santa María volcano?",
+   "Yes. INGUAT describes a day hike from Llano del Pinal, near Quetzaltenango: 3 to 6 hours up and about 4 down, rated difficult, with no entry fee and no guide required. From the summit you look down on Santiaguito."
+  ],
+  [
+   "Where is Santa María volcano?",
+   "In western Guatemala, in the department of Quetzaltenango. The trail to the summit starts about 6 miles (10 km) south of the center of the city of Quetzaltenango."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Santa María record, eruption list, weekly reports and Bulletin of April 2023",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=342030"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "insivumeh",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Home page and news, read November 29, 2026",
+   "url": "https://insivumeh.gob.gt/"
+  },
+  {
+   "id": "insprofile",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Volcán Santiaguito (profile, undated)",
+   "url": "http://historico.insivumeh.gob.gt/volcan-santiaguito/"
+  },
+  {
+   "id": "insmaps",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Mapas de amenaza volcánica (hazard maps)",
+   "url": "https://insivumeh.gob.gt/mapas-de-amenaza-volcanica/"
+  },
+  {
+   "id": "inslahar",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "INSIVUMEH cuenta con sistema de alerta de lahares en la cuenca del río Samalá en Retalhuleu (May 14, 2026)",
+   "url": "https://insivumeh.gob.gt/insivumeh-cuenta-con-sistema-de-alerta-de-lahares-en-la-cuenca-del-rio-samala-en-retalhuleu/"
+  },
+  {
+   "id": "insmon",
+   "publisher": "INSIVUMEH (Instituto Nacional de Sismología, Vulcanología, Meteorología e Hidrología), Guatemala",
+   "title": "Vulcanología: ¿Qué hacemos? (how the volcanoes are monitored)",
+   "url": "https://insivumeh.gob.gt/vulca_about-acerca-de/"
+  },
+  {
+   "id": "conred",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Home page, read November 29, 2026",
+   "url": "https://conred.gob.gt/"
+  },
+  {
+   "id": "conred369",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 369-2026: Sistema CONRED mantiene monitoreo de la actividad de los volcanes de Fuego, Santiaguito y Pacaya (October 29, 2026)",
+   "url": "https://conred.gob.gt/sistema-conred-mantiene-monitoreo-de-la-actividad-de-los-volcanes-de-fuego-santiaguito-y-pacaya/"
+  },
+  {
+   "id": "conred280",
+   "publisher": "CONRED (Coordinadora Nacional para la Reducción de Desastres), Guatemala",
+   "title": "Boletín Informativo 280-2026: Fuego y Santiaguito registran explosiones; Pacaya mantiene desgasificación (September 1, 2026)",
+   "url": "https://conred.gob.gt/fuego-y-santiaguito-registran-explosiones-pacaya-mantiene-desgasificacion/"
+  },
+  {
+   "id": "nasa2002",
+   "publisher": "NASA Earth Observatory",
+   "title": "Santa Maria Volcano, Guatemala (Image of the Day for February 24, 2002)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/santa-maria-volcano-guatemala-2220/"
+  },
+  {
+   "id": "nasa2018",
+   "publisher": "NASA Earth Observatory",
+   "title": "Wildfire on Santa Maria (March 23, 2018)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/wildfire-on-santa-maria-91883/"
+  },
+  {
+   "id": "usgs2006",
+   "publisher": "U.S. Geological Survey, Hawaiian Volcano Observatory",
+   "title": "Volcano Watch: Erupting lava domes create thick flows and glowing rock avalanches (March 16, 2006)",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-erupting-lava-domes-create-thick-flows-and-glowing-rock"
+  },
+  {
+   "id": "usgs2009",
+   "publisher": "U.S. Geological Survey, Hawaiian Volcano Observatory",
+   "title": "Volcano Watch: Explosions and Lava Flows Continue from Guatemala’s Volcano Trio (July 23, 2009)",
+   "url": "https://www.usgs.gov/observatories/hvo/news/volcano-watch-explosions-and-lava-flows-continue-guatemalas-volcano-trio"
+  },
+  {
+   "id": "inguat",
+   "publisher": "INGUAT (Instituto Guatemalteco de Turismo), Visit Guatemala",
+   "title": "Santa María Volcano: A guide to the most epic climb in the Guatemalan highlands (October 10, 2026)",
+   "url": "https://visitguatemala.gt/en/blog/santa-maria-volcano-guide/"
+  },
+  {
+   "id": "inguat2",
+   "publisher": "INGUAT (Instituto Guatemalteco de Turismo), Visit Guatemala",
+   "title": "What to see and do at the Santiaguito Volcano, Guatemala (September 1, 2026)",
+   "url": "https://visitguatemala.gt/en/blog/what-see-do-santiaguito-volcano-guatemala/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "**{noaa_deaths} deaths:** 10,000 + 200 + 1 + 4, the four NOAA entries. The 10,000 of 1902 is NOAA’s total with the deaths that followed the eruption; its figure for the eruption alone is 2,500.",
+  "**About nine days in ten:** the days inside the three listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time: {share} percent. The list gives the second eruption only by its years, and it is counted from the middle of {prev_start} to the middle of {prev_end}.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles and cubic miles are converted from the metric figures in the sources and rounded. The 7 ft of ash and the 30 miles of 1902 are printed as the newspaper gives them."
+ ],
+ "expect": {
+  "cur_since": "June 22, 1922",
+  "cur_last": "November 4, 2026",
+  "last_vei": "3",
+  "n_all": "3",
+  "n_all_word": "three",
+  "n_written": "3",
+  "n_rc": "0",
+  "n_unconfirmed": "0",
+  "max_vei": "6",
+  "n_max_vei_firm": "0",
+  "n_vei6": "1",
+  "n_vei3": "1",
+  "n_vei2": "1",
+  "n_cont": "48",
+  "older_count_word": "one",
+  "noaa_n": "4",
+  "noaa_first": "1902",
+  "noaa_last": "1990",
+  "noaa_deaths": "10,205",
+  "noaa_fatal_count": "4",
+  "noaa_described_count": "0",
+  "worst_deaths": "10,000",
+  "worst_date": "October 25, 1902",
+  "last_death_date": "July 19, 1990",
+  "counted_from": "October 24, 1902",
+  "counted_month_year": "October 1902",
+  "share": "92",
+  "prev_start": "1903",
+  "prev_end": "1913",
+  "long1_span": "1903 to 1913",
+  "n_pauses_word": "two",
+  "largest_year": "1902",
+  "oldest": "1902 CE",
+  "summit_m": "3,745",
+  "summit_ft": "12,287",
+  "ground_m": "2,000",
+  "rise_m": "1,750",
+  "flank_m": "2,500",
+  "flank_ft": "8,200",
+  "coords": "14.757°N, 91.552°W",
+  "rock": "dacite",
+  "type": "Stratovolcano",
+  "n_country": "13"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}

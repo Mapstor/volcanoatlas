@@ -98,7 +98,10 @@ Text on its background is at least 4.5:1 (checked: muted on page 6.4, red pencil
    floor. Volcano on land or rising straight from the water (Mount St. Helens, Mount Erebus): sea level at the bottom,
    the land around the volcano as a band, the cone above it, so two heights are to scale; an earlier, higher summit is
    a dashed red outline, a crater is cut to its real depth, and the drawing is made shorter instead of letting the
-   cone grow taller than half its base. Summit caldera (Kilauea): the top of the volcano only, cut across the
+   cone grow taller than half its base. When the eruption comes out of a lava dome on the flank and not at the summit
+   (Santa María's Santiaguito, `section.flank`), the dome is drawn on the right flank with its top at its real height:
+   the conduit bends to it, the lava burst and the pencil note go there, the summit stays quiet, and a phone drawing,
+   which has no pencil note, writes the dome's name and height under it. Summit caldera (Kilauea): the top of the volcano only, cut across the
    collapse pit: rim, caldera floor, the pit's bottom, the lava layers that have refilled it and the tallest lava
    fountain, all to one scale, with the pit's levels written on the rock beside it; the fountain climbs and sinks
    from its vent. Flooded caldera (Santorini, `kind: "lagoon"`): cut across from wall to wall, with the volcano's

@@ -45,6 +45,48 @@ function curveX(curve: Curve, y: number) {
   }
   return best[0];
 }
+/** The two halves of a cubic curve cut at t (De Casteljau). */
+function splitCurve(c: Curve, t: number): [Curve, Curve] {
+  const mix = (a: [number, number], b: [number, number]): [number, number] => [a[0] + (b[0] - a[0]) * t, a[1] + (b[1] - a[1]) * t];
+  const a = mix(c[0], c[1]);
+  const b = mix(c[1], c[2]);
+  const d = mix(c[2], c[3]);
+  const e = mix(a, b);
+  const g = mix(b, d);
+  const h = mix(e, g);
+  return [
+    [c[0], a, e, h],
+    [h, g, d, c[3]],
+  ];
+}
+/** t of a curve at a given x (sampled; for a flank, whose x only grows from the summit to the foot) */
+function curveTX(curve: Curve, x: number) {
+  let best = 0;
+  let miss = Infinity;
+  for (let t = 0; t <= 1; t += 0.002) {
+    const u = 1 - t;
+    const px = u * u * u * curve[0][0] + 3 * u * u * t * curve[1][0] + 3 * u * t * t * curve[2][0] + t * t * t * curve[3][0];
+    if (Math.abs(px - x) < miss) {
+      miss = Math.abs(px - x);
+      best = t;
+    }
+  }
+  return best;
+}
+/** t of a curve at height y (sampled, like curveX) */
+function curveT(curve: Curve, y: number) {
+  let best = 0;
+  let miss = Infinity;
+  for (let t = 0; t <= 1; t += 0.002) {
+    const u = 1 - t;
+    const py = u * u * u * curve[0][1] + 3 * u * u * t * curve[1][1] + 3 * u * t * t * curve[2][1] + t * t * t * curve[3][1];
+    if (Math.abs(py - y) < miss) {
+      miss = Math.abs(py - y);
+      best = t;
+    }
+  }
+  return best;
+}
 
 /**
  * Strip chart of the eruption record: the line is high while the Smithsonian lists an eruption in progress and low in
@@ -462,6 +504,25 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
     [cx + W * 0.58, groundY - H * 0.12],
     [cx + W, groundY],
   ];
+  // a lava dome on the right flank that is the vent of the eruption (Santa María's Santiaguito domes): the height of
+  // its top is to scale, its size is schematic. The flank is cut where the dome sits: the outline drops into the notch
+  // behind the dome, rises over it and falls down its steep outer face to the flank below.
+  const flankVent = (() => {
+    if (!sec.flank) return null;
+    const r = compact ? 9 : 13;
+    const top = Y(sec.flank.m);
+    const [upper] = splitCurve(right, curveT(right, top + r * 0.35));
+    const a = upper[3];
+    const [, lower] = splitCurve(right, curveTX(right, a[0] + r * 2.6));
+    const b = lower[0];
+    // the build stops for a dome it cannot seat: one at the foot of the volcano, or one beside the summit notch
+    if (a[0] + r * 2.6 > right[3][0] - r * 0.5 || top < summitY + H * 0.12) throw new Error(`record profile ${profile.slug}: section.flank has no room on the drawn flank at ${sec.flank.m} m`);
+    const x = a[0] + r * 1.25;
+    const path =
+      `${cubic(upper)} C${f(a[0] + r * 0.25)} ${f(a[1] + r * 0.05)} ${f(x - r * 0.6)} ${f(top)} ${f(x)} ${f(top)} ` +
+      `C${f(x + r * 0.9)} ${f(top)} ${f(b[0] - r * 0.15)} ${f(top + (b[1] - top) * 0.35)} ${f(b[0])} ${f(b[1])} ${cubic(lower)}`;
+    return { x, y: top, r, path };
+  })();
   // the same cone without its crater, for the layer lines inside
   const coneBody = `M${f(cx - W)} ${f(groundY)} C${f(cx - W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx - W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx)} ${f(summitY + crater + 4)} C${f(cx + W * 0.2)} ${f(summitY + H * 0.34)} ${f(cx + W * 0.58)} ${f(groundY - H * 0.12)} ${f(cx + W)} ${f(groundY)}`;
   const coneOutline =
@@ -469,7 +530,7 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
     (dome
       ? `L${f(cx - (notch - inset) * 0.55)} ${f(summitY + crater)} Q${f(cx)} ${f(summitY + crater - dome * 2)} ${f(cx + (notch - inset) * 0.55)} ${f(summitY + crater)} `
       : '') +
-    `L${f(cx + notch - inset)} ${f(summitY + crater)} L${f(right[0][0])} ${f(right[0][1])} ${cubic(right)} Z`;
+    `L${f(cx + notch - inset)} ${f(summitY + crater)} L${f(right[0][0])} ${f(right[0][1])} ${flankVent ? flankVent.path : cubic(right)} Z`;
   // crater rows: a low lava field with a row of small cones that run into each other at the foot; the middle one
   // stands at the summit height, every cone has the same slope and a small crater (Reykjanes)
   const rowShape = (() => {
@@ -507,9 +568,15 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   const body = rowShape ? rowShape.body : coneBody;
   const active = Boolean(stats.current);
   const ventY = summitY + crater;
+  const burstX = flankVent ? flankVent.x : cx;
+  const burstY = flankVent ? flankVent.y : ventY;
   const xa = compact ? 12 : 16;
   const xb = cx + W + (compact ? 10 : 14);
   const tall = groundY < seaY - 24;
+  // the phone label of a flank dome: its name and height, placed under the dome and clear of the label of the land
+  const flankText = flankVent && sec.flank ? `${sec.flank.label}: ${data.ctx.flank_ft} ft` : '';
+  const flankLabelX = flankVent ? Math.max(flankVent.x - 10, data.ground ? xa + 12 + `land around it: ${fmt(roundTo(feet(ground), 100))} ft`.length * (fs - 1) * 0.45 + 8 : 0) : 0;
+  if (compact && flankVent && flankLabelX + flankText.length * (fs - 1) * 0.45 > w - 4) throw new Error(`record profile ${profile.slug}: the phone drawing has no room for the label "${flankText}" under the flank dome: shorten section.flank.label`);
   const rise = summit - ground;
   const riseFt = fmt(roundTo(feet(roundTo(rise, 50)), 100));
   const riseM = fmt(roundTo(rise, 50));
@@ -522,7 +589,7 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
   // the third line of the summit label ("above sea level") is left out on a phone when it would run into the lava
   // burst of an erupting volcano or into the dashed outline of an earlier summit
   const thirdLineEnd = xa + 12 + 15 * fs * 0.52;
-  const shortLabel = compact && (active || (Boolean(former) && thirdLineEnd > cx - notch - 8));
+  const shortLabel = compact && ((active && !flankVent) || (Boolean(former) && thirdLineEnd > cx - notch - 8));
   const teeth = (() => {
     if (iceY === null) return '';
     const x0 = curveX(left, iceY);
@@ -538,6 +605,7 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
     (rows ? `. The volcano is drawn as a row of small cones on a low ${onWater && sec.baseline ? 'island' : 'lava field'}` : '') +
     (onWater && sec.baseline ? `. It rises from ${sec.baseline}` : '') +
     (former ? `. A dashed outline shows the earlier summit at ${fmt(former.m)} m` : '') +
+    (sec.flank ? `. The vent of its eruption is a lava dome on the flank, drawn at about ${fmt(sec.flank.m)} m` : '') +
     (cut ? '. The land under the volcano is cut short in the drawing' : '') +
     '.';
 
@@ -577,18 +645,30 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
         </>
       )}
       {/* the conduit stops at the ground line when the land label sits inside the band, so it never runs through the label */}
-      {active && <path d={`M${f(cx + 3)} ${f(groundY + (onWater ? 0 : tall ? 4 : Math.min(18, seaY - groundY)))} C${f(cx + 4)} ${f(groundY - H * 0.3)} ${f(cx - 3)} ${f(ventY + H * 0.35)} ${f(cx)} ${f(ventY + 2)}`} fill="none" stroke={PAL.lava} strokeWidth={compact ? 5 : 6} strokeLinecap="round" />}
+      {active && !flankVent && <path d={`M${f(cx + 3)} ${f(groundY + (onWater ? 0 : tall ? 4 : Math.min(18, seaY - groundY)))} C${f(cx + 4)} ${f(groundY - H * 0.3)} ${f(cx - 3)} ${f(ventY + H * 0.35)} ${f(cx)} ${f(ventY + 2)}`} fill="none" stroke={PAL.lava} strokeWidth={compact ? 5 : 6} strokeLinecap="round" />}
+      {/* a flank vent: the conduit bends from under the volcano to the dome on the flank */}
+      {active && flankVent && (
+        <path
+          d={`M${f(cx + 3)} ${f(groundY + (onWater ? 0 : tall ? 4 : Math.min(18, seaY - groundY)))} C${f(cx + 4)} ${f(groundY - H * 0.2)} ${f(flankVent.x - flankVent.r * 2.2)} ${f(flankVent.y + flankVent.r * 2)} ${f(flankVent.x - 1)} ${f(flankVent.y + 4)}`}
+          fill="none"
+          stroke={PAL.lava}
+          strokeWidth={compact ? 5 : 6}
+          strokeLinecap="round"
+        />
+      )}
       <path d={outline} fill="none" stroke={PAL.ink} strokeWidth={1.6} strokeLinejoin="round" />
       {active && (
         <>
-          {[0, 1, 2, 3].map((i) => (
-            <circle key={i} className={`va-bub va-bub${i}`} cx={cx} cy={ventY + 8} r={3.4 + (i % 2) * 1.2} fill={PAL.paper} stroke={PAL.ink} strokeWidth={0.9} />
-          ))}
+          {/* gas bubbles rise in a straight conduit only; a flank vent has the burst alone */}
+          {!flankVent &&
+            [0, 1, 2, 3].map((i) => (
+              <circle key={i} className={`va-bub va-bub${i}`} cx={cx} cy={ventY + 8} r={3.4 + (i % 2) * 1.2} fill={PAL.paper} stroke={PAL.ink} strokeWidth={0.9} />
+            ))}
           <g className="va-burst" fill="none" stroke={PAL.lava} strokeWidth={2.2} strokeLinecap="round">
-            <path d={`M${f(cx)} ${f(ventY)} q-12 -30 -30 -16`} />
-            <path d={`M${f(cx)} ${f(ventY)} q-4 -40 -14 -34`} />
-            <path d={`M${f(cx)} ${f(ventY)} q4 -44 12 -34`} />
-            <path d={`M${f(cx)} ${f(ventY)} q14 -30 26 -14`} />
+            <path d={`M${f(burstX)} ${f(burstY)} q-12 -30 -30 -16`} />
+            <path d={`M${f(burstX)} ${f(burstY)} q-4 -40 -14 -34`} />
+            <path d={`M${f(burstX)} ${f(burstY)} q4 -44 12 -34`} />
+            <path d={`M${f(burstX)} ${f(burstY)} q14 -30 26 -14`} />
           </g>
         </>
       )}
@@ -653,6 +733,14 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
         </>
       )}
 
+      {/* a phone drawing has no pencil note: the dome on the flank carries its name and height under the ground line,
+          to the right of the label of the land */}
+      {compact && flankVent && sec.flank && (
+        <text className="va-it" x={f(flankLabelX)} y={tall ? groundY + 18 : seaY + 17} fontSize={fs - 1} fill={PAL.ink}>
+          {flankText}
+        </text>
+      )}
+
       {sec.crater && !compact && (
         <>
           {/* the pointer ends just past the label, however long the label is */}
@@ -680,9 +768,12 @@ function LandDrawing({ data, compact }: { data: RecordData; compact: boolean }) 
         <>
           <path
             d={
-              former && formerY !== null
-                ? `M${f(cx + 92)} ${f(formerY - 34)} C${f(cx + 60)} ${f(formerY - 36)} ${f(cx + 30)} ${f(formerY - 26)} ${f(cx + 12)} ${f(formerY - 12)}`
-                : `M${f(cx + 96)} ${f(summitY - 46)} C${f(cx + 64)} ${f(summitY - 48)} ${f(cx + 30)} ${f(summitY - 38)} ${f(cx + 10)} ${f(summitY - (active ? 44 : 10))}`
+              flankVent
+                ? // the note points at the dome on the flank, from above its lava burst
+                  `M${f(cx + 96)} ${f(summitY - 46)} C${f(cx + 76)} ${f(summitY - 28)} ${f(flankVent.x + 34)} ${f(flankVent.y - 96)} ${f(flankVent.x + 6)} ${f(flankVent.y - (active ? 48 : 8))}`
+                : former && formerY !== null
+                  ? `M${f(cx + 92)} ${f(formerY - 34)} C${f(cx + 60)} ${f(formerY - 36)} ${f(cx + 30)} ${f(formerY - 26)} ${f(cx + 12)} ${f(formerY - 12)}`
+                  : `M${f(cx + 96)} ${f(summitY - 46)} C${f(cx + 64)} ${f(summitY - 48)} ${f(cx + 30)} ${f(summitY - 38)} ${f(cx + 10)} ${f(summitY - (active ? 44 : 10))}`
             }
             fill="none"
             stroke={PAL.pencil}

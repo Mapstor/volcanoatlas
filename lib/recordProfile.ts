@@ -207,6 +207,14 @@ export interface RecordProfile {
     /** Land: width of the crater as a share of the drawn base (schematic), and a lava dome on its floor, height in meters. */
     crater_share?: number;
     dome_m?: number;
+    /**
+     * Land: the vent that erupts is a lava dome low on the flank, not the summit (Santa María's Santiaguito domes).
+     * A dome is drawn on the right flank with its top at this height in meters, to scale. The conduit and the lava
+     * burst of a continuing eruption go there, and the pencil note points at it. A phone drawing has no pencil note:
+     * there `label` (the dome's name, one or two words) is written under the dome with its height in feet. Gives the
+     * tokens {flank_m} and {flank_ft} (feet rounded to 100).
+     */
+    flank?: { m: number; label: string };
     /** Land: ice or snow covers the volcano above this height in meters. */
     ice_from_m?: number;
     ice_label?: string;
@@ -711,6 +719,14 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   }
   const seamount = profile.section.seamount;
   const rows = profile.section.rows;
+  const flank = profile.section.flank;
+  if (flank) {
+    if (profile.section.kind !== 'land' || rows !== undefined || profile.section.former || profile.section.ice_from_m !== undefined) throw new Error(`record profile ${profile.slug}: section.flank belongs to the land drawing and cannot be combined with crater rows, an earlier summit or an ice line`);
+    if (!summit || flank.m >= summit.m || flank.m <= (ground?.m ?? 0)) throw new Error(`record profile ${profile.slug}: section.flank.m must lie between the land around the volcano and its summit`);
+    if (!flank.label || !flank.label.trim()) throw new Error(`record profile ${profile.slug}: section.flank needs a label, the dome's name for the phone drawing`);
+    set('flank_m', fmt(flank.m));
+    set('flank_ft', fmt(Math.round(feet(flank.m) / 100) * 100));
+  }
   if (rows !== undefined && (profile.section.kind !== 'land' || ![3, 5, 7].includes(rows))) throw new Error(`record profile ${profile.slug}: section.rows is 3, 5 or 7 and belongs to the land drawing`);
   if (profile.section.baseline_at_sea && (!profile.section.baseline || profile.facts.ground)) throw new Error(`record profile ${profile.slug}: section.baseline_at_sea needs section.baseline and a volcano drawn rising from water (no facts.ground)`);
   if (rows !== undefined && (profile.section.crater || profile.section.crater_share || profile.section.crater_depth_m !== undefined || profile.section.dome_m || profile.section.former || profile.section.ice_from_m !== undefined)) throw new Error(`record profile ${profile.slug}: section.rows cannot be combined with a crater, a dome, an ice line or an earlier summit`);
@@ -766,6 +782,8 @@ export function buildRecordData(profile: RecordProfile): RecordData {
 
   // the eruption record
   set('n_all', stats.all.length);
+  // the count in words, for a sentence ("all three eruptions"); numbers past the word list stay figures
+  set('n_all_word', word(stats.all.length));
   // the two longest eruptions in the record that have both dates, as "1823 to 1894" and whole years
   const longOnes = stats.spans
     .filter((span) => !span.continuing && !span.openStart && span.eruption.ey)
