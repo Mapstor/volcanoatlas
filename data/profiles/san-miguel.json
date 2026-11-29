@@ -1,0 +1,303 @@
+{
+ "slug": "san-miguel",
+ "volcano_number": 343100,
+ "name": "San Miguel",
+ "country": "El Salvador",
+ "title": "San Miguel Volcano (Chaparrastique): Active Now? Eruptions",
+ "description": "San Miguel (Chaparrastique) is El Salvador’s most active volcano: its state in November 2026, the eruptions of 2022 and 2013, its hazards and height.",
+ "h1": "San Miguel Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1699
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "its tenth eruption since 2002",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list.** The page of special reports of El Salvador’s environment ministry (MARN), read on {read_date}, still showed report No. 38 of August 22, 2023 as its newest: activity low. The page says it is updated when activity rises at any of the country’s volcanoes.[[marn]] The Smithsonian’s page has no weekly report on San Miguel after the one for May 24 to 30, 2023.[[gvp]]",
+ "lede": "San Miguel, known locally as Chaparrastique, is the volcano El Salvador’s environment ministry calls the country’s most active. Its cone rises from a low plain 7 miles from the city of San Miguel, with seven municipalities and coffee farms on its slopes. It is not erupting now: the last eruption on the Smithsonian’s list ended on May 27, 2023, and the ministry’s newest special report, of August 2023, found activity low. Below: its state now, the eruptions of 2022 and 2013, its hazards, how often it erupts, its height and every eruption on record.",
+ "answer": "**San Miguel, also called Chaparrastique, is not erupting.** The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] The newest special report of El Salvador’s environment ministry, of August 22, 2023, found activity **low**; it was still the newest on {read_date}.[[marn]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1699.5,
+    "label": "1699"
+   },
+   {
+    "year": 1762.5,
+    "label": "1762"
+   },
+   {
+    "year": 1510.5,
+    "label": "about 1510"
+   },
+   {
+    "year": 2013.99,
+    "label": "2013"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; many of the older ones have only a start date. The marks are the first entry on the list, about 1510; 1699, the first lava flow from the flank on the list; 1762, when lava headed toward the city of San Miguel; and 2013, the only eruption rated VEI 3.[[gvp]][[snetmap]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "also called Chaparrastique",
+  "crater": "central crater",
+  "crater_depth_m": 250,
+  "crater_depth_text": "roughly 820 ft deep",
+  "crater_share": 0.09,
+  "caption": "San Miguel cut open. The summit height, the depth of the central crater and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The crater is about half a mile (800 m) wide.[[snetmem]] Its depth, roughly 820 ft (250 m), comes from an undated photo caption of the Smithsonian; eruptions keep reshaping the crater.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is San Miguel volcano?",
+   "map": true,
+   "paras": [
+    "In eastern [El Salvador](/volcanoes-in-el-salvador), about 7 miles (11 km) west of the city of San Miguel.[[snetmem]] The Smithsonian places the summit at {coords} and notes its local name, Chaparrastique.[[gvp]]",
+    "Seven municipalities of the department of San Miguel share its slopes: San Miguel, Quelepa, Moncagua, Chinameca, San Jorge, San Rafael Oriente and El Tránsito.[[snetmap]] By the distances in the Smithsonian’s reports, San Jorge is 5.6 miles (9 km) west-southwest of the summit, El Tránsito 6 miles (10 km) south, San Rafael Oriente 7 miles (11 km) southwest and Usulután 12 miles (20 km) southwest.[[gvp]]",
+    "Coffee is grown on the flanks, and the Pan-American and coastal highways cross the lowest northern and southern slopes.[[usgs]] San Miguel is one of {n_country} volcanoes in El Salvador on the Smithsonian’s Holocene list; [Santa Ana](/volcano/santa-ana) and [Izalco](/volcano/izalco) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is San Miguel volcano erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from **{last_span}** and is rated VEI {last_vei}.[[gvp]]",
+    "El Salvador’s environment ministry, MARN, watches the volcano and writes a special report when its activity rises. The newest, No. 38 of August 22, 2023, found the monitoring measures low and unchanged since a last increase on June 24. The station on the west flank measured less than 171 tons of sulfur dioxide a day from August 12 to 21, against a baseline of 300, and the ground showed no significant deformation.[[marn]]",
+    "That report calls itself the last of that period of activity, and the page says it is updated when activity rises at any of the country’s volcanoes. On {read_date} it was still the newest report there, and nothing on the page carried a later date.[[marn]] The Smithsonian’s page, too, has no weekly report on San Miguel after the one for May 24 to 30, 2023.[[gvp]]",
+    "Even so, the report tells people not to visit the crater, because it can throw out harmful gas, rocks and hot ash suddenly and without warning, and it asks the people of San Miguel, San Jorge, Chinameca, San Rafael Oriente and El Tránsito to stay watchful.[[marn]]"
+   ]
+  },
+  {
+   "id": "2022",
+   "h": "What happened in the eruption of 2022 and 2023?",
+   "paras": [
+    "The eruption began on November 15, 2022. By 11 a.m. on November 20 the ministry had counted 62 explosions driven by steam, and on November 18 and 19 plumes rose as high as 3,600 ft (1.1 km) above the crater. People were told to stay 1.2 miles (2 km) away.[[gvp]]",
+    "The count reached 188 by November 28. Explosions on November 26 and 27 again sent plumes up to 3,600 ft (1.1 km), and hot rocks killed a cow, by a news article the Smithsonian cites. A Green Alert was issued for Chinameca, San Rafael Oriente and San Jorge, and the distance to keep went up to 1.9 miles (3 km). In all, 194 explosions were recorded between November 15 and 29, about 12 a day, most with plumes of about 1,600 ft (500 m); people living within 3 miles (5 km) were told to find their evacuation routes.[[gvp]]",
+    "After November 29 the activity dropped to small emissions. At 8:17 a.m. on January 14, 2023 a puff of gas and ash rose just above the rim. On March 8 and 9 the ministry registered twelve emissions, some with ash; very fine ash fell on El Tránsito, La Morita and La Piedrita, and people in Piedra Azul smelled sulfur.[[gvp]]",
+    "No explosion was detected from March 9 until May 27, when one at 4:47 p.m. sent gas and ash 2,300 ft (700 m) up. The gas measured on the west flank fell from 400 tons of sulfur dioxide a day on May 27 to about 100 two days later, and the ministry warned people to stay at least 1.9 miles (3 km) from the crater.[[gvp]] The Smithsonian’s list ends the eruption on that day, {last_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2013",
+   "h": "What happened in the eruption of December 29, 2013?",
+   "aside": "callouts",
+   "paras": [
+    "At 10:30 a.m. on December 29, 2013 San Miguel erupted suddenly, as a MARN report cited by the Smithsonian describes it; the main phase lasted until 1 p.m.[[gvp]] The Washington ash advisory center put the top of the ash at about 32,000 ft (9.7 km) above sea level, and NASA gives about 30,000 ft (9 km).[[gvp]][[nasa2014]]",
+    "A NASA satellite image of that day shows the ash carried more than 44 miles (71 km) downwind.[[nasa2013]] On December 31 MARN estimated the ash around the crater at about 20 inches (50 cm) thick; farther out, a fifth of an inch (5 mm) was measured at Placitas, 2 mm at San Jorge and 1 mm at Santiago de María.[[gvp]]",
+    "How many people left depends on the source: 1,400 to 2,600, by the news articles the Smithsonian cites, or 5,000, by NASA.[[gvp]][[nasa2014]] NASA adds that a volcanologist quoted in the Salvadoran press put the blast down to water meeting hot magma, but that its force and the sulfur dioxide measured from orbit pointed to some fresh lava as well. By its account, the eruption subsided within 24 hours.[[nasa2013]]",
+    "It was the first eruption since a small ash explosion on January 16, 2002, and it is the only one the Smithsonian’s list rates VEI 3.[[gvp]] Smaller explosions followed through July 2014. One on July 23 dropped ash on La Morita and San Rafael Oriente, and one at 6:15 a.m. on July 28 went on for fifteen minutes; the list ends the eruption that day.[[gvp]]",
+    "Rain did damage as well. Lahars ran on May 22 and 23, 2014, and two landslides after heavy rain on August 10 and 11 damaged property; two people were affected.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is San Miguel volcano?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow MARN and El Salvador’s civil protection authorities.[[marn]]",
+   "paras": [
+    "The USGS found no evidence of large cataclysmic eruptions at San Miguel: the eruptions on record were mostly quiet lava flows or minor explosions with modest falls of ash. It warns that towns, coffee farms and two main highways lie so close that even a small eruption or landslide could do serious harm.[[usgs]]",
+    "MARN warns that the crater can throw out harmful gas, rocks and hot ash suddenly and without warning.[[marn]] In the hazard map that SNET, El Salvador’s service for territorial studies, drew in 2004, rocks fall up to 0.6 mile (1 km) from the vent in the most likely kind of eruption and up to 1.2 miles (2 km) in a moderate one.[[snetmap]]",
+    "Since the city of San Miguel was founded in 1530, eight lava flows have come from fissures on the flanks; the one of 1762, the best remembered, headed toward the city.[[snetmap]] The Smithsonian’s photo captions give the flow of 1699 a length of nearly 5.6 miles (9 km) and that of 1819 about 3 miles (5 km).[[gvp]] The last lava came out in 1976.[[snetmap]] SNET’s map expects flows of up to 1.2 miles (2 km) in the most likely case and 7.5 miles (12 km) at most.[[snetmap]]",
+    "Rain moves loose ash and rock even when the volcano is quiet. SNET lists small lahars on the north flank in 1985, 1988, 1992, 1994, 1999, 2000, 2001 and 2003, each after intense rain, and debris that blocks the road between San Miguel and San Jorge in rainy seasons. Its most probable scenario is a lahar of 100,000 cubic meters (about 130,000 cubic yards).[[snetmap]]",
+    "No death appears in the sources read for this page. NOAA’s database of significant eruptions has no entry for San Miguel.[[noaa]] The Smithsonian’s reports mention a cow killed by hot rocks in November 2022 and two people affected by mudflows in August 2014.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does San Miguel volcano erupt?",
+   "table": "periods",
+   "paras": [
+    "More often than any other volcano in El Salvador, by MARN’s description of it as the country’s most active.[[marn]] The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}; the first entry, about 1510, has no details.[[gvp]] Other counts differ a little: SNET wrote in 2004 of at least 26 eruptions in 304 years, the USGS in 2001 of at least 29 since 1699.[[snetmap]][[usgs]]",
+    "From {counted_month_year} on, the list gives every eruption a start date and an end date. In those {span_years} years San Miguel was erupting on about {share} percent of the days, in ten eruptions, and the longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "Most are small. The list rates 26 of the 41 at VEI 2 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), 13 at VEI 1 and only the eruption of 2013 at VEI 3. Five of the ten eruptions since 2002 begin and end on the same day.[[gvp]]",
+    "MARN calls San Miguel an open-conduit volcano: its activity can rise suddenly, with emissions of gas and ash.[[marn]] SNET describes gas escaping all the time from fumaroles in the crater.[[snetmem]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is San Miguel volcano, and what type is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)** above sea level; SNET gives the same height and calls San Miguel the third-highest volcano in El Salvador.[[gvp]][[snetmem]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the cone stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "San Miguel is a [stratovolcano](/types-of-volcanoes). The Smithsonian lists its rock as {rock}, and the USGS describes its lava as mostly basalt.[[gvp]][[usgs]] SNET measures the cone at about 8 miles (13 km) around, with slopes that reach 75 percent near the top, and joined on the north to the truncated, inactive Pacayal volcano.[[snetmem]]",
+    "The crater is round and about half a mile (800 m) across.[[snetmem]] Eruptions keep changing its floor: the Smithsonian’s photo captions give a depth of 1,050 ft (320 m) in 1866, an inner pit nearly 1,150 ft (350 m) deep in 1999, and a central crater of roughly 820 ft (250 m) in an undated aerial view.[[gvp]]",
+    "In the 17th to 19th centuries lava flows from vents on the flanks ran north, northeast and southeast. The most recent activity, in the Smithsonian’s summary, is minor ash eruptions from the summit crater.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "San Miguel’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for San Miguel has **{n_all} confirmed eruptions**, all known from written reports; the oldest is dated to about 1510.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, in 1798, 1811, 1854 and 1936, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The eruption of 2013 in two numbers",
+ "callouts": [
+  {
+   "number": "44",
+   "unit": "miles",
+   "text": "How far the ash of December 29, 2013 was carried downwind (71 km).",
+   "source": "Source: NASA Earth Observatory.[[nasa2013]]"
+  },
+  {
+   "number": "20",
+   "unit": "inches",
+   "text": "The ash around the crater two days later, by MARN’s estimate (50 cm).",
+   "source": "Source: Smithsonian, eruption notes on San Miguel.[[gvp]]"
+  }
+ ],
+ "faq_h": "San Miguel volcano questions and answers",
+ "faq": [
+  [
+   "Is San Miguel volcano erupting now?",
+   "No. The last eruption on the Smithsonian’s list ended on {last_end}, and the newest special report of El Salvador’s environment ministry, of August 22, 2023, found activity low. It was still the newest report in November 2026."
+  ],
+  [
+   "When did San Miguel volcano last erupt?",
+   "From {last_span}, by the Smithsonian’s list. The last explosion of that eruption, on May 27, 2023, sent gas and ash 2,300 ft (700 m) up."
+  ],
+  [
+   "Is Chaparrastique the same volcano as San Miguel?",
+   "Yes. Chaparrastique is the local name of San Miguel volcano, in the Smithsonian’s description."
+  ],
+  [
+   "Where is San Miguel volcano?",
+   "In eastern El Salvador, about 7 miles (11 km) west of the city of San Miguel."
+  ],
+  [
+   "How tall is San Miguel volcano?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian and by El Salvador’s SNET, which calls it the country’s third-highest volcano."
+  ],
+  [
+   "What was the largest eruption of San Miguel volcano?",
+   "On the Smithsonian’s list, the eruption that began on December 29, 2013, the only one rated VEI {max_vei}. Its ash rose to about 32,000 ft (9.7 km) above sea level and was carried more than 44 miles (71 km)."
+  ],
+  [
+   "Has San Miguel volcano killed anyone?",
+   "No death appears in the sources read for this page. NOAA’s database of significant eruptions has no entry for San Miguel."
+  ],
+  [
+   "Can you climb San Miguel volcano?",
+   "The ministry’s newest special report, of August 22, 2023, tells people not to visit the crater, which can throw out gas, rocks and hot ash without warning. No official page on the climb could be read for this page."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): San Miguel record, eruption list, weekly and Bulletin reports, photo captions",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=343100"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "marn",
+   "publisher": "Ministerio de Medio Ambiente y Recursos Naturales (MARN), El Salvador",
+   "title": "Informes especiales: Informe Especial No. 38, “Se mantiene baja actividad en el volcán de San Miguel”, August 22, 2023 (in Spanish)",
+   "url": "https://www.snet.gob.sv/ver/vulcanologia/informes+especiales/"
+  },
+  {
+   "id": "snetmap",
+   "publisher": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
+   "title": "Mapa de escenarios de amenaza del volcán de San Miguel: text of the hazard-scenario map, 2004 (PDF, in Spanish)",
+   "url": "https://www.snet.gob.sv/Geologia/Vulcanologia/amenazas/MAPAVSM.pdf"
+  },
+  {
+   "id": "snetmem",
+   "publisher": "Servicio Nacional de Estudios Territoriales (SNET), El Salvador",
+   "title": "Memoria técnica del mapa de escenarios de amenaza, chapter 2: El volcán de San Miguel (PDF, in Spanish)",
+   "url": "https://www.snet.gob.sv/Geologia/Vulcanologia/memorias/mtecVSM2.pdf"
+  },
+  {
+   "id": "usgs",
+   "publisher": "U.S. Geological Survey",
+   "title": "Lahar-hazard zonation for San Miguel volcano, El Salvador. Open-File Report 2001-395 (publication record and abstract)",
+   "url": "https://pubs.usgs.gov/publication/ofr01395"
+  },
+  {
+   "id": "nasa2013",
+   "publisher": "NASA Earth Observatory",
+   "title": "Blast from San Miguel Volcano (Image of the Day for December 31, 2013)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/blast-from-san-miguel-volcano-82734/"
+  },
+  {
+   "id": "nasa2014",
+   "publisher": "NASA Earth Observatory",
+   "title": "Fresh Ash on San Miguel Volcano (Image of the Day for January 25, 2014)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/fresh-ash-on-san-miguel-volcano-82896/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the ten listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, inches and cubic yards are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_span": "November 15, 2022 to May 27, 2023",
+  "last_end": "May 27, 2023",
+  "last_year": "2023",
+  "last_vei": "2",
+  "n_all": "41",
+  "n_since": "40",
+  "since_year": "1699",
+  "n_written": "41",
+  "n_unconfirmed": "4",
+  "n_vei1": "13",
+  "n_vei2": "26",
+  "n_vei3": "1",
+  "max_vei": "3",
+  "n_max_vei_firm": "1",
+  "largest_year": "2013",
+  "oldest": "1510 CE",
+  "counted_from": "January 16, 2002",
+  "counted_month_year": "January 2002",
+  "span_years": "21",
+  "share": "7",
+  "longest_gap_years": "11",
+  "longest_gap_from_year": "2002",
+  "longest_gap_to_year": "2013",
+  "n_pauses_word": "nine",
+  "noaa_n": "0",
+  "summit_m": "2,130",
+  "summit_ft": "6,988",
+  "ground_m": "100",
+  "rise_m": "2,050",
+  "coords": "13.434°N, 88.269°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "15"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
