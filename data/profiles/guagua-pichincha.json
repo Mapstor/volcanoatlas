@@ -1,0 +1,284 @@
+{
+ "slug": "guagua-pichincha",
+ "volcano_number": 352020,
+ "name": "Guagua Pichincha",
+ "country": "Ecuador",
+ "title": "Guagua Pichincha: Quito’s Volcano, Status Now, 1999 Eruption",
+ "description": "Guagua Pichincha rises 7 miles west of Quito, Ecuador. Its activity as last rated in 2026, the 1999 eruption that put ash on the city, deaths, height.",
+ "h1": "Guagua Pichincha",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1566
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "activity rated low in 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Activity low, no change.** Ecuador’s Instituto Geofísico gave that rating, for activity inside the volcano and at the surface, in the newest of its notices that states one, of June 16, 2026; the notices were read on {read_date}.[[igtag]] Its notice of October 15, 2026 reports fumaroles at up to 199°F (93°C) and sulfur dioxide that has risen since September 2024.[[igtag]] Going down to the crater floor is prohibited.[[ig2025]]",
+ "lede": "Guagua Pichincha stands about 7 miles (12 km) west of Quito, the capital of Ecuador. Its crater opens to the west, away from the city, so what Quito gets from it is ash: about a tenth of an inch on October 5, 1999, enough to close the airport, and far more in 1660. Its last eruption on the Smithsonian’s list ended in December 2002. Ecuador’s Instituto Geofísico reported a mild disturbance inside the volcano in May 2025 and rated its activity low, with no change, in June 2026. Below: its status now, what an eruption would mean for Quito, the eruption of 1999, the deaths on record, the dangers of the crater, the largest eruptions, its height and every eruption on record.",
+ "answer": "**Guagua Pichincha is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Ecuador’s Instituto Geofísico calls it an active volcano with hydrothermal and fumarolic activity; in June 2026 it rated the activity low, with no change.[[ig]][[igtag]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1550,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1660.8,
+    "label": "1660"
+   },
+   {
+    "year": 1999.8,
+    "label": "1999"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The older, dated eruptions lie off the left edge."
+ },
+ "section": {
+  "kind": "land",
+  "note": "open to the west",
+  "crater": "caldera",
+  "crater_share": 0.2,
+  "caption": "Guagua Pichincha cut open. The summit height and the land around the volcano are to scale; the outline and the caldera are schematic.[[gvp]][[etopo]] The caldera is about 3.7 miles (6 km) wide and open to the west, away from Quito; the lava dome on its floor is not drawn.[[gvp]]"
+ },
+ "map_zoom": 11,
+ "map_label": "below",
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Guagua Pichincha?",
+   "map": true,
+   "paras": [
+    "Immediately west of Quito, the capital of [Ecuador](/volcanoes-in-ecuador).[[gvp]] The Instituto Geofísico puts it about 7 miles (12 km) west of the city, and the Smithsonian places it at {coords}.[[ig]][[gvp]]",
+    "With the older Rucu Pichincha it forms one broad volcanic massif.[[gvp]] The crater is a horseshoe-shaped scarp open to the west, the side away from Quito; the small town of Lloa lies to the south and southwest.[[ig]]",
+    "It is one of {n_country} volcanoes in Ecuador on the Smithsonian’s Holocene list; [Cotopaxi](/volcano/cotopaxi), [Reventador](/volcano/reventador), [Chimborazo](/volcano/chimborazo), [Pululahua](/volcano/pululahua) and [Tungurahua](/volcano/tungurahua) are among the others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Guagua Pichincha erupting now?",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list ran from {last_span}, a string of small explosions.[[gvp]] The Instituto Geofísico dates the last eruption to 1999–2001 and describes the activity since then as hydrothermal and fumarolic.[[ig]]",
+    "In a special report of May 31, 2025 the institute described a mild disturbance inside the volcano. Since 2023 it had recorded more earthquakes, though not more than in 2014 or 2016; the crater floor had risen about 2.4 in (6 cm); and the gas plumes had grown from about 160 ft (50 m) on average to more than 820 ft (250 m). The report says this is not a sign of an imminent eruption.[[ig2025]]",
+    "Sulfur dioxide, a gas that points to magma, was detected at the fumaroles for the first time in September 2024.[[ig2025]] After a crater visit on September 18, 2026 the institute reported that it had risen since then and was now easy to detect, with fumaroles at up to 199°F (93°C).[[igtag]]",
+    "The institute rates activity inside the volcano and at the surface separately. In its notice of June 16, 2026, the newest read here that gives the ratings, both were low, with no change.[[igtag]]"
+   ]
+  },
+  {
+   "id": "quito",
+   "h": "What would an eruption mean for Quito?",
+   "paras": [
+    "The Instituto Geofísico’s most likely scenario is steam-driven or magma-and-water explosions inside the crater, with ash that could fall on Quito. It calls it highly unlikely that pyroclastic flows or lava would reach the city, because the crater’s opening sends them west.[[ig]]",
+    "Towns on that side are another matter: Lloa and other settlements to the south and southwest could be affected and might have to be evacuated as a precaution, as in 1999.[[ig]]",
+    "The institute expects warning. The volcano’s magma is dacite, which makes its eruptions slow to develop: months or even years can pass between the first signs and an eruption, and before 1999 the signs came several years ahead.[[ig]][[ig2025]]",
+    "Mud is a danger to the city with or without an eruption. The slopes of Pichincha are unstable and have produced flows of mud and debris, as at La Gasca in 2022 and 2024; ash lying on the slopes after an eruption would feed more and larger ones.[[ig]]"
+   ]
+  },
+  {
+   "id": "1999",
+   "h": "What happened in the eruption of 1999?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption on the Smithsonian’s list began with steam-driven explosions on August 7, 1998 and ended on May 25, 2001.[[gvp]] A yellow alert was declared on October 1, 1998.[[gvp]]",
+    "On September 27, 1999 the mayor of Quito closed the schools and raised the alert to orange, and people began to leave Lloa. About a week later the alerts were set place by place: red for the small settlements along the Río Cristal, where about 60 families were evacuated, orange for Lloa, yellow again for Quito.[[gvp]]",
+    "At 2:09 p.m. on October 5, 1999 an explosion sent an ash column above 5 miles (8 km) in altitude. Central and northern Quito got about a tenth of an inch (2 to 3 mm) of ash, and the airport closed at 5:30 p.m. One man died, and four people were hurt clearing ash from roofs.[[gvp]]",
+    "A second explosion on the morning of October 7 sent a plume to 10 miles (16.5 km), by NOAA’s figure, and ash fell on Quito again. The institute estimated that 1.1 million metric tons of ash lay within 9 miles (15 km) of the summit. Both explosions sent pyroclastic flows 2.5 to 3 miles (4 to 5 km) down the west flank into the Río Cristal.[[gvp]]",
+    "Lava domes then grew in the crater and were blown apart one after another: the second on November 10, the third on November 17, the fourth on November 26, when ash fell on Quito, and others on December 3, 10 and 17.[[gvp]] The airport closed again during the ashfall of November 24.[[gvp]]",
+    "The west side of a later dome collapsed at 9:53 a.m. on July 12, 2000. The last explosion of the eruption, on May 25, 2001, sent ash to about 5.3 miles (8.5 km).[[gvp]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "Has Guagua Pichincha killed anyone?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n_word} entries** for Guagua Pichincha, from {noaa_first} to {noaa_last}. Two of them record deaths, two in 1993 and two in 1999.[[noaa]]",
+    "On March 12, 1993 a steam-driven explosion at 11:46 a.m. killed two volcanologists of the Instituto Geofísico, aged 31 and 25, who had gone onto the lava dome to document recent activity. A warning had been radioed to them at 10:30. Their bodies were found the next morning near the rim of the dome’s crater.[[noaa]]",
+    "For the eruption of October 5, 1999 NOAA’s note has one person dead of breathing problems from the ashfall and adds that another catalog lists two deaths.[[noaa]] The Smithsonian’s report has one man dead and four people injured clearing roofs.[[gvp]]",
+    "One death is not in NOAA’s list. On January 14, 2001 a volcanologist of the institute died after falling about 650 ft (200 m) into the caldera, and a relative who was injured in the recovery died later, by the Smithsonian’s report.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Guagua Pichincha dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Instituto Geofísico and Ecuador’s risk management authorities.",
+   "paras": [
+    "The crater is. Ecuador’s tourism ministry and its risk management agency prohibit going down to the crater floor, and the institute’s report of May 2025 says the ban stays in force: toxic gases, scalding temperatures and sudden steam explosions cannot be predicted by its instruments.[[ig2025]]",
+    "Such explosions can come without notice, the institute wrote in 2023.[[igtag]] The Smithsonian’s reports have seven moderate ones on February 1, 2008 and four on February 16 and 17, 2009, and each time the institute told visitors to stay out of the caldera.[[gvp]] The two volcanologists of 1993 died in one.[[noaa]]",
+    "The ground around the crater moves as well. An earthquake of nearly magnitude 4 on April 12, 2025 set off landslides; the largest, about 1.8 million cubic feet (51,000 m³), buried the source of the Río Cristal and its hot springs.[[ig2025]]",
+    "For Quito the record is ash and mud, as the sections above set out.[[ig]]"
+   ]
+  },
+  {
+   "id": "past",
+   "h": "What were Guagua Pichincha’s largest eruptions?",
+   "paras": [
+    "The largest on the Smithsonian’s list is an eruption of about {largest_year} CE, dated by radiocarbon and rated VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index). Two are rated VEI 4: one of about 70 CE and the eruption of 1660.[[gvp]]",
+    "The eruption of 1660 ran from October 27 to November 28 and is the largest since written records began. Ash fell within a radius of about 620 miles (1,000 km), and pyroclastic flows and surges ran mainly to the west.[[gvp]]",
+    "The two sources differ on how much ash Quito got in 1660. The Smithsonian has 12 in (30 cm) in the city; the Instituto Geofísico has a layer 1.6 in (4 cm) thick in the historic center.[[gvp]][[ig]]",
+    "From 1981 to 1997 the list has five small steam-driven eruptions, the first on the northeast side of the lava dome of 1660 and the others from the crater it opened.[[gvp]] The eruption before the last one is dated to {prev_start}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Guagua Pichincha erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, the year of the first one known from written reports.[[gvp]]",
+    "From {counted_from} to the end of the last eruption the volcano was erupting on {share} percent of the days, by the list’s dates; most of those days belong to the eruption of 1998 to 2001.[[gvp]]",
+    "The list has two long gaps: 170 years from the eruption of 1660 to that of 1830, and a century from March 1881 to August 1981.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Guagua Pichincha, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level; the Instituto Geofísico gives 15,669 ft (4,776 m).[[gvp]][[ig]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Guagua Pichincha as a stratovolcano of {rock}.[[gvp]] A lava dome grew at the head of a scarp about 3.7 miles (6 km) wide, left by the collapse of a slope about 50,000 years ago; later eruptions came from that central vent, with pyroclastic flows and the repeated growth and destruction of the dome.[[gvp]]",
+    "The institute calls it a compound stratovolcano about 8 miles (13 km) across, with dacite magma.[[ig]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Guagua Pichincha’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Guagua Pichincha has **{n_all} confirmed eruptions**: {n_written} known from written reports, {n_rc_word} dated by radiocarbon and one by layers of ash, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "October 7, 1999 in two numbers",
+ "callouts": [
+  {
+   "number": "10",
+   "unit": "miles",
+   "text": "Height NOAA gave for the ash plume of October 7, 1999 (16.5 km).",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin report.[[gvp]]"
+  },
+  {
+   "number": "1.1",
+   "unit": "million tons",
+   "text": "Ash within 9 miles (15 km) of the summit after that explosion, by the institute’s estimate (metric tons).",
+   "source": "Source: Smithsonian Global Volcanism Program, Bulletin report.[[gvp]]"
+  }
+ ],
+ "faq_h": "Guagua Pichincha questions and answers",
+ "faq": [
+  [
+   "Is Guagua Pichincha erupting now?",
+   "No. Its last eruption on the Smithsonian’s list ended on {last_end}. In June 2026 Ecuador’s Instituto Geofísico rated its activity low, with no change."
+  ],
+  [
+   "When did Guagua Pichincha last erupt?",
+   "The Smithsonian’s list has small explosions from {last_span}. The Instituto Geofísico dates the last eruption to 1999–2001, the one that put ash on Quito."
+  ],
+  [
+   "How far is Guagua Pichincha from Quito?",
+   "About 7 miles (12 km) west of the city, by the Instituto Geofísico. The crater opens to the west, away from Quito."
+  ],
+  [
+   "What happened in Quito in 1999?",
+   "On October 5, 1999 an explosion dropped about a tenth of an inch (2 to 3 mm) of ash on central and northern Quito and the airport closed. A second explosion two days later sent a plume to 10 miles (16.5 km)."
+  ],
+  [
+   "Can you go into the crater of Guagua Pichincha?",
+   "Going down to the crater floor is prohibited by Ecuador’s tourism ministry and its risk management agency, and the Instituto Geofísico’s report of May 2025 says the ban stays in force."
+  ],
+  [
+   "How tall is Guagua Pichincha?",
+   "{summit_ft} ft ({summit_m} m) above sea level by the Smithsonian, 15,669 ft (4,776 m) by Ecuador’s Instituto Geofísico."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Guagua Pichincha record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=352020"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "ig",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Guagua Pichincha (volcano page, dated February 23, 2026)",
+   "url": "https://www.igepn.edu.ec/guagua-pichincha"
+  },
+  {
+   "id": "igtag",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Notices on Guagua Pichincha (June 16 and October 15, 2026, and earlier)",
+   "url": "https://www.igepn.edu.ec/interactuamos-con-usted/tag/guagua%20pichincha"
+  },
+  {
+   "id": "ig2025",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Informe Volcánico Especial Guagua Pichincha No. 2025-001 (May 31, 2025)",
+   "url": "https://www.igepn.edu.ec/servicios/noticias/2244-informe-volcanico-especial-guagua-pichincha-n-2025-001"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time. Earlier eruptions on the list often lack an end date.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, inches, miles, cubic feet and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "December 7, 2002",
+  "last_span": "October 11 to December 7, 2002",
+  "last_year": "2002",
+  "prev_start": "April 2002",
+  "n_all": "33",
+  "n_since": "20",
+  "since_year": "1566",
+  "n_written": "20",
+  "n_rc": "12",
+  "n_tephra": "1",
+  "n_unconfirmed": "11",
+  "max_vei": "5",
+  "largest_year": "930",
+  "n_vei4": "2",
+  "noaa_n": "3",
+  "noaa_first": "1660",
+  "noaa_last": "1999",
+  "noaa_deaths": "4",
+  "noaa_fatal_count": "2",
+  "counted_from": "about August 31, 1981",
+  "share": "23",
+  "summit_m": "4,784",
+  "summit_ft": "15,696",
+  "ground_m": "2,800",
+  "rise_m": "2,000",
+  "coords": "0.171°S, 78.598°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "oldest": "7000 BCE"
+ },
+ "observatory_read": "2026-11-28",
+ "reviewed": null
+}

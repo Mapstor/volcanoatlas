@@ -1,0 +1,300 @@
+{
+ "slug": "tungurahua",
+ "volcano_number": 352080,
+ "name": "Tungurahua",
+ "country": "Ecuador",
+ "title": "Tungurahua Volcano: Status Now, Last Eruption, 2006 Deaths",
+ "description": "Tungurahua in Ecuador last erupted in March 2016; its activity was rated very low in November 2026. The eruptions of 1999–2016, Baños, deaths on record.",
+ "h1": "Tungurahua",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1557
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "activity very low in 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Activity very low.** After an overflight on October 28, 2026, Ecuador’s Instituto Geofísico reported no visible activity at the crater and rated the volcano’s activity, inside and at the surface, very low; its notices were read on {read_date}.[[igtag]] The institute expects no new reactivation in the short or medium term.[[ig]]",
+ "lede": "Tungurahua rises over the town of Baños in Ecuador, which lies about 5 miles (8 km) north of its summit. From 1999 to 2016 it erupted in episodes of days to weeks; the Smithsonian’s list divides those years into several eruptions, the last ending in March 2016. The worst nights came in 2006, when pyroclastic flows ran down its western and northern ravines and at least five people were killed or went missing. {quiet_number} {quiet_unit} later, Ecuador’s Instituto Geofísico rates the volcano’s activity very low and expects no reactivation in the short or medium term. Below: its status now, the last eruption, the eruptions of 2006, the deaths on record, the dangers, the long eruption of 1999 to 2016, the largest eruptions, its height and every eruption on record.",
+ "answer": "**Tungurahua is not erupting.** Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] After an overflight on October 28, 2026, Ecuador’s Instituto Geofísico reported no visible activity at the crater and rated the volcano’s activity very low.[[igtag]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1550,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1886.0,
+    "label": "1886"
+   },
+   {
+    "year": 1916.2,
+    "label": "1916"
+   },
+   {
+    "year": 2006.6,
+    "label": "2006"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The older, dated eruptions lie off the left edge."
+ },
+ "section": {
+  "kind": "land",
+  "note": "a town lies at its foot",
+  "crater": "summit crater",
+  "crater_share": 0.06,
+  "caption": "Tungurahua cut open. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] Its eruptions on record have all come from the summit crater.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Tungurahua?",
+   "map": true,
+   "paras": [
+    "In [Ecuador](/volcanoes-in-ecuador), about 75 miles (120 km) south of Quito and 21 miles (33 km) southeast of Ambato, by the Instituto Geofísico.[[ig]] The Smithsonian places it at {coords}.[[gvp]]",
+    "Baños, on the Pastaza River about 5 miles (8 km) north of the summit, is the largest settlement close to the volcano.[[gvp]]",
+    "It is one of {n_country} volcanoes in Ecuador on the Smithsonian’s Holocene list; [Cotopaxi](/volcano/cotopaxi), [Chimborazo](/volcano/chimborazo), [Sangay](/volcano/sangay), [Reventador](/volcano/reventador) and [Guagua Pichincha](/volcano/guagua-pichincha) are among the others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Tungurahua erupting now?",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]]",
+    "In 2018, after two years without activity, the Instituto Geofísico stopped classing Tungurahua as in eruption and now lists it as active. Its page says the earthquakes are few, there are no gas emissions and the volcano appears to have returned to calm, and that no new reactivation is expected in the short or medium term, meaning months to years.[[ig]]",
+    "The newest notice read here reports an overflight on October 28, 2026: no visible activity at the crater, only very weak hydrothermal gas, too faint to detect from the aircraft, and activity rated very low both inside the volcano and at the surface.[[igtag]]",
+    "Drone surveys on April 16 and 17, 2026 found no significant change in the crater since November 2024; the hottest spot on the crater floor was 127°F (53°C).[[igtag]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Tungurahua last erupt?",
+   "paras": [
+    "The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Its final episode began on February 26, 2016, when an explosion at 12:11 p.m. sent an ash-rich plume 3 miles (5 km) up; later explosions sent plumes 3.7 to 5 miles (6 to 8 km) up.[[gvp]]",
+    "Pyroclastic flows went down the Mandur, Hacienda and Cusúa ravines that day, the larger ones reaching about halfway down the volcano. The farthest of the episode ran 1.4 miles (2.2 km) down the Achupashal ravine on March 7 and 8. Ash fell as far as Ambato and Riobamba.[[gvp]]",
+    "Observers reported the last explosions and ashfall on March 16, 2016; after that only small steam plumes were seen.[[gvp]] The Instituto Geofísico counts 19 days for this episode, puts its output at about 53 million cubic feet (1.5 million m³) and rates it VEI 2.[[ig]]",
+    "Earlier in the same eruption, an explosion at 5:39 p.m. on February 1, 2014 sent a plume to an altitude of 8.5 miles (13.7 km), by the aviation ash center’s estimate. Its pyroclastic flows ran 4.3 to 5 miles (7 to 8 km), to the base of the volcano and the highway between Baños and Penipe, and Chacauco reported total darkness.[[gvp]]"
+   ]
+  },
+  {
+   "id": "2006",
+   "h": "What happened in the eruptions of 2006?",
+   "aside": "callouts",
+   "paras": [
+    "On July 14, 2006 very strong explosions were followed by a dark column of ash 9 miles (15 km) high and by the first pyroclastic flows since 1999, which went down six valleys on the west, northwest and north flanks. Flows on the next two days reached Cusúa, about 4.3 miles (7 km) northwest of the summit.[[gvp]]",
+    "More than 3,700 people from seven small villages were evacuated to nearby towns. A child died after breathing ash made a heart illness worse.[[gvp]][[noaa]]",
+    "A larger eruption began at 7 p.m. on August 16 and began to wane at 2 a.m. on August 17. About 20 pyroclastic flows ran northwest through the Achupashal, La Hacienda and Mandur ravines and north-northwest toward the Juive and Vazcún ravines, and the ash plume rose an estimated 6 miles (10 km) above the summit.[[gvp]]",
+    "The debris blocked the Chambo and Puela rivers and several roads to the west and south. By news reports cited by the Smithsonian, ash and debris set fires and did severe damage in five villages, and at least five people were dead or missing.[[gvp]][[noaa]]",
+    "About 3,200 people were evacuated on the night of August 16, and about 4,000 were moved to shelters. An estimated 50,000 acres (20,000 hectares) of crops were destroyed.[[gvp]][[noaa]] The ash of 2006 fell across the region and reached Guayaquil.[[ig]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "How many people has Tungurahua killed?",
+   "table": "noaa",
+   "paras": [
+    "NOAA’s database of significant eruptions has **{noaa_n_word} entries** for Tungurahua, from about {noaa_first} to {noaa_last}. {noaa_fatal_word} give a count of deaths, {noaa_deaths} in all, but {worst_deaths} of those belong to one entry, for {worst_date}, and that figure is an attribution: NOAA’s note says the destruction of the village of Cacha and its 5,000 inhabitants was attributed to the eruption of that year.[[noaa]]",
+    "The other counts are small. Two people were killed in 1886. One death and four injuries are listed for October 16, 1999, and one death for July 2006: the child who died after breathing ash.[[noaa]]",
+    "The entry for August 17, 2006 has six deaths and 13 injuries; its note speaks of at least five people dead or missing.[[noaa]]",
+    "Two more died without an eruption. On August 22, 2008, after heavy rain, a natural dam on the Vascún River broke. The flood overran a bridge on the edge of Baños and destroyed two homes and the El Salado public pools; two people were injured and two went missing and are presumed dead.[[noaa]]",
+    "For the eruption of about 1010 BCE NOAA gives no count. Its note says the blast cloud contains pottery shards, so the eruption likely struck settled land and killed hundreds to thousands.[[noaa]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Tungurahua dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Instituto Geofísico and Ecuador’s risk management authorities.",
+   "paras": [
+    "It has been, to the people at its foot. By the Smithsonian’s summary its eruptions come with strong explosions and at times with pyroclastic flows and lava flows that have reached populated areas at the base.[[gvp]]",
+    "In 2006 the pyroclastic flows went down the northern and western ravines, among them Juive, Cusúa, Mandur, Bilbao and Achupashal.[[ig]]",
+    "Mudflows follow the rain, mainly down the Bilbao and Bascún ravines.[[ig]] From June 10 to 12, 2001 they closed the road between Ambato and Baños for hours and destroyed the road between Baños and Penipe.[[gvp]]",
+    "Baños itself is partly shielded by old lava flows, but the institute’s hazard map of 2008 shows that a large eruption could affect the town.[[ig]]",
+    "The explosions throw rock as well as ash. In April 2011, by news reports that NOAA cites, an institute scientist described boulders the size of a truck leaving craters 33 ft (10 m) wide on the flanks, and the institute told residents to stay more than 1.9 miles (3 km) from the crater.[[noaa]]"
+   ]
+  },
+  {
+   "id": "long",
+   "h": "What was the eruption of 1999 to 2016?",
+   "paras": [
+    "The Smithsonian’s list has an eruption beginning on October 5, 1999, and its summary says the long eruption that began that year caused the temporary evacuation of Baños.[[gvp]]",
+    "From September 5, 2000, and at least until January 2002, the alert stood at yellow for Baños and orange for the rest of the high-risk zone. On June 26, 2001 between 2,000 and 3,000 people in Baños took part in an evacuation drill.[[gvp]]",
+    "The Instituto Geofísico describes the activity after 2006 as episodes of a few days to a few weeks, separated by pauses of up to three months, with strong explosions in May 2010, December 2012 and July 2013.[[ig]]",
+    "On December 4, 2010 pyroclastic flows ran from 9:39 a.m. to 3:22 p.m. down ravines on the northwest and southwest sides, and on April 26, 2011 six explosions sent ash to an altitude of 7.5 miles (12 km).[[noaa]]",
+    "At 6:47 a.m. on July 14, 2013 a large explosion sent a plume 5.2 miles (8.3 km) up and pyroclastic flows down the Achupashal ravine; more than 200 people were evacuated from Cusúa, Chacauco and Juive, by news reports.[[gvp]]",
+    "The eruption before the last one on the list ran from {prev_start} to {prev_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "past",
+   "h": "What were Tungurahua’s largest eruptions?",
+   "paras": [
+    "The largest on the Smithsonian’s list is an eruption of about {largest_year}, dated by radiocarbon and rated VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] The Smithsonian’s summary has an earlier cone collapsing about 3,000 years ago and sending a large debris avalanche to the west; the present cone grew inside the scar.[[gvp]]",
+    "Four eruptions are rated VEI 4, among them those of 1886 to 1888 and 1916 to 1925.[[gvp]] Before 1999 the last major eruption was that of 1916 to 1918, with minor activity until 1925.[[gvp]]",
+    "The Instituto Geofísico counts at least one eruption a century since 1300, each with pyroclastic flows, ashfall, lava flows and mudflows.[[ig]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Tungurahua erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, the year of the first one known from written reports.[[gvp]]",
+    "From {counted_from} to the end of the last eruption the volcano was erupting on {share} percent of the days, by the list’s dates.[[gvp]]",
+    "Its longest gap in that time ran from {longest_gap_from_year} to {longest_gap_to_year}, {longest_gap_years} years. Earlier, between the eruption of 1644 to 1646 and that of 1773, the list has no confirmed eruption for 127 years.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Tungurahua, and what type of volcano is it?",
+   "paras": [
+    "The Smithsonian gives its summit as **{summit_ft} ft ({summit_m} m)** above sea level; the Instituto Geofísico gives 16,470 ft (5,020 m).[[gvp]][[ig]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]] The Smithsonian has it towering more than 1.9 miles (3 km) above its northern base.[[gvp]]",
+    "The Smithsonian lists Tungurahua as a stratovolcano of {rock}, steep-sided and capped by a glacier.[[gvp]] The institute’s notice of November 2026 calls the glacier cover incipient.[[igtag]]",
+    "The institute describes it as a compound andesitic stratovolcano about 10 miles (16 km) across.[[ig]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Tungurahua’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Tungurahua has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "2006 in two numbers",
+ "callouts": [
+  {
+   "number": "3,700",
+   "unit": "people",
+   "text": "At least this many were evacuated from seven small villages after the eruption of July 14, 2006.",
+   "source": "Source: Smithsonian / USGS weekly report.[[gvp]]"
+  },
+  {
+   "number": "50,000",
+   "unit": "acres",
+   "text": "Crops destroyed in the eruption of August 16 and 17, 2006, by estimate (20,000 hectares).",
+   "source": "Source: NOAA NCEI/WDS database; Smithsonian / USGS weekly report.[[noaa]]"
+  }
+ ],
+ "faq_h": "Tungurahua questions and answers",
+ "faq": [
+  [
+   "Is Tungurahua erupting now?",
+   "No. Its last eruption on the Smithsonian’s list ended on {last_end}. After an overflight on October 28, 2026, Ecuador’s Instituto Geofísico rated the volcano’s activity very low."
+  ],
+  [
+   "When did Tungurahua last erupt?",
+   "The last eruption on the Smithsonian’s list ran from {last_span}. Its final episode began on February 26, 2016 and the last explosions were reported on March 16."
+  ],
+  [
+   "How far is Baños from Tungurahua?",
+   "About 5 miles (8 km) north of the summit, on the Pastaza River, by the Smithsonian’s reports. It is the largest settlement close to the volcano."
+  ],
+  [
+   "How many people died in Tungurahua’s 2006 eruptions?",
+   "NOAA lists one death for July 2006, a child who died after breathing ash, and six deaths with 13 injuries for August 17, 2006; its note for August speaks of at least five people dead or missing."
+  ],
+  [
+   "How tall is Tungurahua?",
+   "{summit_ft} ft ({summit_m} m) above sea level by the Smithsonian, 16,470 ft (5,020 m) by Ecuador’s Instituto Geofísico."
+  ],
+  [
+   "Where is Tungurahua?",
+   "In Ecuador, about 75 miles (120 km) south of Quito and 21 miles (33 km) southeast of Ambato. The town of Baños lies at its northern foot."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Tungurahua record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=352080"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "ig",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Tungurahua (volcano page, dated February 23, 2026)",
+   "url": "https://www.igepn.edu.ec/tungurahua"
+  },
+  {
+   "id": "igtag",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Notices on Tungurahua (November 12 and May 4, 2026, and earlier)",
+   "url": "https://www.igepn.edu.ec/antisana/tag/tungurahua"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
+  "**{noaa_deaths} deaths:** 5,000 + 2 + 1 + 1 + 6 + 2, the six NOAA entries that give a count (1640, 1886, 1999, July and August 2006, and 2008). The 5,000 are an attribution, as the section on deaths explains.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time. Earlier eruptions on the list often lack an end date.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, acres, cubic feet and degrees Fahrenheit are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_end": "March 16, 2016",
+  "last_span": "December 14, 2012 to March 16, 2016",
+  "last_year": "2016",
+  "prev_start": "November 27, 2011",
+  "prev_end": "September 4, 2012",
+  "n_all": "31",
+  "n_since": "15",
+  "since_year": "1557",
+  "n_written": "15",
+  "n_rc": "16",
+  "n_unconfirmed": "6",
+  "max_vei": "5",
+  "largest_year": "1010 BCE",
+  "n_vei4": "4",
+  "noaa_n": "11",
+  "noaa_first": "1010 BCE",
+  "noaa_last": "2011",
+  "noaa_deaths": "5,012",
+  "noaa_fatal_count": "6",
+  "noaa_described_count": "1",
+  "worst_deaths": "5,000",
+  "worst_date": "1640",
+  "counted_from": "January 1885",
+  "share": "21",
+  "longest_gap_from_year": "1925",
+  "longest_gap_to_year": "1999",
+  "longest_gap_years": "73",
+  "summit_m": "5,023",
+  "summit_ft": "16,480",
+  "ground_m": "3,100",
+  "rise_m": "1,900",
+  "coords": "1.467°S, 78.442°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "oldest": "7750 BCE"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
