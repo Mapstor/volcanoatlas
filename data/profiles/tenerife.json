@@ -1,0 +1,360 @@
+{
+ "slug": "tenerife",
+ "volcano_number": 383030,
+ "name": "Tenerife",
+ "country": "Spain",
+ "title": "Tenerife Volcano (Teide): Alert Level, Last Eruption, Height",
+ "description": "Teide and Tenerife’s volcano: green traffic light in November 2026, the earthquake swarms of 2026 and what scientists said, the 1909 eruption, its height.",
+ "h1": "Tenerife (Teide)",
+ "facts": {
+  "count_from": 1700
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "green light in November 2026",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Green on the Canary Islands’ volcanic traffic light.** INVOLCAN’s weekly chart for Tenerife, updated on November 27, 2026, gives the island’s light at green, on the indication of the islands’ volcanic emergency plan, PEVOLCA: people can carry on as normal.[[guayota]] Spain’s National Geographic Institute (IGN) located 10 earthquakes on the island in October 2026, the largest of magnitude 1.4, and found the ground movement it has tracked in the island’s center since 2023 stable.[[ign26]] By July 23, 2026, the date of its last note on them, INVOLCAN had counted nine swarms of very small earthquakes on the island that year.[[inv0723]]",
+ "lede": "Teide, on Tenerife in the Canary Islands, is the highest peak in Spain. The Smithsonian lists the whole island as one volcano, Tenerife, with {n_all} confirmed eruptions; the last ended on {last_end}, at a vent on the island’s northwest side. INVOLCAN counted nine swarms of very small earthquakes deep under Las Cañadas in 2026, up to its last note on July 23. The scientists who advise the Canary Islands government said in February, and INVOLCAN said again in July, that the swarms did not make an eruption more likely within weeks or months. Below: the state now, the swarms, the traffic light, the eruptions of written history, the dangers, who watches the volcano, its height and the record.",
+ "answer": "**Tenerife is not erupting.** Its last eruption ended on **{last_end}**, {quiet_span} ago.[[gvp]] The Canary Islands’ volcanic traffic light for the island stood at **green** in INVOLCAN’s chart of November 27, 2026.[[guayota]] Teide, its highest point, stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1690,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1705.6,
+    "label": "1704 to 1706"
+   },
+   {
+    "year": 1798.6,
+    "label": "1798"
+   },
+   {
+    "year": 1909.88,
+    "label": "1909"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] After the eruption of {longest_gap_from_year} the list has none for {longest_gap_years} years, the longest pause since {since_year}.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "Teide, Spain's highest peak",
+  "caption": "Tenerife as a simple outline rising from the sea. Only the height of Teide, the highest peak in Spain, is to scale.[[gvp]][[ignatlas]] Teide and its neighbor Pico Viejo stand inside the Las Cañadas caldera, whose floor lies at about 6,900 ft (2,100 m). The eruptions of written history broke out lower down, on the island’s rift zones and on the flank of Pico Viejo.[[igngeo]][[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": null,
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Teide, and what is the Tenerife volcano?",
+   "map": true,
+   "paras": [
+    "Teide stands on Tenerife, one of [Spain](/volcanoes-in-spain)’s Canary Islands, in the Atlantic Ocean. The Smithsonian places the volcano at {coords} and describes the island as a complex of overlapping stratovolcanoes, the largest volcanic complex of the Canary Islands.[[gvp]]",
+    "The Smithsonian lists the whole island as one volcano under the name Tenerife. Teide is its highest point; it and Pico Viejo grew inside the Las Cañadas caldera.[[gvp]][[igngeo]] This page follows that list, so “Tenerife’s eruptions” here are the eruptions of the island, wherever on it they broke out.",
+    "IGN describes three rift zones that meet in the middle of the island. The eruptions of written history were small and mostly on the northwest one.[[igngeo]]",
+    "Teide gives its name to Teide National Park in the center of the island: declared in 1954, the largest national park in the Canary Islands and a UNESCO World Heritage site since 2007.[[ignpark]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Teide erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from {last_span}, at Chinyero on the northwest rift zone, and the list has none since.[[gvp]]",
+    "The volcanic traffic light of the Canary Islands’ emergency plan, PEVOLCA, stood at green for Tenerife in INVOLCAN’s weekly chart updated on November 27, 2026.[[guayota]]",
+    "IGN’s report for October 2026, its newest, counts 10 earthquakes located on the island, with magnitudes from 0.1 to 1.4, four of them in the Las Cañadas area. Its ground and satellite measurements showed no significant change from the deformation recorded in the center of the island since 2023, which it calls stable.[[ign26]]",
+    "The eruption before 1909 on the list, at Chahorra on the flank of Pico Viejo, ran from {prev_start} to {prev_end}; the Smithsonian marks its end date as uncertain.[[gvp]]"
+   ]
+  },
+  {
+   "id": "swarms",
+   "h": "What were Tenerife’s earthquake swarms of 2026?",
+   "aside": "callouts",
+   "paras": [
+    "They were bursts of hundreds to thousands of very small earthquakes of a kind called hybrid, deep under the west and southwest of the Las Cañadas caldera. INVOLCAN counts fifteen such swarms from October 2, 2016 to July 23, 2026. Six came before 2026; nine came in 2026, seven of them between February 12 and 26, one on July 3 and one on July 22 and 23.[[inv0723]]",
+    "The activity began on February 7, 2026. On February 10 the scientific committee of PEVOLCA met in an extraordinary session over a continuous low-frequency signal recorded that morning and more than 100 small earthquakes 6 to 7.5 miles (10 to 12 km) under the west of Las Cañadas. It said the activity did not, at that moment, raise the probability of an eruption in the short or the medium term.[[gov0210]]",
+    "It met again on February 19 and repeated that conclusion, defining the terms as weeks and months. By then it counted three swarms about 5 miles (8 to 9 km) deep: more than 400 events on February 12 and 13, at least 1,400 on February 16 and 17, and more than 1,000 from the night of February 18. None was felt, and gases and ground deformation showed no change. The committee added that the anomalous activity recorded since 2016 was still increasing, and that surveillance would be reinforced.[[gov0219]]",
+    "IGN counted seven swarms in February. Its bulletin places all the events under the west of Las Cañadas, 5 to 11 miles (8 to 18 km) below sea level, and says none was felt. One swarm had more than 2,500 hybrid events. IGN called the activity anomalous because it had not been seen before with that length and continuity. March brought several more episodes and April a marked drop.[[ignbol]]",
+    "Activity rose again in June. From June 18 to 26 INVOLCAN located 1,383 small earthquakes about 6 miles (10 km) under the southwest of the caldera, the largest of magnitude 1.6, at up to 70 an hour.[[inv0627]] IGN, which located 365 earthquakes in Las Cañadas that month, sent a notice to the Canary Islands’ civil protection service and wrote that the activity did not raise the hazard of an eruption in the short or medium term.[[ign26]]",
+    "The swarm of July 22 and 23 brought about 2,000 hybrid events in under 20 hours, more than 300 an hour at times. INVOLCAN wrote that it did not change the probability of an eruption in the short or medium term, and that the process behind the island’s higher “volcanic noise” since late 2016 showed no sign of easing.[[inv0723]]",
+    "INVOLCAN’s explanation for the swarms is gas and other fluids from magma being injected into the island’s hydrothermal system, the hot water and steam under the volcano. It cites two other signs: more carbon dioxide seeping out at Teide’s crater, and slight ground deformation northeast of Teide.[[inv0723]][[inv0627]]",
+    "The two institutes’ counts differ (for June, 1,383 earthquakes located by INVOLCAN and 365 by IGN), so each number above is given with its source."
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What does Tenerife’s green light mean?",
+   "paras": [
+    "PEVOLCA uses a traffic light of four colors. Green means people carry on as normal; yellow, that they stay attentive to what the civil protection authorities announce; orange, that they put themselves at the authorities’ disposal; red, that the population affected is evacuated.[[guayota]]",
+    "INVOLCAN’s chart is replaced every week under the same address. This page gives the light as the chart of November 27, 2026 states it.[[guayota]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Tenerife last erupt?",
+   "paras": [
+    "From **{last_span}**, for {last_length}, at Chinyero on the northwest rift zone. The Smithsonian rates it VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] Spain’s 2025 national plan for seismic and volcanic surveillance records no deaths from it.[[plan]]",
+    "Before it the list has an eruption from {prev_start} to {prev_end} (the end date uncertain) at Chahorra, where a fissure opened on the southwest slope of Pico Viejo.[[gvp]][[igngeo]]",
+    "In 1706, from May 5 to June 13, a fissure eruption broke out near Garachico.[[gvp]][[noaa]] NOAA’s record says the lava buried the port town and its harbor, then the finest and busiest harbor on the island, and lists no deaths.[[noaa]]",
+    "NOAA’s tsunami database lists a probable tsunami for May 5, 1706: the sea is said to have drawn back the night before the eruption and to have covered the ruins of the harbor afterward. The same record notes that one of its sources finds no tsunami in the accounts of the eruption and proposes removing the event from tsunami catalogs.[[noaatsu]]",
+    "The eruption that began on {counted_from} was a triple one, at Siete Fuentes, Fasnia and Arafo, with earthquakes that IGN describes as of great intensity.[[gvp]][[igngeo]] The national plan puts the deaths at 16, caused by those earthquakes, and counts it among the eruptions with the most deaths in the Canary Islands.[[plan]]",
+    "The oldest reported eruption on the list dates to August 24, 1492 or earlier. The Smithsonian’s summary says Christopher Columbus perhaps saw Tenerife in eruption.[[gvp]]"
+   ]
+  },
+  {
+   "id": "unrest",
+   "h": "Has Teide stirred like this before?",
+   "paras": [
+    "Yes, in 2004 and 2005. The Smithsonian’s report counts more than 200 earthquakes of magnitude 1 to 3 in April and May 2004, three of them felt, and says the civil protection authorities declared their first alert level after people felt earthquakes. In January 2005 the carbon dioxide measured rose from 75 to 354 metric tons a day within two weeks and the fumaroles grew louder, with no significant ground deformation. No eruption followed.[[gvp]]",
+    "The present series began on October 2, 2016, when hundreds of very small earthquakes came within a few hours under the west of the caldera.[[igngeo]][[inv0723]]",
+    "In January 2025 PEVOLCA’s scientific committee called Teide’s activity anomalous. It said the seismic, ground and gas changes seen since 2016, possibly stronger since 2022, did not look like the forerunners of an eruption in the short term, but did mean a higher probability of one in the medium to long term. It put them down to a possible rise of pressure in the hydrothermal system and recommended more surveillance.[[gov25]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Teide dangerous?",
+   "note": "This page is a record, not a safety guide. For current warnings, follow the Canary Islands government’s civil protection service (PEVOLCA) and Spain’s IGN.",
+   "paras": [
+    "The record of written history is of small eruptions from vents on the island’s flanks, {n_since} of them since {since_year}.[[gvp]][[igngeo]] One of them killed people: Spain’s national surveillance plan counts 16 deaths in the eruption of 1704 and 1705, caused by the earthquakes that came with it, and places it among the eruptions with the most deaths in the Canary Islands.[[plan]] The eruption of 1706 buried a harbor town; NOAA’s record lists damage and no deaths.[[noaa]] The plan records no deaths in {last_year}.[[plan]]",
+    "The island has done more. The largest eruption on the Smithsonian’s list, at Montaña Blanca and Pico Viejo about {largest_year}, is rated VEI {max_vei}.[[gvp]]",
+    "For the present, the committee that advises the Canary Islands government said in January 2025 that the probability of an eruption had risen for the medium to long term, not the short term, and that the emergencies directorate was updating the island’s hazard maps with INVOLCAN and Spain’s research council.[[gov25]] Its statements of February 2026 saw no increase for the weeks and months ahead.[[gov0219]]",
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Tenerife, the eruption of 1706.[[noaa]]"
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who monitors Teide?",
+   "paras": [
+    "IGN has held Spain’s national responsibility for volcano surveillance and alerts since 2004.[[plan]] It has more than 100 fixed stations, instruments and sampling points on Tenerife and publishes a report on the Canary Islands every month.[[ignbol]][[ign26]]",
+    "INVOLCAN, the Canary Islands’ volcanological institute, runs its own seismic network, the Red Sísmica Canaria, and publishes a weekly chart for Tenerife with the light that PEVOLCA indicates.[[inv0723]][[guayota]]",
+    "PEVOLCA’s scientific committee advises the Canary Islands government. By May 2026 the government’s emergencies directorate had called it together four times over the swarms.[[ignbol]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Teide?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, by the Smithsonian’s record and by the atlas of Spain’s National Geographic Institute, which names it the highest peak in Spain.[[gvp]][[ignatlas]] Two other pages of the institute give 3,718 m; one of them, on the national park, calls Teide the highest mountain of Spain and of the Atlantic archipelagos.[[igngeo]][[ignpark]]",
+    "Pico Viejo, beside it, is 10,282 ft (3,134 m) and has the largest crater in the archipelago.[[igngeo]] Both stand inside the Las Cañadas caldera, an oval about 10 by 6 miles (16 by 10 km) whose floor lies at about 6,900 ft (2,100 m) and whose walls rise as much as 1,600 ft (500 m) above it.[[igngeo]]",
+    "The island is the top of a pile of volcanic rock that starts about 9,800 ft (3,000 m) under the sea.[[igngeo]]",
+    "The Smithsonian classes Tenerife as a [stratovolcano](/types-of-volcanoes) with {rock} as its main rock.[[gvp]] IGN describes Teide as a stratovolcano of basanites and mafic phonolites, crowned by a crater with fumaroles.[[igngeo]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Tenerife erupt?",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** and {n_unconfirmed_word} uncertain ones. People of the time reported {n_written} of the confirmed ones; the rest are dated from the rocks.[[gvp]]",
+    "Since {since_year} there have been {n_since}, very unequally spaced: the eruption of 1706 came the year after the one of 1704 and 1705, and the longest pause lasted {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}. The last eruption ended {quiet_span} ago.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Tenerife’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Tenerife has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The swarms in two numbers",
+ "callouts": [
+  {
+   "number": "15",
+   "unit": "swarms",
+   "text": "Of hybrid earthquakes on Tenerife from October 2, 2016 to July 23, 2026.",
+   "source": "Source: INVOLCAN, note of July 23, 2026.[[inv0723]]"
+  },
+  {
+   "number": "9",
+   "unit": "in 2026",
+   "text": "Seven in February and two in July.",
+   "source": "Source: INVOLCAN, note of July 23, 2026.[[inv0723]]"
+  }
+ ],
+ "faq_h": "Teide and Tenerife: questions and answers",
+ "faq": [
+  [
+   "Is Teide erupting now?",
+   "No. Tenerife’s last eruption ended on {last_end}. The Canary Islands’ volcanic traffic light for the island stood at green in INVOLCAN’s chart of November 27, 2026."
+  ],
+  [
+   "Is Teide going to erupt?",
+   "No one can give a date. In February 2026 the scientific committee that advises the Canary Islands government said the year’s earthquake swarms did not raise the probability of an eruption within weeks or months. In January 2025 it had said the changes seen since 2016 mean a higher probability in the medium to long term."
+  ],
+  [
+   "What is the volcano alert level in Tenerife?",
+   "Green, the lowest of four colors of the Canary Islands’ volcanic traffic light, in INVOLCAN’s weekly chart of November 27, 2026: people can carry on as normal."
+  ],
+  [
+   "When did Teide last erupt?",
+   "Tenerife’s last eruption ran from {last_span}, at Chinyero on the island’s northwest rift zone, not at Teide’s summit. The last eruption that the Smithsonian’s list places at the peak of Teide itself dates to about 800 CE."
+  ],
+  [
+   "What caused the earthquakes in Tenerife in 2026?",
+   "INVOLCAN’s explanation is gas and other fluids from magma being injected into the hot-water system under the island. The earthquakes were very small and miles deep under the west of the Las Cañadas caldera, and none of February’s swarms was felt."
+  ],
+  [
+   "How tall is Mount Teide?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian’s record and the atlas of Spain’s National Geographic Institute, which names it the highest peak in Spain. Two other pages of the institute give 3,718 m."
+  ],
+  [
+   "Is Teide a UNESCO World Heritage site?",
+   "Teide National Park has been a UNESCO World Heritage site since 2007. The park, in the center of Tenerife, was declared in 1954 and is the largest national park in the Canary Islands."
+  ],
+  [
+   "What happened to Garachico in 1706?",
+   "A fissure eruption near the town ran from May 5 to June 13, 1706. NOAA’s record says its lava buried the port town and its harbor, then the busiest on the island, and lists no deaths."
+  ],
+  [
+   "Who monitors Teide?",
+   "Spain’s National Geographic Institute (IGN), with more than 100 stations and sampling points on the island, and the Canary Islands’ volcanological institute, INVOLCAN. A scientific committee advises the Canary Islands government under its volcanic emergency plan, PEVOLCA."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Tenerife record, eruption list and Bulletin report 31:02 (2006)",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=383030"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "guayota",
+   "publisher": "Instituto Volcanológico de Canarias (INVOLCAN)",
+   "title": "GUAYOTA Tenerife: weekly chart of the island’s seismic and volcanic activity, updated November 27, 2026 (PDF, in Spanish)",
+   "url": "https://www.involcan.org/wp-content/uploads/GUAYOTA/guayota-tfe-es-co.pdf"
+  },
+  {
+   "id": "ign26",
+   "publisher": "Instituto Geográfico Nacional (Spain)",
+   "title": "Noticias e informe mensual de vigilancia volcánica, 2026: monthly reports to October 2026 (in Spanish)",
+   "url": "https://www.ign.es/web/resources/volcanologia/html/CA_noticias.html"
+  },
+  {
+   "id": "inv0723",
+   "publisher": "Instituto Volcanológico de Canarias (INVOLCAN)",
+   "title": "Nuevo enjambre de eventos híbridos en Tenerife (July 23, 2026; in Spanish)",
+   "url": "https://involcan.org/noticia-2026-07-23/"
+  },
+  {
+   "id": "inv0627",
+   "publisher": "Instituto Volcanológico de Canarias (INVOLCAN)",
+   "title": "Sismicidad reciente en la isla de Tenerife (June 27, 2026; in Spanish)",
+   "url": "https://involcan.org/noticia-2026-06-27/"
+  },
+  {
+   "id": "gov0210",
+   "publisher": "Gobierno de Canarias",
+   "title": "El Comité Científico no aprecia cambios en los escenarios de riesgo volcánico tras la actividad sísmica en Tenerife (February 10, 2026; in Spanish)",
+   "url": "https://www3.gobiernodecanarias.org/noticias/el-comite-cientifico-no-aprecia-cambios-en-los-escenarios-de-riesgo-volcanico-tras-la-actividad-sismica-en-tenerife/"
+  },
+  {
+   "id": "gov0219",
+   "publisher": "Gobierno de Canarias",
+   "title": "La reciente actividad sísmica no incrementa la probabilidad de erupción a corto ni a medio plazo en Tenerife (February 19, 2026; in Spanish)",
+   "url": "https://www3.gobiernodecanarias.org/noticias/la-reciente-actividad-sismica-no-incrementa-la-probabilidad-de-erupcion-a-corto-ni-a-medio-plazo-en-tenerife/"
+  },
+  {
+   "id": "ignbol",
+   "publisher": "Instituto Geográfico Nacional (Spain)",
+   "title": "Actualidad IGN-CNIG, mayo de 2026: El IGN identifica enjambres sísmicos anómalos en Tenerife desde febrero de 2026 (PDF, in Spanish)",
+   "url": "https://www.ign.es/web/resources/acercaDe/Boletines/Boletin_IGN_may_2026.pdf"
+  },
+  {
+   "id": "gov25",
+   "publisher": "Gobierno de Canarias",
+   "title": "Los científicos del PEVOLCA coinciden en la “anómala” actividad del Teide aunque sin indicios de una erupción (January 23, 2025; in Spanish)",
+   "url": "https://www3.gobiernodecanarias.org/noticias/los-cientificos-del-pevolca-coinciden-en-la-anomala-actividad-del-teide-aunque-sin-indicios-de-una-erupcion/"
+  },
+  {
+   "id": "igngeo",
+   "publisher": "Instituto Geográfico Nacional (Spain)",
+   "title": "Seismicity and geological description of Tenerife",
+   "url": "https://www.ign.es/web/resources/sismologia/tproximos/sismotectonica/pag_sismotectonicas/can_tenerife_en.html"
+  },
+  {
+   "id": "ignatlas",
+   "publisher": "Centro Nacional de Información Geográfica, Instituto Geográfico Nacional (Spain)",
+   "title": "Atlas didáctico: formas del relieve (in Spanish)",
+   "url": "https://educativo.ign.es/atlas-didactico/relieve-eso/formas_del_relieve.html"
+  },
+  {
+   "id": "ignpark",
+   "publisher": "Centro Nacional de Información Geográfica, Instituto Geográfico Nacional (Spain)",
+   "title": "Parques Nacionales: Parque Nacional del Teide (in Spanish)",
+   "url": "https://parquesnacionales.ign.es/teide"
+  },
+  {
+   "id": "plan",
+   "publisher": "Centro Nacional de Información Geográfica, Instituto Geográfico Nacional (Spain)",
+   "title": "Plan Nacional de Vigilancia Sísmica, Volcánica y de otros Fenómenos Geofísicos (2025), section 3.3 (PDF, in Spanish)",
+   "url": "https://www.ign.es/resources/docs/IGNCnig/PlanNacional-sismica.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaatsu",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7: Tenerife, May 5, 1706 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/tsunami/event-more-info/375"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
+  "**Nine swarms in 2026:** INVOLCAN’s note of July 23, 2026 lists fifteen swarms of hybrid earthquakes since October 2, 2016 with their dates; nine of the dates fall in 2026. INVOLCAN’s list of news showed no later note on Tenerife when this page was written.",
+  "**Three heights for Teide:** 3,715 m in the Smithsonian’s record and in IGN’s atlas, which this page uses; 3,718 m on two other IGN pages; 3,719 m in the Smithsonian’s own list of the volcano’s features.",
+  "**Two sizes for the caldera:** IGN gives about 16 by 10 km; the Smithsonian’s summary gives 10 by 17 km.",
+  "**Two months for the last eruption:** Spain’s national plan prints June 18 to 27, 1909; the Smithsonian’s list, which this page follows, has {last_span}.",
+  "IGN’s page dates the second swarm of the series to July 14, 2019; INVOLCAN’s list has June 14, 2019. This page gives only the first swarm’s date, on which they agree.",
+  "The Smithsonian files the eruption of 1704 and 1705 under Siete Fuentes, Fasnia and Güímar; IGN names the third vent Arafo.",
+  "Feet and miles are converted from the metric figures in the sources and rounded. Times are local time in the Canary Islands."
+ ],
+ "expect": {
+  "last_end": "November 27, 1909",
+  "last_span": "November 18 to November 27, 1909",
+  "last_length": "9 days",
+  "last_vei": "2",
+  "last_year": "1909",
+  "prev_start": "June 9",
+  "prev_end": "September 14, 1798",
+  "quiet_unit": "years",
+  "n_all": "42",
+  "n_unconfirmed_word": "three",
+  "n_written": "5",
+  "n_since": "4",
+  "since_year": "1700",
+  "longest_gap_years": "111",
+  "longest_gap_from_year": "1798",
+  "longest_gap_to_year": "1909",
+  "counted_from": "December 31, 1704",
+  "max_vei": "4",
+  "largest_year": "80 BCE",
+  "oldest": "7550 BCE",
+  "noaa_n": "1",
+  "noaa_n_word": "one",
+  "noaa_deaths": "0",
+  "summit_m": "3,715",
+  "summit_ft": "12,188",
+  "coords": "28.271°N, 16.641°W",
+  "rock": "phonolite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
