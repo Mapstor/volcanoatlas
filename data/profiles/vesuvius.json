@@ -1,0 +1,494 @@
+{
+ "slug": "vesuvius",
+ "volcano_number": 211020,
+ "name": "Mount Vesuvius",
+ "country": "Italy",
+ "title": "Mount Vesuvius: Alert Level, Last Eruption, Pompeii & Height",
+ "description": "Mount Vesuvius is not erupting: alert level green in the October 2026 bulletin. The 1944 eruption, Pompeii in 79 CE, the evacuation plan and its height.",
+ "h1": "Mount Vesuvius",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1631
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "longest quiet since 1631",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Alert level: green.** The Osservatorio Vesuviano’s page on the state of the volcano showed the alert level as green on {read_date}, with its monitoring measurements within their base values. Its bulletin for October 2026 counts 92 earthquakes, the strongest of magnitude 1.9, and no ground movement that points to magma.[[ov]] Italy’s Civil Protection Department, which declares the level, gives it as green too.[[dpc]]",
+ "lede": "Mount Vesuvius rises beside the Bay of Naples in southern Italy, east of the city of Naples. It buried Pompeii and Herculaneum in 79 CE, and from 1631 to 1944 it never rested for more than seven years. Since 1944 it has not erupted at all, its longest quiet since 1631. About 670,000 people live in the zone that Italy plans to empty before the next eruption. Below: the state now, the alert levels, the evacuation plan, the eruption of 1944, Pompeii and the argument over its date, the dangers and the deadliest eruptions, how often Vesuvius erupts, what may come next, who watches it, the walk to the crater, its height and the full record.",
+ "answer": "**Mount Vesuvius is not erupting.** Its last eruption ended on **{last_end}**, {quiet_number} {quiet_unit} ago.[[gvp]] The alert level is **green**, the lowest of four, on the observatory’s page read on {read_date}.[[ov]] The volcano stands **{summit_ft} ft ({summit_m} m)** above sea level.[[gvp]]",
+ "timeline": {
+  "from": 1600,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1794.45,
+    "label": "1794"
+   },
+   {
+    "year": 1631.96,
+    "label": "1631"
+   },
+   {
+    "year": 1906.27,
+    "label": "1906"
+   },
+   {
+    "year": 1944.22,
+    "label": "1944"
+   }
+  ],
+  "note": "{n_since} eruptions from {since_year} to {last_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The list counts long runs of activity as single eruptions, so the line stays high for years at a time. The marks are the eruptions of 1631, 1794, 1906 and 1944. After {last_year} the line stays flat."
+ },
+ "section": {
+  "kind": "land",
+  "note": "eruptions cut off the top",
+  "crater": "Gran Cono crater",
+  "crater_depth_m": 300,
+  "crater_depth_text": "about 1,000 ft deep",
+  "crater_share": 0.14,
+  "former": {
+   "m": 2000,
+   "ft": 6600,
+   "label": "the old Somma: about 6,600 ft"
+  },
+  "caption": "Mount Vesuvius cut open. The summit height, the depth of the crater and the land around the volcano are to scale; the outline and the crater’s width are schematic.[[gvp]][[parkgeo]][[etopo]] The dashed line shows only how high Monte Somma, the older volcano, probably stood before great eruptions cut off its top: about {former_ft} ft ({former_m} m), by INGV’s account.[[ovhist]] It does not show the Somma’s shape. The real one was far broader, and what is left of it is a ridge around the north side of the cone.[[ovhist]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Vesuvius?",
+   "map": true,
+   "paras": [
+    "Mount Vesuvius stands in Campania, in southern Italy, beside the Bay of Naples.[[ingv]][[gvp]] The city of Naples lies to its west: the Civil Protection Department describes the volcano as east of Naples.[[dpcprep]] The Smithsonian places the summit at {coords}.[[gvp]]",
+    "Many towns stand on its flanks.[[gvp]] Ercolano, Torre del Greco, Torre Annunziata and Pompei are among the 25 municipalities of the evacuation plan’s red zone.[[dpc]] The volcano buried the Roman towns of Pompeii and Herculaneum in 79 CE.[[ov79]]",
+    "Vesuvius is one of {n_country} volcanoes in [Italy](/volcanoes-in-italy) on the Smithsonian’s Holocene list.[[gvp]] [Campi Flegrei](/volcano/campi-flegrei), [Mount Etna](/volcano/etna) and [Stromboli](/volcano/stromboli) are three of the others."
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Mount Vesuvius erupting now?",
+   "paras": [
+    "No. Its last eruption ended on **{last_end}**, on the Smithsonian’s list.[[gvp]]",
+    "The alert level is **green**, the lowest of four. The Osservatorio Vesuviano, the INGV section that monitors the volcano, showed green on its page on {read_date}, and the Civil Protection Department’s pages give the same level.[[ov]][[dpc]]",
+    "The observatory’s bulletin for October 2026 counts 92 earthquakes during the month. The strongest had a magnitude of 1.9, and 87 of the 92 were below magnitude 1 or too small to measure. Most were under the crater, in the top 0.6 mile (1 km).[[ov]]",
+    "Its instruments found no ground movement that points to magma. Stations high on the cone are sinking slightly, which the bulletin puts down to gravity, to loose material settling or to local effects.[[ov]]",
+    "The highest temperature measured by thermal camera in the crater held steady, and the gas measurements showed no significant change. The bulletin adds that the system of hot water and steam inside the crater has been losing strength for years.[[ov]]",
+    "This is the state Vesuvius has been in since 1944, as the observatory describes it: at rest with its conduit closed, with weak earthquakes and fumaroles, which are vents of steam and gas.[[ovhist]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What do the alert levels at Vesuvius mean?",
+   "paras": [
+    "Italy uses four alert levels for Vesuvius: green (base), yellow (attention), orange (pre-alarm) and red (alarm).[[dpcplan]] Green stands for the volcano’s ordinary activity. The other three mark growing instability on the way to a possible eruption, and each can last a very different length of time.[[dpcprep]]",
+    "The Civil Protection Department declares the level together with the Campania Region’s civil protection, on the observatory’s information and after hearing Italy’s Major Risks Commission.[[dpc]][[dpcprep]]",
+    "The levels describe the volcano. What the authorities do follows three operational phases: attention, pre-alarm and alarm. Italy’s prime minister declares the last two.[[dpcprep]]",
+    "The Department’s page on the plan records a rule from 2012: the step from green to yellow comes when at least two of the monitored measurements show significant change.[[dpcplan]]"
+   ]
+  },
+  {
+   "id": "plan",
+   "h": "What is the evacuation plan for Vesuvius?",
+   "aside": "callouts",
+   "paras": [
+    "The national plan divides the land around Vesuvius into a red zone and a yellow zone.[[dpcplan]]",
+    "The **red zone** is the ground that pyroclastic flows could reach, together with the ground where roofs are at high risk of collapsing under ash and pumice. Pyroclastic flows are fast currents of hot gas, ash and rock. The zone takes in 25 municipalities in the provinces of Naples and Salerno, some of them only in part, and was set by a directive of February 14, 2014.[[dpcplan]][[dpcmap]]",
+    "Its 670,000 residents are to leave before an eruption begins, because buildings there would give no safe shelter.[[dpcplan]][[dpcprep]]",
+    "In the pre-alarm phase, people in the red zone may leave on their own, with a contribution from the state. In the alarm phase everyone goes, by their own means or on transport provided by the state, and the plan allows 72 hours for it.[[dpcprep]]",
+    "Each municipality is twinned with an Italian region or autonomous province that would take in its people; Portici, for example, is twinned with Piedmont.[[dpcplan]] When the alarm phase starts, a warning goes to cell phones across Campania through the national IT-alert system.[[dpcprep]]",
+    "The **yellow zone** lies outside the red one: 63 municipalities and three districts of Naples where heavy ashfall could damage buildings. It was approved on November 16, 2015. Evacuation there would be decided during the eruption, according to the wind and the size of the event.[[dpcmap]][[dpcprep]]",
+    "The plan is built around a sub-Plinian eruption like the one of 1631: a column of ash and gas 6 to 12 miles (10 to 20 km) high, ash and small stones falling tens of miles away, and pyroclastic flows running a few miles down the slopes.[[dpcplan]][[dpc]]"
+   ]
+  },
+  {
+   "id": "last",
+   "h": "When did Mount Vesuvius last erupt?",
+   "paras": [
+    "In **{last_year}**. The Smithsonian’s list treats the whole run of activity from **{last_span}** as one eruption and rates it VEI {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] The observatory describes those years as persistent activity inside the crater from 1914 on, closed by the eruption of March 1944.[[ov1944]]",
+    "That last eruption began at 4:30 p.m. on March 18, 1944, when an explosion partly destroyed the small cone inside the crater. Lava ran down two sides of the mountain, and in the early hours of March 21 it entered the towns of San Sebastiano and Massa di Somma.[[ov1944]][[ingv]]",
+    "From about 5 p.m. on March 21 the observatory’s director counted eight lava fountains, the last about five hours long. On the afternoon of March 22 the eruption turned explosive, with a column more than 3 miles (5 km) high. Wind carried the ash 9 to 12 miles (15 to 20 km) east, over Terzigno, Pompei, Scafati, Angri, Nocera, Poggiomarino and Cava. Naples was spared.[[ov1944]]",
+    "The explosions died away on March 29. On April 7 the crater was found completely blocked, which the observatory takes as the start of the closed-conduit state that continues today.[[ov1944]] The Smithsonian’s list ends the eruption on April 4.[[gvp]]",
+    "The sources count the dead differently. The observatory gives 23, killed when roofs collapsed under the ash, and cites an Allied military government report of 21 deaths on March 26 alone.[[ov1944]] The Civil Protection Department says 21.[[dpc]] NOAA lists 27: 21 under roofs at Nocera and Pagani, three at Terzigno, two boys at San Sebastiano, where lava reached a water tank and exploded, and one other.[[noaa]]",
+    "The eruption came during World War II, with Allied forces around Naples. Allied troops had organized the evacuation of about 7,000 people shortly before the lava arrived, and the observatory puts the residents of San Sebastiano, Massa di Somma and Cercola who were forced out at about 10,000.[[ov1944]] The history office of the U.S. Twelfth Air Force writes that the eruption destroyed over 80 aircraft.[[usaf]]"
+   ]
+  },
+  {
+   "id": "pompeii",
+   "h": "What happened at Pompeii in 79 CE?",
+   "paras": [
+    "The eruption of 79 CE buried the Roman towns of Pompeii, Herculaneum and Stabiae. It followed a quiet of about eight centuries.[[ov79]] The Smithsonian’s list rates it VEI 5, with a question mark.[[gvp]]",
+    "It began in the early afternoon with explosions, as rising magma met groundwater. A column of ash and pumice then stood about 16 miles (25 km) above the volcano until the early hours of the next morning, and the pumice fell thickest around Pompeii.[[ov79]]",
+    "During the night many people went back to the homes they had left. In the morning the column collapsed, and pyroclastic flows destroyed Herculaneum, Pompeii and Stabiae. More flows followed, probably until the late morning of the third day.[[ov79]]",
+    "The account comes from Pliny the Younger, who described the eruption in two letters about the death of his uncle, Pliny the Elder. The uncle had sailed from the naval port of Misenum to help the people of Pompeii. The term Plinian eruption comes from that account.[[ov79]]",
+    "The column phase alone threw out more than 0.7 cubic mile (3 cubic km) of magma, and the eruption left a wide caldera, centered almost where the crater is today.[[ov79]] How many people died is not known; the counts are in the section on the volcano’s dangers below."
+   ]
+  },
+  {
+   "id": "date",
+   "h": "Did Vesuvius destroy Pompeii on August 24 or October 24?",
+   "paras": [
+    "The sources used for this page do not agree. The Smithsonian’s list starts the eruption on October 24, 79, and marks the day as uncertain.[[gvp]] The observatory’s page says October 24 as well.[[ov79]] NOAA files the eruption under August 25, 79.[[noaa]]",
+    "August 24 is the date in the oldest manuscripts of Pliny’s letter, the one written source that names a day.[[pompeiij]]",
+    "The case for autumn rests on finds at Pompeii. In October 2018 Italy’s culture ministry announced a charcoal note on a wall of a house that was being renovated, dated the 16th day before the first of November, which is October 17. Charcoal does not last, the ministry reasoned, so the note was very probably written in October of 79, a week before the eruption.[[mic]]",
+    "In December 2024 the Pompeii Archaeological Park’s own journal reopened the question. The note carries no year, and so cannot rule out October of 78. A test inscription written in charcoal on the same wall on October 17, 2023 was still perfectly legible ten months later, though it rubbed off easily and washed away under simulated rain. The journal judges the other autumn evidence, a coin and fruit remains among it, not decisive.[[pompeiij]]",
+    "The same article argues that October 24 has no basis in the manuscripts: it goes back to 1929, when two readings of one abbreviated word were combined.[[pompeiij]]",
+    "The journal does not settle the matter. It calls the question open and finds August 24 less doubtful than it had come to seem.[[pompeiij]] The tables on this page follow the Smithsonian’s list, question mark included."
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Mount Vesuvius?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the alert level and what to do, follow Italy’s Civil Protection Department and the Campania Region.[[dpc]]",
+   "paras": [
+    "The Civil Protection Department ranks Vesuvius among the highest-risk volcanoes in the world, and it names pyroclastic flows as the most dangerous hazard for people.[[dpcprep]][[dpc]] The Smithsonian’s summary says several million people live in areas that an eruption could affect.[[gvp]]",
+    "NOAA’s database of significant eruptions has {noaa_n} entries for Vesuvius and counts {noaa_deaths} deaths in {noaa_fatal_count} of them. Two eruptions account for most of that number: {worst_deaths} deaths in 1631 and 2,100 in 79 CE.[[noaa]]",
+    "The figure for 79 CE counts remains that have been found. NOAA’s note mentions about 2,000 skeletons at Pompeii and hundreds more at Herculaneum, and calls the true total unknown. A study it cites identifies about 1,150 victims inside Pompeii, puts the city’s toll at about 1,600 once the unexcavated parts are estimated, and adds 236 found outside the walls and about 300 people killed in the boathouses on the shore at Herculaneum.[[noaa]]",
+    "The eruption of December 1631 came after a rest of more than five centuries. It began at 7 a.m. on December 16 with a column 8 to 12 miles (13 to 19 km) high. At 10 a.m. the next day pyroclastic flows ran down the flanks, destroyed many villages and reached the sea at Torre del Greco and Torre Annunziata, cutting off the coast’s escape routes.[[ov1631]] NOAA’s note speaks of more than 4,000 dead, most of them killed by those flows, and cites one estimate as high as 18,000.[[noaa]] The Civil Protection Department’s page says more than 5,000.[[dpc]]",
+    "In June 1794 lava destroyed four-fifths of Torre del Greco. NOAA’s figure of 400 dead is one source’s total, and its note also gives counts of 60, 26 and 15.[[noaa]] For April 1906 NOAA counts 350 dead. Many died under roofs that gave way beneath the ash, 105 of them in a church at San Giuseppe, and the counts NOAA cites run from 216 to 700.[[noaa]][[dpc]] INGV calls 1906 the most energetic eruption of Vesuvius in the 20th century.[[ovhist]]",
+    "NOAA’s total probably counts nine people twice. It lists nine deaths in April 1872, young people cut off by a lava flow, and nine more under 1873. Its own note says Vesuvius was not erupting in 1873 and that the date is probably a mistake for 1872.[[noaa]] For {noaa_described_word} more eruptions, in 787 and 1779, it gives no number and describes the toll as few.[[noaa]]",
+    "NOAA’s tsunami database has a record for {noaa_tsu} of the entries. It grades one of them definite: a change in sea level of about 16 inches (40 cm) along the bay in April 1906. It grades two probable: the sea drawing back in 79 CE, which Pliny the Younger described, and the sea withdrawing three times and then flooding the shore on December 17, 1631. The other four it grades questionable or very doubtful.[[noaatsu]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Vesuvius erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** and {n_unconfirmed_word} uncertain ones, from about {oldest} to {last_year}. People of the time reported {n_written} of the confirmed ones; the other {n_other} are dated from deposits and other evidence.[[gvp]]",
+    "From {since_year} to {last_year} the list has {n_since} eruptions, many of them years long. The two longest lasted about {long1_years} years each: {long2_span} and {long1_span}.[[gvp]] The observatory counts the same three centuries as 18 cycles of activity, each ending in a stronger eruption, with rests that never lasted more than seven years.[[ovhist]][[ovbook]]",
+    "From {counted_month_year} on, the list dates every eruption to the day, or nearly so. In the {span_years} years from then to April 1944, Vesuvius was in eruption {share}% of the time, and its longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "Since {last_year} the list has nothing: a quiet of {quiet_span} so far.[[gvp]]",
+    "By size, the list has {n_vei5} eruptions of VEI 5, {n_vei4} of VEI 4, {n_vei3} of VEI 3, {n_vei2} of VEI 2, {n_vei1} of VEI 1 and {n_vei0} of VEI 0. It gives no rating for {n_vei_none} eruption and puts a question mark on {n_vei_marked} of the ratings.[[gvp]] INGV counts four Plinian eruptions in about the last 20,000 years, the latest of them in 79 CE, and about ten smaller explosive ones.[[ingv]]"
+   ]
+  },
+  {
+   "id": "next",
+   "h": "Will Mount Vesuvius erupt again?",
+   "paras": [
+    "Italy plans on it: the national evacuation plan exists for the next eruption.[[dpcplan]] The observatory classes Vesuvius as quiescent, which means an active volcano at rest.[[ovhist]]",
+    "When is not known. The Civil Protection Department’s page states that no warning signs point to a return of eruptive activity in the short term.[[dpc]]",
+    "On size, the Department’s page on the plan gives these chances for the next eruption, without naming a time frame: slightly above 70% for a smaller event of VEI 3, slightly below 30% for the sub-Plinian event of VEI 4 that the plan is built for, and 1% for a Plinian eruption of VEI 5.[[dpcplan]]",
+    "Its page on the volcano gives a reason why a Plinian eruption like that of 79 CE is unlikely: studies have not found a shallow magma chamber large enough to feed one.[[dpc]]",
+    "The observatory ties the force of an eruption to the rest before it: one of its booklets explains that an eruption after a long rest tends to be explosive, and the more violent the longer the rest.[[ovbook]] The eruption of 1631 followed a rest of about five centuries.[[ovbook]][[ov1631]]"
+   ]
+  },
+  {
+   "id": "watch",
+   "h": "Who monitors Mount Vesuvius?",
+   "paras": [
+    "The Osservatorio Vesuviano, the Naples section of INGV, Italy’s National Institute of Geophysics and Volcanology. It monitors the volcano 24 hours a day and publishes a bulletin on it every month.[[dpc]][[ov]]",
+    "INGV describes it as the oldest scientific institution devoted to the study of volcanoes. It was founded in 1841, and its first building stands on the mountain itself, at 1,995 ft (608 m) between Ercolano and Torre del Greco.[[ovstory]] The observatory’s director watched the whole eruption of 1944 from that building.[[ov1944]]",
+    "The observatory installed its first seismic instrument in 1856. Today Vesuvius produces hundreds of small earthquakes a year, most of them in the top 2 miles (3 km) under the crater and too weak to feel. The strongest recorded with modern instruments, of magnitude 3.6 on October 9, 1999, was clearly felt and did no damage.[[ingvv19]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you walk to the crater of Vesuvius?",
+   "paras": [
+    "Yes. The cone lies inside Vesuvius National Park, and the park’s trail no. 5, Il Gran Cono, climbs to the crater rim.[[park]]",
+    "The trail starts from a square at 3,280 ft (1,000 m) in the municipality of Ercolano, at the end of the road up the mountain, and reaches 3,855 ft (1,175 m). The round trip is about 2.5 miles (4 km). The park rates it easy and allows about two and a half hours.[[park]]",
+    "From the rim you look into an elliptical crater about 1,900 ft (580 m) across at its widest, with fumaroles on its inner walls. The full circuit of the rim was closed for works when the park’s page was read in November 2026.[[park]]",
+    "Tickets are sold online only, by time slot, and a guide service accompanies all visitors above 3,280 ft (1,000 m). The crater closes on days when the region issues a weather alert of orange level or higher. Last entry is at 3 p.m. from November to February and at 6 p.m. in July and August.[[park]]",
+    "These are the park’s rules and they change. Its page has the ones in force."
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Vesuvius?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)** above sea level, in the Smithsonian’s record and on INGV’s pages.[[gvp]][[ovhist]]",
+    "Vesuvius is two volcanoes in one. The cone with the crater, called the Gran Cono, stands inside the broken top of an older volcano, Monte Somma, whose remaining rim reaches 3,714 ft (1,132 m) at Punta Nasone.[[parkgeo]]",
+    "INGV writes that the Somma probably stood about {former_ft} ft ({former_m} m) high before a series of great eruptions cut it down. The present cone probably began to grow after the eruption of 79 CE.[[ovhist]]",
+    "The crater is about 1,000 ft (300 m) deep.[[parkgeo]][[ovbook]] Before the eruption of 1944 it was almost full: lava had nearly filled it, and a small cone of cinders stood on top.[[ov1944]]",
+    "Measured against the land 9 miles from the summit, Vesuvius stands about {rise_ft} ft ({rise_m} m).[[etopo]] The Smithsonian classes it as a [stratovolcano](/types-of-volcanoes) of {rock}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "The full eruption record of Mount Vesuvius",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Vesuvius has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]] It rates {n_max_vei} of them VEI {max_vei}, the largest size on its list for this volcano, and {n_max_vei_firm} of those without a question mark. The table prints a questioned rating as “5?”.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The evacuation plan in two numbers",
+ "callouts": [
+  {
+   "number": "670,000",
+   "unit": "people",
+   "text": "Live in the red zone and are to leave before an eruption begins.",
+   "source": "Source: Italy’s Civil Protection Department, national plan for Vesuvius.[[dpcplan]]"
+  },
+  {
+   "number": "72",
+   "unit": "hours",
+   "text": "The time the plan allows to empty the red zone once the alarm phase is declared.",
+   "source": "Source: Italy’s Civil Protection Department, questions and answers on Vesuvius.[[dpcprep]]"
+  }
+ ],
+ "faq_h": "Mount Vesuvius: questions and answers",
+ "faq": [
+  [
+   "Is Mount Vesuvius still active?",
+   "Yes. INGV classes it as quiescent, which means an active volcano at rest. It last erupted in {last_year}, and the alert level is green, the lowest of four."
+  ],
+  [
+   "Is Mount Vesuvius erupting now?",
+   "No. Its last eruption ended on {last_end}. The alert level was green on the observatory’s page on {read_date}, and its bulletin for October 2026 counts 92 small earthquakes and no ground movement that points to magma."
+  ],
+  [
+   "When did Mount Vesuvius last erupt?",
+   "In March 1944, at the end of a run of activity that the Smithsonian’s list dates {last_span}. Lava entered San Sebastiano and Massa di Somma on March 21, and the explosions ended on March 29."
+  ],
+  [
+   "What is the alert level at Mount Vesuvius?",
+   "Green, the lowest of four (green, yellow, orange and red), on the observatory’s page read on {read_date}. Italy’s Civil Protection Department declares the level."
+  ],
+  [
+   "When did Vesuvius destroy Pompeii?",
+   "In 79 CE. The day is disputed: the oldest manuscripts of Pliny the Younger’s letter give August 24, the Smithsonian’s list and INGV’s observatory give October 24, and the Pompeii park’s journal called the question open in December 2024."
+  ],
+  [
+   "How many people died at Pompeii?",
+   "The total is not known. NOAA’s record counts 2,100, from remains that have been found. A study it cites puts the toll at Pompeii at about 1,600 and adds about 300 people killed on the shore at Herculaneum."
+  ],
+  [
+   "Why is Mount Vesuvius so dangerous?",
+   "Because of the kind of eruptions it has and the number of people around it. Italy’s Civil Protection Department names pyroclastic flows as the most dangerous hazard, and about 670,000 people live in the zone they could reach or where roofs could collapse under ash."
+  ],
+  [
+   "Will Mount Vesuvius erupt again?",
+   "Italy plans on it. The Civil Protection Department sees no warning signs of an eruption in the short term. Its plan would move the 670,000 residents of the red zone out before an eruption, within 72 hours of the alarm."
+  ],
+  [
+   "Can you climb Mount Vesuvius?",
+   "Yes. The national park’s trail no. 5 runs from 3,280 ft (1,000 m) to the crater rim at 3,855 ft (1,175 m), about 2.5 miles (4 km) for the round trip. Tickets are sold online only."
+  ],
+  [
+   "How tall is Mount Vesuvius?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by the Smithsonian’s record and INGV’s pages."
+  ],
+  [
+   "Where is Mount Vesuvius?",
+   "In Campania, in southern Italy, beside the Bay of Naples and east of the city of Naples, at {coords}."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Vesuvius record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=211020"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "ov",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "Vesuvio, stato attuale: alert level and web bulletin for October 2026 (in Italian; read November 29, 2026)",
+   "url": "https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/vesuvio/vesuvio-stato-attuale"
+  },
+  {
+   "id": "ovhist",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "Vesuvio, storia eruttiva (in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/monitoraggio-sismico-e-vulcanico/vesuvio/vesuvio-storia-eruttiva"
+  },
+  {
+   "id": "ov1944",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "Vesuvio, 1944: the last eruption (in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/storia-vesuvio/1944"
+  },
+  {
+   "id": "ov79",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "L’eruzione di Pompei (79 d.C.) (in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/storia-vesuvio/pompei"
+  },
+  {
+   "id": "ov1631",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "L’eruzione del 1631 (in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/storia-vesuvio/1631"
+  },
+  {
+   "id": "ovbook",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "I vulcani napoletani: pericolosità e rischio (booklet, PDF, in Italian; undated)",
+   "url": "https://www.ov.ingv.it/ov/doc/vulcani_napoletani_HQ.pdf"
+  },
+  {
+   "id": "ovstory",
+   "publisher": "INGV, Osservatorio Vesuviano (Italy’s National Institute of Geophysics and Volcanology, Naples section)",
+   "title": "Storia dell’Osservatorio Vesuviano (in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/la-sezione/chi-siamo/la-storia-dell-osservatorio-vesuviano"
+  },
+  {
+   "id": "ingv",
+   "publisher": "INGV, Istituto Nazionale di Geofisica e Vulcanologia",
+   "title": "Somma Vesuvio (in Italian)",
+   "url": "https://www.ingv.it/somma-vesuvio"
+  },
+  {
+   "id": "ingvv19",
+   "publisher": "INGV, Istituto Nazionale di Geofisica e Vulcanologia (INGVvulcani)",
+   "title": "Il monitoraggio sismico del Vesuvio: oltre 160 anni di osservazioni (January 8, 2019; in Italian)",
+   "url": "https://ingvvulcani.com/2019/01/08/il-monitoraggio-sismico-del-vesuvio-oltre-160-anni-di-osservazioni/"
+  },
+  {
+   "id": "dpc",
+   "publisher": "Dipartimento della Protezione Civile (Italy’s Civil Protection Department)",
+   "title": "Vesuvio: the volcano, its alert level and the zones of the national plan",
+   "url": "https://rischi.protezionecivile.gov.it/en/volcanic/volcanoes-italy/vesuvio/"
+  },
+  {
+   "id": "dpcplan",
+   "publisher": "Dipartimento della Protezione Civile (Italy’s Civil Protection Department)",
+   "title": "National civil protection plan for volcanic risk at Vesuvius (page dated March 15, 2024)",
+   "url": "https://www.protezionecivile.gov.it/en/approfondimento/national-civil-protection-plan-volcanic-risk-vesuvius/"
+  },
+  {
+   "id": "dpcprep",
+   "publisher": "Dipartimento della Protezione Civile (Italy’s Civil Protection Department)",
+   "title": "Are you prepared? Volcanic risk at Vesuvius: questions and answers",
+   "url": "https://www.protezionecivile.gov.it/en/approfondimento/are-you-prepared-volcanic-risk-vesuvius/"
+  },
+  {
+   "id": "dpcmap",
+   "publisher": "Dipartimento della Protezione Civile (Italy’s Civil Protection Department)",
+   "title": "Map of National Emergency Planning for Vesuvius: the red and yellow zones",
+   "url": "https://mappe.protezionecivile.gov.it/en/risks-maps-and-dashboards/national-planning-vesuvius/"
+  },
+  {
+   "id": "pompeiij",
+   "publisher": "Parco Archeologico di Pompei (Pompeii Archaeological Park)",
+   "title": "La data della distruzione di Pompei, E-Journal degli Scavi di Pompei no. 27 (December 12, 2024; PDF, in Italian)",
+   "url": "https://pompeiisites.org/wp-content/uploads/27_E-Journal_La-data-della-distruzione-di-Pompei_2.pdf"
+  },
+  {
+   "id": "mic",
+   "publisher": "Ministero della Cultura (Italy’s Ministry of Culture)",
+   "title": "Press release of October 19, 2018 on the charcoal inscription found at Pompeii (in Italian)",
+   "url": "https://cultura.gov.it/comunicato/il-ministro-bonisoli-in-visita-a-pompei-un-iscrizione-a-carboncino-supporta-la-teoria-che-la-data-dell-eruzione-fosse-a-ottobre-e-non-ad-agosto"
+  },
+  {
+   "id": "park",
+   "publisher": "Ente Parco Nazionale del Vesuvio (Vesuvius National Park)",
+   "title": "Trail no. 5, Il Gran Cono: guide to visiting the crater",
+   "url": "https://www.parconazionaledelvesuvio.it/en/visit-the-park/the-paths/the-great-cono-of-vesuvius/"
+  },
+  {
+   "id": "parkgeo",
+   "publisher": "Ente Parco Nazionale del Vesuvio (Vesuvius National Park)",
+   "title": "Geology and volcanology",
+   "url": "https://www.parconazionaledelvesuvio.it/en/the-volcano/geology-and-vulcanology/"
+  },
+  {
+   "id": "usaf",
+   "publisher": "U.S. Air Force, Air Combat Command (Twelfth Air Force historian)",
+   "title": "Marking 75 Years of 12 Air Force: The World War II Years",
+   "url": "https://www.acc.af.mil/News/Article-Display/Article/1283208/marking-75-years-of-12-air-force-the-world-war-ii-years/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "noaatsu",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Historical Tsunami Database, doi:10.7289/V5PN93H7: seven records linked to Vesuvius, 79 to 1906",
+   "url": "https://doi.org/10.7289/V5PN93H7"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit} ago:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today, in whole years.",
+  "**Longest quiet since 1631:** the observatory writes that the rests between 1631 and 1944 never lasted more than seven years, and the longest pause on the Smithsonian’s list from {counted_month_year} on is {longest_gap_years} years. The present quiet is longer than either.",
+  "**{share}% of the time:** the days inside the listed eruptions from {counted_month_year} to the end of the last one, divided by all the days in that time. Earlier eruptions on the list lack a day for their start or their end.",
+  "**The end of the last eruption:** April 4, 1944 on the Smithsonian’s list. In the observatory’s account the explosions ended on March 29 and the crater was blocked by April 7.",
+  "**Deaths in 1944 and in 1631:** each figure is printed as its source gives it. For 1944 that is 23 (the observatory), 21 (the Civil Protection Department) and 27 (NOAA); for 1631, NOAA’s count of 4,000 and the Department’s more than 5,000.",
+  "**NOAA’s total of {noaa_deaths}:** the sum of its counted entries. It includes nine deaths under 1873 that NOAA’s own note thinks belong to 1872, and the 2,100 for 79 CE, a count of remains.",
+  "**The crater’s size:** about 580 m at its widest on the park’s trail page, 450 m on the park’s older geology page and about 500 m in the observatory’s booklet. The geology page and the booklet give the depth as about 300 m.",
+  "**The height:** the park’s geology page gives 1,277 m. This page uses 1,281 m, the figure of the Smithsonian and INGV.",
+  "**About {rise_ft} ft ({rise_m} m):** the summit height minus the height of the land around the volcano, {ground_m} m. That is the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, rounded to 50 m.",
+  "Feet, miles and inches are converted from the metric figures in the sources and rounded. Times of day are local time."
+ ],
+ "expect": {
+  "last_end": "April 4, 1944",
+  "last_span": "July 5, 1913 to April 4, 1944",
+  "last_year": "1944",
+  "last_vei": "3",
+  "n_all": "54",
+  "n_unconfirmed_word": "seven",
+  "n_written": "46",
+  "n_other": "8",
+  "n_since": "26",
+  "since_year": "1631",
+  "counted_month_year": "July 1824",
+  "span_years": "120",
+  "share": "80",
+  "longest_gap_years": "7",
+  "longest_gap_from_year": "1906",
+  "longest_gap_to_year": "1913",
+  "long1_span": "1913 to 1944",
+  "long2_span": "1875 to 1906",
+  "long1_years": "30",
+  "max_vei": "5",
+  "n_max_vei": "5",
+  "n_max_vei_firm": "3",
+  "n_vei5": "5",
+  "n_vei4": "8",
+  "n_vei3": "29",
+  "n_vei2": "7",
+  "n_vei1": "2",
+  "n_vei0": "2",
+  "n_vei_none": "1",
+  "n_vei_marked": "15",
+  "oldest": "6940 BCE",
+  "noaa_n": "18",
+  "noaa_deaths": "6,906",
+  "noaa_fatal_count": "11",
+  "noaa_described_count": "2",
+  "noaa_described_word": "two",
+  "noaa_tsu": "7",
+  "worst_deaths": "4,000",
+  "summit_m": "1,281",
+  "summit_ft": "4,203",
+  "coords": "40.821°N, 14.426°E",
+  "rock": "phono-tephrite to tephri-phonolite",
+  "ground_m": "50",
+  "rise_m": "1,250",
+  "rise_ft": "4,100",
+  "n_country": "13",
+  "former_ft": "6,600",
+  "former_m": "2,000"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
