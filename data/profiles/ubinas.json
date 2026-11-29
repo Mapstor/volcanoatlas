@@ -1,0 +1,329 @@
+{
+ "slug": "ubinas",
+ "volcano_number": 354020,
+ "name": "Ubinas",
+ "country": "Peru",
+ "title": "Ubinas Volcano: Alert Now, 2023 and 2019 Eruptions, Height",
+ "description": "Ubinas is Peru’s most active volcano: its alert level in November 2026, the eruptions of 2023, 2019 and 2006, the mudflows after rain, and its height.",
+ "h1": "Ubinas Volcano",
+ "facts": {
+  "summit_m": 5672,
+  "summit_ft": 18609,
+  "summit_source": "igpd",
+  "summit_source_name": "IGP",
+  "ground": "etopo",
+  "count_from": 1550
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "its end date is uncertain",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Peru’s alert level: green.** The list of bulletins of Peru’s Geophysical Institute (IGP), read on {read_date}, showed Ubinas’ newest bulletin, published on November 2, 2026, at green, the lowest of four levels.[[igplist]][[igpd]] The Smithsonian’s weekly reports of January and February 2026 give the same level and record mudflows on four days.[[gvpw]]",
+ "lede": "Ubinas is the volcano the Smithsonian calls Peru’s most active. It stands in the Andes of southern Peru, 43 miles from Arequipa, above a farming valley whose villages were evacuated in 2006 and 2019. It is not erupting now, and the alert is green. The last eruption on the Smithsonian’s list ended in June 2024, with a question mark on the date. Below: its state now, the eruptions of 2023, 2019 and 2006, the mudflows that come with the rains, how often it erupts, its height and every eruption on record.",
+ "answer": "**Ubinas is not erupting.** The last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]] Peru’s Geophysical Institute keeps the volcano at **green**, the lowest of its four alert levels.[[igplist]][[igpd]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[igpd]]",
+ "timeline": {
+  "from": 1500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1667.5,
+    "label": "1667"
+   },
+   {
+    "year": 1550.5,
+    "label": "about 1550"
+   },
+   {
+    "year": 2006.23,
+    "label": "2006"
+   },
+   {
+    "year": 2023.47,
+    "label": "2023"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption; most of the older ones have only a start year. The marks are the first eruption in written reports, about 1550; 1667 and 2023, the two eruptions the list rates VEI 3 without a question mark; and 2006, the start of the present run of eruptions."
+ },
+ "section": {
+  "kind": "land",
+  "note": "most active in Peru",
+  "crater": "summit crater",
+  "crater_depth_m": 150,
+  "crater_depth_text": "about 490 ft deep",
+  "crater_share": 0.14,
+  "caption": "Ubinas cut open. The summit height, the depth of the summit crater and the land around the volcano are to scale; the outline is schematic.[[igpd]][[gvp]][[etopo]] The real crater is about 0.9 mile (1.4 km) wide. Inside it stands an ash cone with a funnel-shaped vent 660 ft (200 m) deep, which is not drawn.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Ubinas?",
+   "map": true,
+   "paras": [
+    "In southern [Peru](/volcanoes-in-peru), in the region of Moquegua and the province of General Sánchez Cerro.[[igpd]] The Smithsonian places the summit at {coords}, 43 miles (70 km) from the city of Arequipa.[[gvp]] NASA describes it as due west of Lake Titicaca.[[nasa2006]]",
+    "The volcano stands at the head of the Ubinas valley, whose slopes are farmed.[[nasa2006]] By the distances in the Smithsonian’s reports, Querapi is 2.5 miles (4 km) south of the crater, the town of Ubinas 4 miles (6.5 km) south-southeast and Anascapa, where evacuees have been sheltered, 7 miles (11 km) southeast.[[gvp]]",
+    "Ubinas is one of {n_country} volcanoes in Peru on the Smithsonian’s Holocene list; [Sabancaya](/volcano/sabancaya) and [El Misti](/volcano/misti-el) are two others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Ubinas erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list ran from **{last_span}** and is rated VEI {last_vei}.[[gvp]] IGP’s daily reports give the last eruption as 2023 to 2025.[[igpd]]",
+    "The alert level is **green**. IGP uses four colors: green for stability, yellow for unrest, orange for an eruption under way and red for a critical eruption.[[igpd]] Its bulletin list, read on {read_date}, showed the newest bulletin on Ubinas, published on November 2, 2026, at green; the bulletin’s text could not be opened for this page.[[igplist]]",
+    "The level came down in steps. It was orange from June 30 to early November 2023, then yellow, with people told to stay 1.2 miles (2 km) from the crater. It was still yellow in the Smithsonian’s weekly report for February 26 to March 4, 2025 and green in IGP’s daily report of November 5, 2025.[[gvpw]][[igpd]]",
+    "That daily report lists two small earthquakes, no fumaroles over the crater, no deformation and no heat anomaly, and sees no sign of a reactivation in the short term.[[igpd]]",
+    "The rains still bring mudflows. On January 14, 20 and 29 and on February 2, 2026 lahars carrying ash, rock fragments and blocks ran down the Volcánmayo ravine on the southeast flank. IGP told people to keep away from the ravine and off the road between Querapi, Ubinas and Huarina.[[gvpw]]"
+   ]
+  },
+  {
+   "id": "2023",
+   "h": "What happened in the Ubinas eruptions of 2023 and 2024?",
+   "paras": [
+    "The regional government of Moquegua raised the alert to yellow on June 20, 2023. The eruption began at 12:11 a.m. on June 22 with a small ash plume about 3,300 ft (1 km) above the crater rim, and the alert went to orange on June 30.[[gvpw]]",
+    "July and August brought the strongest explosions. On July 4 one sent ash and steam 3.4 miles (5.5 km) above the rim, threw out blocks and left about a millimeter of ash on the district of Ubinas. Within a week the regional government declared a 60-day state of emergency for Ubinas, Matalaque and other districts. Explosions on July 20, 21 and 22 reached up to 3.4 miles (5.5 km). At 9:10 p.m. on August 1 an explosion that the report calls major sent ash 3.4 miles (5.4 km) up; the plume drifted 19 miles (30 km), and ash fell on Ubinas and on Chojata, 12 miles (19 km) away. On August 21 the ash drifted as far as 31 miles (50 km).[[gvpw]]",
+    "While the alert was orange, people were told to stay 2.5 miles (4 km) from the crater. It went back to yellow in the first week of November 2023. The last emissions, up to 1.6 miles (2.5 km) above the summit, came between December 10 and 15.[[gvpw]] The Smithsonian’s list ends the eruption on {prev_end} and rates it VEI 3, the first on the list at that size without a question mark since 1667.[[gvp]]",
+    "Five months later Ubinas erupted again. At 5:16 a.m. on May 6, 2024 an explosion sent ash 1.3 miles (2.1 km) above the rim and more than 6 miles (10 km) to the southeast; ash fell on Ubinas, Tonohaya, Anascapa, San Miguel, Huarina and Matalaque. Smaller emissions with ash were reported until the middle of June, and by late July the reports had no explosions.[[gvpw]]"
+   ]
+  },
+  {
+   "id": "2019",
+   "h": "What happened in the Ubinas eruption of 2019?",
+   "aside": "callouts",
+   "paras": [
+    "Earthquakes under the volcano increased suddenly on June 18, 2019. Ash, gas and steam were seen from June 24, and the alert went to yellow on June 27.[[gvp]]",
+    "Explosions began at 2:27 a.m. on July 19. As many as three of them sent ash 3.6 miles (5.8 km) above the crater rim; the aviation ash center in Buenos Aires put the top of the plume as high as 39,000 ft (12 km) above sea level. The ash drifted as far as 155 miles (250 km) east and southeast and reached Bolivia. The alert went to orange, and people were told to stay more than 9 miles (15 km) away.[[gvp]]",
+    "From July 26 to July 28 the authorities evacuated 503 people from places where ash had fallen.[[gvp]] More explosions followed on September 3, 4, 8, 9 and 12; after that the reports have none.[[gvp]]",
+    "Peru’s civil defense institute, INDECI, kept a running report on the emergency, which the rainy seasons prolonged with mudflows. Its update of January 6, 2021 counts 29,703 people affected in Moquegua, Arequipa, Tacna and Puno, with 617 schools, 20 health facilities, 301,952 animals and about 12,700 acres (5,137 hectares) of cropland. It lists 443 people at the Anascapa shelter and 225 temporary houses set up at Sirahuaya in July 2020. It reports no deaths and no injuries.[[indeci]]"
+   ]
+  },
+  {
+   "id": "2006",
+   "h": "What happened in the eruption of 2006 to 2009, and to the village of Querapi?",
+   "paras": [
+    "The eruption began on March 25, 2006, by the Smithsonian’s list, which marks the date as uncertain; a column of ash was seen from Querapi on March 27.[[gvp]] NASA’s Earth Observatory reports evacuations on April 21, after explosions threw ash, gas and lava fragments more than 1.9 miles (3 km) up. Fumes caused breathing problems, and livestock fell ill or died after eating grass coated with ash.[[nasa2006]]",
+    "The people of Querapi were moved to Anascapa in late April. On June 3 the alert went to orange, and on June 10 and 11 about 550 families were evacuated.[[gvp]] Peru’s geological survey, INGEMMET, puts the number at more than 1,500 people, taken to a camp about 12 miles (20 km) to the southeast, at a cost to the state of more than four million soles; seven villages at the foot of the volcano were evacuated for nine months.[[oviperu]][[ovi]] Ash emissions went on until 2009.[[gvp]]",
+    "A collapse of the south flank about 3,670 years ago left the hills called Querapi at the foot of the cone; the village of that name stood 2.5 miles (4 km) from the crater.[[ovigeo]][[gvp]] When explosions returned on September 1, 2013, its residents again left their houses for a time, and the authorities set a 60-day deadline for moving villagers out of the places where ash was ruining crops and water.[[noaa]] In 2014 the village was relocated for good.[[oviperu]] That eruption lasted until February 2016, and another ran from September 2016 to March 2017.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Ubinas?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow IGP’s volcano center.[[igplist]]",
+   "paras": [
+    "The Smithsonian describes its eruptions since 1550 as ash plumes, blocks and bombs thrown from the crater, some pyroclastic flows, and lahars.[[gvp]] IGP puts about 5,354 people within 19 miles (30 km) of the volcano.[[igpd]]",
+    "Ash has ruined crops and killed livestock. INGEMMET’s history lists ash that destroyed crops in the Ubinas valley in 1936, 1937 and 1969, epidemics after the ash of 1937, and livestock killed in an eruption it dates to 1912 or 1913.[[ovi]]",
+    "Lahars, flows of mud and rock, come with the rains of the first months of the year, eruption or not. The Smithsonian’s reports record them in the Volcánmayo ravine and the Sacohaya river in 2020, 2024, 2025 and 2026.[[gvp]][[gvpw]] INDECI’s report has them cutting roads in early 2020 and again on January 1, 2021.[[indeci]]",
+    "No death appears in the sources read for this page. NOAA’s database of significant eruptions has {noaa_n_word} entry for Ubinas, the explosions of September 2013, with no deaths.[[noaa]] INDECI reports none for 2019, and INGEMMET’s table of 24 crises since 1550 gives no death toll in any row.[[indeci]][[ovi]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Ubinas erupt?",
+   "table": "periods",
+   "paras": [
+    "More often than any other volcano in Peru, by the Smithsonian’s description of it as the country’s most active.[[gvp]] Its list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] INGEMMET counts 24 crises between 1550 and 2009, or 2 to 6 a century.[[ovi]]",
+    "From {counted_month_year} on, the list dates the eruptions to the day. In those {span_years} years Ubinas was erupting on about {share} percent of the days, in six eruptions, and the longest pause was {longest_gap_years} years, from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "Most are small. The list rates 17 of the 25 at VEI 2 on the [Volcanic Explosivity Index](/volcanic-explosivity-index) and five at VEI 3; INGEMMET gives the range since 1550 as VEI 1 to 3.[[gvp]][[ovigeo]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Ubinas, and what type of volcano is it?",
+   "paras": [
+    "Peru’s Geophysical Institute gives the summit as **{summit_ft} ft ({summit_m} m)** above sea level.[[igpd]] The Smithsonian lists {gvp_summit_ft} ft ({gvp_summit_m} m).[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian lists Ubinas as a [stratovolcano](/types-of-volcanoes) of {rock}. Its top looks cut off because of the summit caldera, a crater 0.9 mile (1.4 km) wide. The crater’s walls drop 490 ft (150 m) to a floor with an ash cone, and in the cone is a funnel-shaped vent 1,640 ft (500 m) wide and 660 ft (200 m) deep. The upper slopes steepen to nearly 45 degrees.[[gvp]]",
+    "The largest eruption on the Smithsonian’s list is dated by radiocarbon to {largest_year}, give or take 82 years, and rated VEI {max_vei}.[[gvp]] INGEMMET gives the volcano’s last Plinian eruption, the kind with a tall, sustained ash column, a radiocarbon age of 980 years before present, give or take 60, and reports 15 ft (4.5 m) of its pumice about 3.7 miles (6 km) to the southeast.[[ovigeo]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Ubinas’ full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Ubinas has **{n_all} confirmed eruptions**: {n_written} known from written reports and {n_rc_word} dated by radiocarbon, the oldest about {oldest}.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, in 1600, 1826 and 2010, are not in the table."
+   ]
+  }
+ ],
+ "callout_note": "The eruption of 2019 in two numbers",
+ "callouts": [
+  {
+   "number": "155",
+   "unit": "miles",
+   "text": "How far the ash of July 19, 2019 drifted east and southeast (250 km). It reached Bolivia.",
+   "source": "Source: Smithsonian, Bulletin report on Ubinas.[[gvp]]"
+  },
+  {
+   "number": "29,703",
+   "unit": "people",
+   "text": "Affected by the eruption and the mudflows after it, in INDECI’s count of January 6, 2021.",
+   "source": "Source: INDECI, emergency report No. 015.[[indeci]]"
+  }
+ ],
+ "faq_h": "Ubinas questions and answers",
+ "faq": [
+  [
+   "Is Ubinas erupting now?",
+   "No. The alert level was green on IGP’s bulletin list in November 2026. The last eruption on the Smithsonian’s list ran from {last_span}."
+  ],
+  [
+   "When did Ubinas last erupt?",
+   "From {last_span}, by the Smithsonian’s list. The larger eruption before it ran from June 22 to {prev_end}. IGP’s daily reports give 2023 to 2025 for the last eruption."
+  ],
+  [
+   "Where is Ubinas volcano?",
+   "In southern Peru, in the region of Moquegua, 43 miles (70 km) from the city of Arequipa."
+  ],
+  [
+   "How tall is Ubinas?",
+   "{summit_ft} ft ({summit_m} m) above sea level, by Peru’s Geophysical Institute. The Smithsonian lists {gvp_summit_ft} ft ({gvp_summit_m} m)."
+  ],
+  [
+   "Why is Ubinas called Peru’s most active volcano?",
+   "The Smithsonian uses those words for it. Its list has {n_since} confirmed eruptions since {since_year}, six of them since 2006."
+  ],
+  [
+   "What was the largest eruption of Ubinas?",
+   "On the Smithsonian’s list, the one dated by radiocarbon to about {largest_year} and rated VEI {max_vei}. After 1677 the eruption of 2023 is the only one rated VEI 3; the ash of July 19, 2019 drifted about 155 miles (250 km)."
+  ],
+  [
+   "Has Ubinas killed anyone?",
+   "No death appears in the sources read for this page: NOAA’s one entry for Ubinas, from 2013, has none, and Peru’s civil defense institute reports none for the eruption of 2019."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Ubinas record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=354020"
+  },
+  {
+   "id": "gvpw",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Ubinas: weekly report narratives, 2023 to 2026 (on the volcano’s page)",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=354020&vtab=Eruptions"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "igplist",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Boletines vulcanológicos: the list of bulletins, with Ubinas’ of November 2, 2026 (in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/productos/boletines-vulcanologicos"
+  },
+  {
+   "id": "igpd",
+   "publisher": "Instituto Geofísico del Perú (IGP), Centro Vulcanológico Nacional (CENVUL)",
+   "title": "Reporte vulcanológico diario IGP/CENVUL/RVD 2025-0309, November 5, 2025 (PDF, in Spanish)",
+   "url": "https://cenvul.igp.gob.pe/backend/uploads/REPORTE_VULCANOLOGICO_DIARIO_5_DE_NOVIEMBRE_DE_2025_4947d3363d.pdf"
+  },
+  {
+   "id": "ovi",
+   "publisher": "Observatorio Vulcanológico del INGEMMET (OVI)",
+   "title": "Actividad histórica del volcán Ubinas (in Spanish)",
+   "url": "http://ovi.ingemmet.gob.pe/?page_id=418"
+  },
+  {
+   "id": "ovigeo",
+   "publisher": "Observatorio Vulcanológico del INGEMMET (OVI)",
+   "title": "Geología del volcán Ubinas (in Spanish)",
+   "url": "http://ovi.ingemmet.gob.pe/?page_id=414"
+  },
+  {
+   "id": "oviperu",
+   "publisher": "Observatorio Vulcanológico del INGEMMET (OVI)",
+   "title": "Volcanes del Perú (in Spanish)",
+   "url": "http://ovi.ingemmet.gob.pe/?page_id=104"
+  },
+  {
+   "id": "indeci",
+   "publisher": "Instituto Nacional de Defensa Civil (INDECI)",
+   "title": "Informe de emergencia N° 015, update 85: Actividad volcánica del volcán Ubinas, Moquegua, January 6, 2021 (PDF, in Spanish)",
+   "url": "https://portal.indeci.gob.pe/wp-content/uploads/2021/01/INFORME-DE-EMERGENCIA-N%C2%BA-015-6ENE2021-ACTIVIDAD-VOLC%C3%81NICA-DEL-VOLC%C3%81N-UBINAS-MOQUEGUA-85.pdf"
+  },
+  {
+   "id": "nasa2006",
+   "publisher": "NASA Earth Observatory",
+   "title": "Mount Ubinas, Peru (Image of the Day for May 10, 2006)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/mount-ubinas-peru-6540/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the six listed eruptions from {counted_from} to June 11, 2024, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "**{summit_ft} ft:** IGP’s 5,672 m converted to feet.",
+  "Feet, miles and acres are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "last_span": "May 6 to June 11, 2024 (date uncertain)",
+  "last_end": "June 11, 2024 (date uncertain)",
+  "last_year": "2024",
+  "last_vei": "2",
+  "prev_end": "December 15, 2023",
+  "n_all": "25",
+  "n_since": "22",
+  "since_year": "1550",
+  "n_written": "22",
+  "n_rc": "3",
+  "n_unconfirmed": "3",
+  "n_vei2": "17",
+  "n_vei3": "5",
+  "n_vei_marked": "4",
+  "n_pauses_word": "five",
+  "max_vei": "5",
+  "n_max_vei_firm": "1",
+  "largest_year": "1082",
+  "oldest": "8560 BCE",
+  "counted_from": "March 25, 2006",
+  "counted_month_year": "March 2006",
+  "span_years": "18",
+  "share": "39",
+  "longest_gap_years": "4",
+  "longest_gap_from_year": "2009",
+  "longest_gap_to_year": "2013",
+  "noaa_n": "1",
+  "noaa_deaths": "0",
+  "noaa_fatal_count": "0",
+  "noaa_described_count": "0",
+  "summit_m": "5,672",
+  "summit_ft": "18,609",
+  "gvp_summit_m": "5,608",
+  "gvp_summit_ft": "18,399",
+  "ground_m": "4,350",
+  "rise_m": "1,300",
+  "coords": "16.345°S, 70.8972°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "13"
+ },
+ "observatory_read": "2026-11-29",
+ "reviewed": null
+}
