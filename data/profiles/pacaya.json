@@ -79,7 +79,7 @@
     "No. The Smithsonian’s list ends Pacaya’s last eruption on **{last_end}** and has none since.[[gvp]]",
     "The newest dated statement found for this page is a bulletin of Guatemala’s disaster agency, CONRED, of October 29, 2026. It relays the bulletins that the volcano institute, INSIVUMEH, issued that day: Pacaya was giving off weak plumes of water vapor and other magmatic gases, blown south, with no glow and no sounds reported.[[conred369]] A bulletin of September 1, 2026 has the same picture, degassing at the Mackenney crater.[[conred280]]",
     "INSIVUMEH keeps working on the volcano. In April 2026 its staff measured sulfur dioxide on the south flank, on the lava flows of 2021.[[inso2]] Its daily bulletin could not be opened for this page, so the statements above come through CONRED.",
-    "By the list’s dates this is Pacaya’s longest pause since {counted_year}: {quiet_span} so far, against {longest_gap_years} years at most between the eruptions from {counted_year} to 2021.[[gvp]]"
+    "By the list’s dates this is Pacaya’s longest pause since {counted_year}: {quiet_span} so far, against a little over {longest_gap_years} years at most between the eruptions from {counted_year} to 2021.[[gvp]]"
    ]
   },
   {
@@ -131,7 +131,7 @@
    "paras": [
     "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, when the written reports begin.[[gvp]]",
     "The modern run began in {counted_month_year}. From then to August 2021 Pacaya was erupting on about {share} percent of the days, by the list’s dates; one eruption alone ran from {long1_span}.[[gvp]]",
-    "The pauses in that run were short. The longest, from {longest_gap_from_year} to {longest_gap_to_year}, lasted {longest_gap_years} years.[[gvp]] The present quiet has already lasted {quiet_span}.",
+    "The pauses in that run were short. The longest, from {longest_gap_from_year} to {longest_gap_to_year}, lasted a little over {longest_gap_years} years.[[gvp]] The present quiet has already lasted {quiet_span}.",
     "A long quiet is not new for Pacaya, though. The list has no eruption between 1885 and 1961.[[gvp]] INSIVUMEH’s profile has only short spells of fumarole activity in those years, in 1902, 1917 and 1935.[[insprofile]]"
    ]
   },
@@ -294,7 +294,7 @@
  ],
  "calc": [
   "**{quiet_number} {quiet_unit}:** counted from {last_end}, the end of the last eruption on the Smithsonian’s list, to today.",
-  "**Longest quiet since {counted_year}:** between the eruptions the list dates from {counted_from} to {last_end}, the longest pause is {longest_gap_years} years ({longest_gap_from_year} to {longest_gap_to_year}); the time since {last_end} is longer.",
+  "**Longest quiet since {counted_year}:** between the eruptions the list dates from {counted_from} to {last_end}, the longest pause is 4 years 3 months ({longest_gap_from_year} to {longest_gap_to_year}, in the table of eruptions since {counted_year}); the time since {last_end} is longer.",
   "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
   "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
   "Feet, miles, inches and acres are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
