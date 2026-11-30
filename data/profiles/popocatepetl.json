@@ -1,0 +1,370 @@
+{
+ "slug": "popocatepetl",
+ "volcano_number": 341090,
+ "name": "Popocatépetl",
+ "country": "Mexico",
+ "title": "Popocatépetl Volcano: Erupting Now? Alert Level, Height",
+ "description": "Popocatépetl, 43 miles from Mexico City: CENAPRED’s report of November 29, 2026 (Yellow, Phase 2), the eruption since 1994, the climbing ban, its height.",
+ "h1": "Popocatépetl Volcano",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "43 miles from Mexico City",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting: four small exhalations in the newest daily report.** Mexico’s National Center for Disaster Prevention, CENAPRED, counted four low-intensity exhalations of water vapor and gas in the 24 hours before its report of November 29, 2026, and kept its volcanic traffic light at Yellow, Phase 2.[[cen]] The Smithsonian’s list has the eruption that began on {cur_since} as continuing, with {cur_last} as its last date.[[gvp]]",
+ "lede": "Popocatépetl stands between Mexico City and Puebla, and about 25 million people live within 62 miles (100 km) of its crater. By the Smithsonian’s list it has been in eruption since December 1994 with only three pauses, of five to seven months each. Lava domes grow in its crater and are blown out again. Below: its state now, what the yellow alert means, the eruption since 1994, the dangers, whether you can climb or visit it, its lost glaciers, how often it erupts, its height and name, and every eruption on record.",
+ "answer": "**Popocatépetl is erupting, by the Smithsonian’s list:** the eruption began on {cur_since}, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] Mexico’s disaster-prevention center counted **four low-intensity exhalations** in the 24 hours before its report of November 29, 2026 and keeps the alert at **Yellow, Phase 2**, with an exclusion radius of 7.5 miles (12 km) around the crater.[[cen]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1947.1,
+    "label": "1947"
+   },
+   {
+    "year": 1919.13,
+    "label": "1919"
+   },
+   {
+    "year": 2005.02,
+    "label": "2005"
+   },
+   {
+    "year": 1994.97,
+    "label": "1994"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1919, the first eruption of the 20th century on the list; 1947, the last before {longest_gap_years} years of quiet; 1994, the reawakening; and 2005, the start of the eruption the list has as continuing.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "no climbing since 1994",
+  "crater": "summit crater",
+  "crater_share": 0.06,
+  "caption": "Popocatépetl cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater is not drawn to scale, because lava domes have filled part of it and been blown out again since 1996.[[gvp]][[etopo]][[cen17]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 8,
+ "map_label": "left",
+ "table": {
+  "rows": 6,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Popocatépetl volcano?",
+   "map": true,
+   "paras": [
+    "In central [Mexico](/volcanoes-in-mexico), at {coords} by the Smithsonian’s record, 43 miles (70 km) southeast of Mexico City.[[gvp]] It stands between the Valley of Mexico to the west and the Puebla valley to the east; the city of Puebla is about 28 miles (45 km) away.[[unam17]][[gvp]]",
+    "About 25 million people live within 62 miles (100 km) of the crater, by CENAPRED’s count.[[cen17]] The settlements within 9 miles (15 km) include Santiago Xalitzintla and San Nicolás de los Ranchos to the northeast and San Pedro Benito Juárez to the southeast, and 18 municipalities have land on its slopes and the plains around them.[[unam17]]",
+    "Popocatépetl is one of {n_country} volcanoes in Mexico on the Smithsonian’s Holocene list, with [Colima](/volcano/colima), [Pico de Orizaba](/volcano/orizaba-pico-de) and [El Chichón](/volcano/chichon-el).[[gvp]] It shares a national park with its neighbor [Iztaccíhuatl](/volcano/iztaccihuatl).[[conanp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Popocatépetl erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. The eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "Mexico’s National Center for Disaster Prevention, CENAPRED, publishes a report at 11 a.m. every day on the 24 hours before. The one of November 29, 2026 counts four low-intensity exhalations, brief emissions of water vapor and other volcanic gases, and says clouds hid the volcano that morning.[[cen]]",
+    "The volcanic traffic light stands at **Yellow, Phase 2**. For this phase the report lists what to expect: some small to moderate explosions, tremor, light to moderate ash fall on nearby towns and some more distant cities, glowing fragments thrown within the exclusion radius of 7.5 miles (12 km), possible mudflows down the ravines when it rains, and possible pyroclastic flows that stop short of towns.[[cen]]",
+    "CENAPRED monitors the volcano permanently, together with Mexico’s national university, UNAM.[[cen]] UNAM’s scientists count it among the five volcanoes in the world that have released the most gas over about 30 years, and describe its activity as high since May 2023.[[gaceta25]]",
+    "The Smithsonian’s list counts the present eruption from 2005 because it separates the earlier ones: December 21, 1994 to October 5, 1995; March 5, 1996 to about November 22, 2003; and a single day, {prev_end}. CENAPRED treats all of it as one eruptive period that began on December 21, 1994.[[gvp]][[cen17]]"
+   ]
+  },
+  {
+   "id": "alert",
+   "h": "What does the yellow alert mean?",
+   "paras": [
+    "Mexico’s volcanic traffic light has three colors. Green is normal. Yellow, in three phases, is the alert stage: people are told to stay informed and prepare for a possible evacuation. Red, in two phases, is the alarm stage, when they must be ready to leave.[[censem]]",
+    "Phase 2 is the middle one of the yellow phases. The national plan for the volcano defines it as steam-driven or magmatic eruptions of VEI 2 or less, with pyroclastic flows and mudflows possible that do not reach towns. Phase 3 adds significant growth of lava domes and notable ash fall.[[plan]]",
+    "The light stood at Yellow, Phase 3 from May 21 to June 6, 2023, the latest time in the sources read for this page.[[gvp]][[cen23]] It went to red for some hours on June 30, 1997, without an evacuation.[[plan]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What has the eruption been like since 1994?",
+   "aside": "callouts",
+   "paras": [
+    "It began on December 21, 1994. Volcanic earthquakes from 1:31 a.m. were followed by an ash emission that dusted the city of Puebla. The evacuation of 19 towns on the east side began at about 9 p.m., and about 31,000 people were in shelters overnight.[[gvp]] The national plan puts the whole preventive evacuation at about 70,000 people.[[plan]]",
+    "CENAPRED calls that ash the first in about 70 years.[[cen17]] The Smithsonian’s list has small eruptions in 1942 to 1943 and in early 1947, so by the list the quiet lasted {longest_gap_years} years.[[gvp]]",
+    "Since 1996 the pattern has been lava domes. A first dome began to grow on the crater floor on March 26, 1996; each dome is later destroyed by explosions, and more than 80 had formed and been destroyed by early 2019.[[cen17]][[plan]]",
+    "On June 30, 1997 a column rose about 5 miles (8 km) above the volcano within minutes. Ash fell on Mexico City, the city’s airport closed for about 12 hours, and the traffic light went to red for some hours.[[cen17]][[plan]] Rain then turned the ash into mudflows that reached the upper part of Santiago Xalitzintla, 7.5 miles (12 km) to the northeast, and flooded one house.[[cen17]]",
+    "The national plan, with data to 2019, calls December 2000 the time of greatest activity in the whole period. Lava of 530 to 670 million cubic feet (15 to 19 million cubic m), more than all the earlier domes together, lay in the crater by December 18. The evacuation of the nearest towns began on the night of December 15, and about 41,000 people left, some 14,000 of them for shelters.[[plan]][[cen17]]",
+    "On January 22, 2001 an explosion sent a column 5 miles (8 km) above the crater and pyroclastic flows 2.5 to 3.7 miles (4 to 6 km) down the ravines. The mudflows that followed ran another 9 miles (15 km) and stopped about 0.6 miles (1 km) from Santiago Xalitzintla.[[cen17]]",
+    "From March 2012 to July 2013, 25 domes formed and were destroyed, and the light moved several times between Phase 2 and Phase 3. In February 2019 the largest dome since 2013 formed.[[plan]]",
+    "The latest crisis came in May 2023. On May 20 ash closed Mexico City’s Benito Juárez airport from about 4:30 to 10 a.m. and Felipe Ángeles airport from 6 to 11 a.m., and it fell on parts of the capital. That evening plumes rose to 32,000 ft (9.7 km) above sea level, 2.7 miles (4.3 km) above the summit.[[gvp]] The light went to Phase 3 on May 21, and Puebla’s airport closed overnight.[[gvp]] A satellite instrument measured 20,506 metric tons of sulfur dioxide that day, the most since August 2020, and in all of 2023 CENAPRED counted 595 explosions, three of them large.[[cen23]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How dangerous is Popocatépetl?",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow CENAPRED and Mexico’s civil protection authorities.[[cen]]",
+   "paras": [
+    "The deaths on record in this eruption are of people who had gone up the volcano. NOAA’s database of significant eruptions has {noaa_n_word} entries for Popocatépetl and counts {noaa_deaths} deaths.[[noaa]] On {worst_date} an explosion at 1:19 p.m. killed five climbers, who were found two days later a few hundred yards below the northeast crater rim; climbing had been prohibited since the eruption began. On {last_death_date} a hiker inside the restricted area died after being hit by volcanic rock, and another was seriously hurt.[[noaa]]",
+    "NOAA’s third entry, for 1919, has no count: it records “some fatalities”. Its note quotes an account of a sulfur-mining crew that set dynamite inside the crater that year; the blast and a cave-in killed thirteen people.[[noaa]]",
+    "Explosions throw rock. Fragments have landed almost 3 miles (5 km) from the crater, and UNAM’s scientists describe blocks the size of a car thrown 2 to 2.5 miles (3 to 4 km).[[cen17]][[gaceta25]] Ash goes farther: it has closed the airports of Mexico City and Puebla and fallen on both cities.[[gvp]]",
+    "The record holds far larger eruptions. The Smithsonian counts three major Plinian eruptions since the mid-Holocene, the latest about 800 CE, with pyroclastic flows and mudflows that swept the basins below the volcano.[[gvp]] A bulletin of Mexico’s history institute, INAH, has up to a foot (30 cm) of ash falling on Cholula about 750 CE.[[inah]]",
+    "UNAM’s scientists say about 95 percent of its eruptions would not affect nearby towns and call a strong eruption very unlikely now. They do not rule out a large one in one or two centuries.[[gaceta25]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb or visit Popocatépetl?",
+   "note": "Hours, fees and access change with the volcano. Nothing on this page replaces the park’s own notice or CENAPRED’s report.[[conanp]]",
+   "paras": [
+    "You cannot climb it. Access to the volcano has been closed to the public since 1994, and CENAPRED keeps an exclusion radius of 7.5 miles (12 km) around the crater.[[noaa]][[cen]]",
+    "The national park around it is open. Mexico’s protected-areas commission, CONANP, lists Iztaccíhuatl-Popocatépetl National Park as open every day of the year and gives these hours: Tuesday to Friday from 9 a.m. to 6 p.m., Saturday from 7 a.m. to 6 p.m. and Sunday from 7 a.m. to 4 p.m., with everyone out by 8 p.m. Its page carries no date.[[conanp]]",
+    "The fee is 125 pesos per person per day, with half off for Mexican nationals and residents and no charge for children under 12, older adults and people with disabilities. A vehicle going in to La Joya needs a reservation.[[conanp]]",
+    "The road in runs from Amecameca through San Pedro Nexapa to the pass called Paso de Cortés, 14 miles (23 km); from the Puebla side the pass is 14 miles (22 km) beyond Santiago Xalitzintla. No public transport goes up to it. CONANP recommends October to March and lists camping, mountain biking and hiking.[[conanp]]",
+    "CONANP’s page says nothing about the volcano’s alert or the exclusion radius. Read CENAPRED’s report of the day and ask the park office in Amecameca before you go.[[conanp]][[cen]]"
+   ]
+  },
+  {
+   "id": "glacier",
+   "h": "Does Popocatépetl still have glaciers?",
+   "paras": [
+    "No. UNAM’s scientists declared its glaciers extinct in January 2001.[[gaceta20]] The ice covered 178 acres (72 hectares) in 1958; about half of that was left in 1996 and about 29 percent in February 2001, and today only small remnants lie on the north slope.[[unam17]]",
+    "UNAM’s scientists put it down to the eruption: hot rock and ash fell on the snow and ice from 1994 on, and the pyroclastic flows of January 22, 2001 removed about 35 million cubic feet (1 million cubic m) of ice.[[gaceta20]][[cen17]] The Smithsonian’s summary of the volcano still calls it glacier-clad.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Popocatépetl erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] Two are rated VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index), dated by radiocarbon to about 3700 BCE and about 200 BCE. Three are rated VEI 4 and three VEI 3, the latest of them the eruption of {long1_span}.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The list’s first written report is of 1345.[[gvp]] CENAPRED’s history notes a major eruption in 1509 that two codices show, moderate ones in 1519 to 1530, 1539 to 1549 and 1663 to 1665, and a moderate one in 1919 to 1927 with a small lava dome in 1924. The national plan counts 18 eruptive episodes since 1354.[[cen17]][[plan]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Popocatépetl, and what does its name mean?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; UNAM’s report on the hazard map gives 17,780 ft (5,419 m).[[gvp]][[unam17]] It is the second highest peak in Mexico, and the Smithsonian calls it North America’s second-highest volcano.[[conanp]][[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}. The Smithsonian gives its steep-walled summit crater as 1,300 by 2,000 ft (400 by 600 m); UNAM’s report gives 2,600 by 2,000 ft (800 by 600 m).[[gvp]][[unam17]] UNAM’s scientists describe a complex of five volcanoes built one after another, and the sharp peak called Ventorrillo, on the northwest side, is what is left of an earlier one.[[gaceta25]][[gvp]]",
+    "The name is Nahuatl: popoca, smoke, and tepetl, mountain. “The mountain that smokes” has been its usual name since the 16th century; earlier names that INAH records are Xiuhtépetl, mountain of fire, and Xalliquéhuac, sand rain.[[inah]] People who live around it call it Don Goyo.[[gaceta25]]",
+    "The best-known story makes the volcano a warrior who guards the sleep of his beloved, Iztaccíhuatl, the mountain beside him. INAH says the romantic version has a 19th-century forerunner, a story told in Nahuatl by a woman of Milpa Alta and collected by an anthropologist.[[inah]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Popocatépetl’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Popocatépetl has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first in 1345; {n_rc_word} dated by radiocarbon; {n_tephra_word} by a layer of ash; and one, of March 823, by an ice core.[[gvp]] The list assigns the six oldest to El Fraile, the cone that came before the present one. The {n_unconfirmed_word} entries it does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The eruption in two numbers",
+ "callouts": [
+  {
+   "number": "41,000",
+   "unit": "people",
+   "text": "Left the towns nearest the volcano from the night of December 15, 2000, about 14,000 of them for shelters.",
+   "source": "Source: CENAPRED, history of the eruption.[[cen17]]"
+  },
+  {
+   "number": "7.5",
+   "unit": "miles",
+   "text": "The exclusion radius around the crater at Yellow, Phase 2 (12 km).",
+   "source": "Source: CENAPRED, daily report of November 29, 2026.[[cen]]"
+  }
+ ],
+ "faq_h": "Popocatépetl questions and answers",
+ "faq": [
+  [
+   "Is Popocatépetl erupting now?",
+   "By the Smithsonian’s list, yes: since {cur_since}, with {cur_last} as its last date. CENAPRED’s report of November 29, 2026 counts four low-intensity exhalations in 24 hours."
+  ],
+  [
+   "What is Popocatépetl’s alert level?",
+   "Yellow, Phase 2 on Mexico’s volcanic traffic light, in CENAPRED’s report of November 29, 2026. The exclusion radius is 7.5 miles (12 km) around the crater."
+  ],
+  [
+   "Can you climb Popocatépetl?",
+   "No. Access has been closed to the public since 1994, and the exclusion radius is 7.5 miles (12 km). The national park around it is open, by CONANP’s undated page."
+  ],
+  [
+   "How far is Popocatépetl from Mexico City?",
+   "43 miles (70 km) southeast of it, by the Smithsonian. About 25 million people live within 62 miles (100 km) of the crater."
+  ],
+  [
+   "Is Mexico City in danger from Popocatépetl?",
+   "Ash is what reaches the capital: it closed the city’s airport for about 12 hours on June 30, 1997 and for some hours on May 20, 2023. UNAM’s scientists call a strong eruption very unlikely now."
+  ],
+  [
+   "When did the current eruption start?",
+   "On {cur_since} by the Smithsonian’s list, which separates it from the eruptions of 1994 to 1995, {long1_span} and 2004. CENAPRED counts one eruptive period from December 21, 1994."
+  ],
+  [
+   "How tall is Popocatépetl?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian; UNAM’s report on the hazard map gives 17,780 ft (5,419 m). It is the second highest peak in Mexico."
+  ],
+  [
+   "Has Popocatépetl killed anyone?",
+   "NOAA’s database counts {noaa_deaths} deaths: five climbers on {worst_date} and a hiker on {last_death_date}. Its entry for 1919 gives no count; its note describes thirteen sulfur miners killed by their own dynamite in the crater."
+  ],
+  [
+   "Does Popocatépetl have a glacier?",
+   "No. UNAM’s scientists declared its glaciers extinct in January 2001; only small remnants of ice are left."
+  ],
+  [
+   "What does Popocatépetl mean?",
+   "The mountain that smokes, from the Nahuatl words popoca and tepetl. People who live around it also call it Don Goyo."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Popocatépetl record, eruption list, weekly reports to June 2025 and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=341090"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "cen",
+   "publisher": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico",
+   "title": "Reporte del monitoreo de CENAPRED al volcán Popocatépetl, November 29, 2026 (in Spanish; the page always shows the newest report)",
+   "url": "https://www.cenapred.unam.mx/reportesVolcanesMX/Procesos;jsessionid=3E3C453771E2C8BAD077772F61E48A84?tipoProceso=detallesUltimoReporteVolcan"
+  },
+  {
+   "id": "cen23",
+   "publisher": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico",
+   "title": "Actividad del volcán Popocatépetl 2023 (annual report; PDF, in Spanish)",
+   "url": "https://www.cenapred.unam.mx/DatosAbiertos/Informe_Popocat%C3%A9petl_Anual_2023.pdf"
+  },
+  {
+   "id": "censem",
+   "publisher": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico",
+   "title": "Popocatépetl: Semáforo de Alerta Volcánica (infographic; PDF, in Spanish; undated; read November 30, 2026)",
+   "url": "https://www.cenapred.unam.mx/es/Publicaciones/archivos/441-INFOGRAFIASEMFORODEALERTAVOLCNICA.PDF"
+  },
+  {
+   "id": "cen17",
+   "publisher": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico",
+   "title": "Historia de la actividad del volcán Popocatépetl: 17 años de erupciones (PDF, in Spanish)",
+   "url": "https://www.cenapred.gob.mx/es/Publicaciones/archivos/225-HISTORIADELAACTIVIDADDELVOLCNPOPOCATPETL-17AOSDEERUPCIONES.PDF"
+  },
+  {
+   "id": "plan",
+   "publisher": "Coordinación Nacional de Protección Civil, Mexico",
+   "title": "Plan Homologado Volcán Popocatépetl (data to May 2019; PDF, in Spanish)",
+   "url": "https://preparados.gob.mx/apps/rutasvolcan/planpopocatepetl/PLANGENERALPOPOCATEPETL2019.pdf"
+  },
+  {
+   "id": "unam17",
+   "publisher": "Universidad Nacional Autónoma de México (UNAM), Instituto de Geofísica",
+   "title": "Memoria técnica del mapa de peligros del volcán Popocatépetl (Monografías del Instituto de Geofísica 22, 2017; PDF, in Spanish)",
+   "url": "https://www.geofisica.unam.mx/assets/monografias22.pdf"
+  },
+  {
+   "id": "gaceta25",
+   "publisher": "Gaceta UNAM",
+   "title": "El Popocatépetl, bajo la lupa científica en 30 años de vigilancia (January 6, 2025; in Spanish)",
+   "url": "https://www.gaceta.unam.mx/el-popocatepetl-bajo-la-lupa-cientifica-en-30-anos-de-vigilancia/"
+  },
+  {
+   "id": "gaceta20",
+   "publisher": "Gaceta UNAM",
+   "title": "El cambio climático amenaza a los glaciares mexicanos (January 30, 2020; in Spanish)",
+   "url": "https://www.gaceta.unam.mx/glaciares-mexicanos-a-punto-de-extinguirse/"
+  },
+  {
+   "id": "inah",
+   "publisher": "Instituto Nacional de Antropología e Historia (INAH), Mexico",
+   "title": "De Cholula cubierta de ceniza a la muerte de Tenoch: las erupciones pasadas del Popocatépetl (Boletín 344, June 2, 2023; in Spanish)",
+   "url": "https://inah.gob.mx/boletines/de-cholula-cubierta-de-ceniza-a-la-muerte-de-tenoch-las-erupciones-pasadas-del-popocatepetl"
+  },
+  {
+   "id": "conanp",
+   "publisher": "Comisión Nacional de Áreas Naturales Protegidas (CONANP), Mexico",
+   "title": "Iztaccíhuatl-Popocatépetl (visitor page; in Spanish; undated; read November 30, 2026)",
+   "url": "https://descubreanp.conanp.gob.mx/es/conanp/ANP?suri=81"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**Three pauses of five to seven months:** the gaps between the list’s eruptions from December 21, 1994 on, as the table of its last six eruptions shows them.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles, acres and cubic feet are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "January 9, 2005",
+  "cur_last": "November 4, 2026",
+  "prev_end": "May 26, 2004",
+  "n_all": "41",
+  "n_since": "10",
+  "since_year": "1900",
+  "n_written": "32",
+  "n_rc": "7",
+  "n_tephra": "1",
+  "n_unconfirmed": "5",
+  "n_vei3": "3",
+  "n_vei4": "3",
+  "n_vei5": "2",
+  "max_vei": "5",
+  "oldest": "7150 BCE",
+  "long1_span": "1996 to 2003",
+  "counted_from": "1942",
+  "counted_month_year": "1942",
+  "span_years": "84",
+  "share": "37",
+  "n_pauses_word": "five",
+  "longest_gap_from_year": "1947",
+  "longest_gap_to_year": "1994",
+  "longest_gap_years": "47",
+  "noaa_n": "3",
+  "noaa_deaths": "6",
+  "noaa_fatal_count": "2",
+  "noaa_described_count": "1",
+  "worst_date": "April 30, 1996",
+  "worst_deaths": "5",
+  "last_death_date": "June 22, 2022",
+  "summit_m": "5,393",
+  "summit_ft": "17,694",
+  "ground_m": "2,500",
+  "rise_m": "2,900",
+  "coords": "19.023°N, 98.622°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "29"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
