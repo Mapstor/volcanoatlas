@@ -1149,7 +1149,7 @@ function SeamountDrawing({ data, compact }: { data: RecordData; compact: boolean
   const sec = profile.section;
   const sm = sec.seamount;
   if (!sm) throw new Error(`record profile ${profile.slug}: a seamount drawing needs section.seamount`);
-  if (stats.current) throw new Error(`record profile ${profile.slug}: the seamount drawing has no vent to show an eruption in progress`);
+  const erupting = Boolean(stats.current);
   if (!data.summit || data.summit.m >= 0) throw new Error(`record profile ${profile.slug}: the seamount drawing needs a top below sea level`);
   const ft = (lv: LagoonLevel) => fmt(lv.ft ?? roundTo(feet(lv.m), 10));
   const topM = -data.summit.m;
@@ -1169,7 +1169,7 @@ function SeamountDrawing({ data, compact }: { data: RecordData; compact: boolean
   const cx = w * (compact ? 0.47 : 0.5);
   const W = w * 0.33;
   // the crater, squeezed by as much as the foot
-  const cw = sm.crater_width ? Math.max(8, (sm.crater_width.m / (sm.foot.km * 1000)) * 2 * W) : 0;
+  const cw = sm.crater_width && sm.foot ? Math.max(8, (sm.crater_width.m / (sm.foot.km * 1000)) * 2 * W) : 0;
   const craterY = sm.crater ? Y(sm.crater.m) : topY;
   const rimL = cx - cw / 2;
   const rimR = cx + cw / 2;
@@ -1199,7 +1199,10 @@ function SeamountDrawing({ data, compact }: { data: RecordData; compact: boolean
   const about = (on?: boolean) => (on ? 'about ' : '');
   const label =
     `Section drawing of ${profile.name}: the cone ${sm.name} rises ${about(sm.height.about)}${fmt(sm.height.m)} m from the sea floor to a top ${fmt(topM)} m below the sea surface, ` +
-    `and is ${about(sm.foot.about)}${sm.foot.km} km across at its foot${sm.crater ? `; its crater floor lies ${fmt(sm.crater.m)} m below the surface` : ''}. Depths are to scale; widths are squeezed.`;
+    (sm.foot ? `and is ${about(sm.foot.about)}${sm.foot.km} km across at its foot` : 'its width is not to scale') +
+    `${sm.crater ? `; its crater floor lies ${fmt(sm.crater.m)} m below the surface` : ''}.` +
+    (erupting ? ' An eruption in progress is shown as a burst at the sea surface above the top.' : '') +
+    ' Depths are to scale; widths are squeezed.';
 
   return (
     <svg className={`va-sec ${compact ? 'va-sec-small' : 'va-sec-wide'}`} xmlns="http://www.w3.org/2000/svg" viewBox={`0 0 ${w} ${h}`} width={w} height={h} role="img" aria-label={label}>
@@ -1236,10 +1239,24 @@ function SeamountDrawing({ data, compact }: { data: RecordData; compact: boolean
       <text className="va-it" x={compact ? 8 : 10} y={floorY - 7} fontSize={fs - 1} fill={PAL.seaInk}>sea floor</text>
 
       {/* the width at the foot, measured along the sea floor */}
+      {sm.foot && (
+      <>
       <path d={`M${f(cx - W)} ${f(floorY + 12)} H${f(cx + W)} M${f(cx - W)} ${f(floorY + 7)} v10 M${f(cx + W)} ${f(floorY + 7)} v10`} stroke={PAL.ink} strokeWidth={0.9} fill="none" />
       <text x={cx} y={floorY + 30} textAnchor="middle" fontSize={fs - 0.5} fill={PAL.ink}>
         {about(sm.foot.about)}{sm.foot.mi} miles ({sm.foot.km} km) across{compact ? '' : ' at its foot'}
       </text>
+      </>
+      )}
+
+      {/* an eruption in progress: a burst breaks the sea surface straight above the top */}
+      {erupting && (
+        <g className="va-burst" fill="none" stroke={PAL.lava} strokeWidth={2.2} strokeLinecap="round">
+          <path d={`M${f(cx)} ${f(seaY)} q-12 -26 -30 -14`} />
+          <path d={`M${f(cx)} ${f(seaY)} q-4 -34 -14 -30`} />
+          <path d={`M${f(cx)} ${f(seaY)} q4 -38 12 -30`} />
+          <path d={`M${f(cx)} ${f(seaY)} q14 -26 26 -12`} />
+        </g>
+      )}
 
       {!compact && sm.crater && (
         <>
