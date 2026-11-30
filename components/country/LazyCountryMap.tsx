@@ -7,7 +7,7 @@ import type { CountryMapProps } from './CountryMap';
 // The map library is downloaded only when the reader is about to reach the map.
 const CountryMap = dynamic(() => import('./CountryMap'), { ssr: false });
 
-export default function LazyCountryMap(props: CountryMapProps & { waitText?: string }) {
+export default function LazyCountryMap(props: CountryMapProps & { waitText?: string; className?: string }) {
   const box = useRef<HTMLDivElement>(null);
   const [show, setShow] = useState(false);
 
@@ -28,8 +28,8 @@ export default function LazyCountryMap(props: CountryMapProps & { waitText?: str
   }, [show]);
 
   return (
-    <div ref={box} className="va-map va-map-country" role="region" aria-label={`Map of the volcanoes in ${props.country}`}>
-      {show ? <CountryMap {...props} /> : <p className="va-mapwait">{props.waitText ?? `Map of the ${props.points.length} volcanoes in ${props.country} on the Smithsonian’s list.`}</p>}
+    <div ref={box} className={`va-map ${props.className ?? 'va-map-country'}`} role="region" aria-label={`Map of the volcanoes in ${props.country}`}>
+      {show ? <CountryMap points={props.points} country={props.country} canvas={props.canvas} view={props.view} /> : <p className="va-mapwait">{props.waitText ?? `Map of the ${props.points.length} volcanoes in ${props.country} on the Smithsonian’s list.`}</p>}
     </div>
   );
 }

@@ -16,6 +16,10 @@ export interface CountryMapPoint {
 export interface CountryMapProps {
   country: string;
   points: CountryMapPoint[];
+  /** Draw the circles on one canvas: for maps with hundreds of volcanoes. */
+  canvas?: boolean;
+  /** A fixed opening view instead of fitting every volcano: the world map opens on the Pacific. */
+  view?: { center: [number, number]; zoom: number; phoneZoom: number };
 }
 
 /**
@@ -23,13 +27,13 @@ export interface CountryMapProps {
  * in the browser. A volcano on the far side of the 180th meridian from the others is moved by 360 degrees so the map
  * stays in one piece.
  */
-export default function CountryMap({ points }: CountryMapProps) {
+export default function CountryMap({ points, canvas, view }: CountryMapProps) {
   const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
   // shift the western points by 360 degrees only when that makes the map narrower (Tonga, Fiji, the Aleutians)
   const plain = points.map((p) => p.lon);
   const shifted = points.map((p) => (p.lon < 0 ? p.lon + 360 : p.lon));
   const width = (ls: number[]) => Math.max(...ls) - Math.min(...ls);
-  const wrap = width(shifted) < width(plain);
+  const wrap = view ? true : width(shifted) < width(plain);
   const lon = (l: number) => (wrap && l < 0 ? l + 360 : l);
   const lats = points.map((p) => p.lat);
   const lons = points.map((p) => lon(p.lon));
@@ -46,8 +50,9 @@ export default function CountryMap({ points }: CountryMapProps) {
 
   return (
     <MapContainer
-      bounds={bounds}
-      boundsOptions={{ padding: [28, 28], maxZoom: 9 }}
+      {...(view
+        ? { center: view.center, zoom: typeof window !== 'undefined' && window.innerWidth < 700 ? view.phoneZoom : view.zoom }
+        : { bounds, boundsOptions: { padding: [28, 28] as [number, number], maxZoom: 9 } })}
       minZoom={1}
       worldCopyJump={false}
       maxZoom={13}
@@ -56,6 +61,7 @@ export default function CountryMap({ points }: CountryMapProps) {
       touchZoom="center"
       doubleClickZoom="center"
       attributionControl={false}
+      preferCanvas={canvas}
       className="va-leaflet"
     >
       <AttributionControl prefix={false} />
