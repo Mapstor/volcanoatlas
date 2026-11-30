@@ -1,0 +1,414 @@
+{
+ "slug": "semeru",
+ "volcano_number": 263300,
+ "name": "Semeru",
+ "country": "Indonesia",
+ "title": "Mount Semeru: Erupting Now? Alert Level, 2021 Eruption",
+ "description": "Mount Semeru, Java’s highest volcano: erupting since February 24, 2019 by the Smithsonian’s list. Alert level, danger zones, the 2021 disaster, climbing.",
+ "h1": "Mount Semeru",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "the highest volcano on Java",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting. Alert level III of four in the newest statement read, of January 6, 2026.** The Smithsonian’s list has the eruption that began on {cur_since} as continuing, with {cur_last} as its last date.[[gvp]] Indonesia’s volcano agency lowered the alert from level IV to level III, “Siaga”, on November 29, 2025, and the energy ministry still listed Semeru at level III on January 6, 2026.[[esdm25b]][[esdm26]]",
+ "lede": "Semeru is the highest volcano on the island of Java and one of its most active. Its crater opens to the southeast, and the pyroclastic flows of the present eruption have run that way, down the Besuk Kobokan River; the flows and mudflows of December 4, 2021 killed 51 people there. Below: its state now, the alert level and the danger zones, the eruption since 2019, the disaster of December 2021, the deaths on record, whether you can climb it, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Semeru is erupting, by the Smithsonian’s list:** the eruption began on {cur_since}, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The alert went back to **“Siaga”, level III of four**, on November 29, 2025, and the newest official statement this page could read, of January 6, 2026, still has it there.[[esdm25b]][[esdm26]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1981.37,
+    "label": "1981"
+   },
+   {
+    "year": 1909.66,
+    "label": "1909"
+   },
+   {
+    "year": 2021.92,
+    "label": "2021"
+   },
+   {
+    "year": 1967.66,
+    "label": "1967"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1909 and 1981, the two years with the most deaths in NOAA’s database; 1967, the start of an eruption the list carries for {long1_years} years; and December 2021, when a collapse at the summit killed 51 people.[[gvp]][[noaa]][[bnpb21]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "crater opens to the southeast",
+  "crater": "Jonggring Seloko",
+  "crater_share": 0.06,
+  "caption": "Semeru cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the crater is not drawn to scale.[[gvp]][[etopo]] The active crater, Jonggring Seloko, sits on the southeast side of the summit and opens that way.[[bg24]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 12,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Semeru?",
+   "map": true,
+   "paras": [
+    "In East Java, [Indonesia](/volcanoes-in-indonesia), at {coords} by the Smithsonian’s record, on the border of Lumajang and Malang regencies.[[gvp]][[bnpb25]] It is the highest volcano on the island of Java and one of its most active.[[gvp]]",
+    "The Smithsonian places it at the southern end of a volcanic massif that runs north to the [Tengger Caldera](/volcano/tengger-caldera), above coastal plains to the south.[[gvp]] The villages hit in November 2025 lie in the Pronojiwo and Candipuro sub-districts of Lumajang.[[bnpb25]] The Geological Agency names four rivers that start at the summit as paths for mudflows toward settlements: the Besuk Kobokan, Besuk Bang, Besuk Kembar and Besuk Sat.[[bg24]]",
+    "The agency watches the volcano from two observation posts, at Sumber Wuluh in Lumajang Regency and at Argosuko in Malang Regency.[[bg23]] Semeru is one of {n_country} volcanoes in Indonesia on the Smithsonian’s Holocene list, with [Merapi](/volcano/merapi), [Krakatau](/volcano/krakatau) and [Tambora](/volcano/tambora).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Semeru erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. The eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "Day to day the eruption is a run of small ash explosions. A report by the Geological Agency’s volcano team in February 2024 describes ash eruptions of the Vulcanian and Strombolian kinds three or four times an hour, and a press release counts an average of 52 eruptions a day from September 11 to 23, 2023.[[bg24]][[bg23]]",
+    "The danger is in what piles up. Lava collects at the crater as domes and below it as a tongue on the slope; when part of it gives way, the debris runs downhill as a pyroclastic flow, and rain later moves the loose deposits on as mudflows, called lahars.[[bg24]][[esdm21b]] Fog often hides it: a pyroclastic flow on March 28, 2024 was recorded by the seismographs for 27 minutes, and nobody could see how far it ran.[[bg24b]]",
+    "The newest statements of Indonesia’s authorities that this page could read are from the end of 2025 and the first days of 2026: the alert went back from level IV to level III on November 29, 2025, and the energy ministry listed Semeru at level III on January 6, 2026.[[esdm25b]][[esdm26]] The agency’s own daily reports could not be read for this page, so for the months since, it rests on the Smithsonian’s records.[[gvp]]"
+   ]
+  },
+  {
+   "id": "zones",
+   "h": "What do the alert level and the danger zones mean?",
+   "paras": [
+    "Indonesia uses four alert levels: I is normal, II is “Waspada”, III is “Siaga”, and IV is “Awas”, the level at which an eruption may threaten the settlements around a volcano.[[bpbd]] At Semeru each level comes with distances, and most of them run down one river.",
+    "At level III the agency’s advice has three parts. Nobody should be in the southeast sector along the Besuk Kobokan River within 8 miles (13 km) of the summit. Beyond that, nobody should be within 1,640 ft (500 m) of the river’s banks, because pyroclastic flows and lahars can reach 11 miles (17 km) from the summit. And nobody should be within 3 miles (5 km) of the crater, where glowing rock can land.[[bg24]][[bg23]][[esdm21b]]",
+    "At level IV the distances grow. In November 2025 the closed stretch of the Besuk Kobokan was 12 miles (20 km) long and the radius around the crater 5 miles (8 km); in December 2022 the stretch was 11 miles (17 km), with the same radius.[[esdm25a]][[bg25]][[esdm22]]",
+    "The releases read for this page record six changes of level since the end of 2021: to III at 11 p.m. on December 16, 2021; to IV at noon on December 4, 2022 and back to III at noon on December 9; then, on November 19, 2025, from II to III at 4 p.m. and to IV at 5 p.m.; and back to III at 9 a.m. on November 29, 2025.[[esdm21b]][[esdm22]][[esdm22b]][[kehut25n]][[esdm25a]][[esdm25b]] Some time after March 2024 the level had been lowered to II; the release that did it could not be read for this page.[[bg24b]]",
+    "Before all that the level had been II since May 2012, by a Smithsonian report, and it was still II a week after the disaster of December 4, 2021. The advice then was to stay 0.6 miles (1 km) from the crater and 3 miles (5 km) away in the direction the crater opens, the southeast.[[gvp]][[esdm21a]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What has the eruption been like since 2019?",
+   "paras": [
+    "The list starts the present eruption on {cur_since}, four months after the end of the one before it, and rates it VEI {max_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]",
+    "At 1:23 a.m. on December 1, 2020 pyroclastic flows from the lava dome at the summit ran 1.2 to 7 miles (2 to 11 km) down the Besuk Kobokan and left deposits up to 49 ft (15 m) thick; up to 550 people left their homes.[[gvp]][[bg24]] A year later came the collapse of December 4, 2021, told in the next section.",
+    "After it a tongue of lava grew down the head of the Besuk Kobokan ravine: about 1.2 miles (2 km) long in late December 2021 and 2.2 miles (3.5 km) by February 2022. The agency warned that its end was unstable and could collapse into new flows.[[gvp]][[esdm21b]]",
+    "On December 4, 2022, a year to the day after the disaster, material collapsed on the southeast flank at 2:46 a.m., and pyroclastic flows ran more than 8 miles (13 km) down the same river while ash rose to an altitude of 5.3 miles (8.6 km).[[gvp]][[esdm22]][[bg24]] The alert went to level IV at noon and came back to level III five days later. Two days after the collapse 781 people were in shelters, and NOAA’s entry for that day lists damage in five villages and no deaths.[[esdm22]][[esdm22b]][[gvp]][[noaa]]",
+    "On November 19, 2025 an eruption that began at 2:13 p.m. sent a pyroclastic flow 8.6 miles (13.8 km) down the Besuk Kobokan, and the seismographs recorded it for about four hours.[[bg25]] The alert went from level II to level IV within an hour that afternoon, and the first release could not say how far the flows had gone, because fog hid the mountain.[[kehut25n]][[esdm25a]] About 300 people moved to shelters in the first count, three villages in the Pronojiwo and Candipuro sub-districts were affected, and the disaster agency’s first report listed no dead or injured.[[bnpb25]]",
+    "Lahars in the days that followed set off secondary explosions where water met the hot deposits, a hazard the agency called new because it needs no rise in earthquakes first.[[bg25]] The alert came back to level III on November 29, 2025.[[esdm25b]]"
+   ]
+  },
+  {
+   "id": "y2021",
+   "h": "What happened on December 4, 2021?",
+   "aside": "callouts",
+   "paras": [
+    "A collapse at the summit sent pyroclastic flows and lahars down the Besuk Kobokan toward the villages of the southeast flank. The Smithsonian’s report calls it a collapse of the lava dome and has the ash cloud reaching an altitude of 9.4 miles (15.2 km), by the Darwin ash advisory center.[[gvp]]",
+    "The Gladak Perak bridge, 8 miles (13 km) southeast of the summit on the road between Lumajang and Malang, was destroyed, and the village of Curah Kobokan was heavily damaged.[[gvp]][[noaa]] How far the flows themselves ran is told two ways. A week later the head of the volcanology center gave 7 miles (11 km) for the pyroclastic flows and 10 miles (16 km) for the lahar that followed, which spilled out of a channel already full of debris; the agency’s list of 2024 has 10 miles (16 km) for the flows.[[esdm21a]][[bg24]]",
+    "The death count rose for weeks: 14 by the next day, 45 by December 12, and 51 on December 21, the last of them a burn patient who died in care.[[gvp]][[bnpb21]] On that date the disaster agency counted 10,395 people in 410 shelters across five regencies. First estimates put the houses affected at 2,970 and the schools at 38, and NOAA’s database adds 169 injured and damage of 20 million US dollars.[[bnpb21]][[gvp]][[noaa]]",
+    "The alert was still at level II a week after the collapse. It went to level III at 11 p.m. on December 16, 2021, twelve days after it, and in January 2022 the Geological Agency issued a new hazard map of Semeru at a scale of 1:25,000, with the changes centered on the southeast.[[esdm21a]][[esdm21b]][[esdm22c]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How many people has Semeru killed?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow Indonesia’s Geological Agency and the disaster agency, BNPB.[[bg24]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n} entries for Semeru, from {noaa_first} to {noaa_last}. {noaa_fatal_count} of them carry a death count, and the counts add up to {noaa_deaths}.[[noaa]] The sum needs care. The largest figure, {worst_deaths} for {worst_date}, is 252 dead plus 120 missing, and NOAA’s note cites other authors with 275 and with a range of 192 to 378. The entry for February 3, 1994 carries the same note and the same count as the entry for August 28, 1950. And the table counts 45 for December 4, 2021, the figure of a week later, where NOAA’s own note follows the toll to 51.[[noaa]] The VEI column is NOAA’s too, and for 1950 and 1976 it differs from the Smithsonian’s list.[[noaa]][[gvp]]",
+    "The two largest entries are both lahars set off by rain, and together they are more than half of the sum. On {worst_date} heavy rain washed pyroclastic debris down the Tunggeng and Sat rivers. The 221 deaths of August 29, 1909 came from a lahar that NOAA’s note does not tie to the eruption of that year; a second account in the same note has mudflows that night, after long heavy rain, destroying 38 villages and killing 208.[[noaa]]",
+    "Mudflows and floods also stand behind the 119 deaths of August 31, 1976, where another source gives only 40, behind an uncertain 80 in May 1895, and behind smaller counts in 1946, 1967 and 1978. A debris avalanche buried the Kali Bening estate on April 18, 1885 and killed 74 people, by one estimate 70 to 85, and NOAA has about 70 dead near Pronojiwo on May 10, 1985.[[noaa]]",
+    "Six entries are deaths at or near the summit crater: a climber killed by a flying block in 1963 and another in 1988, three people in the vent area in 1992, two climbers in 1997, two volcanologists in 2000, with five more people injured, and three filmmakers in 2002, at a time when the summit was closed.[[noaa]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Semeru?",
+   "note": "Closures change with the volcano, the weather and the fire season. Nothing on this page replaces the national park’s own notice or the Geological Agency’s advice.[[kehut26]]",
+   "paras": [
+    "Not to the summit, and in the newest ministry statement read for this page, not at all. The summit lies inside the 3 miles (5 km) around the crater that the Geological Agency closes at level III, and its advice is addressed to residents, visitors and tourists alike.[[bg24]][[bg23]]",
+    "The ministry’s releases write the climb as “pendakian Gunung Semeru (Ranu Kumbolo)”: the hike to the lake of Ranu Kumbolo in Bromo Tengger Semeru National Park, 4 miles (6.4 km) north of the summit. On November 19, 2025, 187 people were at the lake when the flows went down the other side of the mountain. They stayed the night because of rain and darkness and walked out to the Ranupani post the next day, all of them safe.[[kehut25n]]",
+    "Three ministry statements cover the last two years. On March 18, 2025 the climb was closed until further notice. On November 19, 2025 the park closed it again, until the area was declared safe. And a ministry circular closed it from September 1, 2026, with no end date, because of the risk of forest fires at the height of the dry season; online booking stopped with it.[[kehut25]][[kehut25n]][[kehut26]] That circular is the newest statement on the climb this page could read.",
+    "Outside the park the agency’s zones apply. At level III that means nobody within 3 miles (5 km) of the crater, within 8 miles (13 km) of the summit along the Besuk Kobokan, or within 1,640 ft (500 m) of that river’s banks farther down.[[bg24]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Semeru erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] Three are rated VEI {max_vei}, and they are the last three: the eruptions that began in April 2014, on {prev_start}, and on {cur_since}. Two more are rated VEI 3, in 1911 and from {long1_span}; {n_vei2} are rated VEI 2 and one, a single day in October 2013, VEI 1.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "One eruption fills about half of that time: the list carries it from {long1_span}, {long1_years} years, and a Smithsonian report calls Semeru’s eruptions nearly continuous since 1967.[[gvp]] The second-longest ran from {long2_span}. The eruption before the present one lasted from {prev_start} to {prev_end}.[[gvp]]",
+    "The eruption of September 1941 did not come from the summit. It broke out on the east-southeast flank, at 4,600 to 5,800 ft (1,400 to 1,775 m), and NOAA’s note has it as a fissure eruption with lava flows.[[gvp]][[noaa]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Semeru, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; Indonesia’s energy ministry gives 12,060 ft (3,676 m).[[gvp]][[esdm22]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}, and the highest volcano on Java. Its other name, Mahameru, means Great Mountain, by the Smithsonian’s summary.[[gvp]]",
+    "The Smithsonian describes a steep-sided cone built south of two overlapping calderas, Ajek-ajek and Jambangan. A line of lake-filled explosion craters runs north to south through the summit, cinder cones and lava domes stand on the east and northeast sides, and the craters at the top have shifted from the northwest to the southeast.[[gvp]]",
+    "The active crater, Jonggring Seloko, sits on the southeast side of the summit and opens toward the heads of the Besuk Kembar, Besuk Bang and Besuk Kobokan rivers. The flows of December 2020, December 2021, December 2022 and November 2025 all went down the Besuk Kobokan.[[bg24]][[bg25]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Semeru’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Semeru has **{n_all} confirmed eruptions**, the first in 1818: {n_written} known from written reports and one, from 2017 to 2018, known from satellite heat readings.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "December 4, 2021 in two numbers",
+ "callouts": [
+  {
+   "number": "51",
+   "unit": "dead",
+   "text": "The toll on December 21, 2021, by Indonesia’s disaster agency. NOAA’s table counts 45, the figure of December 11.",
+   "source": "Sources: BNPB; NOAA.[[bnpb21]][[noaa]]"
+  },
+  {
+   "number": "8",
+   "unit": "miles",
+   "text": "From the summit to the Gladak Perak bridge, destroyed that day (13 km).",
+   "source": "Source: Smithsonian, Bulletin report on Semeru.[[gvp]]"
+  }
+ ],
+ "faq_h": "Semeru questions and answers",
+ "faq": [
+  [
+   "Is Mount Semeru erupting now?",
+   "By the Smithsonian’s list, yes: since {cur_since}, with {cur_last} as its last date. The newest official statement of the alert level this page could read, of January 6, 2026, has Semeru at level III."
+  ],
+  [
+   "What is Semeru’s alert level?",
+   "“Siaga”, level III of four, since 9 a.m. on November 29, 2025, and still so in the energy ministry’s release of January 6, 2026, the newest this page could read."
+  ],
+  [
+   "Can you climb Mount Semeru?",
+   "Not to the summit: it lies inside the 3 miles (5 km) around the crater that are closed at level III. The hike to Ranu Kumbolo was closed from September 1, 2026 by a ministry circular, the newest statement read."
+  ],
+  [
+   "Where is Mount Semeru?",
+   "In East Java, Indonesia, on the border of Lumajang and Malang regencies. It is the highest volcano on the island of Java."
+  ],
+  [
+   "What happened at Semeru in December 2021?",
+   "On December 4, 2021 a collapse at the summit sent pyroclastic flows and lahars down the Besuk Kobokan River. Indonesia’s disaster agency counted 51 dead and 10,395 people in shelters."
+  ],
+  [
+   "How many people has Semeru killed?",
+   "The death counts in NOAA’s database add up to {noaa_deaths} since {noaa_first}. The largest single figure is {worst_deaths}, for a lahar set off by rain on {worst_date}; it includes 120 missing."
+  ],
+  [
+   "How tall is Mount Semeru?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian’s record; Indonesia’s energy ministry gives 12,060 ft (3,676 m). It is the highest volcano on Java."
+  ],
+  [
+   "How often does Semeru erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}. From {counted_month_year} on, the volcano was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Semeru record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=263300"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "esdm26",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Pantau Lebih dari 20 Gunung Api, Tim Posko ESDM Sukses Mitigasi Bencana Geologi (January 6, 2026; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pantau-lebih-dari-20-gunung-api-tim-posko-esdm-sukses-mitigasi-bencana-geologi"
+  },
+  {
+   "id": "esdm25b",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Aktivitas Menurun, Badan Geologi Turunkan Status G. Semeru Menjadi “Siaga” (November 29, 2025; in Indonesian)",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/aktivitas-menurun-badan-geologi-turunkan-status-g-semeru-menjadi-siaga"
+  },
+  {
+   "id": "bg25",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Perkembangan Aktivitas Gunungapi Semeru Level IV (Awas) Tanggal 24 November 2025 (special report No. 151/GL.03/BGL/2025; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/perkembangan-aktivitas-gunungapi-semeru-level-iv-awas-tanggal-24-november-2025"
+  },
+  {
+   "id": "esdm25a",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "PVMBG Tingkatkan Aktivitas Gunung Api Semeru Ke Level IV (AWAS) (November 19, 2025; in Indonesian)",
+   "url": "https://esdm.go.id/id/media-center/arsip-berita/pvmbg-tingkatkan-aktivitas-gunung-api-semeru-ke-level-iv-awas"
+  },
+  {
+   "id": "bnpb25",
+   "publisher": "Badan Nasional Penanggulangan Bencana (BNPB, Indonesia’s disaster agency)",
+   "title": "BNPB Pantau Dampak Kenaikan Status Aktivitas Vulkanik Gunung Semeru (November 19, 2025; in Indonesian)",
+   "url": "https://www.bnpb.go.id/berita/bnpb-pantau-dampak-kenaikan-status-aktivitas-vulkanik-gunung-semeru"
+  },
+  {
+   "id": "bg24b",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Awan Panas G. Semeru, Jawa Timur (press release No. 7/KM.05/BGL/2024, March 29, 2024; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/awan-panas-g-semeru-jawa-timur"
+  },
+  {
+   "id": "bg24",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Pemantauan Aktivitas Gunung Semeru oleh Tim Kerja Gunungapi PVMBG (February 16, 2024; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/pemantauan-aktivitas-gunung-semeru-oleh-tim-kerja-gunungapi-pvmbg"
+  },
+  {
+   "id": "bg23",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Press Release Aktivitas Vulkanik Gunung Api Semeru (September 23, 2023; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/press-release-aktivitas-vulkanik-gunung-api-semeru"
+  },
+  {
+   "id": "esdm22b",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "PVMBG Turunkan Status Gunung Semeru ke Level SIAGA (press release 516.Pers/04/SJI/2022, December 9, 2022; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pvmbg-turunkan-status-gunung-semeru-ke-level-siaga"
+  },
+  {
+   "id": "esdm22",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Tingkat Aktivitas Gunungapi Semeru Dinaikkan dari Level III (Siaga) ke Level IV (Awas) (press release 507.Pers/04/SJI/2022, December 4, 2022; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/tingkat-aktivitas-gunungapi-semeru-dinaikkan-dari-level-iii-siaga-ke-level-iv-awas"
+  },
+  {
+   "id": "esdm22c",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Badan Geologi Terbitkan Pemutakhiran Peta Kawasan Rawan Bencana Gunung Api Semeru (press release 22.Pers/04/SJI/2022, January 14, 2022; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/badan-geologi-terbitkan-pemutakhiran-peta-kawasan-rawan-bencana-gunung-api-semeru"
+  },
+  {
+   "id": "bnpb21",
+   "publisher": "Badan Nasional Penanggulangan Bencana (BNPB, Indonesia’s disaster agency)",
+   "title": "Korban Meninggal Paska Erupsi Semeru Bertambah Menjadi 51 Jiwa (December 22, 2021; in Indonesian)",
+   "url": "https://www.bnpb.go.id/berita/korban-meninggal-paska-erupsi-semeru-bertambah-menjadi-51-jiwa"
+  },
+  {
+   "id": "esdm21b",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Status Gunung Semeru Naik Menjadi Level III (SIAGA), Jarak Rawan Bencana Diperluas (press release 463.Pers/04/SJI/2021, December 17, 2021; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/status-gunung-semeru-naik-menjadi-level-iii-siaga-jarak-rawan-bencana-diperluas/"
+  },
+  {
+   "id": "esdm21a",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Kepala PVMBG: Waspadai Awan Panas, Erupsi Sekunder dan Lahar (press release 451.Pers/04/SJI/2021, December 11, 2021; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/kepala-pvmbg-waspadai-awan-panas-erupsi-sekunder-dan-lahar"
+  },
+  {
+   "id": "kehut26",
+   "publisher": "Kementerian Kehutanan (Ministry of Forestry), Indonesia",
+   "title": "Antisipasi Puncak Kemarau, Kemenhut Atur Status Pendakian Gunung di Kawasan Konservasi Berbasis Manajemen Risiko (press release SP. 472/HKLN/08/2026, August 31, 2026; in Indonesian)",
+   "url": "https://www.kehutanan.go.id/pers/antisipasi-puncak-kemarau-kemenhut-atur-status-pendakian-gunung-di-kawasan-konservasi-berbasis-manajemen-risiko"
+  },
+  {
+   "id": "kehut25n",
+   "publisher": "Kementerian Kehutanan (Ministry of Forestry), Indonesia",
+   "title": "Situasi Terkini Erupsi Gunung Semeru dan Evakuasi Pendaki di Ranu Kumbolo (press release SP.328/HUMAS/PP/HMS.3/11/2025, November 20, 2025; in Indonesian)",
+   "url": "https://www.kehutanan.go.id/pers/situasi-terkini-erupsi-gunung-semeru-dan-evakuasi-pendaki-di-ranu-kumbolo"
+  },
+  {
+   "id": "kehut25",
+   "publisher": "Kementerian Kehutanan (Ministry of Forestry), Indonesia",
+   "title": "Menteri Kehutanan Beri Arahan Tentang Kesiapsiagaan dan Persiapan Libur Lebaran Tahun 2025/1446 H (release of March 18, 2025; in Indonesian)",
+   "url": "https://bpkh21.planologi.kehutanan.go.id/news/menteri-kehutanan-beri-arahan-tentang-kesiapsiagaan-dan-persiapan-libur-lebaran-tahun-20251446-h"
+  },
+  {
+   "id": "bpbd",
+   "publisher": "BPBD Daerah Istimewa Yogyakarta (the disaster agency of Yogyakarta’s special region)",
+   "title": "Mengenal Tingkatan Status Gunung Api (March 17, 2023; in Indonesian)",
+   "url": "https://bpbd.jogjaprov.go.id/berita/mengenal-tingkatan-status-gunung-api"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**{noaa_deaths} deaths:** the sum of the death counts in NOAA’s {noaa_fatal_count} entries that have one, with 45 for December 4, 2021, as in NOAA’s table.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet and miles are converted from the metric figures in the sources and rounded. Times of day are local (Western Indonesia Time), as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "February 24, 2019",
+  "cur_last": "November 11, 2026",
+  "prev_start": "June 6, 2017",
+  "prev_end": "October 31, 2018",
+  "n_all": "64",
+  "n_since": "26",
+  "since_year": "1900",
+  "n_written": "63",
+  "n_other": "1",
+  "n_unconfirmed": "2",
+  "n_vei1": "1",
+  "n_vei2": "58",
+  "n_vei3": "2",
+  "n_vei4": "3",
+  "max_vei": "4",
+  "largest_year": "2019",
+  "oldest": "1818 CE",
+  "long1_span": "1967 to 2009",
+  "long1_years": "41",
+  "long2_span": "1950 to 1964",
+  "counted_from": "September 21, 1941",
+  "counted_month_year": "September 1941",
+  "span_years": "85",
+  "share": "84",
+  "n_pauses_word": "11",
+  "longest_gap_from_year": "1942",
+  "longest_gap_to_year": "1945",
+  "noaa_n": "25",
+  "noaa_first": "1860",
+  "noaa_last": "2022",
+  "noaa_deaths": "1,027",
+  "noaa_fatal_count": "19",
+  "worst_date": "May 14, 1981",
+  "worst_deaths": "372",
+  "last_death_date": "December 4, 2021",
+  "summit_m": "3,657",
+  "summit_ft": "11,998",
+  "ground_m": "700",
+  "rise_m": "2,950",
+  "coords": "8.108°S, 112.922°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "101"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
