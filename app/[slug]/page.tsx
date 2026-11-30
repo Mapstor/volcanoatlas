@@ -13,6 +13,7 @@ import { countryHref, resolveInternalPath, volcanoHref } from '@/lib/routes';
 import { GVP_HOME, pageMeta } from '@/lib/site';
 import { buildCountryData, type CountryData } from '@/lib/countryRecord';
 import CountryRecordPage, { countryMeta } from './CountryRecordPage';
+import RankingRecordPage, { RANKING_SLUGS, rankingMeta, type RankingSlug } from './RankingRecordPage';
 
 /** The rebuilt country page's data: the country's name as the page prints it, and the name the Smithsonian files it under. */
 const DATA_NAME: Record<string, string> = { 'Türkiye': 'Turkiye' };
@@ -45,6 +46,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     }
   }
 
+  if ((RANKING_SLUGS as readonly string[]).includes(slug)) {
+    const meta = rankingMeta(slug as RankingSlug);
+    return pageMeta({ title: meta.title, description: meta.description, path: `/${slug}`, type: 'article' });
+  }
+
   const page = await getSpecialPage(slug);
   if (!page) {
     return { title: 'Page not found', robots: { index: false, follow: true } };
@@ -74,6 +80,10 @@ export default async function SpecialPage({ params }: { params: Promise<{ slug: 
       notFound();
     }
     return <CountryRecordPage data={countryRecord(country.title)} slug={slug} />;
+  }
+
+  if ((RANKING_SLUGS as readonly string[]).includes(slug)) {
+    return <RankingRecordPage slug={slug as RankingSlug} />;
   }
 
   const page = await getSpecialPage(slug);

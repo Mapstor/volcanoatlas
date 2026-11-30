@@ -26,6 +26,8 @@ export interface CountryVolcano {
   name: string;
   /** The Smithsonian's country field, when it names more than this country. */
   shared: string | null;
+  /** The Smithsonian's country field as it stands. */
+  country: string;
   type: string | null;
   elevation: number | null;
   lat: number;
@@ -79,31 +81,47 @@ export function countriesOf(field: string): string[] {
 
 const startKey = (e: Eruption) => e.sy * 10000 + (e.sm || 0) * 100 + (e.sd || 0);
 
+/** The Smithsonian files some names inverted ("Fournaise, Piton de la"); a page prints them the right way round. */
+export function displayName(name: string): string {
+  const m = name.match(/^(.+?), (.+)$/);
+  return m ? `${m[2]} ${m[1]}` : name;
+}
+
+function makeRow(vn: number, v: RawVolcano, continuing: Set<number>, country: string | null): CountryVolcano {
+  const confirmed = getEruptions(vn).filter((e) => e.confirmed);
+  const sorted = [...confirmed].sort((a, b) => startKey(a) - startKey(b));
+  const veis = confirmed.map((e) => e.vei).filter((x): x is number => x !== null);
+  return {
+    vn,
+    name: displayName(v.name),
+    shared: country === null || v.country === country ? null : v.country,
+    country: v.country,
+    type: v.type ? v.type.replace(/\((es|s)\)/g, '') : null,
+    elevation: v.elevation,
+    lat: v.lat,
+    lon: v.lon,
+    href: volcanoHrefByNumber(vn),
+    last: sorted.length ? sorted[sorted.length - 1] : null,
+    continuing: continuing.has(vn),
+    recent: sorted.filter((e) => e.sy >= FROM_YEAR),
+    confirmed: confirmed.length,
+    maxVei: veis.length ? Math.max(...veis) : null,
+    noaa: getNoaaEvents(vn),
+  };
+}
+
+/** Every volcano on the Smithsonian's list as a row, for the world rankings. */
+export function buildAllRows(): CountryVolcano[] {
+  const continuing = new Set(getContinuing().map((c) => c.volcanoNumber));
+  return Object.entries(volcanoes()).map(([vn, v]) => makeRow(Number(vn), v, continuing, null));
+}
+
 export function buildCountryData(name: string): CountryData {
   const continuing = new Set(getContinuing().map((c) => c.volcanoNumber));
   const list: CountryVolcano[] = [];
   for (const [vnText, v] of Object.entries(volcanoes())) {
     if (!countriesOf(v.country).includes(name)) continue;
-    const vn = Number(vnText);
-    const confirmed = getEruptions(vn).filter((e) => e.confirmed);
-    const sorted = [...confirmed].sort((a, b) => startKey(a) - startKey(b));
-    const veis = confirmed.map((e) => e.vei).filter((x): x is number => x !== null);
-    list.push({
-      vn,
-      name: v.name,
-      shared: v.country === name ? null : v.country,
-      type: v.type ? v.type.replace(/\((es|s)\)/g, '') : null,
-      elevation: v.elevation,
-      lat: v.lat,
-      lon: v.lon,
-      href: volcanoHrefByNumber(vn),
-      last: sorted.length ? sorted[sorted.length - 1] : null,
-      continuing: continuing.has(vn),
-      recent: sorted.filter((e) => e.sy >= FROM_YEAR),
-      confirmed: confirmed.length,
-      maxVei: veis.length ? Math.max(...veis) : null,
-      noaa: getNoaaEvents(vn),
-    });
+    list.push(makeRow(Number(vnText), v, continuing, name));
   }
   if (list.length === 0) throw new Error(`country page: the Smithsonian lists no volcano under "${name}"`);
   list.sort((a, b) => a.name.localeCompare(b.name));
