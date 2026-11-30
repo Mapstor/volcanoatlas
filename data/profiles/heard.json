@@ -1,0 +1,243 @@
+{
+ "slug": "heard",
+ "volcano_number": 234010,
+ "name": "Heard",
+ "country": "Australia",
+ "title": "Heard Island Volcano (Big Ben): Erupting Since 2012",
+ "description": "Big Ben on Heard Island, Australia’s active volcano, has been erupting since about September 2012 by the Smithsonian’s list. Lava on ice, seen from space.",
+ "h1": "Heard Island volcano: Big Ben",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "watched almost only by satellite",
+  "note_weekly": "still going in the {period} report"
+ },
+ "lede": "Big Ben is the glacier-covered volcano that makes up most of Heard Island, in the Southern Ocean about 2,550 miles (4,100 km) southwest of Perth. Its summit, Mawson Peak, is the highest point on Australian territory outside Antarctica, and lava from it has been running out over snow and ice on and off since 2012, seen almost only from space. Below: the eruption now, what the lava flows have done, where the island is, the eruptions before 2012, whether anyone can go there, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Yes, by the Smithsonian’s list: Big Ben has been erupting since {cur_since}**, and the list still had the eruption going on {cur_last}.[[gvp]][[gvpcur]] Almost everything known about it comes from satellites: heat at the summit and lava flows down the flanks, in a place where people rarely see the volcano.[[gvp]] The summit, Mawson Peak, is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1985.04,
+    "label": "1985"
+   },
+   {
+    "year": 1910.2,
+    "label": "1910"
+   },
+   {
+    "year": 1950.07,
+    "label": "1950"
+   },
+   {
+    "year": 2012.68,
+    "label": "2012"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1910, the first eruption on the list; 1950, the first of three in the early 1950s; 1985, when a lava flow ran most of the way to the coast; and 2012, the start of the eruption still going.[[gvp]] Eruptions on this remote island can go unseen, so the list may miss some.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "most of it under ice",
+  "crater": "Mawson Peak",
+  "crater_share": 0.06,
+  "caption": "Big Ben as a simple outline rising from the sea. Only the summit height is to scale; the outline is schematic.[[gvp]] Heard Island is about 25 miles (40 km) long and 12 miles (20 km) wide, and Mawson Peak sits inside a caldera 3 to 4 miles (5 to 6 km) wide that is open to the southwest.[[aad]][[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 4,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Heard Island’s volcano erupting now?",
+   "paras": [
+    "Yes, by the Smithsonian’s list. It starts the present eruption {cur_since}, give or take four days, after a pause of about four and a half years, and the list still had it going on {cur_last}.[[gvp]][[gvpcur]] The eruption is rated VEI {last_vei}: lava and heat rather than ash clouds.[[gvp]]",
+    "Nobody stays on Heard Island to watch it. The Smithsonian’s reports call visual sightings very rare and rest on satellites: heat alerts from MODIS (the MODVOLC and MIROVA systems) and pictures from Sentinel-2 and Landsat.[[gvp]] Heard has no alert level of the kind volcano observatories set elsewhere, and none of the Australian government pages read for this page gives one."
+   ]
+  },
+  {
+   "id": "flows",
+   "h": "What has the eruption since 2012 done?",
+   "paras": [
+    "Heat alerts came back in September 2012 after four quiet years and appeared regularly from September 21, 2012 to October 6, 2013.[[gvp]] By December 15, 2012 a lava flow about 1,400 ft (420 m) long lay southwest of the summit; it reached about 2,560 ft (780 m) by January 5, 2013 and stopped. By April 7, 2013 the summit crater had filled and lava spilled down the southwest flank.[[gvp]]",
+    "On January 30 and 31, 2016 scientists on the Australian research ship Investigator saw a plume from Mawson Peak and lava flowing down the northwest side, one of the rare times people have watched the eruption.[[gvp]] Landsat images of February 4, 2017 showed fresh lava and debris flows from the summit, the longest about 4,300 ft (1,300 m), and two vents about 820 ft (250 m) apart.[[gvp]]",
+    "Since then flows have gone northeast, southeast, south and southwest at different times. From February 2022 to January 2023 Sentinel-2 caught lava moving west and southwest from a second vent on the northwest flank on 39 dates, the last on January 23, 2023.[[gvp]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Heard Island?",
+   "map": true,
+   "paras": [
+    "In the Southern Ocean at about 53°S, 73°30′E: around 2,550 miles (4,100 km) southwest of Perth, 1,060 miles (1,700 km) north of Antarctica and 280 miles (450 km) southeast of France’s Kerguelen Islands, the nearest land.[[aad]] The Smithsonian’s record places the summit at {coords}.[[gvp]]",
+    "The island is an external territory of Australia, about 25 by 12 miles (40 by 20 km) and around 142 square miles (368 km²), a size the Australian Antarctic Division calls changeable.[[aad]] Big Ben makes up most of it; a smaller volcano, Mt. Dixon, sits at the northwest tip across a narrow neck of land.[[gvp]] Big Ben is one of {n_country} volcanoes in [Australia](/volcanoes-in-australia) on the Smithsonian’s Holocene list.[[gvp]]",
+    "The McDonald Islands nearby are volcanic too: their main island doubled in size and grew taller sometime in the 1990s, losing all its plants.[[aad]]"
+   ]
+  },
+  {
+   "id": "before",
+   "h": "What were Big Ben’s eruptions before 2012 like?",
+   "paras": [
+    "The longest-reaching lava on record came from the eruption of 1985 to 1987: a flow on the southwest flank ran about 5 to 6 miles (8 to 9 km) from the crater rim, to within 1.2 to 1.9 miles (2 to 3 km) of the coast. In December 1986 and January 1987 visitors found a lava lake in a crater 130 to 160 ft (40 to 50 m) wide and 160 to 230 ft (50 to 70 m) deep.[[gvp]][[aam]]",
+    "In the summer of 2000 to 2001 an Australian expedition was on the island. A helicopter crew found a second vent about 820 ft (250 m) below Mawson Peak on November 9, 2000, and on the night of February 2, 2001 people at Atlas Cove watched at least two glows of red lava until about 1 a.m.[[aam]] The next day a black flow about 330 ft (100 m) wide and 4,900 ft (1,500 m) long was seen from about 9 miles (15 km) away.[[aam]]",
+    "From 2006 to 2008 satellites picked up flows about 3,000 ft (900 m) long to the southwest and 2,300 ft (700 m) to the northeast; then came the four-year pause before 2012.[[gvp]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you visit Heard Island?",
+   "paras": [
+    "Hardly anyone does. Heard and McDonald Islands have been on the World Heritage List since 1997, and the Australian Antarctic Division manages them as a strict nature reserve with strict controls on visits and quarantine.[[dcceew]] Nobody has stayed long ashore since a winter research program in 1992.[[dcceew]]",
+    "The surrounding marine reserve covers about 147,000 square miles (380,000 km²) since its expansion took effect on January 24, 2025.[[aad]] Glaciers cover much of the island but are retreating: around 80 percent of it in the 1940s, around 64 percent in 2014.[[aad]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Big Ben erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, the first in 1910, all known from reports of what people or satellites saw.[[gvp]] None is rated above VEI {max_vei}: seven are VEI 2 and four are VEI 0.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years Big Ben was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]] Observations here are few, and the Smithsonian notes that more eruptions may have happened than it lists.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Big Ben, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists Mawson Peak at **{summit_ft} ft ({summit_m} m)**, the height the Australian Antarctic Division gives too.[[gvp]][[aam]] That makes it the tallest mountain in Australian territory outside Antarctica.[[aad]] The island rises straight from the sea, and this page has no sourced figure for the volcano below the water, so the drawing starts at sea level.",
+    "Big Ben is a large, glacier-covered [stratovolcano](/types-of-volcanoes) of {rock}. The ice hides most of its structure. Small cinder cones stand mostly along the north coast, and several eruptions under the ice have been reported.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Big Ben’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Heard has **{n_all} confirmed eruptions**, all from Mawson Peak, the first in 1910.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Big Ben in two numbers",
+ "callouts": [
+  {
+   "number": "4,100",
+   "unit": "km",
+   "text": "From Perth to Heard Island (about 2,550 miles).",
+   "source": "Source: Australian Antarctic Division.[[aad]]"
+  },
+  {
+   "number": "39",
+   "unit": "dates",
+   "text": "Days from February 2022 to January 2023 when Sentinel-2 caught lava moving on the volcano.",
+   "source": "Source: Smithsonian, Bulletin report on Heard.[[gvp]]"
+  }
+ ],
+ "faq_h": "Heard Island volcano questions and answers",
+ "faq": [
+  [
+   "Is the Heard Island volcano erupting?",
+   "Yes, by the Smithsonian’s list: Big Ben has been erupting since {cur_since}, with lava flows and summit heat seen mostly by satellite."
+  ],
+  [
+   "What is the name of the volcano on Heard Island?",
+   "Big Ben. Its summit is Mawson Peak; a smaller volcano, Mt. Dixon, stands at the island’s northwest tip."
+  ],
+  [
+   "Is Big Ben Australia’s highest mountain?",
+   "Mawson Peak, {summit_ft} ft ({summit_m} m), is the tallest mountain in Australian territory outside Antarctica, by the Australian Antarctic Division."
+  ],
+  [
+   "Where is Heard Island?",
+   "In the Southern Ocean, about 2,550 miles (4,100 km) southwest of Perth and 1,060 miles (1,700 km) north of Antarctica."
+  ],
+  [
+   "Can you visit Heard Island?",
+   "Very rarely: it is a strict nature reserve with strict controls on visits, and nobody has stayed long ashore since 1992."
+  ],
+  [
+   "How often does Big Ben erupt?",
+   "The Smithsonian’s list has {n_all} confirmed eruptions since 1910; from {counted_month_year} on, the volcano was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Heard record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=234010"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "aad",
+   "publisher": "Australian Antarctic Division, Australian Government",
+   "title": "Heard Island: Features and values (updated August 12, 2026)",
+   "url": "https://www.antarctica.gov.au/antarctic-operations/stations/other-locations/heard-island/location-geography/"
+  },
+  {
+   "id": "aam",
+   "publisher": "Australian Antarctic Division, Australian Government",
+   "title": "Big Ben: the fire beneath the ice (Australian Antarctic Magazine, issue 2, spring 2001)",
+   "url": "https://www.antarctica.gov.au/magazine/issue-2-spring-2001/science/big-ben-the-fire-beneath-the-ice/"
+  },
+  {
+   "id": "dcceew",
+   "publisher": "Department of Climate Change, Energy, the Environment and Water, Australian Government",
+   "title": "Heard and McDonald Islands (World Heritage)",
+   "url": "https://www.dcceew.gov.au/parks-heritage/heritage/places/world/heard-mcdonald"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** from the start of the present eruption on the Smithsonian’s list, {cur_since}, to today. The list gives the start to within four days.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "Feet, miles and square miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "cur_since": "about September 5, 2012",
+  "n_all": "11",
+  "n_since": "11",
+  "since_year": "1900",
+  "max_vei": "2",
+  "n_vei2": "7",
+  "n_vei0": "4",
+  "n_unconfirmed": "2",
+  "noaa_n": "0",
+  "last_vei": "0",
+  "counted_from": "March 7, 2000",
+  "counted_month_year": "March 2000",
+  "span_years": "27",
+  "share": "68",
+  "n_pauses_word": "three",
+  "longest_gap_from_year": "2008",
+  "longest_gap_to_year": "2012",
+  "summit_m": "2,745",
+  "summit_ft": "9,006",
+  "coords": "53.106°S, 73.513°E",
+  "rock": "trachybasalt to tephrite basanite",
+  "type": "Stratovolcano",
+  "n_country": "4"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
