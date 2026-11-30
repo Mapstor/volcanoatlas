@@ -1,0 +1,210 @@
+{
+ "slug": "jan-mayen",
+ "volcano_number": 376010,
+ "name": "Jan Mayen",
+ "country": "Norway",
+ "title": "Jan Mayen (Beerenberg): Last Eruption and Eruption Record",
+ "description": "Beerenberg on Jan Mayen, the northernmost active volcano above sea level, last erupted in 1985. In 1970 its lava built 1.5 sq mi of new land. The record.",
+ "h1": "Jan Mayen (Beerenberg)",
+ "facts": {
+  "count_from": 1700
+ },
+ "big": {
+  "line": "Last eruption ended {last_end_short}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "lava built new land in 1970",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list,** which has no eruption of Jan Mayen after the one that ended {last_end}.[[gvp]] No alert level for the volcano could be found on {read_date}. The newest event read: on March 10, 2025 a magnitude 6.5 earthquake on the transform fault beside the island set off a rock avalanche onto one of Beerenberg’s glaciers, by a study GEOMAR published in September 2026.[[geomar]]",
+ "lede": "Jan Mayen is a remote Norwegian island in the far North Atlantic, and its northern half is Beerenberg, a glacier-covered volcano that Norway’s Polar Institute calls the northernmost active volcano above sea level. Nobody lives there but the crew of a weather station. Its largest known eruption, in 1970, built new land into the sea; its latest, in 1985, lasted three days. Below: whether it is erupting, the 1970 eruption, the 2025 earthquake, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Jan Mayen is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}, on Beerenberg’s northeast flank.[[gvp]] Its largest known eruption, in 1970, built more than 1.5 square miles (4 km²) of new land into the sea.[[npolar]] The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; the Polar Institute gives 7,470 ft (2,277 m).[[gvp]][[npolar]]",
+ "timeline": {
+  "from": 1700,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1732.4,
+    "label": "1732"
+   },
+   {
+    "year": 1818.3,
+    "label": "1818"
+   },
+   {
+    "year": 1970.7,
+    "label": "1970"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": 0.6,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1732, the only one rated VEI 4; 1818; and 1970, the largest known, followed by small eruptions in 1973 and 1985.[[gvp]][[npolar]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "more than 20 glaciers",
+  "crater": "1-km summit crater",
+  "crater_share": 0.12,
+  "caption": "Beerenberg as a simple outline rising from the sea. Only the summit height is to scale; the outline is schematic.[[gvp]] The real volcano has a summit crater about 0.6 mile (1 km) wide and more than twenty glaciers, some reaching the sea.[[gvp]][[npolar]]"
+ },
+ "map_zoom": 8,
+ "table": {
+  "rows": 5,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Beerenberg erupting now?",
+   "paras": [
+    "No, by the Smithsonian’s list. Its last eruption there ran from {last_span}; the one before it was in January 1973.[[gvp]] That makes {quiet_span} without an eruption on the list.",
+    "No alert level for Jan Mayen could be found for this page. The island lies on an active fault zone, and earthquakes there are not unusual; the largest recent one, of magnitude 6.5 on March 10, 2025, set off a rock avalanche within minutes that spread volcanic rock and frozen debris across the Kjerulf Glacier, almost to the shore.[[geomar]][[npolar]] The study of it, by GEOMAR in Kiel with Norwegian institutes, does not describe any eruption.[[geomar]]"
+   ]
+  },
+  {
+   "id": "y1970",
+   "h": "What happened in the eruption of 1970?",
+   "aside": "callouts",
+   "paras": [
+    "It was the largest eruption known on Jan Mayen. In September and October 1970 lava poured from several craters along a fissure zone about 3 miles (5 km) long near the island’s northeast tip, and a plume up to about 36,000 ft (11 km) high was seen from a passing airliner.[[npolar]]",
+    "The lava flowed for more than four weeks, about 0.12 cubic mile (0.5 km³) of it. It built more than 1.5 square miles (4 km²) of new land, reaching up to about 1,000 ft (300 m) out over the old seabed, and the sea wore more than half of that away within a few years.[[npolar]]",
+    "Smaller eruptions followed on the northeast flank in January 1973 and from January 6 to 9, 1985, the last on the list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "y1732",
+   "h": "Has Beerenberg had bigger eruptions?",
+   "paras": [
+    "The only eruption the Smithsonian rates VEI 4 is that of May 17 to 18, 1732, at Eggøya on the southwest flank; the one of April 1818 is rated VEI 3 with a question mark, and 1970 VEI 3.[[gvp]] Reports of eruptions date back to the 18th century; the oldest on the list, about 1350, is dated by matching ash layers.[[gvp]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Jan Mayen?",
+   "map": true,
+   "paras": [
+    "In the Norwegian Sea, about 400 miles (650 km) northeast of Iceland, at {coords} by the Smithsonian’s record.[[gvp]] It is part of Norway; Norway’s Meteorological Institute took over the island in the 1920s, and it was made part of the kingdom by law on February 27, 1930.[[npolar]]",
+    "The island is about 25 miles (40 km) long and ringed by high cliffs. It is two volcanic areas joined by a narrow isthmus: Beerenberg at the northeast end, and in the southwest the cinder cones, ash rings and lava domes of Sør-Jan.[[gvp]] North of it the sea floor drops to more than 6,500 ft (2,000 m) into the Jan Mayen fracture zone, a transform fault that offsets the mid-ocean ridge by about 120 miles (200 km).[[npolar]]",
+    "The island and its volcanic system are protected as the Jan Mayen Nature Reserve, declared in 2010.[[npolar]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Beerenberg erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, and one uncertain.[[gvp]] Norway’s Polar Institute puts the average at one eruption every 100 to 130 years.[[npolar]]",
+    "One eruption is rated VEI 4 (1732), two VEI 3 (1818 and 1970), one VEI 1 (1973) and one VEI 0 (1985); two have no rating.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Beerenberg, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; Norway’s Polar Institute gives 7,470 ft (2,277 m).[[gvp]][[npolar]] It is a [stratovolcano](/types-of-volcanoes) built mostly of {rock} lava flows with a little ash, with a summit crater about 0.6 mile (1 km) wide and many cinder cones along fissures on its flanks.[[gvp]] Its more than twenty glaciers cover about 30 percent of the island.[[npolar]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Jan Mayen’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Jan Mayen has **{n_all} confirmed eruptions**, from about {oldest} to 1985.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 1970 eruption in two numbers",
+ "callouts": [
+  {
+   "number": "4",
+   "unit": "km²",
+   "text": "New land the lava built into the sea (more than 1.5 sq mi); over half was gone within a few years.",
+   "source": "Source: Norwegian Polar Institute.[[npolar]]"
+  },
+  {
+   "number": "11",
+   "unit": "km",
+   "text": "Height of the plume seen from a passing airliner (about 36,000 ft).",
+   "source": "Source: Norwegian Polar Institute.[[npolar]]"
+  }
+ ],
+ "faq_h": "Jan Mayen questions and answers",
+ "faq": [
+  [
+   "Is Beerenberg erupting?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}."
+  ],
+  [
+   "When did Beerenberg last erupt?",
+   "From {last_span}, on the northeast flank, by the Smithsonian’s list."
+  ],
+  [
+   "Is Beerenberg the northernmost volcano?",
+   "Norway’s Polar Institute calls it the northernmost active volcano above sea level in the world."
+  ],
+  [
+   "How tall is Beerenberg?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian’s record; Norway’s Polar Institute gives 7,470 ft (2,277 m)."
+  ],
+  [
+   "Does anyone live on Jan Mayen?",
+   "No one lives there but the crew of a weather station, by GEOMAR’s account."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Jan Mayen record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=376010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "npolar",
+   "publisher": "Norwegian Polar Institute",
+   "title": "Jan Mayen",
+   "url": "https://npolar.no/en/themes/jan-mayen/"
+  },
+  {
+   "id": "geomar",
+   "publisher": "GEOMAR Helmholtz Centre for Ocean Research Kiel",
+   "title": "Press release on the 2025 Jan Mayen earthquake and rock avalanche (September 7, 2026; study in PNAS 123(38), e2617210123)",
+   "url": "https://www.geomar.de/n10411"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "Feet, miles and square miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "January 9, 1985",
+  "last_end_short": "Jan 9, 1985",
+  "last_span": "January 6 to January 9, 1985",
+  "n_all": "7",
+  "n_since": "6",
+  "since_year": "1700",
+  "oldest": "1350 CE",
+  "n_unconfirmed": "1",
+  "n_vei4": "1",
+  "n_vei3": "2",
+  "n_vei1": "1",
+  "n_vei0": "1",
+  "n_vei_none": "2",
+  "max_vei": "4",
+  "noaa_n": "0",
+  "summit_m": "2,197",
+  "summit_ft": "7,208",
+  "coords": "71.082°N, 8.155°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
