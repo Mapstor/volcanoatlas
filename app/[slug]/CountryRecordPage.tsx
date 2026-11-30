@@ -243,7 +243,7 @@ export default function CountryRecordPage({ data, slug }: { data: CountryData; s
               <h2 id="va-where-h">Where are the volcanoes in {where}?</h2>
               <p>
                 Every volcano on the Smithsonian’s list for {where}, at the position it gives.
-                <span dangerouslySetInnerHTML={{ __html: R1 }} /> Red: erupting now by the list; pink: an eruption since 2000; white: none since 2000. Tap a
+                <span dangerouslySetInnerHTML={{ __html: R1 }} /> Red: erupting now by the list; pink: active at some time since 2000; white: not active since 2000. Tap a
                 volcano for its height and last eruption.
               </p>
             </section>
