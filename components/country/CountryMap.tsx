@@ -25,9 +25,11 @@ export interface CountryMapProps {
  */
 export default function CountryMap({ points }: CountryMapProps) {
   const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
-  const east = points.filter((p) => p.lon > 90).length;
-  const west = points.filter((p) => p.lon < -90).length;
-  const wrap = east > 0 && west > 0;
+  // shift the western points by 360 degrees only when that makes the map narrower (Tonga, Fiji, the Aleutians)
+  const plain = points.map((p) => p.lon);
+  const shifted = points.map((p) => (p.lon < 0 ? p.lon + 360 : p.lon));
+  const width = (ls: number[]) => Math.max(...ls) - Math.min(...ls);
+  const wrap = width(shifted) < width(plain);
   const lon = (l: number) => (wrap && l < 0 ? l + 360 : l);
   const lats = points.map((p) => p.lat);
   const lons = points.map((p) => lon(p.lon));
@@ -46,7 +48,8 @@ export default function CountryMap({ points }: CountryMapProps) {
     <MapContainer
       bounds={bounds}
       boundsOptions={{ padding: [28, 28], maxZoom: 9 }}
-      minZoom={2}
+      minZoom={1}
+      worldCopyJump={false}
       maxZoom={13}
       scrollWheelZoom={false}
       dragging={!touch}
