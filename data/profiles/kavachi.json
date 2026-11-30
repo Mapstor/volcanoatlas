@@ -1,0 +1,266 @@
+{
+ "slug": "kavachi",
+ "volcano_number": 255060,
+ "name": "Kavachi",
+ "country": "Solomon Islands",
+ "title": "Kavachi Volcano: Erupting Now? The Sharkcano, Explained",
+ "description": "Kavachi, the Solomon Islands’ undersea volcano, has been erupting since March 16, 2020 by the Smithsonian’s list. Its top, islands, tsunamis and sharks.",
+ "h1": "Kavachi, the undersea volcano",
+ "facts": {
+  "count_from": 1900,
+  "summit_m": -20,
+  "summit_ft": -65,
+  "summit_source": "gvp",
+  "summit_source_name": "Smithsonian"
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "under 65 ft of water",
+  "note_weekly": "still going in the {period} report"
+ },
+ "lede": "Kavachi is a volcano whose top lies just under the sea, south of Vangunu Island in the Solomon Islands. When it erupts hard, its explosions break the surface and sometimes build islands up to 0.6 mile (1 km) long that the waves then wash away; when it is quieter, satellites see a stain of discolored water drifting from it. In 2015 scientists found sharks living in its crater. Below: its state now, what the eruption looks like, the islands it builds, where it is, the sharks, the tsunamis of 1951, how often it erupts, how big it is, and every eruption on record.",
+ "answer": "**Yes, by the Smithsonian’s list: Kavachi has been erupting since {cur_since}**, and the list still had the eruption going on {cur_last}.[[gvp]][[gvpcur]] Most of what anyone sees of it is from space: plumes of discolored water drifting from the volcano, which NASA’s satellites caught again in February and March 2024.[[nasa24]] Its top is about **{summit_below_ft} ft ({summit_below_m} m)** below the sea surface.[[gvp]][[nasa24]]",
+ "timeline": {
+  "from": 1930,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1951.95,
+    "label": "1951"
+   },
+   {
+    "year": 1939.33,
+    "label": "1939"
+   },
+   {
+    "year": 2004.2,
+    "label": "2004"
+   },
+   {
+    "year": 2020.21,
+    "label": "2020"
+   }
+  ],
+  "note": "{n_all} eruptions since 1939 on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1939, the first recorded eruption; 1951, the year of NOAA’s tsunami entry; 2004, when a photographer caught a classic jet of ash and steam above the sea; and 2020, the start of the eruption still going.[[gvp]][[noaa]]"
+ },
+ "section": {
+  "kind": "seamount",
+  "note": "blasts break the surface",
+  "seamount": {
+   "name": "Kavachi",
+   "height": {
+    "m": 1200,
+    "ft": 3900,
+    "label": "from the sea floor",
+    "short": "tall",
+    "about": true
+   }
+  },
+  "caption": "Kavachi cut across. Depths are to one scale; the width is not, because no source read for this page gives it. The top’s depth is the Smithsonian’s and NASA’s figure, the height from the sea floor NASA’s.[[gvp]][[nasa24]] On the north side the cone stands on sea floor 3,600 to 3,900 ft (1.1 to 1.2 km) deep, and deeper to the southeast.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 3,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Kavachi erupting now?",
+   "paras": [
+    "Yes, by the Smithsonian’s list. It starts the present eruption on {cur_since}, six years after the one-day eruption of January 29, 2014, and the list still had it going on {cur_last}.[[gvp]][[gvpcur]] Both of those eruptions are on the list because satellites saw them; earlier ones were reported by people nearby.[[gvp]]",
+    "NASA’s article of March 2024, citing the Smithsonian, dates the start of this eruptive period to 2021 rather than 2020.[[nasa24]] This page gives the list’s date.",
+    "No Solomon Islands authority publishes an alert level or a warning for Kavachi that could be read for this page, and the volcano has no observatory of its own."
+   ]
+  },
+  {
+   "id": "plume",
+   "h": "What does the eruption look like?",
+   "paras": [
+    "From space, mostly a stain in the sea. On March 8, 2024 Landsat 8 photographed a plume of discolored water drifting north-northeast from the volcano toward Nggatokae Island, and NASA’s MODIS instruments caught similar plumes on February 3, 15 and 23.[[nasa24]] NASA describes such plumes as superheated, acidic water carrying particles, rock fragments and sulfur.[[nasa24]]",
+    "When an eruption is strong and the top is shallow, the explosions break the surface. They are steam-driven blasts where magma meets seawater, and they throw out steam, ash and glowing bombs.[[gvp]] The Smithsonian’s photo of March 15, 2004 shows the classic shape, a cock’s-tail jet of ash and blocks above the sea, after the volcano had been quiet since August 2003.[[gvp]]"
+   ]
+  },
+  {
+   "id": "islands",
+   "h": "Does Kavachi make islands?",
+   "aside": "callouts",
+   "paras": [
+    "Many times. Since its first recorded eruption, in 1939, Kavachi has built short-lived islands up to 0.6 mile (1 km) long, and on several of them people saw lava flows.[[gvp]] None has lasted: the volcano’s top is again about {summit_below_ft} ft ({summit_below_m} m) under the sea.[[gvp]][[nasa24]]",
+    "People on the nearby islands of Vangunu and Nggatokae spoke of “fire on the water” before 1939, which may mean eruptions before the written record.[[gvp]] The volcano is named for a sea god of the Gatokae and Vangunu peoples, and is also called Rejo te Kvachi, “Kavachi’s oven”.[[gvp]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Kavachi?",
+   "map": true,
+   "paras": [
+    "In the Solomon Islands, about 15 miles (24 km) south of Vangunu Island in the New Georgia group, at {coords} by the Smithsonian’s record.[[nasa24]][[gvp]] Papua New Guinea is about 500 miles (800 km) to the west.[[nasa24]]",
+    "Kavachi is one of {n_country} volcanoes in the [Solomon Islands](/volcanoes-in-solomon-islands) on the Smithsonian’s Holocene list, with [Tinakula](/volcano/tinakula).[[gvp]]"
+   ]
+  },
+  {
+   "id": "sharks",
+   "h": "Why is Kavachi called the Sharkcano?",
+   "paras": [
+    "Because of what a team of scientists filmed inside its crater in January 2015, during a rare lull that let them reach the summit. Their cameras showed silky and hammerhead sharks, bluefin trevally and snapper, and orange and white mats of bacteria, by NASA’s account.[[nasa24]]",
+    "The team published its findings in the journal Oceanography in 2016 under the title “Exploring the ‘Sharkcano’”: a survey of the main peak, a second peak to the southwest with warm water seeping out, microbes living off sulfur, and gelatinous animals, small fish and sharks inside the active crater.[[ocean16]] The authors note that Kavachi’s explosions normally keep scientists away from its summit.[[ocean16]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Kavachi dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. No Solomon Islands authority’s advice on Kavachi could be read for it.",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entry for Kavachi, late in 1951, when small tsunamis came often from the volcano; one source NOAA cites dates them to around December 22, 1951. The entry records no deaths.[[noaa]]",
+    "Nobody lives on the volcano, which is under water. The danger is to people in boats nearby: the blasts that break the surface throw out ash and glowing bombs, and the water in the plumes is hot and acidic.[[gvp]][[nasa24]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Kavachi erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** since the first one, in April 1939.[[gvp]] NASA calls it one of the most active undersea volcanoes in the Pacific.[[nasa24]] None is rated above VEI {max_vei}: {n_vei2} are VEI 2, {n_vei1} VEI 1 and three VEI 0; the eruption going on now has no rating yet.[[gvp]] NASA, counting from the Smithsonian’s records, writes “at least 39” eruptions since 1939.[[nasa24]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years Kavachi was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How big is Kavachi, and what kind of volcano is it?",
+   "paras": [
+    "Kavachi is a roughly conical [stratovolcano](/types-of-volcanoes) of {rock} that rises about 3,900 ft (1,200 m) from the sea floor, NASA writes, to a top about {summit_below_ft} ft ({summit_below_m} m) below the surface.[[nasa24]][[gvp]] It stands on sea floor 3,600 to 3,900 ft (1.1 to 1.2 km) deep on its north side and deeper to the southeast.[[gvp]]",
+    "Its top moves: eruptions pile up rock and sometimes an island, and the waves cut it down again, so the depth in any one survey is a snapshot.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Kavachi’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Kavachi has **{n_all} confirmed eruptions**, the first in 1939: {n_written} known from reports by people and two, in 2014 and 2020, from satellite pictures.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Kavachi in two numbers",
+ "callouts": [
+  {
+   "number": "1",
+   "unit": "km",
+   "text": "The longest of the short-lived islands Kavachi has built since 1939 (0.6 mile).",
+   "source": "Source: Smithsonian Global Volcanism Program.[[gvp]]"
+  },
+  {
+   "number": "24",
+   "unit": "km",
+   "text": "From Kavachi north to Vangunu Island (15 miles).",
+   "source": "Source: NASA Earth Observatory, 2024.[[nasa24]]"
+  }
+ ],
+ "faq_h": "Kavachi questions and answers",
+ "faq": [
+  [
+   "Is Kavachi erupting now?",
+   "Yes, by the Smithsonian’s list: since {cur_since}, seen mostly as plumes of discolored water in satellite images."
+  ],
+  [
+   "Why is Kavachi called the Sharkcano?",
+   "Because scientists filmed silky and hammerhead sharks inside its crater in January 2015, during a lull in its eruptions."
+  ],
+  [
+   "How deep is Kavachi?",
+   "Its top is about {summit_below_ft} ft ({summit_below_m} m) below the sea surface, and the cone rises about 3,900 ft (1,200 m) from the sea floor."
+  ],
+  [
+   "Where is Kavachi?",
+   "In the Solomon Islands, about 15 miles (24 km) south of Vangunu Island."
+  ],
+  [
+   "Has Kavachi made an island?",
+   "Many times since 1939: islands up to 0.6 mile (1 km) long, which the waves then washed away."
+  ],
+  [
+   "How often does Kavachi erupt?",
+   "The Smithsonian’s list has {n_all} confirmed eruptions since 1939; from {counted_month_year} on, it was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Kavachi record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=255060"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "nasa24",
+   "publisher": "NASA Earth Observatory",
+   "title": "An Underwater Plume From Kavachi (March 16, 2024)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/an-underwater-plume-from-kavachi-152567/"
+  },
+  {
+   "id": "ocean16",
+   "publisher": "The Oceanography Society",
+   "title": "Exploring the “Sharkcano”: Biogeochemical Observations of the Kavachi Submarine Volcano (Solomon Islands), Oceanography 29(4), 2016, doi:10.5670/oceanog.2016.85",
+   "url": "https://tos.org/oceanography/article/exploring-the-sharkcano-biogeochemical-observations-of-the-kavachi-submarin"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** from the start of the present eruption on the Smithsonian’s list, {cur_since}, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "cur_since": "March 16, 2020",
+  "n_all": "32",
+  "max_vei": "2",
+  "n_vei2": "13",
+  "n_vei1": "15",
+  "n_vei0": "3",
+  "n_written": "30",
+  "n_other": "2",
+  "n_unconfirmed": "2",
+  "noaa_n": "1",
+  "noaa_first": "1951",
+  "noaa_deaths": "0",
+  "counted_from": "April 2, 2007",
+  "counted_month_year": "April 2007",
+  "span_years": "20",
+  "share": "34",
+  "n_pauses_word": "two",
+  "longest_gap_from_year": "2007",
+  "longest_gap_to_year": "2014",
+  "summit_below_m": "20",
+  "summit_below_ft": "65",
+  "coords": "8.991°S, 157.979°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "7"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}

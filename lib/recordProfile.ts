@@ -160,15 +160,16 @@ export interface RecordProfile {
      * `facts` (summit_m and summit_ft below zero, with their source). `height` is the cone's height from its foot on the
      * sea floor to its top, `crater` the depth of the crater floor below the sea surface, `foot` the cone's width at its
      * foot and `crater_width` the crater's, all as the source gives them (`about: true` prints "about"; feet as the page
-     * prints them). Depths are to one scale; widths are squeezed, which the caption has to say. There is no vent: the
-     * build stops while the volcano is listed as erupting. Tokens: {cone_height_m}, {cone_height_ft}, {crater_floor_m},
+     * prints them). Depths are to one scale; widths are squeezed, which the caption has to say. `foot` may be left out
+     * when no source gives the width (Kavachi): the width bracket is then not drawn. While the volcano is listed as
+     * erupting, a burst is drawn at the sea surface above the top. Tokens: {cone_height_m}, {cone_height_ft}, {crater_floor_m},
      * {crater_floor_ft}, {foot_km}, {foot_mi}, {crater_width_m}, {crater_width_ft}.
      */
     seamount?: {
       name: string;
       height: LagoonLevel & { about?: boolean };
       crater?: LagoonLevel;
-      foot: { km: number; mi: number; about?: boolean };
+      foot?: { km: number; mi: number; about?: boolean };
       crater_width?: { m: number; ft: number };
     };
     /**
@@ -743,8 +744,10 @@ export function buildRecordData(profile: RecordProfile): RecordData {
       set('crater_floor_m', fmt(seamount.crater.m));
       set('crater_floor_ft', fmt(seamount.crater.ft ?? roundTo(feet(seamount.crater.m), 10)));
     }
-    set('foot_km', seamount.foot.km);
-    set('foot_mi', seamount.foot.mi);
+    if (seamount.foot) {
+      set('foot_km', seamount.foot.km);
+      set('foot_mi', seamount.foot.mi);
+    }
     if (seamount.crater_width) {
       set('crater_width_m', fmt(seamount.crater_width.m));
       set('crater_width_ft', fmt(seamount.crater_width.ft));
