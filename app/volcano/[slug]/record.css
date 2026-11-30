@@ -881,6 +881,7 @@ body:has(.va-page) > footer {
   }
   .va-where {
     order: 1;
+    width: 100%;
   }
   .va-bandfig {
     order: 2;
