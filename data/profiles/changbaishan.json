@@ -1,0 +1,233 @@
+{
+ "slug": "changbaishan",
+ "volcano_number": 305060,
+ "name": "Changbaishan",
+ "country": "China-North Korea",
+ "title": "Changbaishan (Mount Paektu): Last Eruption, 946 CE Blast",
+ "description": "Changbaishan, or Mount Paektu, last erupted in 1903. Its eruption of about 946 CE was one of the largest in 10,000 years. Its 2002–2005 unrest and record.",
+ "h1": "Changbaishan (Mount Paektu)",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1000
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "unrest from 2002 to 2005",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list,** which has no eruption of Changbaishan after {last_year}.[[gvp]] No public alert level could be found on {read_date}. The newest monitoring account read is a 2021 study led by scientists of China’s Changbaishan Volcano Observatory: the earthquakes of the 2002 to 2005 unrest died down to background levels around 2008, and the authors saw no major eruptive hazard in the foreseeable future.[[liu]]",
+ "lede": "Changbaishan, called Mount Paektu or Baekdu in Korean, stands on the border between China and North Korea, with a crater lake, Tianchi or Heaven Lake, in its summit caldera. About 946 CE it produced one of the largest explosive eruptions known from the past 10,000 years, and its ash fell as far away as northern Japan. Its last recorded eruption was in 1903, but from 2002 to 2005 its earthquakes, ground and gases all stirred. Below: whether it is erupting, the eruption of 946, the unrest, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Changbaishan is not erupting, by the Smithsonian’s list:** its last recorded eruption was in {last_year}.[[gvp]] From 2002 to 2005 its earthquakes, ground deformation and spring-water gases rose sharply, but no eruption followed.[[wei]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 800,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 946.9,
+    "label": "946"
+   },
+   {
+    "year": 1668.5,
+    "label": "1668"
+   },
+   {
+    "year": 1903.3,
+    "label": "1903"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": 0.3,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption. The marks are about 946, the Millennium Eruption; 1668, the first after it on the list; and 1903, the last.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "Heaven Lake in the caldera",
+  "crater": "Tianchi caldera",
+  "crater_share": 0.18,
+  "caption": "Changbaishan cut open. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The real summit holds a caldera about 3 miles (5 km) wide and 2,800 ft (850 m) deep, filled by Lake Tianchi.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 4,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Changbaishan erupting now?",
+   "paras": [
+    "No, by the Smithsonian’s list. Its last eruption there was in {last_year}, which makes {quiet_span} without one.[[gvp]]",
+    "China’s Changbaishan Volcano Observatory has watched the volcano with seismometers continuously since July 1999.[[liu]] Its scientists found that the earthquakes of the 2002 to 2005 unrest slowly died away and were back to background levels around 2008, and in 2021 they judged the activity a small-scale magmatic process with no major eruptive hazard in the foreseeable future.[[liu]] No public alert level could be found for this page."
+   ]
+  },
+  {
+   "id": "unrest",
+   "h": "What happened at Changbaishan from 2002 to 2005?",
+   "aside": "callouts",
+   "paras": [
+    "From July 2002 to July 2005 the volcano went through its strongest unrest on instruments: swarms of small earthquakes, the ground swelling and the cone rising, and changes in its gases.[[liu]] The helium and hydrogen in the spring waters rose sharply too, which caused concern across the region.[[wei]]",
+    "Leveling lines measured up to about 2.7 inches (6.8 cm) of height change over those three years, larger nearer the crater, and the changes eased back after 2006.[[jilin]] The largest earthquake of the swarm, of local magnitude 4.4, came in December 2004.[[liu]]",
+    "Scientists traced the unrest to fresh magma pushed in about 1 to 4 miles (2 to 6 km) beneath the summit.[[liu]] One study links its start, on July 5, 2002, to a magnitude 7.2 earthquake that struck about 180 miles (290 km) to the northeast and 350 miles (566 km) deep on June 28.[[liu]] Another found that the rate at which magma now collects is too low to explain the unrest by itself.[[wei]]"
+   ]
+  },
+  {
+   "id": "y946",
+   "h": "How big was the eruption of 946?",
+   "paras": [
+    "It was one of the largest explosive eruptions known anywhere in the past 10,000 years. Its ash reached northern Japan, and it formed part of the present caldera.[[gvp]] A 2021 study put the total erupted volume at 10 to 24 cubic miles (40 to 98 km³), by the Smithsonian’s summary.[[gvp]]",
+    "The Smithsonian rates it VEI 6 and dates it to November 946; NOAA calls it likely VEI 7, from a tephra volume of about 23 cubic miles (96 km³).[[gvp]][[noaa]] A 2013 review dates it between 938 and 946.[[wei]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Changbaishan?",
+   "map": true,
+   "paras": [
+    "On the border between China and North Korea, at {coords} by the Smithsonian’s record.[[gvp]] It is on the Smithsonian’s list for [China](/volcanoes-in-china) and North Korea together.[[gvp]]",
+    "The volcano is about 37 miles (60 km) across, mostly trachyte and rhyolite, built over an older shield volcano, with small cinder cones lined up to the north-northeast.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Changbaishan erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}, and three more it marks as uncertain. The four after 946 come from written reports: 1668, 1702, 1898 and 1903.[[gvp]]",
+    "The eruption of 946 is rated VEI 6, two older ones VEI 4 and that of 1898 VEI 2 with a question mark; three have no rating.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Changbaishan, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**. In NOAA’s relief model the land {ring_mi} miles from the summit lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[gvp]][[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}, built in three parts by the 2013 review: a basaltic shield at the bottom, a trachyte cone above it, and young ash-flow deposits on top.[[wei]] The review names ash eruptions, ash flows and lahars as its most serious hazards.[[wei]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Changbaishan’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Changbaishan has **{n_all} confirmed eruptions**, from about {oldest} to {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 2002 to 2005 unrest in two numbers",
+ "callouts": [
+  {
+   "number": "6.8",
+   "unit": "cm",
+   "text": "Height change measured on the leveling lines over three years (about 2.7 inches).",
+   "source": "Source: Earthquake Administration of Jilin Province and the Tianchi observatory, 2009.[[jilin]]"
+  },
+  {
+   "number": "4.4",
+   "unit": "ML",
+   "text": "Magnitude of the largest earthquake of the swarm, in December 2004.",
+   "source": "Source: Liu and others, Frontiers in Earth Science, 2021.[[liu]]"
+  }
+ ],
+ "faq_h": "Changbaishan questions and answers",
+ "faq": [
+  [
+   "Is Mount Paektu erupting?",
+   "Not by the Smithsonian’s list: its last recorded eruption was in {last_year}."
+  ],
+  [
+   "When did Changbaishan last erupt?",
+   "In {last_year}, by the Smithsonian’s list."
+  ],
+  [
+   "How big was the Millennium Eruption?",
+   "One of the largest known from the past 10,000 years: 40 to 98 km³ of material by a 2021 study, with ash as far as northern Japan."
+  ],
+  [
+   "How tall is Changbaishan?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "Is Changbaishan monitored?",
+   "Yes: China’s Changbaishan Volcano Observatory has run seismometers on it continuously since July 1999."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Changbaishan record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=305060"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  },
+  {
+   "id": "liu",
+   "publisher": "Frontiers in Earth Science",
+   "title": "Liu and others, “The 2002–2005 Changbaishan Volcanic Unrest Triggered by the 2002 M 7.2 Wangqing Deep Focus Earthquake”, vol. 8, 599329 (2021)",
+   "url": "https://www.frontiersin.org/articles/10.3389/feart.2020.599329"
+  },
+  {
+   "id": "wei",
+   "publisher": "Bulletin of Volcanology",
+   "title": "Wei, Liu and Gill, “Review of eruptive activity at Tianchi volcano, Changbaishan, northeast China”, vol. 75, 706 (2013), abstract",
+   "url": "https://www.doi.org/10.1007/S00445-013-0706-5"
+  },
+  {
+   "id": "jilin",
+   "publisher": "Seismology and Geology",
+   "title": "Li and others, “Crust Deformation Monitoring and Research in Tianchi Volcanic Area, Changbai Mountains from 2000–2007”, vol. 31(4), 639–646 (2009), abstract",
+   "url": "https://www.dzdz.ac.cn/EN/Y2009/V31/I4/639"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from {last_year}, the Smithsonian’s year for the last eruption, to today.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles and cubic miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_year": "1903",
+  "quiet_unit": "years",
+  "n_all": "7",
+  "n_unconfirmed": "3",
+  "n_written": "4",
+  "n_since": "4",
+  "since_year": "1000",
+  "oldest": "2155 BCE",
+  "n_vei6": "1",
+  "n_vei4": "2",
+  "n_vei2": "1",
+  "n_vei_none": "3",
+  "max_vei": "6",
+  "largest_year": "946",
+  "noaa_n": "1",
+  "summit_m": "2,744",
+  "summit_ft": "9,003",
+  "ground_m": "1,500",
+  "rise_m": "1,250",
+  "coords": "41.98°N, 128.08°E",
+  "rock": "trachyte to trachydacite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
