@@ -34,6 +34,11 @@ const list = (names: string[]) => (names.length <= 1 ? names.join('') : `${names
 
 /** "since July 2005" style start of a continuing eruption, as precise as the record gives it. */
 const sinceText = (e: Eruption) => startLabel(e);
+/** "on Oct 1, 2026" for a date with a day, "in 1855" or "in May 1554" for one without. */
+const onDate = (e: Eruption) => {
+  const label = startLabel(e);
+  return /^(about )?[A-Z][a-z]{2} \d{1,2}, /.test(label) ? `on ${label}` : `in ${label}`;
+};
 
 function lastText(v: CountryVolcano): string {
   if (!v.last) return 'none on record';
@@ -93,7 +98,7 @@ export default function CountryRecordPage({ data, slug }: { data: CountryData; s
       ? ` ${Words(data.erupting.length)} ${data.erupting.length === 1 ? 'is' : 'are'} erupting by the list: ${list(data.erupting.map(link))}.${R1}`
       : ` None is erupting by the list.${R1}`,
     data.newest && !data.newest.volcano.continuing
-      ? ` The newest eruption on it began at ${link(data.newest.volcano)} on ${startLabel(data.newest.eruption)}.${R1}`
+      ? ` The newest eruption on it began at ${link(data.newest.volcano)} ${onDate(data.newest.eruption)}.${R1}`
       : '',
     data.tallest?.elevation ? ` The tallest is ${link(data.tallest)}, ${height(data.tallest.elevation)}.${R1}` : '',
   ];
@@ -157,7 +162,7 @@ export default function CountryRecordPage({ data, slug }: { data: CountryData; s
       `When was the last volcanic eruption in ${where}?`,
       data.newest.volcano.continuing
         ? `${data.newest.volcano.name} has been erupting since ${sinceText(data.newest.eruption)}, by the Smithsonian’s list.`
-        : `The newest eruption on the Smithsonian’s list began at ${data.newest.volcano.name} on ${startLabel(data.newest.eruption)}.`,
+        : `The newest eruption on the Smithsonian’s list began at ${data.newest.volcano.name} ${onDate(data.newest.eruption)}.`,
     ]);
 
   const faqLd = {
