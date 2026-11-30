@@ -1,0 +1,212 @@
+{
+ "slug": "erta-ale",
+ "volcano_number": 221080,
+ "name": "Erta Ale",
+ "country": "Ethiopia",
+ "title": "Erta Ale Volcano: Is the Lava Lake Still There? (2025)",
+ "description": "Erta Ale’s lava lake, active since 1967 or earlier, was gone after July 2025, when magma broke out to the south. What happened, and the full record.",
+ "h1": "Erta Ale",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "no lava lake seen after July 18, 2025",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list, which ends the long eruption on {last_end}.**[[gvp]] Its report on the neighboring volcano Hayli Gubbi says no lava lakes were seen in Erta Ale’s pit craters after July 18, 2025.[[gvphg]] No alert level and no statement of an Ethiopian authority on Erta Ale were found when the sources were read, on {read_date}.",
+ "lede": "Erta Ale is a low, broad volcano in Ethiopia’s Danakil Depression, and for decades it was famous above all for a lake of molten lava in its summit crater, active since at least 1967. In July 2025 that changed. Magma broke out of the volcano and ran south underground, fissures opened south of its caldera, and after July 18 no lava lake was seen in its craters. Four months later the next volcano down the line, Hayli Gubbi, had the first explosive eruption on its record. Below: what happened in 2025, whether Erta Ale is erupting, the lava lake’s history, the fissures of 2017, where it is, its shape, and its record.",
+ "answer": "**Erta Ale is not erupting, by the Smithsonian’s list:** the eruption that held its lava lake, from 1967 or earlier, ended on {last_end}.[[gvp]] In July 2025 magma broke out of it along a crack running south, and no lava lake was seen in its craters after July 18.[[gvphg]][[nasa25]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1960.05,
+    "label": "1960"
+   },
+   {
+    "year": 1906.37,
+    "label": "1906"
+   },
+   {
+    "year": 1940.5,
+    "label": "1940"
+   },
+   {
+    "year": 2025.6,
+    "label": "2025"
+   }
+  ],
+  "note": "{n_all} eruptions on record",
+  "note_at": 0.18,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The early eruptions of 1906, 1940 and 1960 have start dates only, so each is drawn as a spike; the long block is the eruption from 1967 or earlier to August 7, 2025, the years of the lava lake.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "lava lake gone in 2025",
+  "crater": "pit craters",
+  "crater_share": 0.1,
+  "caption": "Erta Ale as a simple outline. Only the summit height is to scale; the outline is schematic, and the drawing starts at sea level although the volcano rises from a depression that lies partly below it.[[gvp]] The real summit crater is about 0.4 by 1 mile (0.7 by 1.6 km) and holds steep-sided pit craters.[[gvp]]"
+ },
+ "map_zoom": 8,
+ "table": {
+  "rows": 1,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "y2025",
+   "h": "What happened to Erta Ale in 2025?",
+   "aside": "callouts",
+   "paras": [
+    "On July 15, 2025, explosive activity at Erta Ale came with magma forcing its way out of the volcano along a crack, a dike, that ran southeast toward Hayli Gubbi, about 7 miles (12 km) away, by the analysis of Britain’s COMET research center that the Smithsonian reports.[[gvphg]]",
+    "Satellite images of July 16 showed a line of fissures pouring lava outside Erta Ale’s southern caldera, about 4 miles (6 km) south of its northern pit craters, and four more fissures farther along the rift; the farthest was just 1.2 miles (2 km) from Hayli Gubbi’s crater.[[gvphg]] NASA’s account of the radar measurements says the magma traveled south from Erta Ale, under Hayli Gubbi and beyond.[[nasa25]]",
+    "After July 18 no lava lakes were seen in Erta Ale’s pit craters, and the ground across the region rose from July 21 to August 3.[[gvphg]] The Smithsonian’s list ends Erta Ale’s long eruption on {last_end}.[[gvp]]",
+    "On November 23, 2025 Hayli Gubbi erupted explosively for the first time on record. Its ash rose to about 50,000 ft (15.2 km), spread over Yemen, Oman, Pakistan and northern India, and fell on the town of Afdera, 17 miles (28 km) to the west; no deaths were reported.[[gvphg]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Erta Ale erupting now?",
+   "paras": [
+    "Not by the Smithsonian’s list: its last eruption there ran from {last_span}.[[gvp]] That eruption was the lava lake itself, a long, gentle eruption rated VEI {last_vei}.[[gvp]]",
+    "No Ethiopian authority publishes an alert level for Erta Ale that could be read for this page, and none of the sources read here says that a lava lake has come back. The Smithsonian’s own Erta Ale page could not be read for this page, so nothing from its weekly reports after July 2025 is on it."
+   ]
+  },
+  {
+   "id": "lake",
+   "h": "How long did Erta Ale’s lava lake last?",
+   "paras": [
+    "At least 58 years. The Smithsonian dates the long-term lava lake to 1967 at the latest and possibly to 1906, and the photo it publishes from February 2002 shows a lake in the central pit crater; at times there were two lakes.[[gvp]] NASA described it in 2017 as a lake that had gurgled and spattered in the caldera for decades.[[nasa17]]",
+    "The lake rose and fell. Its lava overflowed onto the caldera floor and, on the south side, over the caldera rim.[[gvp]]"
+   ]
+  },
+  {
+   "id": "y2017",
+   "h": "What were the fissure eruptions of 2017?",
+   "paras": [
+    "On January 21, 2017 new fissures opened about 4 miles (7 km) from the summit caldera on the volcano’s southeast flank and spilled large amounts of lava, by the reports NASA cites; a Landsat 8 image of January 26 shows two separate lava flows in infrared.[[nasa17]] At the same time at least one lava lake rose and fell sharply, with overflows and heavy spattering.[[nasa17]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Erta Ale?",
+   "map": true,
+   "paras": [
+    "In the Danakil Depression of northeastern Ethiopia, near the border with Eritrea, at {coords} by the Smithsonian’s record.[[nasa17]][[gvp]] Three tectonic plates are pulling apart here, and volcanoes have grown along the seams.[[nasa17]]",
+    "Erta Ale is one of {n_country} volcanoes in [Ethiopia](/volcanoes-in-ethiopia) on the Smithsonian’s Holocene list, and NASA calls it the country’s most active.[[gvp]][[nasa25]] In the Afar language its names mean “smoking mountain” and “gateway to hell”.[[nasa17]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Erta Ale, and what kind of volcano is it?",
+   "paras": [
+    "The summit is **{summit_ft} ft ({summit_m} m)** above sea level by the Smithsonian’s record, but the volcano starts lower: it is a [shield volcano](/types-of-volcanoes) about 31 miles (50 km) across that rises more than 2,000 ft (600 m) from below sea level in the Danakil Depression.[[gvp]]",
+    "It is built of {rock}. The summit crater, about 0.4 by 1 mile (0.7 by 1.6 km), holds steep-sided pit craters, and a larger hollow about 1.1 by 1.9 miles (1.8 by 3.1 km) lies to the southeast of the summit.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Erta Ale’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions** of Erta Ale, the first in May 1906, all known from written reports and all rated VEI 0.[[gvp]] The {n_unconfirmed_word} entries it does not count as confirmed, from 1873 to 1904, are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Erta Ale’s 2025 in two numbers",
+ "callouts": [
+  {
+   "number": "58",
+   "unit": "years",
+   "text": "At least that long the eruption with the lava lake lasted, from 1967 or earlier to August 7, 2025.",
+   "source": "Source: Smithsonian, eruption list.[[gvp]]"
+  },
+  {
+   "number": "2",
+   "unit": "km",
+   "text": "How close the farthest fissure of July 2025 came to Hayli Gubbi’s crater (1.2 miles).",
+   "source": "Source: Smithsonian, report on Hayli Gubbi.[[gvphg]]"
+  }
+ ],
+ "faq_h": "Erta Ale questions and answers",
+ "faq": [
+  [
+   "Does Erta Ale still have a lava lake?",
+   "Not in the sources read for this page: after July 18, 2025 no lava lakes were seen in its pit craters, by the Smithsonian’s report on neighboring Hayli Gubbi."
+  ],
+  [
+   "Is Erta Ale erupting?",
+   "Not by the Smithsonian’s list, which ends its long eruption on {last_end}."
+  ],
+  [
+   "What happened to Erta Ale in July 2025?",
+   "Magma broke out along a crack running south toward Hayli Gubbi, fissures poured lava outside the southern caldera, and the lava lake was gone."
+  ],
+  [
+   "Where is Erta Ale?",
+   "In the Danakil Depression of northeastern Ethiopia, near the border with Eritrea."
+  ],
+  [
+   "How tall is Erta Ale?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian’s record, rising from a depression that lies partly below sea level."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Erta Ale record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=221080"
+  },
+  {
+   "id": "gvphg",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Hayli Gubbi: volcano page with the weekly report of 19-25 November 2025",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=221091"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "nasa25",
+   "publisher": "NASA Earth Observatory",
+   "title": "Hayli Gubbi’s Explosive First Impression (December 4, 2025)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/hayli-gubbis-explosive-first-impression/"
+  },
+  {
+   "id": "nasa17",
+   "publisher": "NASA Earth Observatory",
+   "title": "Fissure Eruptions on Erta Ale (January 28, 2017)",
+   "url": "https://science.nasa.gov/earth/earth-observatory/fissure-eruptions-on-erta-ale-89544/"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "August 7, 2025",
+  "last_span": "1967 to August 7, 2025",
+  "last_vei": "0",
+  "n_all": "4",
+  "max_vei": "0",
+  "n_unconfirmed": "3",
+  "summit_m": "585",
+  "summit_ft": "1,919",
+  "coords": "13.601°N, 40.666°E",
+  "rock": "basalt to picro-basalt",
+  "type": "Shield volcano",
+  "n_country": "45"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
