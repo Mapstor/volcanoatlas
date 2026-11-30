@@ -96,7 +96,7 @@ function makeRow(vn: number, v: RawVolcano, continuing: Set<number>, country: st
     name: displayName(v.name),
     shared: country === null || v.country === country ? null : v.country,
     country: v.country,
-    type: v.type ? v.type.replace(/\((es|s)\)/g, '') : null,
+    type: v.type ? v.type.replace(/\((es|s)\)/g, '').replace(/(\S)\(/g, '$1 (') : null,
     elevation: v.elevation,
     lat: v.lat,
     lon: v.lon,
