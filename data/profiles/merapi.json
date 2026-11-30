@@ -1,0 +1,325 @@
+{
+ "slug": "merapi",
+ "volcano_number": 263250,
+ "name": "Merapi",
+ "country": "Indonesia",
+ "title": "Mount Merapi: Erupting Now? Alert Level, 2010 Eruption",
+ "description": "Mount Merapi, 19 miles north of Yogyakarta: erupting since December 31, 2020 by the Smithsonian’s list. Alert level, danger zones, the 2010 eruption.",
+ "h1": "Mount Merapi",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "19 miles north of Yogyakarta",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting, at the third of four alert levels.** The Smithsonian’s list has the eruption that began on {cur_since} as continuing, with {cur_last} as its last date.[[gvp]] The newest weekly report of Indonesia’s Merapi observatory, BPPTKG, that this page could read covers March 6 to 12, 2026: it describes an effusive eruption and keeps the status at “Siaga”, in force since November 5, 2020.[[bpp]][[bpbd]]",
+ "lede": "Merapi stands just north of Yogyakarta on the island of Java, in one of the most densely populated regions on Earth. Lava domes grow at its summit and collapse, and the collapses send pyroclastic flows down the rivers of its south and west sides. Below: its state now, the danger zones, the eruption since 2020, the eruption of 2010, the deaths on record, whether you can climb or visit it, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Merapi is erupting, by the Smithsonian’s list:** the eruption began on {cur_since}, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The observatory’s weekly report for March 6 to 12, 2026, the newest this page could read, keeps the status at **“Siaga”, level III of four**, and closes the river valleys of the south and west sides for up to 4.3 miles (7 km) from the summit.[[bpp]][[bpbd]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1994.89,
+    "label": "1994"
+   },
+   {
+    "year": 1930.9,
+    "label": "1930"
+   },
+   {
+    "year": 2020.99,
+    "label": "2020"
+   },
+   {
+    "year": 2010.82,
+    "label": "2010"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1930 and 1994, the two eruptions of the 20th century with the most deaths in NOAA’s database; 2010, the largest eruption since 1872; and the end of 2020, the start of the eruption the list has as continuing.[[gvp]][[noaa]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "no climbing since May 2018",
+  "crater": "lava domes",
+  "crater_share": 0.06,
+  "caption": "Merapi cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the summit is not drawn to scale, because its lava domes grow and collapse.[[gvp]][[etopo]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 10,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Merapi?",
+   "map": true,
+   "paras": [
+    "On the island of Java in [Indonesia](/volcanoes-in-indonesia), at {coords} by the Smithsonian’s record, just north of the city of Yogyakarta.[[gvp]] A Smithsonian report on the eruption of 2010 puts Yogyakarta 19 miles (30 km) south-southwest of the summit and counts about 396,000 people in the city and 1.6 million in its metropolitan area that year.[[gvp]]",
+    "The Smithsonian calls the region around it one of the most densely populated in the world.[[gvp]] Four regencies share the slopes and are named in the observatory’s reports: Sleman in the Special Region of Yogyakarta, and Magelang, Boyolali and Klaten in Central Java.[[bpp]][[esdm22]]",
+    "Merapi is the youngest and southernmost volcano of a chain that runs north-northwest to Ungaran, and one of {n_country} volcanoes in Indonesia on the Smithsonian’s Holocene list, with [Krakatau](/volcano/krakatau), [Tambora](/volcano/tambora) and [Semeru](/volcano/semeru).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Merapi erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. The eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "The observatory is BPPTKG, an office of Indonesia’s Geological Agency, and it reports every week. The newest report this page could read covers March 6 to 12, 2026. It calls the activity still fairly high, in the form of an effusive eruption: lava comes out slowly and piles up instead of exploding. It adds that magma is still being supplied, which can set off pyroclastic flows inside the danger zones.[[bpp]]",
+    "The status in that report is **“Siaga”**, level III of four, in force since November 5, 2020.[[bpp]][[bpbd]] Newer reports of the observatory could not be read for this page, so for the months since mid-March it rests on the Smithsonian’s records.[[gvp]]",
+    "Indonesia’s energy ministry dates the start of the effusive eruption to January 4, 2021; the Smithsonian’s list starts it four days earlier.[[esdm22]][[gvp]]"
+   ]
+  },
+  {
+   "id": "zones",
+   "h": "What do the alert level and the danger zones mean?",
+   "paras": [
+    "Indonesia uses four levels, set out in a ministry regulation of 2011. Level I is normal. Level II, “Waspada”, means signs of rising activity, with any threat limited to the area around the vent. Level III, “Siaga”, means activity is clearly rising or eruptions may threaten the area around the vent. Level IV, “Awas”, means eruptions may threaten the settlements around the volcano.[[bpbd]]",
+    "At level III the observatory closes specific valleys instead of drawing one circle. In its report for March 6 to 12, 2026, lava avalanches and pyroclastic flows can reach 3 miles (5 km) down the Boyong River and 4.3 miles (7 km) down the Bedog, Krasak and Bebeng rivers on the south and southwest sides, and 1.9 miles (3 km) down the Woro River and 3 miles (5 km) down the Gendol River on the southeast side. Rock thrown out by an explosion can land up to 1.9 miles (3 km) from the summit.[[bpp]]",
+    "The same zones stood in the ministry’s release of January 27, 2022.[[esdm22]] The report asks people to do nothing at all inside the zones, to watch for mudflows and pyroclastic flows when it rains on the mountain, and to expect ash.[[bpp]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What has the eruption been like since 2020?",
+   "paras": [
+    "The alert went to level III on November 5, 2020, two months before the lava appeared.[[bpbd]][[esdm22]] The effusive eruption that followed built two lava domes, one in the central crater and one on the southwest side.[[esdm22]]",
+    "On January 20, 2022 the central dome measured about 106 million cubic feet (3.0 million cubic m) and the southwest dome about 59 million cubic feet (1.67 million cubic m), and both were growing. Blocks breaking off the southwest dome fell mainly toward the Bebeng River, as far as 1.9 miles (3 km); in late June 2021 the central dome sent avalanches and pyroclastic flows the same distance southeast, toward the Gendol River.[[esdm22]]",
+    "The busiest days in the reports read for this page came in March 2023. A series of pyroclastic flows began at 12:12 p.m. on March 11 and ran as far as 2.5 miles (4 km) to the southwest; an ash plume rose 1.9 miles (3 km) above the summit, and ash fell on Magelang. By March 13 the count stood at 60 flows, most of them down the Bebeng River. The Smithsonian’s report mentions no evacuation and no deaths.[[gvp]]"
+   ]
+  },
+  {
+   "id": "y2010",
+   "h": "What happened in the 2010 eruption?",
+   "aside": "callouts",
+   "paras": [
+    "By the Smithsonian’s list the eruption of 2010 is the largest at Merapi since 1872: both are rated VEI 4 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), and nothing between them is.[[gvp]] Indonesia’s volcanology center called it “the biggest since the 1872 eruption”.[[gvp]]",
+    "The alert rose from level II on September 20 to level III on October 21 and level IV on October 25, with advice to leave everything within 6 miles (10 km) of the summit. The first eruption came at 5:02 p.m. on October 26, 2010. Pyroclastic flows ran about 5 miles (8 km) south down the Gendol and Kuning rivers and killed 35 people at Kinahrejo, about 4.3 miles (7 km) from the summit; ash rose to an altitude of 11 miles (18 km).[[gvp]]",
+    "On November 3 one flow ran 6 miles (10 km), and the closed radius grew to 9 miles (15 km). The strongest explosion lasted more than 24 hours on November 4 and 5, with plumes again to about 11 miles (18 km), and on November 5 the authorities recommended evacuation within 12 miles (20 km).[[gvp]]",
+    "The Smithsonian’s report gives 386 dead, a figure from Indonesia’s disaster agency, and more than 300,000 people evacuated; NOAA’s database has 367 dead, 277 injured and 410,388 evacuated, and a loss of more than 600 million US dollars.[[gvp]][[noaa]] Yogyakarta’s airport reopened on November 20 after about two weeks, and the alert went back to level III on December 4, 2010.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How many people has Merapi killed?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow BPPTKG and Indonesia’s disaster agency, BNPB.[[bpp]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n} entries for Merapi, from 1587 to 2017. {noaa_fatal_count} of them carry a death count, and the counts add up to {noaa_deaths}.[[noaa]] That sum needs care. More than half of it is one author’s figure of {worst_deaths} for {worst_date}; NOAA’s note gives another author’s 300. Two entries, for December 1902 and January 30, 1904, carry the same note and the same numbers, and the entries for 1932, 1962 and 2017 are mudflows and a landslide in years without an eruption, by NOAA’s own notes.[[noaa]]",
+    "Two entries have no count at all. For 1587 and for the mudflows of February 1932 NOAA records only that the deaths were few, which on its scale means about 1 to 50; its note on 1587 says “unknown fatalities”. The table also carries NOAA’s own VEI figures, which differ from the Smithsonian’s list for 1587 and for November 1872.[[noaa]][[gvp]]",
+    "The deadliest eruption of the last hundred years began on December 18, 1930 by NOAA’s date: 1,369 dead, 13 villages destroyed and 29 damaged, 1,109 houses lost. In 1872 NOAA has 30 people killed at Selo by glowing rock on April 15, 170 in the pyroclastic flows of April 17 to 20, and 200 more under November 3.[[noaa]]",
+    "Between 1930 and 2010 no entry passes 66 deaths. Pyroclastic flows killed 64 people on January 18, 1954, six on May 8, 1961 and 66 on November 22, 1994; mudflows killed nine in 1974 and 29 in 1976. On June 14, 2006 a flow ran 4.3 miles (7 km) down the Gendol River and buried a shelter at Kaliadem under more than 6.5 ft (2 m) of hot deposit, and the two people inside died.[[noaa]][[gvp]]",
+    "The newest entries are not eruptions. A mudflow of debris from 2010 killed a sand miner on the Gendol River on February 12, 2013, and a landslide killed at least eight people who were mining sand and stone on December 18, 2017.[[noaa]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb or visit Merapi?",
+   "note": "Closures change with the volcano. Nothing on this page replaces the national park’s own notice or the observatory’s report.[[kehut25]]",
+   "paras": [
+    "You cannot climb it. Every climbing route in Mount Merapi National Park has been closed since May 2018, by the forestry ministry’s release of March 18, 2025. The alert rose to level II that month and to level III in November 2020.[[kehut25]][[ksdae23]]",
+    "The rest of the national park was open in the ministry’s release of March 18, 2025, which closed its nature-tourism sites only for the first day of the Lebaran holiday. That is the newest statement on the park this page could read.[[kehut25]]",
+    "Outside the park the observatory’s danger zones apply: no activity of any kind within 1.9 miles (3 km) of the summit or in the closed stretches of the Boyong, Bedog, Krasak, Bebeng, Woro and Gendol rivers.[[bpp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Merapi erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] Four are rated VEI {max_vei}: two dated by radiocarbon to about 1180 BCE and about 20 CE, and the eruptions of April 1872 and October to November 2010. Another {n_vei3} are rated VEI 3.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The longest eruptions on the list ran from {long1_span} and from {long2_span}. The one before the present eruption lasted from {prev_start} to {prev_end}; it opened with a plume 3.4 miles (5.5 km) above the summit that closed Yogyakarta’s airport, and a new lava dome was confirmed on August 18, 2018.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Merapi, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**.[[gvp]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}.[[gvp]] The Smithsonian describes two stages. Old Merapi grew in the Pleistocene and ended in a major collapse, perhaps about 2,000 years ago, that left a large curved scarp. The steep cone of Young Merapi then grew southwest of that scarp, and its upper part is bare of plants because it erupts so often.[[gvp]]",
+    "The danger comes from the lava dome at the top. Lava piles up as a dome on the steep summit; when part of the dome breaks off, it runs downhill as a pyroclastic flow, and rain later carries the loose debris on as mudflows. The Smithsonian’s summary names the western to southern sides as the ones those flows have devastated.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Merapi’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Merapi has **{n_all} confirmed eruptions**: {n_written} known from written reports, the first in 1548; {n_rc_word} dated by radiocarbon; and one, in 2011, known from photographs or video.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 2010 eruption in two numbers",
+ "callouts": [
+  {
+   "number": "386",
+   "unit": "dead",
+   "text": "The toll of October and November 2010 in the Smithsonian’s report, from Indonesia’s disaster agency. NOAA’s database has 367.",
+   "source": "Sources: Smithsonian, Bulletin report on Merapi; NOAA.[[gvp]][[noaa]]"
+  },
+  {
+   "number": "12",
+   "unit": "miles",
+   "text": "The radius inside which evacuation was recommended on November 5, 2010 (20 km).",
+   "source": "Source: Smithsonian, Bulletin report on Merapi.[[gvp]]"
+  }
+ ],
+ "faq_h": "Merapi questions and answers",
+ "faq": [
+  [
+   "Is Mount Merapi erupting now?",
+   "By the Smithsonian’s list, yes: since {cur_since}, with {cur_last} as its last date. The newest observatory report this page could read, for March 6 to 12, 2026, describes an effusive eruption at alert level III."
+  ],
+  [
+   "What is Merapi’s alert level?",
+   "“Siaga”, level III of four, since November 5, 2020. It stood in the observatory’s report for March 6 to 12, 2026, the newest this page could read."
+  ],
+  [
+   "Can you climb Mount Merapi?",
+   "No. Every climbing route in Mount Merapi National Park has been closed since May 2018, by the forestry ministry’s release of March 18, 2025."
+  ],
+  [
+   "How far is Merapi from Yogyakarta?",
+   "The summit is 19 miles (30 km) north-northeast of the city, by a Smithsonian report on the eruption of 2010."
+  ],
+  [
+   "When did Merapi last have a big eruption?",
+   "From October 26 to November 29, 2010 by the Smithsonian’s list: VEI 4, the largest since 1872, with 386 dead in the Smithsonian’s report and 367 in NOAA’s database."
+  ],
+  [
+   "How many people has Merapi killed?",
+   "The death counts in NOAA’s database add up to {noaa_deaths} since 1587, but more than half of that is one disputed figure for 1672, and two entries carry the same note and numbers."
+  ],
+  [
+   "How tall is Mount Merapi?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "How often does Merapi erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}. From {counted_month_year} on, the volcano was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Merapi record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=263250"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "bpp",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia), BPPTKG",
+   "title": "Laporan Aktivitas Gunung Merapi 6-12 Maret 2026 (weekly report, published March 13, 2026; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/laporan-aktivitas-gunung-merapi-6-12-maret-2026"
+  },
+  {
+   "id": "bpbd",
+   "publisher": "BPBD Daerah Istimewa Yogyakarta (the province’s disaster agency)",
+   "title": "Mengenal Tingkatan Status Gunung Api (March 17, 2023; in Indonesian)",
+   "url": "https://bpbd.jogjaprov.go.id/berita/mengenal-tingkatan-status-gunung-api"
+  },
+  {
+   "id": "esdm22",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Aktivitas Vulkanik Gunung Merapi Masih Tinggi, Masyarakat Diminta Tetap Waspada (January 27, 2022; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aktivitas-vulkanik-gunung-merapi-masih-tinggi-masyarakat-diminta-tetap-waspada"
+  },
+  {
+   "id": "kehut25",
+   "publisher": "Kementerian Kehutanan (Ministry of Forestry), Indonesia",
+   "title": "Menteri Kehutanan Beri Arahan Tentang Kesiapsiagaan dan Persiapan Libur Lebaran Tahun 2025/1446 H (release of March 18, 2025; in Indonesian)",
+   "url": "https://bpkh21.planologi.kehutanan.go.id/news/menteri-kehutanan-beri-arahan-tentang-kesiapsiagaan-dan-persiapan-libur-lebaran-tahun-20251446-h"
+  },
+  {
+   "id": "ksdae23",
+   "publisher": "Direktorat Jenderal KSDAE, Kementerian Kehutanan, Indonesia",
+   "title": "Penjagaan Pendakian Gunung Merapi Melalui Selo dan Sapuangin (August 18, 2023; in Indonesian)",
+   "url": "https://ksdae.kehutanan.go.id/publikasi/berita/penjagaan-pendakian-gunung-merapi-melalui-selo-dan-sapuangin-8Mp7KXbX/"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**{noaa_deaths} deaths:** the sum of the death counts in NOAA’s {noaa_fatal_count} entries that have one. The entries without a count are not in the sum.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles and cubic feet are converted from the metric figures in the sources and rounded. Times of day are local, as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "December 31, 2020",
+  "cur_last": "November 11, 2026",
+  "prev_start": "May 11, 2018",
+  "prev_end": "June 21, 2020",
+  "n_all": "106",
+  "n_since": "31",
+  "since_year": "1900",
+  "n_written": "74",
+  "n_rc": "31",
+  "n_unconfirmed": "6",
+  "n_vei3": "21",
+  "n_vei4": "4",
+  "max_vei": "4",
+  "largest_year": "2010",
+  "oldest": "8780 BCE",
+  "long1_span": "1972 to 1985",
+  "long2_span": "1992 to 2002",
+  "counted_from": "October 1, 1933",
+  "counted_month_year": "October 1933",
+  "span_years": "93",
+  "share": "56",
+  "n_pauses_word": "17",
+  "longest_gap_from_year": "1961",
+  "longest_gap_to_year": "1967",
+  "noaa_n": "28",
+  "noaa_deaths": "5,536",
+  "noaa_fatal_count": "26",
+  "noaa_described_count": "2",
+  "worst_date": "August 4, 1672",
+  "worst_deaths": "3,000",
+  "last_death_date": "December 18, 2017",
+  "summit_m": "2,910",
+  "summit_ft": "9,547",
+  "ground_m": "500",
+  "rise_m": "2,400",
+  "coords": "7.54°S, 110.446°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "101"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
