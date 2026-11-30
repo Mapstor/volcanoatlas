@@ -1,0 +1,233 @@
+{
+ "slug": "karthala",
+ "volcano_number": 233010,
+ "name": "Karthala",
+ "country": "Union of the Comoros",
+ "title": "Karthala Volcano: Last Eruption, Alert Level and Record",
+ "description": "Karthala last erupted in January 2007. Its 2005 eruption fouled the drinking water of 118,000 people, and a yellow alert followed in 2022. The full record.",
+ "h1": "Karthala",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption ended {last_end_short}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "yellow alert raised in 2022",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list,** which has no eruption of Karthala after the one that ended about {last_end_short}.[[gvp]] The Karthala Volcano Observatory publishes no bulletin that could be read for this page on {read_date}. The newest statements found: the alert stayed at yellow through August 2023, by the Red Cross report on the 2022 alert;[[ifrc]] and in April 2026 the head of the Comoros civil protection said the seismic data showed no significant anomaly after tremors were felt north of Moroni.[[hebdo]]",
+ "lede": "Karthala is the larger of the two shield volcanoes that make up Grande Comore, the island of the Comoros capital, Moroni. Its lava has reached the sea on both sides of the island. Its explosive eruptions do a different kind of harm: in 2005 its ash fouled the rainwater cisterns of about 118,000 people. Below: whether it is erupting, the eruptions of 2005 to 2007, the 2022 alert, what its eruptions have cost, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Karthala is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}.[[gvp]] In 2022 earthquakes under its west flank put the island on yellow alert, and the alert was still at yellow in August 2023.[[ifrc]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1918.6,
+    "label": "1918"
+   },
+   {
+    "year": 1977.26,
+    "label": "1977"
+   },
+   {
+    "year": 2007.03,
+    "label": "2007"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption. The marks are 1918, the first of the two eruptions rated VEI 3 (the other came in November 2005); 1977, when lava destroyed houses at Singani; and January 2007, the last eruption on the list.[[gvp]][[noaa]][[ifrc]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "lava to the sea on both sides",
+  "crater": "summit calderas",
+  "crater_share": 0.12,
+  "caption": "Karthala as a simple outline. Only the summit height is to scale; the outline is schematic.[[gvp]] The real summit holds two overlapping calderas 2 to 2.5 miles (3 to 4 km) across, and the volcano is steeper on its south side.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 6,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Karthala erupting now?",
+   "paras": [
+    "No, by the Smithsonian’s list. Its last eruption there ran from {last_span}; the one before it ran from {prev_start} to {prev_end}.[[gvp]] That makes {quiet_span} without an eruption on the list. Since {counted_month_year}, from when the list gives every eruption a start and an end, no pause had lasted longer than {longest_gap_years} years.[[gvp]]",
+    "The Karthala Volcano Observatory watches the volcano for the Comoros civil protection; in April 2026 it relied on 14 stations across the island, most of them given by partners such as the UN Development Programme.[[hebdo]] It puts out no public bulletin that could be read for this page, so its present alert level is not known here. The newest statement found is the Red Cross report of August 2023, by which the alert of 2022 was still at yellow.[[ifrc]]"
+   ]
+  },
+  {
+   "id": "y2005",
+   "h": "What happened in the eruptions of 2005 to 2007?",
+   "aside": "callouts",
+   "paras": [
+    "**April 2005.** An explosive eruption in the main crater, from April 16 to 18, dropped ash over most of the island. About 10,000 people living in the east were evacuated.[[ifrc]][[gvp]]",
+    "**November 2005.** The eruption that began on November 24, the largest on the list since 1918, spread ash over about three quarters of Grande Comore. About 2,000 people left their homes, and the rainwater cisterns of about 118,000 people in 75 villages were contaminated.[[gvp]][[ifrc]] One infant died; NOAA puts the death down to the ashfall.[[gvp]][[noaa]]",
+    "**2006 and 2007.** Lava rose into Chahalé crater from May 28 to June 3, 2006, with no significant harm to the island’s people.[[gvp]][[ifrc]] In January 2007 earthquakes were followed by an eruption on January 12; none of the island’s people were evacuated, though residents slept outdoors.[[gvp]]"
+   ]
+  },
+  {
+   "id": "y2022",
+   "h": "Why was Karthala on yellow alert in 2022?",
+   "paras": [
+    "From July 15, 2022 the observatory recorded a steady run of small earthquakes beneath the west flank.[[ifrc]][[gvp]] The unrest went on, and on August 16 the alert was raised to yellow; people were asked to limit what they did on and around the volcano.[[gvp]][[ifrc]]",
+    "On October 4 the observatory reported that the activity had fallen off sharply, and it kept the alert at yellow.[[gvp]] No eruption followed. By the Red Cross report, the alert was still at yellow in August 2023; its plan counted about 115 villages in the areas at risk.[[ifrc]]"
+   ]
+  },
+  {
+   "id": "cost",
+   "h": "Have Karthala’s eruptions killed anyone?",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Karthala, from {noaa_first} to {noaa_last}, with {noaa_deaths} deaths counted in four of them.[[noaa]] The deadliest is not an eruption: in the summer of 1903 volcanic gas killed 17 people who had stayed near the steaming vents at about 5,250 ft (1,600 m).[[noaa]]",
+    "In 1883 heavy lava flows destroyed a village with its people, by NOAA’s note, which gives no count.[[noaa]] Lava killed one person in 1904. In April 1977 lava at Singani destroyed 293 houses and buried about 1,860 ft (566 m) of road; about 4,000 people from three villages were evacuated, and one death is listed as possible.[[noaa]][[ifrc]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Karthala?",
+   "map": true,
+   "paras": [
+    "On Grande Comore, also called Ngazidja, in the Indian Ocean, at {coords} by the Smithsonian’s record.[[gvp]] Karthala forms the southern part of the island; La Grille, a smaller shield volcano, forms the north.[[gvp]]",
+    "Rift zones run from the summit to the north-northwest and the southeast, and the lower southeast rift forms the Massif du Badjini, the peninsula at the island’s southeast tip. A lava flow of 1860 ran about 8 miles (13 km) to the west coast north of Moroni.[[gvp]] Karthala is one of two volcanoes of the Comoros on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Karthala erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, all known from written reports; the oldest is dated to about {oldest}.[[gvp]] By the Red Cross report, Karthala erupted about once every 6 to 8 years over the century up to 1991.[[ifrc]]",
+    "Two eruptions are rated VEI 3, the largest on the list: those of 1918 and November 2005. Eighteen are VEI 2, four are VEI 1, five are VEI 0 and five have no rating.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Karthala, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**.[[gvp]] It is a [shield volcano](/types-of-volcanoes) of {rock}, broad and built from lava flows, with two overlapping calderas at the top that formed as the summit collapsed again and again.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Karthala’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Karthala has **{n_all} confirmed eruptions**, from about {oldest} to 2007.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Karthala’s 2005 in two numbers",
+ "callouts": [
+  {
+   "number": "118,000",
+   "unit": "people",
+   "text": "Had their rainwater cisterns fouled by the ash of November 2005, in 75 villages.",
+   "source": "Source: Smithsonian, Bulletin report on Karthala.[[gvp]]"
+  },
+  {
+   "number": "10,000",
+   "unit": "people",
+   "text": "Evacuated from the east of the island during the eruption of April 2005.",
+   "source": "Source: IFRC, DREF final report on the 2022 alert.[[ifrc]]"
+  }
+ ],
+ "faq_h": "Karthala questions and answers",
+ "faq": [
+  [
+   "Is Karthala erupting?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}."
+  ],
+  [
+   "When did Karthala last erupt?",
+   "In January 2007, from {last_span}, by the Smithsonian’s list."
+  ],
+  [
+   "What is Karthala’s alert level?",
+   "The newest statement that could be read, the Red Cross report of August 2023, has it at yellow, where it was raised on August 16, 2022."
+  ],
+  [
+   "How tall is Karthala?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "How often does Karthala erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}; the last one ended in 2007."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Karthala record, eruption list and reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=233010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "ifrc",
+   "publisher": "International Federation of Red Cross and Red Crescent Societies",
+   "title": "Comoros: Yellow alert Volcanic eruption, DREF operation MDRKM009 final report (August 2023)",
+   "url": "https://go-api.ifrc.org/api/DownloadFile/67386/MDRKM009dfr"
+  },
+  {
+   "id": "hebdo",
+   "publisher": "Mayotte Hebdo",
+   "title": "Des microséismes ressentis à la Grande Comore (April 14, 2026)",
+   "url": "https://www.mayottehebdo.com/?p=88904"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end_short}, to today.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end_short": "Jan 15, 2007",
+  "last_span": "January 12 to January 15, 2007 (date uncertain)",
+  "prev_start": "May 28",
+  "prev_end": "June 3, 2006",
+  "n_all": "34",
+  "n_since": "15",
+  "since_year": "1900",
+  "oldest": "1050 CE",
+  "n_vei3": "2",
+  "n_vei2": "18",
+  "n_vei1": "4",
+  "n_vei0": "5",
+  "n_vei_none": "5",
+  "max_vei": "3",
+  "counted_month_year": "July 1965",
+  "longest_gap_years": "14",
+  "largest_year": "2005",
+  "noaa_n": "6",
+  "noaa_first": "1883",
+  "noaa_last": "2005",
+  "noaa_deaths": "20",
+  "noaa_fatal_count": "4",
+  "noaa_described_count": "1",
+  "summit_m": "2,350",
+  "summit_ft": "7,710",
+  "coords": "11.7658°S, 43.3639°E",
+  "rock": "basalt to picro-basalt",
+  "type": "Shield volcano",
+  "n_country": "2"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
