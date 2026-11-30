@@ -4,16 +4,22 @@ import type { Metadata } from 'next';
 import { getSpecialPage, getAllSpecialPages, getCountryBySlug, getAllCountries } from '@/lib/data';
 import RankingTable from '@/components/RankingTable';
 import ContentSections from '@/components/ContentSections';
-import QuickStats from '@/components/QuickStats';
-import VolcanoTable from '@/components/VolcanoTable';
 import MapSection from '@/components/MapSection';
 import { breakUpLongParagraphs } from '@/lib/textUtils';
 import { RichText } from '@/components/RichText';
 import JsonLd, { breadcrumbLd, faqLd } from '@/components/JsonLd';
-import { eruptionGroup, formatYear, getGvpByCountry, getGvpByName } from '@/lib/gvp';
-import { countryHref, resolveInternalPath, volcanoHref, volcanoHrefByNumber } from '@/lib/routes';
-import { normalizeCountryTable } from '@/lib/countryTable';
+import { eruptionGroup, getGvpByName } from '@/lib/gvp';
+import { countryHref, resolveInternalPath, volcanoHref } from '@/lib/routes';
 import { GVP_HOME, pageMeta } from '@/lib/site';
+import { buildCountryData, type CountryData } from '@/lib/countryRecord';
+import CountryRecordPage, { countryMeta } from './CountryRecordPage';
+
+/** The rebuilt country page's data: the country's name as the page prints it, and the name the Smithsonian files it under. */
+const DATA_NAME: Record<string, string> = { 'Türkiye': 'Turkiye' };
+function countryRecord(title: string): CountryData {
+  const display = title.replace(/^Volcanoes in (the )?/, '');
+  return { ...buildCountryData(DATA_NAME[display] ?? display), name: display };
+}
 
 // Only the pages listed by generateStaticParams exist; anything else is a 404.
 export const dynamicParams = false;
@@ -34,7 +40,8 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (slug.startsWith('volcanoes-in-')) {
     const country = await getCountryBySlug(slug.replace('volcanoes-in-', ''));
     if (country) {
-      return pageMeta({ title: country.meta_title, description: country.meta_description, path: `/${slug}`, type: 'article' });
+      const meta = countryMeta(countryRecord(country.title));
+      return pageMeta({ title: meta.title, description: meta.description, path: `/${slug}`, type: 'article' });
     }
   }
 
@@ -66,7 +73,7 @@ export default async function SpecialPage({ params }: { params: Promise<{ slug: 
     if (!country) {
       notFound();
     }
-    return <CountryPageContent country={country} slug={slug} />;
+    return <CountryRecordPage data={countryRecord(country.title)} slug={slug} />;
   }
 
   const page = await getSpecialPage(slug);
@@ -341,194 +348,6 @@ export default async function SpecialPage({ params }: { params: Promise<{ slug: 
                 </Link>
               </div>
             </div>
-          </div>
-        </section>
-      </div>
-    </>
-  );
-}
-
-function CountryPageContent({ country, slug }: { country: any; slug: string }) {
-  const countryName: string = country.hero.title.replace('Volcanoes in ', '');
-  const plainName = countryName.replace(/^the\s+/i, '');
-
-  // Map markers come straight from the Smithsonian export. Border volcanoes are added
-  // only on pages whose published count includes them, so map and text agree.
-  const { own, shared } = getGvpByCountry(plainName);
-  const mapVolcanoes = country.hero.volcano_count === own.length ? own : [...own, ...shared];
-  const markers = mapVolcanoes.map((v) => ({
-    title: v.Volcano_Name,
-    slug: volcanoHrefByNumber(v.Volcano_Number) || '',
-    lat: v.Latitude,
-    lon: v.Longitude,
-    type: (v.Primary_Volcano_Type || '').replace(/\((es|s)\)/g, ''),
-    elevation: v.Elevation !== null && v.Elevation !== undefined ? `${v.Elevation.toLocaleString('en-US')} m` : '',
-    country: v.Country,
-    last_eruption: formatYear(v.Last_Eruption_Year),
-    status: eruptionGroup(v.Last_Eruption_Year),
-  }));
-
-  const table = normalizeCountryTable(country.volcano_table);
-  const crumbs = [
-    { name: 'Home', path: '/' },
-    { name: 'Countries', path: '/countries' },
-    { name: country.title, path: `/${slug}` },
-  ];
-
-  return (
-    <>
-      <JsonLd data={breadcrumbLd(crumbs)} />
-      {country.faqs && country.faqs.length > 0 && <JsonLd data={faqLd(country.faqs)} />}
-
-      <div className="min-h-screen">
-        {/* Hero Section */}
-        <section className="relative bg-gradient-to-b from-[#1a1a1a] to-[#0f0f0f] py-14 md:py-20 px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
-            <nav className="text-sm mb-6" aria-label="Breadcrumb">
-              <ol className="flex flex-wrap items-center gap-x-2 gap-y-1 text-gray-400">
-                <li><Link href="/" className="hover:text-amber-500">Home</Link></li>
-                <li><span className="text-gray-600" aria-hidden="true">/</span></li>
-                <li><Link href="/countries" className="hover:text-amber-500">Countries</Link></li>
-                <li><span className="text-gray-600" aria-hidden="true">/</span></li>
-                <li className="text-white" aria-current="page">{country.title}</li>
-              </ol>
-            </nav>
-
-            <div className="mb-12">
-              <h1 className="text-4xl md:text-6xl font-bold text-white mb-4">{country.hero.title}</h1>
-              <p className="text-2xl text-amber-500 mb-6">{country.hero.subtitle}</p>
-
-              <dl className="grid grid-cols-2 md:grid-cols-4 gap-6 bg-[#1a1a1a] rounded-lg p-6 border border-gray-800">
-                <div className="flex flex-col-reverse text-center">
-                  <dt className="text-sm text-gray-400 mt-2">Holocene volcanoes</dt>
-                  <dd className="text-4xl font-bold text-amber-500">{country.hero.volcano_count}</dd>
-                </div>
-                {country.hero.active_count ? (
-                  <div className="flex flex-col-reverse text-center">
-                    <dt className="text-sm text-gray-400 mt-2">Historically active</dt>
-                    <dd className="text-4xl font-bold text-amber-500">{country.hero.active_count}</dd>
-                  </div>
-                ) : null}
-                {country.hero.tallest && (
-                  <div className="flex flex-col-reverse text-center">
-                    <dt className="text-xs text-gray-500">Tallest volcano</dt>
-                    <dd className="text-sm text-gray-400 mt-1">
-                      {country.hero.tallest.elevation_m ? `${country.hero.tallest.elevation_m.toLocaleString('en-US')} m` : ''}
-                    </dd>
-                    <dd className="text-2xl font-bold text-white">{country.hero.tallest.name}</dd>
-                  </div>
-                )}
-                {country.hero.most_recent_eruption && (
-                  <div className="flex flex-col-reverse text-center">
-                    <dt className="text-xs text-gray-500">Most recent eruption</dt>
-                    <dd className="text-sm text-gray-400 mt-1">{country.hero.most_recent_eruption.volcano}</dd>
-                    <dd className="text-2xl font-bold text-white">{country.hero.most_recent_eruption.year}</dd>
-                  </div>
-                )}
-              </dl>
-            </div>
-          </div>
-        </section>
-
-        {/* Main Content */}
-        <section className="py-12 px-6 lg:px-8">
-          <div className="max-w-7xl mx-auto">
-            {markers.length > 0 && (
-              <section className="mb-12">
-                <h2 className="text-2xl font-bold text-white mb-6 flex items-center">
-                  <span className="w-1 h-8 bg-amber-500 mr-3"></span>
-                  Map of volcanoes in {countryName}
-                </h2>
-                <div className="rounded-xl overflow-hidden border border-gray-800 bg-[#1a1a1a]">
-                  <MapSection markers={markers} heightClass="h-[420px] md:h-[500px]" />
-                </div>
-              </section>
-            )}
-
-            {country.quick_answer && (
-              <QuickStats
-                howMany={country.quick_answer.how_many}
-                howManyActive={country.quick_answer.how_many_active}
-                why={country.quick_answer.why}
-                tallest={country.quick_answer.tallest}
-                mostRecent={country.quick_answer.most_recent}
-              />
-            )}
-
-            {country.sections &&
-              Object.entries(country.sections).map(([key, section]: [string, any]) => {
-                if (!section || typeof section.content !== 'string') return null;
-                const title = key
-                  .split('_')
-                  .map((word: string) => word.charAt(0).toUpperCase() + word.slice(1))
-                  .join(' ');
-
-                return (
-                  <div key={key} className="prose prose-lg prose-invert max-w-none mb-12">
-                    <h2 className="text-2xl font-bold text-white mb-6 flex items-center">
-                      <span className="w-1 h-8 bg-amber-500 mr-3"></span>
-                      {section.title || title}
-                    </h2>
-                    <RichText html={breakUpLongParagraphs(section.content, 3)} className="text-gray-300 leading-relaxed space-y-4" />
-                  </div>
-                );
-              })}
-
-            {table && (
-              <div className="mb-12">
-                <h2 className="text-2xl font-bold text-white mb-4 flex items-center">
-                  <span className="w-1 h-8 bg-amber-500 mr-3"></span>
-                  List of volcanoes in {countryName}
-                </h2>
-                {table.description && <p className="text-gray-400 mb-6">{table.description}</p>}
-                <VolcanoTable rows={table.rows} statusLabel={table.statusLabel} noteLabel={table.noteLabel} />
-              </div>
-            )}
-
-            {country.facts && country.facts.length > 0 && (
-              <div className="bg-[#1a1a1a] rounded-lg p-6 border border-gray-800 mb-12">
-                <h2 className="text-2xl font-bold text-white mb-4 flex items-center">
-                  <span className="w-1 h-8 bg-amber-500 mr-3"></span>
-                  Facts about volcanoes in {countryName}
-                </h2>
-                <ol className="space-y-3">
-                  {country.facts.map((fact: string, index: number) => (
-                    <li key={index} className="flex items-start">
-                      <span className="flex-shrink-0 w-8 h-8 bg-amber-500/20 text-amber-500 rounded-full flex items-center justify-center font-bold mr-3">
-                        {index + 1}
-                      </span>
-                      <span className="text-gray-300">{fact}</span>
-                    </li>
-                  ))}
-                </ol>
-              </div>
-            )}
-
-            {country.faqs && country.faqs.length > 0 && (
-              <div className="mb-12">
-                <h2 className="text-2xl font-bold text-white mb-6 flex items-center">
-                  <span className="w-1 h-8 bg-amber-500 mr-3"></span>
-                  Frequently Asked Questions
-                </h2>
-                <div className="space-y-4">
-                  {country.faqs.map((faq: any, index: number) => (
-                    <details key={index} className="group bg-[#1a1a1a] rounded-lg border border-gray-800">
-                      <summary className="cursor-pointer px-6 py-4 font-semibold text-white hover:text-amber-500 transition-colors flex items-center justify-between">
-                        <span>{faq.question}</span>
-                        <svg className="w-5 h-5 text-gray-400 group-open:rotate-180 transition-transform flex-shrink-0 ml-3" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 9l-7 7-7-7" />
-                        </svg>
-                      </summary>
-                      <div className="px-6 pb-4 border-t border-gray-800 mt-2 pt-4">
-                        <RichText html={faq.answer || ''} className="text-gray-300" />
-                      </div>
-                    </details>
-                  ))}
-                </div>
-              </div>
-            )}
-
-            <SourceLine citation={country.source_citation} />
           </div>
         </section>
       </div>
