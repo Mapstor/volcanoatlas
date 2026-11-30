@@ -1,0 +1,325 @@
+{
+ "slug": "gamalama",
+ "volcano_number": 268060,
+ "name": "Gamalama",
+ "country": "Indonesia",
+ "title": "Mount Gamalama: Erupting Now? Alert Level, Ternate Volcano",
+ "description": "Gamalama, the volcano that is Ternate island in Indonesia, last erupted October 4 to 6, 2018 by the Smithsonian’s list. Alert level, deaths, the airport.",
+ "h1": "Mount Gamalama",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "at alert level II since 2015",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting by the Smithsonian’s list. Alert level II of four in the newest statements read, of 2023 and 2024.** The list ends Gamalama’s last eruption on {last_end}.[[gvp]] Indonesia’s Geological Agency has held the level at II, “Waspada”, since March 10, 2015; its press release of September 19, 2023 keeps everyone 0.9 mile (1.5 km) from the crater, and the energy ministry’s release of October 31, 2024 still gives level II.[[bg23]][[esdm24]] The ministry’s list of January 6, 2026 names the volcanoes at levels III and IV, and Gamalama is not among them.[[esdm26]]",
+ "lede": "Gamalama is a whole island: the volcano makes up all of Ternate, in Indonesia’s North Maluku province, and the city of Ternate sits at its foot. None of its recorded eruptions is rated above VEI 3, but ash has closed the island’s airport three times since 2014, and in 1980 about 40,000 of some 60,000 residents left for the next island within two days. Below: its state now, the alert level and the closed zone, the eruptions since 2011, what an eruption means for the city, the deaths on record, whether you can climb it, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Gamalama is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}.[[gvp]] Indonesia’s Geological Agency has kept the alert at **“Waspada”, level II of four**, since March 10, 2015, with nobody allowed within 0.9 mile (1.5 km) of the crater; the newest statement of that level this page could read dates from October 31, 2024.[[bg23]][[esdm24]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1980.68,
+    "label": "1980"
+   },
+   {
+    "year": 1907.88,
+    "label": "1907"
+   },
+   {
+    "year": 2011.93,
+    "label": "2011"
+   },
+   {
+    "year": 2018.76,
+    "label": "2018"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1907, when lava from the east flank reached the coast; 1980, when most of the island’s people left for Tidore; 2011, the eruption followed by deadly lahars; and 2018, the last eruption on the list.[[esdm11]][[gvp]][[noaa]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the whole island is the volcano",
+  "crater": "summit crater",
+  "crater_share": 0.08,
+  "caption": "Gamalama as a simple outline rising from the sea. Only the summit height is to scale; the outline is schematic.[[gvp]] The real island covers about 29 square miles (76 km²), and three cones form its summit.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "map_label": "above",
+ "table": {
+  "rows": 7,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Gamalama?",
+   "map": true,
+   "paras": [
+    "Gamalama makes up the whole island of Ternate, off the western coast of Halmahera in [Indonesia](/volcanoes-in-indonesia)’s North Maluku province, at {coords} by the Smithsonian’s record.[[gvp]][[bg23]] The island covers about 29 square miles (76 km²).[[gvp]]",
+    "The volcano rises northwest of the city of Ternate, the main port of northern Maluku, and the island’s airport is 3.7 miles (6 km) northeast of the summit.[[gvp]][[noaa]] Tidore, the next island, is 3 miles (5 km) to the south.[[gvp]] The Geological Agency watches the volcano from a post in the city.[[bg23]]",
+    "Gamalama is one of {n_country} volcanoes in Indonesia on the Smithsonian’s Holocene list, with [Semeru](/volcano/semeru), [Merapi](/volcano/merapi) and [Krakatau](/volcano/krakatau).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Gamalama erupting now?",
+   "paras": [
+    "Not by the Smithsonian’s list. Its last eruption there ran from {last_span} and is rated VEI {last_vei}; the one before it lasted a day, from {prev_start} to {prev_end}.[[gvp]]",
+    "Indonesia’s Geological Agency dates the last eruption to October 4, 2018: seven deep volcanic earthquakes in the hour before it, then a column about 800 ft (250 m) above the summit.[[bg23]] Its press release of September 19, 2023 was written after deep earthquakes under the volcano rose from September 8, to 16 that day and about 9 a day through September 18, while the crater gave off thin white plumes 80 to 330 ft (25 to 100 m) high. The agency kept the alert at level II and named a steam-driven eruption as the most likely danger.[[bg23]]",
+    "The newest statement of the level this page could read is the energy ministry’s release of October 31, 2024, which has Gamalama still at level II.[[esdm24]] Nothing newer from the agency could be read, so whether the level has changed since is not known here; the ministry’s list of January 6, 2026 names the volcanoes at levels III and IV, and Gamalama is not among them.[[esdm26]]"
+   ]
+  },
+  {
+   "id": "zones",
+   "h": "What do the alert level and the closed zone mean?",
+   "paras": [
+    "Indonesia uses four alert levels: I is normal, II is “Waspada”, III is “Siaga”, and IV is “Awas”, the level at which an eruption may threaten the settlements around a volcano.[[bpbd]] At Gamalama each level has come with a radius around the summit crater.",
+    "At level II the radius is 0.9 mile (1.5 km), in the agency’s press release of September 19, 2023 and in the Smithsonian’s reports back to 2012.[[bg23]][[gvp]] At level III, in December 2011 and September 2012, it was 1.6 miles (2.5 km).[[esdm11]][[esdm12]] The hazard map behind those numbers puts glowing rock, heavy ash and flows within 1.6 miles (2.5 km) of the vent, and lighter ash and lahars in a zone that reaches 2.2 miles (3.5 km).[[esdm12]]",
+    "The releases and reports read for this page give these changes: to level II at 7 p.m. on May 11, 2008; to level III at 11 p.m. on December 4, 2011, about an hour before an eruption; back to level II on January 24, 2012; to level III at 2:30 p.m. on September 16, 2012, after an eruption that no volcanic earthquakes announced; and back to level II on October 9, 2012.[[esdm08]][[esdm11]][[esdm12]][[gvp]] The agency’s 2023 release has the level at II since March 10, 2015.[[bg23]] In 2003 the level went to IV, the highest, at midnight on August 1, and back to III on August 2.[[gvp]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What have the eruptions since 2011 been like?",
+   "paras": [
+    "The list has six eruptions from December 2011 to October 2018, after eight quiet years: December 5 to 23, 2011; September 15 to 17, 2012; December 18 to 25, 2014; July 16 to September 8, 2015; August 3 to 4, 2016; and {last_span}. None is rated above VEI 2.[[gvp]]",
+    "The first sent ash to altitudes of 7,000 to 20,000 ft (2.1 to 6.1 km) over ten days, and one plume drifted 87 miles (140 km).[[gvp]] In 2012 a steam-driven burst on September 15 was followed the next day by a plume about 3,300 ft (1 km) high.[[gvp]] On December 18, 2014 the plume rose 6,600 ft (2 km) while hikers were on the mountain, and ash closed the airport.[[noaa]][[gvp]]",
+    "The eruption of 2015 opened on July 16 with a plume 4,900 ft (1.5 km) high, forced 1,505 people from their homes, closed the airport on July 18 and ended with an explosion from a fissure on the northwest flank on September 8.[[gvp]] The last two were brief: a weak explosion on August 3, 2016, with ash 1,600 to 2,000 ft (500 to 600 m) up and a day’s closure of the airport, and the explosion of October 4, 2018, which the Smithsonian’s report calls likely steam-driven.[[gvp]]"
+   ]
+  },
+  {
+   "id": "city",
+   "h": "What does an eruption mean for Ternate?",
+   "aside": "callouts",
+   "paras": [
+    "The city lies 4 to 5 miles (7 to 8 km) from the crater, by a Smithsonian report.[[gvp]] When the eruption of September 1980 began, about 40,000 of the island’s roughly 60,000 residents left for Tidore within two days; 4 inches (10 cm) of ash lay on the city by the second day, and nobody was killed.[[gvp]]",
+    "On July 31, 2003 three explosions in one afternoon sent ash up to 1.2 miles (2 km) high and covered the city with thick ash; a pyroclastic flow ran as much as 0.6 mile (1 km) down a valley on the northeast flank and stopped short of the village there.[[gvp]]",
+    "Ash has closed the island’s airport three times in the reports read for this page: on December 18, 2014, on July 18, 2015 and for a day in August 2016.[[noaa]][[gvp]]",
+    "The deadliest event of recent decades came four days after the list ends the eruption of 2011. On the night of December 27, after days of heavy rain, flows of rock and debris from the volcano hit villages at its foot: four people died, more than a dozen went to hospital and about 1,000 fled, by the report NOAA quotes.[[noaa]] The Smithsonian’s report names Tubo and Tofure among the places where homes were destroyed, and counts up to 3,490 people in shelters on January 1, 2012.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How many people has Gamalama killed?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow Indonesia’s Geological Agency and the disaster agency, BNPB.[[bg23]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Gamalama, from {noaa_first} to {noaa_last}. {noaa_fatal_word} carry a count of deaths, {noaa_deaths} in all, and almost all of that is one number: {worst_deaths} for {worst_date}.[[noaa]]",
+    "NOAA’s note on {worst_date} holds a second, smaller figure. It describes an eruption on the north coast that formed a maar, an explosion crater, and a surge of hot ash that killed 141 people, with others drowned as they fled by boat; the {worst_deaths} is the figure of a study the note cites.[[noaa]]",
+    "The other counts are small: 35 for May 9, 1772, where the note says 30 to 40 slaves working at the northwest foot were killed by glowing ash and rock; four sulfur collectors killed in the crater in 1838; one person killed and one injured by a thrown block in 1871; five dead and five wounded at the end of 1962; four killed by the flows of December 27, 2011; and one for December 18, 2014, where the note says nine hikers fell as they ran, four were injured and one was missing.[[noaa]]",
+    "Two entries have words in place of a count. For 1773 the note speaks of drownings on overloaded boats fleeing the eruption, and for {noaa_first} only of some damage; the table prints NOAA’s own scale for them.[[noaa]] NOAA ties a tsunami to three entries: {noaa_first}, when a wave felt by the Dutch fleet was possibly related to the eruption; 1772; and 1840, when a strong earthquake twelve days after the eruption began knocked down most houses in the town and water rushed inland.[[noaa]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Gamalama?",
+   "note": "Closures change with the volcano. Nothing on this page replaces the Geological Agency’s current advice or the notice of the local authorities.[[bg23]]",
+   "paras": [
+    "Not to the summit, under the newest advice read for this page. At level II the Geological Agency allows nobody within 0.9 mile (1.5 km) of the crater or the summit, and its 2023 press release has that level in place since March 10, 2015.[[bg23]] The newest statement of the level this page could read dates from October 31, 2024; nothing was read on the trails themselves.[[esdm24]]",
+    "On December 18, 2014 an eruption sent a plume 6,600 ft (2 km) up while hikers were on the mountain. NOAA’s note has nine falling as they ran, four injured and one missing, and the Smithsonian’s report counts 11 hikers injured, three of them taken to hospital.[[noaa]][[gvp]] The agency says Gamalama’s eruptions come with relatively short warning signs.[[bg23]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Gamalama erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}, all known from written reports.[[gvp]] None is rated above VEI {max_vei}: eleven are VEI 3, the last two in August 1983 and April 1990 (that one with a question mark), {n_vei2} are VEI 2, nine are VEI 1 and one has no rating.[[gvp]]",
+    "The record is long because Ternate was a center of the Portuguese and Dutch spice trade for centuries: the Smithsonian credits the trade for how thoroughly the eruptions were written down.[[gvp]] Indonesia’s energy ministry counts eruptions from 1538 on, with gaps of 1 to 50 years between them.[[esdm11]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "Most eruptions come from the summit craters. The Smithsonian names flank eruptions in 1763, 1770, 1775 and 1962 to 1963, and the energy ministry one on the east flank in 1907, whose lava, Batu Angus, reached the coast.[[gvp]][[esdm11]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Gamalama, and what kind of volcano is it?",
+   "paras": [
+    "Gamalama’s summit is **{summit_ft} ft ({summit_m} m)** above the sea that surrounds it, by the Smithsonian’s record; the energy ministry gives 5,627 ft (1,715 m).[[gvp]][[esdm11]] This page has no sourced figure for how far the volcano goes on below the water, so the drawing above starts at sea level.",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}, close to a cone in shape. Three cones, each younger than the one south of it, form the summit.[[gvp]]",
+    "A line of maars and vents cuts across the volcano, parallel to the chain of volcanoes on Halmahera. The Ngade maar on the south flank is younger than about 14,500 to 13,000 years, by a 2022 study the Smithsonian cites.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Gamalama’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Gamalama has **{n_all} confirmed eruptions**, the first around 1510, all known from written reports.[[gvp]] The {n_unconfirmed} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Ternate and its volcano in two numbers",
+ "callouts": [
+  {
+   "number": "40,000",
+   "unit": "people",
+   "text": "Left Ternate for Tidore in the first two days of the eruption of September 1980, out of about 60,000 residents.",
+   "source": "Source: Smithsonian, Bulletin report on Gamalama.[[gvp]]"
+  },
+  {
+   "number": "0.9",
+   "unit": "mile",
+   "text": "The closed radius around the crater at alert level II (1.5 km), in place since March 10, 2015.",
+   "source": "Source: Indonesia’s Geological Agency, press release of September 19, 2023.[[bg23]]"
+  }
+ ],
+ "faq_h": "Gamalama questions and answers",
+ "faq": [
+  [
+   "Is Gamalama erupting now?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}. The alert has stood at level II since March 10, 2015, by Indonesia’s Geological Agency."
+  ],
+  [
+   "What is Gamalama’s alert level?",
+   "“Waspada”, level II of four, since March 10, 2015: nobody within 0.9 mile (1.5 km) of the crater. The newest statement of the level this page could read dates from October 31, 2024."
+  ],
+  [
+   "When did Gamalama last erupt?",
+   "From {last_span}, by the Smithsonian’s list. Indonesia’s Geological Agency describes the explosion of October 4, 2018: a column about 800 ft (250 m) above the summit."
+  ],
+  [
+   "Where is Gamalama?",
+   "It is the island of Ternate, off the western coast of Halmahera in Indonesia’s North Maluku province. The city of Ternate lies at its foot."
+  ],
+  [
+   "Can you climb Gamalama?",
+   "Not to the summit under the advice in place since March 10, 2015: at level II nobody is allowed within 0.9 mile (1.5 km) of the crater. Hikers were hurt in the eruption of December 18, 2014."
+  ],
+  [
+   "How many people has Gamalama killed?",
+   "NOAA’s database counts {noaa_deaths} deaths in seven of its ten entries, {worst_deaths} of them in {worst_date}; its own note on that year describes 141 killed by a surge of hot ash."
+  ],
+  [
+   "Does Gamalama close Ternate’s airport?",
+   "It has, in the reports read for this page: on December 18, 2014, on July 18, 2015 and for a day in August 2016. The airport is 3.7 miles (6 km) from the summit."
+  ],
+  [
+   "How tall is Gamalama?",
+   "{summit_ft} ft ({summit_m} m) above the sea, by the Smithsonian’s record."
+  ],
+  [
+   "How often does Gamalama erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}, six of them from 2011 to 2018."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Gamalama record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=268060"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "esdm26",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Pantau Lebih dari 20 Gunung Api, Tim Posko ESDM Sukses Mitigasi Bencana Geologi (January 6, 2026; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pantau-lebih-dari-20-gunung-api-tim-posko-esdm-sukses-mitigasi-bencana-geologi"
+  },
+  {
+   "id": "esdm24",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Iwan dan Gamalama: Penjaga Sunyi di Ambang Erupsi (press release 612.Pers/04/SJI/2024, October 31, 2024; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/iwan-dan-gamalama-penjaga-sunyi-di-ambang-erupsi"
+  },
+  {
+   "id": "bg23",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Press Release Aktivitas Vulkanik G. Gamalama, 19 September 2023 (in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/press-release-aktivitas-vulkanik-g-gamalama-19-september-2023"
+  },
+  {
+   "id": "esdm12",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Aktifitas Meningkat, Status Gunungapi Gamalama Ditingkatkan Menjadi Siaga (September 17, 2012; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/aktifitas-meningkat-status-gunungapi-gamalama-ditingkatkan-menjadi-siaga"
+  },
+  {
+   "id": "esdm11",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Status Gunung Gamalama Meningkat Menjadi Siaga (December 4, 2011; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/status-gunung-gamalama-meningkat-menjadi-siaga"
+  },
+  {
+   "id": "esdm08",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Gunung Gamalama Dalam Status Waspada (May 14, 2008; in Indonesian)",
+   "url": "https://www.esdm.go.id/en/media-center/news-archives/gunung-gamalama-dalam-status-waspada"
+  },
+  {
+   "id": "bpbd",
+   "publisher": "BPBD Daerah Istimewa Yogyakarta (the disaster agency of Yogyakarta’s special region)",
+   "title": "Mengenal Tingkatan Status Gunung Api (March 17, 2023; in Indonesian)",
+   "url": "https://bpbd.jogjaprov.go.id/berita/mengenal-tingkatan-status-gunung-api"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**{noaa_deaths} deaths:** the sum of the seven counts in NOAA’s database; {worst_deaths} of them are its figure for {worst_date}. The two entries with a description only are not counted.",
+  "Feet, miles, inches and square miles are converted from the metric figures in the sources and rounded. Times of day are local (Eastern Indonesia Time), as the sources give them."
+ ],
+ "expect": {
+  "last_end": "October 6, 2018",
+  "last_span": "October 4 to October 6, 2018",
+  "last_vei": "1",
+  "prev_start": "August 3",
+  "prev_end": "August 4, 2016",
+  "n_all": "67",
+  "n_since": "22",
+  "since_year": "1900",
+  "n_written": "67",
+  "n_unconfirmed": "17",
+  "n_vei1": "9",
+  "n_vei2": "46",
+  "n_vei3": "11",
+  "max_vei": "3",
+  "n_max_vei": "11",
+  "oldest": "1510 CE",
+  "counted_from": "July 31, 2003",
+  "counted_month_year": "July 2003",
+  "span_years": "15",
+  "share": "3",
+  "n_pauses_word": "six",
+  "longest_gap_from_year": "2003",
+  "longest_gap_to_year": "2011",
+  "noaa_n": "10",
+  "noaa_first": "1608",
+  "noaa_last": "2014",
+  "noaa_deaths": "1,350",
+  "noaa_fatal_count": "7",
+  "noaa_described_count": "2",
+  "noaa_tsu": "3",
+  "worst_date": "1775",
+  "worst_deaths": "1,300",
+  "summit_m": "1,714",
+  "summit_ft": "5,623",
+  "coords": "0.81°N, 127.3322°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "101"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
