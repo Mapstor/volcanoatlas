@@ -141,3 +141,18 @@ export function buildCountryData(name: string): CountryData {
     retrieved: dates.retrieved,
   };
 }
+
+/** Names on the Smithsonian's list that are not countries: they are counted apart on the countries page. */
+export const NOT_COUNTRIES = ['Antarctica', 'Undersea Features'];
+
+/** Every country name the counting rule finds on the Smithsonian's list, with its data, most volcanoes first. */
+export function buildAllCountries(): CountryData[] {
+  const names = new Set<string>();
+  for (const v of Object.values(volcanoes())) for (const name of countriesOf(v.country)) names.add(name);
+  return [...names].map((name) => buildCountryData(name)).sort((a, b) => b.volcanoes.length - a.volcanoes.length || a.name.localeCompare(b.name));
+}
+
+/** How many volcanoes the Smithsonian's list holds in all. */
+export function totalVolcanoes(): number {
+  return Object.keys(volcanoes()).length;
+}
