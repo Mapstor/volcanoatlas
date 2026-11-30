@@ -1,0 +1,208 @@
+{
+ "slug": "taveuni",
+ "volcano_number": 245010,
+ "name": "Taveuni",
+ "country": "Fiji",
+ "title": "Taveuni Volcano, Fiji: Last Eruption and Eruption Record",
+ "description": "Taveuni, Fiji’s Garden Island, is a volcano with about 150 cones. Its last known eruption sent lava to the south tip about 500 years ago. The full record.",
+ "h1": "Taveuni",
+ "facts": {
+  "count_from": -1000
+ },
+ "big": {
+  "line": "Last eruption on record: about {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "lava at the south tip",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting.** The Smithsonian’s list has no eruption of Taveuni after the lava flow of about {last_year}, give or take {last_margin} years.[[gvp]] No alert level for Taveuni could be found on {read_date}. Fiji’s Mineral Resources Department lists a station on Taveuni in its network for earthquakes and tsunamis; its presentation of the network does not mention volcano monitoring.[[mrd]]",
+ "lede": "Taveuni is the third-largest island of Fiji, known as the Garden Island for its rich volcanic soil, and the whole 25-mile island is one long volcano. About 150 small cones line the rift that runs down its length. None of its eruptions on record comes from a written account, but people have lived through dozens of its eruptions since they first settled there, and the last one sent lava to the southern tip about 500 years ago. Below: whether it is erupting, what its eruptions have done, the chance of another, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Taveuni is not erupting:** its last known eruption, dated to about {last_year}, sent a lava flow to the island’s southern tip.[[gvp]] A 2001 study put the chance of a new eruption somewhere on the island within the next 50 years at 56 percent.[[cronin]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": -8500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": -8040,
+    "label": "8040 BCE"
+   },
+   {
+    "year": 400,
+    "label": "300–500 CE"
+   },
+   {
+    "year": 1550,
+    "label": "1550"
+   }
+  ],
+  "note": "{n_all} dated eruptions",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one eruption on the list, dated by radiocarbon or by matching ash layers. The marks are the oldest, about 8040 BCE; the run of large eruptions between about 300 and 500 CE; and the last, about 1550.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "about 150 cones on one rift",
+  "crater": "row of cones",
+  "crater_share": 0.12,
+  "caption": "Taveuni as a simple outline rising from the sea. Only the summit height is to scale; the outline is schematic.[[gvp]] The real volcano is a long, low shield: about 25 miles (40 km) of island with its cones lined up along one rift.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 6,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Taveuni erupting now?",
+   "paras": [
+    "No. The last eruption on the Smithsonian’s list is a lava flow near South Cape dated to about {last_year}, give or take {last_margin} years, which makes {quiet_span} without an eruption.[[gvp]] None of the eruptions on the list comes from a written account; every one is dated by radiocarbon or by matching layers of ash.[[gvp]]",
+    "Fiji’s Mineral Resources Department has a seismic station on Taveuni, one of eight in its network for earthquakes and tsunamis.[[mrd]] No alert level and no statement on Taveuni’s present state could be found for this page."
+   ]
+  },
+  {
+   "id": "people",
+   "h": "What have Taveuni’s eruptions done to the people living there?",
+   "paras": [
+    "People first settled Taveuni around 950 to 750 BCE, and at least 58 eruptions have happened since, every one of them in the southern two-thirds of the island, by the Smithsonian’s summary.[[gvp]]",
+    "Between about 300 and 500 CE a run of large eruptions drove people out of the south of the island, which stayed abandoned until about 1100 CE.[[gvp]] The last known eruption, between about 1450 and 1650, sent a lava flow to the southern tip.[[gvp]]"
+   ]
+  },
+  {
+   "id": "chance",
+   "h": "Will Taveuni erupt again?",
+   "paras": [
+    "A 2001 study in the Bulletin of Volcanology worked out the chance of renewed activity anywhere on the 169-square-mile (437 km²) island at 56 percent for the next 50 years.[[cronin]] It found that the eruptions tend to come in episodes, and that they have moved south along the rift toward the most densely settled part of the island, where the zone of vents is also widest; both, it said, make the hazard higher than it would otherwise seem.[[cronin]]",
+    "The same study describes Taveuni’s vents as single-eruption cones that open at new places along the rift.[[cronin]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Taveuni?",
+   "map": true,
+   "paras": [
+    "On Taveuni Island, Fiji, at {coords} by the Smithsonian’s record, close to the 180th meridian.[[gvp]] The island lies in the northeast of the Fiji group.[[cronin]]",
+    "Taveuni is one of two volcanoes in Fiji on the Smithsonian’s Holocene list. The island is about 25 miles (40 km) long, with its rift of cones running northeast to southwest; a few cones in the middle of the island lie west of the rift.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Taveuni erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} dated eruptions**, from about {oldest} to about {last_year}: {n_rc} dated by radiocarbon and {n_tephra} by matching ash layers. {n_since} of them fall after 1000 BCE.[[gvp]] Its summary counts at least 58 eruptions since people settled the island, more than the list holds.[[gvp]]",
+    "Thirty are rated VEI 2, one VEI 1 and three VEI 0; none is larger than VEI 2.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Taveuni, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**.[[gvp]] It is a [shield volcano](/types-of-volcanoes) of {rock}: massive, long and built along one rift, with about 150 volcanic cones.[[gvp]] The Lake Tagimoucea basin, about a third of the way down the island, sits in a rift zone where faults offset the lava.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Taveuni’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Taveuni has **{n_all} dated eruptions**, from about {oldest} to about {last_year}.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Taveuni in two numbers",
+ "callouts": [
+  {
+   "number": "150",
+   "unit": "cones",
+   "text": "About that many volcanic cones line the rift down the length of the island.",
+   "source": "Source: Smithsonian, Taveuni summary.[[gvp]]"
+  },
+  {
+   "number": "56",
+   "unit": "%",
+   "text": "Chance of renewed activity somewhere on the island within 50 years, by a 2001 study.",
+   "source": "Source: Cronin and others, Bulletin of Volcanology, 2001.[[cronin]]"
+  }
+ ],
+ "faq_h": "Taveuni questions and answers",
+ "faq": [
+  [
+   "Is Taveuni an active volcano?",
+   "It has erupted at least 58 times since people settled the island around 950 to 750 BCE, the last time about {last_year}, by the Smithsonian’s summary and list; none of them comes from a written account."
+  ],
+  [
+   "When did Taveuni last erupt?",
+   "About {last_year}, give or take {last_margin} years: a lava flow near the island’s southern tip, dated by radiocarbon."
+  ],
+  [
+   "Why is Taveuni called the Garden Island?",
+   "For its rich volcanic soils, by the Smithsonian’s summary."
+  ],
+  [
+   "How tall is Taveuni?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "Could Taveuni erupt again?",
+   "A 2001 study put the chance of renewed activity on the island within 50 years at 56 percent."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Taveuni record, summary and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=245010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "cronin",
+   "publisher": "Bulletin of Volcanology",
+   "title": "Cronin and others, “A probabilistic assessment of eruption recurrence on Taveuni volcano, Fiji”, vol. 63, pp. 274–288 (2001), abstract",
+   "url": "https://www.infona.pl/resource/bwmeta1.element.springer-28220426-4799-3783-8b3e-3b872b10fe19"
+  },
+  {
+   "id": "mrd",
+   "publisher": "Mineral Resources Department, Fiji",
+   "title": "Seismology Section: the Fiji seismology network (presentation)",
+   "url": "https://oceanexpert.org/downloadFile/57118"
+  }
+ ],
+ "calc": [
+  "**About {quiet_number} {quiet_unit}:** counted from about {last_year}, the Smithsonian’s date for the last eruption, to today, rounded to the nearest {quiet_round} years because that date is uncertain by {last_margin} years.",
+  "Feet, miles and square miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_year": "1550",
+  "last_margin": "100",
+  "quiet_span": "about 500 years",
+  "quiet_round": "100",
+  "n_all": "34",
+  "n_rc": "19",
+  "n_tephra": "15",
+  "n_since": "21",
+  "oldest": "8040 BCE",
+  "n_vei2": "30",
+  "n_vei1": "1",
+  "n_vei0": "3",
+  "max_vei": "2",
+  "noaa_n": "0",
+  "summit_m": "1,241",
+  "summit_ft": "4,072",
+  "coords": "16.8412°S, 179.9644°W",
+  "rock": "basalt to picro-basalt",
+  "type": "Shield volcano",
+  "n_country": "2"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
