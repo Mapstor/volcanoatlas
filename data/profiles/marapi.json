@@ -1,0 +1,332 @@
+{
+ "slug": "marapi",
+ "volcano_number": 261140,
+ "name": "Marapi",
+ "country": "Indonesia",
+ "title": "Marapi (Sumatra): Erupting Now? Alert Level, 2023 Eruption",
+ "description": "Mount Marapi in West Sumatra, not Java’s Merapi: erupting since December 3, 2023 by the Smithsonian’s list. Alert level, the 2023 blast, the 2024 lahars.",
+ "h1": "Mount Marapi",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "about 8 miles from Bukittinggi",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Erupting. Alert level II of four in the newest release read, of June 19, 2025.** The Smithsonian’s list has the eruption that began on {cur_since} as continuing, with {cur_last} as its last date.[[gvp]] Indonesia’s energy ministry put Marapi at level II, “Waspada”, on June 19, 2025, with a closed radius of 1.9 miles (3 km) around the Verbeek crater; its list of January 6, 2026 names the volcanoes at levels III and IV, and Marapi is not among them.[[esdm25]][[esdm26]]",
+ "lede": "Marapi is Sumatra’s most active volcano, and it is not Merapi, the better-known volcano on Java. Its eruptions are small to moderate, but the one of December 3, 2023 came with no clear warning in the instruments and killed 23 hikers near the summit, and on May 11, 2024 lahars set off by rain killed at least 67 people in the valleys below. Below: its state now, the alert level and the closed zone, the eruption since 2023, the lahars of 2024, the deaths on record, whether you can climb it, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Marapi is erupting, by the Smithsonian’s list:** the eruption began on {cur_since}, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The newest official release this page could read, of June 19, 2025, has the alert at **“Waspada”, level II of four**, and keeps everyone 1.9 miles (3 km) from the Verbeek crater.[[esdm25]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1992.51,
+    "label": "1992"
+   },
+   {
+    "year": 1979.33,
+    "label": "1979"
+   },
+   {
+    "year": 2011.59,
+    "label": "2011"
+   },
+   {
+    "year": 2024.36,
+    "label": "2024"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1979, when landslides after heavy rain killed 80 people; 1992, when an explosion killed a climber near the summit; 2011, when the alert went to level II; and May 2024, when lahars killed at least 67 people.[[noaa]][[bg23]][[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "closed to climbers",
+  "crater": "Verbeek crater",
+  "crater_share": 0.1,
+  "caption": "Marapi cut open. The summit height and the land around the volcano are to scale; the outline is schematic, and the summit craters are not drawn to scale.[[gvp]][[etopo]] The active crater is Verbeek, one of several inside a caldera 0.9 miles (1.4 km) wide.[[gvp]][[bg24]] The red stands for the eruption the list has as continuing.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 15,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Marapi?",
+   "map": true,
+   "paras": [
+    "In West Sumatra, [Indonesia](/volcanoes-in-indonesia), at {coords} by the Smithsonian’s record, in the Agam and Tanah Datar regencies.[[gvp]][[bg23]] The city of Bukittinggi lies 7.5 to 8 miles (12 to 13 km) northwest of the summit and Padang Panjang 7.5 miles (12 km) southwest, by the Smithsonian’s reports; the Geological Agency’s observation post is in Bukittinggi.[[gvp]][[bg23]]",
+    "It is not Merapi. The Smithsonian’s summary warns against confusing it with the better-known [Merapi](/volcano/merapi) on Java, and calls Marapi Sumatra’s most active volcano. It rises about 1.2 miles (2 km) above the Bukittinggi Plain in the Padang Highlands.[[gvp]]",
+    "Marapi is one of {n_country} volcanoes in Indonesia on the Smithsonian’s Holocene list, with [Krakatau](/volcano/krakatau), [Semeru](/volcano/semeru) and [Tambora](/volcano/tambora).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Marapi erupting now?",
+   "paras": [
+    "By the Smithsonian’s list, yes. The eruption began on **{cur_since}**, and the list has it as continuing, with {cur_last} as its last date.[[gvp]] The Smithsonian keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]]",
+    "The eruption comes in bursts. Indonesia’s energy ministry describes eruptions that are not continuous, fed by a supply from depth that rises and falls. The Geological Agency counted five explosive eruptions on March 27, 2024, the largest with an ash column 4,900 ft (1,500 m) above the summit; the ministry reported columns of 6,600 ft (2,000 m) on October 27, 2024 and 4,900 ft (1,500 m) on November 6, and one of 2,300 ft (700 m) at 8:09 p.m. on June 18, 2025.[[esdm24]][[bg24]][[esdm25]]",
+    "The newest official release this page could read is the one on that last eruption, dated June 19, 2025: level II, with a closed radius of 1.9 miles (3 km) around the Verbeek crater.[[esdm25]] The ministry’s list of January 6, 2026 names the volcanoes at levels III and IV, and Marapi is not among them.[[esdm26]] The agency’s own daily reports could not be read for this page, so for the months since, it rests on the Smithsonian’s records.[[gvp]]"
+   ]
+  },
+  {
+   "id": "zones",
+   "h": "What do the alert level and the closed zone mean?",
+   "paras": [
+    "Indonesia uses four alert levels: I is normal, II is “Waspada”, III is “Siaga”, and IV is “Awas”, the level at which an eruption may threaten the settlements around a volcano.[[bpbd]] At Marapi each level of this eruption has come with one radius.",
+    "At level II nobody should be within 1.9 miles (3 km) of the Verbeek crater; the advice names residents, climbers, visitors and tourists. At level III the radius is 2.8 miles (4.5 km).[[esdm25]][[bg24]][[esdm24]] At both levels people who live along the valleys and rivers that start at the summit are told to watch for lahars, above all in the rainy season, and to wear masks when ash falls.[[esdm25]][[bg24]]",
+    "The level went to II on August 3, 2011 and stayed there for more than twelve years, through the explosion of December 2023. It rose to III at 6 p.m. on January 9, 2024, went back to II at 3 p.m. on July 1, 2024, rose to III again at 3 p.m. on November 6, 2024, and came back to II in December 2024.[[bg23]][[bg24]][[gvp]][[esdm24]][[esdm25]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What has the eruption been like since 2023?",
+   "paras": [
+    "Marapi had erupted earlier that year, with ash columns of 250 to 3,300 ft (75 to 1,000 m) between January 7 and February 20, 2023, and then gone quiet.[[bg23]]",
+    "At 2:54 p.m. on December 3, 2023 it exploded. The ash column rose about 9,800 ft (3,000 m) above the summit, a pyroclastic flow ran 1.9 miles (3 km) to the north, and the seismographs recorded the first blast for 4 minutes 41 seconds. The instruments had given no clear warning: the agency counted three deep volcanic earthquakes in the two and a half weeks before, and the tiltmeter at the summit pointed to a fast process with a shallow source.[[bg23]]",
+    "Seventy-five people were on the mountain, registered at the two trail entrances, Batu Palano in Agam and Koto Baru in Tanah Datar. By December 7 the disaster agency’s count was 23 dead, 12 injured and 52 rescued, and most of the survivors had burns.[[gvp]][[noaa]] Ash fell in 14 sub-districts by the next morning. Nobody was ordered to evacuate.[[gvp]]",
+    "The level that day was II, as it had been since 2011, and the standing advice was to stay 1.9 miles (3 km) from the crater.[[bg23]]",
+    "The eruption went on. By late March 2024 the agency read the earthquakes and the tilt as an open system, with magma moving toward the surface, and put the booms people heard down to magma forcing its way through a vent partly blocked by hardened magma.[[bg24]]"
+   ]
+  },
+  {
+   "id": "y2024",
+   "h": "What happened on May 11, 2024?",
+   "aside": "callouts",
+   "paras": [
+    "At about 9 p.m. on May 11, 2024 intense rain sent lahars down the Malana or Lona drainage on Marapi’s flank into Agam Regency, and the flooding reached Tanah Datar, Padang Panjang and Padang Pariaman.[[gvp]][[noaa]]",
+    "The count rose over the week. A report of May 15 had 43 dead. By 5 p.m. on May 16 the disaster agency had 67 dead, 20 missing and 40 to 44 injured, with 989 families affected.[[gvp]] NOAA’s entry has 67 dead, 33 injured and 521 houses, and its note adds 19 damaged bridges.[[noaa]] On May 13 there were 1,159 people in shelters in Agam and 2,039 in Tanah Datar.[[gvp]]",
+    "The alert was at level III at the time. Six weeks earlier the agency’s release had told people along the valleys and rivers that start at the summit to watch for lahars in the rainy season.[[bg24]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How many people has Marapi killed?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow Indonesia’s Geological Agency and the disaster agency, BNPB.[[esdm25]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n} entries for Marapi, from {noaa_first} to {noaa_last}. All of them carry a death count, and the counts add up to {noaa_deaths}.[[noaa]] The sum needs care: two of the entries carry the same note and the same count. Both the entry for {worst_date} and the entry for April 30, 1979 say that about 12 inches (300 mm) of rain moved old lahar deposits on the north and east sides, that landslides ran as far as 12 miles (20 km) and damaged five villages, and that {worst_deaths} people died. A Smithsonian report on the event of 1979 says the deaths came from landslides, not from an eruption.[[noaa]][[gvp]]",
+    "On July 5, 1992 an explosion at 9:12 a.m. threw bombs that killed one person and injured five on a climb to the summit. NOAA’s note says they had gone up without consulting the observatory or the authorities, though a hazard warning had been in force since 1987.[[noaa]]",
+    "The other two entries belong to this eruption: 23 dead on December 3, 2023 and 67 on {last_death_date}. None of the five is a large eruption. The Smithsonian’s list has nothing above VEI {max_vei} for Marapi.[[noaa]][[gvp]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Marapi?",
+   "note": "Closures change with the volcano. Nothing on this page replaces the notice of the nature park’s managers or the Geological Agency’s advice.[[kehut25]]",
+   "paras": [
+    "No. The newest statements read for this page close it twice over. The level-II advice keeps climbers, visitors and tourists 1.9 miles (3 km) from the Verbeek crater, and the summit craters lie inside that radius.[[esdm25]][[gvp]] And the forestry ministry’s release of March 18, 2025 lists the Mount Marapi nature park among the areas that remain closed, because of the eruptions.[[kehut25]]",
+    "Before December 2023 people climbed it in numbers: the 75 hikers on the mountain that day had registered at the Batu Palano and Koto Baru entrances.[[gvp]] In July 1992 bombs from an explosion had killed a climber near the summit.[[noaa]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Marapi erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] None is rated above VEI {max_vei}: {n_vei2} are VEI 2, {n_vei1} are VEI 1, one is VEI 0 and one has no rating. The Smithsonian’s summary adds that no lava flow has been seen outside the summit craters.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The longest eruption in that time ran from {long1_span}; the Geological Agency dates the present style, explosions from the Verbeek crater, to early 1987.[[gvp]][[bg24]] The agency counts rests between eruptions of under one year to 17 years, 3.5 years on average, in a record it starts in 1807; the Smithsonian’s list starts in 1770.[[bg24]][[gvp]] The eruption before the present one lasted from {prev_start} to {prev_end}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Marapi, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; Indonesia’s Geological Agency gives 9,485 ft (2,891 m).[[gvp]][[bg24]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "The Smithsonian classes it as a [complex volcano](/types-of-volcanoes) of {rock}: a massive edifice whose broad summit holds several overlapping craters inside the Bancah caldera, 0.9 miles (1.4 km) wide. The craters stand on a line from east-northeast to west-southwest, and the activity has moved west along it.[[gvp]] The active one is the Verbeek crater.[[bg24]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Marapi’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Marapi has **{n_all} confirmed eruptions**, all known from written reports, the first in 1770.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "This eruption’s two disasters",
+ "callouts": [
+  {
+   "number": "67",
+   "unit": "dead",
+   "text": "The count on May 16, 2024, five days after the lahars, with 20 people still missing.",
+   "source": "Sources: Smithsonian, weekly report; NOAA.[[gvp]][[noaa]]"
+  },
+  {
+   "number": "23",
+   "unit": "dead",
+   "text": "Hikers killed by the explosion of December 3, 2023, of 75 on the mountain.",
+   "source": "Sources: NOAA; Smithsonian.[[noaa]][[gvp]]"
+  }
+ ],
+ "faq_h": "Marapi questions and answers",
+ "faq": [
+  [
+   "Is Marapi erupting now?",
+   "By the Smithsonian’s list, yes: since {cur_since}, with {cur_last} as its last date. The newest official release this page could read, of June 19, 2025, has the alert at level II."
+  ],
+  [
+   "What is Marapi’s alert level?",
+   "“Waspada”, level II of four, in the energy ministry’s release of June 19, 2025, the newest this page could read: nobody within 1.9 miles (3 km) of the Verbeek crater. It was lowered from level III in December 2024."
+  ],
+  [
+   "Is Marapi the same as Merapi?",
+   "No. Marapi is in West Sumatra; Merapi is on Java, near Yogyakarta. The Smithsonian calls Marapi Sumatra’s most active volcano."
+  ],
+  [
+   "Can you climb Marapi?",
+   "No. The level-II advice keeps climbers 1.9 miles (3 km) from the Verbeek crater, and the forestry ministry’s release of March 18, 2025 lists the Mount Marapi nature park as closed."
+  ],
+  [
+   "What happened at Marapi in December 2023?",
+   "An explosion at 2:54 p.m. on December 3, 2023 sent ash about 9,800 ft (3,000 m) above the summit with no clear warning in the instruments. Of 75 hikers on the mountain, 23 died."
+  ],
+  [
+   "How many people has Marapi killed?",
+   "NOAA’s five entries add up to {noaa_deaths} deaths since {noaa_first}, but two of them carry the same note and count. The largest toll of this eruption is 67, from lahars on May 11, 2024."
+  ],
+  [
+   "How tall is Marapi?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian’s record; Indonesia’s Geological Agency gives 9,485 ft (2,891 m)."
+  ],
+  [
+   "How often does Marapi erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}, none above VEI {max_vei}. From {counted_month_year} on, the volcano was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Marapi record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=261140"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "esdm26",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Pantau Lebih dari 20 Gunung Api, Tim Posko ESDM Sukses Mitigasi Bencana Geologi (January 6, 2026; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pantau-lebih-dari-20-gunung-api-tim-posko-esdm-sukses-mitigasi-bencana-geologi"
+  },
+  {
+   "id": "esdm25",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Gunung Api Marapi Erupsi, Masyarakat Diminta Waspada dan Tidak Beraktifitas Dalam Radius 3 Km (June 19, 2025; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/gunung-api-marapi-erupsi-masyarakat-diminta-waspada-dan-tidak-beraktifitas-dalam-radius-3-km"
+  },
+  {
+   "id": "esdm24",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Beberapa Gunung Api Alami Peningkatan Aktivitas Vulkanik, Badan Geologi Minta Masyarakat Tetap Waspada (press release 625.Pers/04/SJI/2024, November 7, 2024; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/beberapa-gunung-api-alami-peningkatan-aktivitas-vulkanik-badan-geologi-minta-masyarakat-tetap-waspada"
+  },
+  {
+   "id": "bg24",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Update Aktivitas Terkini G. Marapi, Sumatera Barat (press release No. 6/KM.05/BGL/2024, March 29, 2024; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/update-aktivitas-terkini-g-marapi-sumatera-barat"
+  },
+  {
+   "id": "bg23",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Press Release Erupsi Gunung Marapi Sumatera Barat 3 Desember 2023 (in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/press-release-erupsi-gunung-marapi-sumatera-barat-3-desember-2023"
+  },
+  {
+   "id": "kehut25",
+   "publisher": "Kementerian Kehutanan (Ministry of Forestry), Indonesia",
+   "title": "Menteri Kehutanan Beri Arahan Tentang Kesiapsiagaan dan Persiapan Libur Lebaran Tahun 2025/1446 H (release of March 18, 2025; in Indonesian)",
+   "url": "https://bpkh21.planologi.kehutanan.go.id/news/menteri-kehutanan-beri-arahan-tentang-kesiapsiagaan-dan-persiapan-libur-lebaran-tahun-20251446-h"
+  },
+  {
+   "id": "bpbd",
+   "publisher": "BPBD Daerah Istimewa Yogyakarta (the disaster agency of Yogyakarta’s special region)",
+   "title": "Mengenal Tingkatan Status Gunung Api (March 17, 2023; in Indonesian)",
+   "url": "https://bpbd.jogjaprov.go.id/berita/mengenal-tingkatan-status-gunung-api"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from the start of the eruption on the Smithsonian’s list, {cur_since}, to today. The list has it as continuing, with {cur_last} as its last date.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {cur_last}, divided by all the days in that time.",
+  "**{noaa_deaths} deaths:** the sum of the death counts in NOAA’s {noaa_fatal_count} entries, two of which carry the same note and count.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles and inches are converted from the metric figures in the sources and rounded. Times of day are local (Western Indonesia Time), as the sources give them."
+ ],
+ "expect": {
+  "cur_since": "December 3, 2023",
+  "cur_last": "November 15, 2026",
+  "prev_start": "January 7",
+  "prev_end": "March 17, 2023",
+  "n_all": "68",
+  "n_since": "49",
+  "since_year": "1900",
+  "n_written": "68",
+  "n_unconfirmed": "2",
+  "n_vei0": "1",
+  "n_vei1": "20",
+  "n_vei2": "46",
+  "max_vei": "2",
+  "oldest": "1770 CE",
+  "long1_span": "1987 to 1994",
+  "counted_from": "November 15, 1984",
+  "counted_month_year": "November 1984",
+  "span_years": "42",
+  "share": "28",
+  "n_pauses_word": "14",
+  "longest_gap_from_year": "2004",
+  "longest_gap_to_year": "2011",
+  "noaa_n": "5",
+  "noaa_first": "1975",
+  "noaa_last": "2024",
+  "noaa_deaths": "251",
+  "noaa_fatal_count": "5",
+  "worst_date": "January 1975",
+  "worst_deaths": "80",
+  "last_death_date": "May 11, 2024",
+  "summit_m": "2,885",
+  "summit_ft": "9,465",
+  "ground_m": "800",
+  "rise_m": "2,100",
+  "coords": "0.38°S, 100.474°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Complex volcano",
+  "n_country": "101"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
