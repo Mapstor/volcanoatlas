@@ -1,0 +1,318 @@
+{
+ "slug": "raung",
+ "volcano_number": 263340,
+ "name": "Raung",
+ "country": "Indonesia",
+ "title": "Mount Raung: Erupting Now? Alert Level, 2015 Eruption",
+ "description": "Mount Raung in East Java last erupted from March 13 to July 11, 2025 by the Smithsonian’s list. Alert level, the caldera, the 2015 eruption, climbing.",
+ "h1": "Mount Raung",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "a caldera 1.2 miles wide at the top",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting by the Smithsonian’s list. Alert level II of four in the newest report read, of June 20, 2025.** The list ends Raung’s last eruption on {last_end}.[[gvp]] The newest report of Indonesia’s Geological Agency this page could read dates from June 20, 2025, during that eruption: level II, “Waspada”, in force since December 19, 2023, with nobody allowed within 1.9 miles (3 km) of the crater.[[bg25]] The energy ministry’s list of January 6, 2026 names the volcanoes at levels III and IV, and Raung is not among them.[[esdm26]]",
+ "lede": "Raung is a massive volcano at the eastern end of Java, cut off at the top by a steep-walled caldera about 1.2 miles (2 km) wide. Its eruptions are frequent and mostly small, from a crater on the caldera floor, and its ash travels: during the eruption of 2015 airports on Bali and Lombok closed in several episodes. Below: its state now, the alert level and the closed zone, the eruptions since 2020, the eruption of 2015, the deaths on record, whether you can climb it, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Raung is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}.[[gvp]] The newest report of Indonesia’s Geological Agency this page could read, of June 20, 2025, has the alert at **“Waspada”, level II of four**, in force since December 19, 2023, and keeps everyone 1.9 miles (3 km) from the crater.[[bg25]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1982.55,
+    "label": "1982"
+   },
+   {
+    "year": 1953.08,
+    "label": "1953"
+   },
+   {
+    "year": 2015.5,
+    "label": "2015"
+   },
+   {
+    "year": 2025.36,
+    "label": "2025"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1953 and 1982, two of the three eruptions since {since_year} that the list rates VEI 3 (the third is 1956); 2015, when ash closed airports on Bali and Lombok; and 2025, the last eruption on the list.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "the vent is on the caldera floor",
+  "crater": "caldera",
+  "crater_depth_m": 550,
+  "crater_depth_text": "1,300 to 1,800 ft deep",
+  "crater_share": 0.14,
+  "caption": "Raung cut open. The summit height and the land around the volcano are to scale, and the caldera is drawn at the greatest depth the energy ministry gives, 1,800 ft (550 m); the outline and the widths are schematic.[[gvp]][[etopo]][[esdm20]] The caldera is an ellipse of about 5,700 by 7,400 ft (1,750 by 2,250 m), and the active crater lies on its floor.[[esdm20]][[bg23]]"
+ },
+ "map_zoom": 8,
+ "table": {
+  "rows": 12,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Mount Raung?",
+   "map": true,
+   "paras": [
+    "At the eastern end of Java, [Indonesia](/volcanoes-in-indonesia), at {coords} by the Smithsonian’s record, in the regencies of Banyuwangi, Bondowoso and Jember.[[gvp]][[esdm20]] It was built southwest of the rim of the Ijen caldera, and the island of Bali lies about 87 miles (140 km) to the southeast, by a Smithsonian report.[[gvp]]",
+    "The Geological Agency watches it from a post at Mangaran in Banyuwangi Regency, about 9 miles (15 km) southeast of the summit. The towns of Kalibaru and Glenmore sit at its southern foot, among tea and coffee plantations.[[bg25]][[gvp]]",
+    "Raung is one of {n_country} volcanoes in Indonesia on the Smithsonian’s Holocene list, with [Semeru](/volcano/semeru), [Merapi](/volcano/merapi) and [Krakatau](/volcano/krakatau).[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Raung erupting now?",
+   "paras": [
+    "Not by the Smithsonian’s list. Its last eruption there ran from {last_span} and is rated VEI {last_vei}; the one before it lasted nine days, from {prev_start} to {prev_end}.[[gvp]]",
+    "The newest report of Indonesia’s Geological Agency this page could read dates from June 20, 2025, in the middle of that last eruption. It describes a continuous eruption since June 5, an ash column about 6,600 ft (2,000 m) above the summit at 4:43 a.m. on June 19, the highest of that run, and glow above the crater before dawn on June 20. The ash was fine and stayed mostly near the crater, and the agency kept the alert at level II.[[bg25]]",
+    "No statement of the agency from after the eruption could be read for this page, so whether the level has changed since is not known here. The energy ministry’s list of January 6, 2026 names the volcanoes at levels III and IV, and Raung is not among them.[[esdm26]] For the months since July 2025 this page rests on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "zones",
+   "h": "What do the alert level and the closed zone mean?",
+   "paras": [
+    "Indonesia uses four alert levels: I is normal, II is “Waspada”, III is “Siaga”, and IV is “Awas”, the level at which an eruption may threaten the settlements around a volcano.[[bpbd]] At Raung each level has come with a radius around the crater.",
+    "At level II the radius was 1.9 miles (3 km) in the report of June 20, 2025; in July 2020 the same level came with 1.2 miles (2 km).[[bg25]][[esdm20]] At level I, in 2023, the advice was to stay 1,600 ft (500 m) from the summit crater and not to go down into it.[[bg23]] At level III, in 2015, the radius was 1.9 miles (3 km), by the Smithsonian’s reports.[[gvp]]",
+    "The releases read for this page give these changes: to level II at 2 p.m. on July 17, 2020, after almost four years at level I; to level II again on July 29, 2022, after a steam-driven blast sent material 3,300 to 4,900 ft (1,000 to 1,500 m) up; down to level I at noon on May 2, 2023; and up to level II on December 19, 2023, where it stood in June 2025.[[esdm20]][[bg23]][[bg25]] The Smithsonian’s reports add that the level was III from June 29 to August 24, 2015.[[gvp]]"
+   ]
+  },
+  {
+   "id": "since",
+   "h": "What have the eruptions since 2020 been like?",
+   "paras": [
+    "The list has five eruptions in five years: July 16 to October 3, 2020; January 21 to April 14, 2021; May 14 to September 27, 2022; nine days in December 2024; and {last_span}. None is rated above VEI 2.[[gvp]]",
+    "In 2020 the Smithsonian’s report counts tens of ash explosions a day. In 2021 the plumes peaked at about 8,200 ft (2,500 m) above the summit between February 7 and 12. In 2022 an ash eruption on July 27 sent plumes 3,300 to 4,900 ft (1,000 to 1,500 m) up.[[gvp]] In June 2025 the agency described fine ash that stayed mostly near the crater, rising from an open conduit.[[bg25]]"
+   ]
+  },
+  {
+   "id": "y2015",
+   "h": "What happened in the 2015 eruption?",
+   "aside": "callouts",
+   "paras": [
+    "The eruption began around November 23, 2014 and ended in August 2015, by the list.[[gvp]] Inside the caldera it was Strombolian: bursts of glowing lava, flows that covered the crater floor, and a new cone of cinders in the inner crater.[[gvp]]",
+    "Outside it was ash. Plumes reached altitudes of up to 4.2 miles (6.7 km) in July 2015, and airports on Bali and Lombok and at Banyuwangi and Jember closed in several episodes; Surabaya’s Juanda airport reopened on July 17 after closing on and off.[[gvp]]",
+    "The alert went to level III on June 29, 2015, with a closed radius of 1.9 miles (3 km), and back to level II on August 24, with 1.2 miles (2 km).[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "How many people has Raung killed?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For warnings and what to do, follow Indonesia’s Geological Agency and the disaster agency, BNPB.[[bg25]]",
+   "paras": [
+    "NOAA’s database of significant eruptions has {noaa_n_word} entries for Raung, all from before 1820: {noaa_first}, 1597, 1638, 1730 and {noaa_last}.[[noaa]] Only one carries a number, and it is a stand-in. For 1638 NOAA’s note speaks of a great flood and lahar between the Stail and Klatak rivers that caused “thousands of fatalities”, and the count field holds {worst_deaths}.[[noaa]]",
+    "The other {noaa_described_word} have words in place of numbers. For 1730 the note has an explosive eruption with lahars, damage and more than a hundred deaths, with a question mark. For 1597 the note says only that an unknown number of people died, and for 1817 that the details of the deaths are not known. The table prints NOAA’s own scale for such cases: “few”, about 1 to 50, for 1597 and 1817, and “many”, about 101 to 1,000, for 1593 and 1730.[[noaa]]",
+    "The note on {noaa_first} corrects an old report. A great eruption with 10,000 dead was once reported for Raung in 1586; NOAA’s note has that eruption of Raung in 1593 instead, and gives the 10,000 dead of 1586 to [Kelud](/volcano/kelud).[[noaa]] No eruption of Raung after 1817 is in the database.[[noaa]]"
+   ]
+  },
+  {
+   "id": "visit",
+   "h": "Can you climb Raung?",
+   "note": "Closures change with the volcano. Nothing on this page replaces the Geological Agency’s current advice or the notice of the local authorities.[[bg25]]",
+   "paras": [
+    "Not to the caldera rim, under the newest advice read for this page. At level II the Geological Agency closes everything within 1.9 miles (3 km) of the crater, and the crater lies on the floor of a caldera about 1.2 miles (2 km) wide, so the whole rim is inside the closed circle.[[bg25]][[gvp]][[bg23]] That advice dates from June 20, 2025. No newer statement could be read, and nothing was read on the trails themselves.",
+    "Even at level I, the lowest, the agency’s advice in 2023 was to stay 1,600 ft (500 m) from the summit crater and not to go down into it.[[bg23]] The caldera is 1,300 to 1,800 ft (400 to 550 m) deep, measured from the rim.[[esdm20]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Raung erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}.[[gvp]] The largest is the oldest: the eruption of 1593 is rated VEI {max_vei}, with a question mark. Two more, in 1638 and 1817, are rated VEI 4, also uncertain, and five are VEI 3, the last of them in July 1982. Of the rest, {n_vei2} are VEI 2, {n_vei1} are VEI 1 and two have no rating.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]",
+    "The Smithsonian’s summary calls Raung one of Java’s most active volcanoes.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Raung, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**; Indonesia’s Geological Agency and energy ministry give 10,932 ft (3,332 m).[[gvp]][[bg23]][[esdm20]] The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[etopo]]",
+    "It is a massive [stratovolcano](/types-of-volcanoes) of {rock}. Its bare summit is cut off by a steep-walled caldera about 1.2 miles (2 km) wide; the energy ministry gives an ellipse of 5,700 by 7,400 ft (1,750 by 2,250 m), 1,300 to 1,800 ft (400 to 550 m) deep.[[gvp]][[esdm20]] The active crater is on the caldera floor.[[bg23]]",
+    "Raung is one of several centers on a line from northeast to southwest, with Suket to the northeast and Gadung to the west. Long before any record, Gadung collapsed and sent a debris avalanche 49 miles (79 km), almost to the Indian Ocean.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Raung’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Raung has **{n_all} confirmed eruptions**, the first in 1593: {n_written} known from written reports and one, in 2022, known from satellite heat readings.[[gvp]] The {n_unconfirmed_word} entries the list does not count as confirmed are not in the table.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The 2015 eruption in two numbers",
+ "callouts": [
+  {
+   "number": "9",
+   "unit": "months",
+   "text": "About that long on the Smithsonian’s list: from around November 23, 2014 to August 2015.",
+   "source": "Source: Smithsonian, eruption list.[[gvp]]"
+  },
+  {
+   "number": "4.2",
+   "unit": "miles",
+   "text": "The highest altitude the ash reached in July 2015 (6.7 km).",
+   "source": "Source: Smithsonian, Bulletin report on Raung.[[gvp]]"
+  }
+ ],
+ "faq_h": "Raung questions and answers",
+ "faq": [
+  [
+   "Is Mount Raung erupting now?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}. The newest report of Indonesia’s Geological Agency this page could read, of June 20, 2025, has the alert at level II."
+  ],
+  [
+   "What is Raung’s alert level?",
+   "“Waspada”, level II of four, since December 19, 2023, in the Geological Agency’s report of June 20, 2025, the newest this page could read: nobody within 1.9 miles (3 km) of the crater."
+  ],
+  [
+   "When did Raung last erupt?",
+   "From {last_span}, by the Smithsonian’s list, with an ash column about 6,600 ft (2,000 m) above the summit on June 19, 2025."
+  ],
+  [
+   "Can you climb Mount Raung?",
+   "Not to the caldera rim under the newest advice read: at level II everything within 1.9 miles (3 km) of the crater is closed, and the rim lies inside that circle. The advice dates from June 20, 2025."
+  ],
+  [
+   "Did Raung close Bali’s airports?",
+   "During the eruption of 2015, yes: airports on Bali and Lombok and at Banyuwangi and Jember closed in several episodes, and ash reached altitudes of up to 4.2 miles (6.7 km) that July."
+  ],
+  [
+   "How many people has Raung killed?",
+   "NOAA’s database has five entries, all before 1820, and only one number: {worst_deaths} for 1638, a stand-in for a note that speaks of thousands killed by a flood and lahar."
+  ],
+  [
+   "How tall is Mount Raung?",
+   "{summit_ft} ft ({summit_m} m) by the Smithsonian’s record; Indonesia’s Geological Agency gives 10,932 ft (3,332 m)."
+  ],
+  [
+   "How often does Raung erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}, five of them from 2020 to 2025. From {counted_month_year} on, the volcano was erupting on about {share} percent of the days."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Raung record, eruption list, weekly reports and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=263340"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "esdm26",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "Pantau Lebih dari 20 Gunung Api, Tim Posko ESDM Sukses Mitigasi Bencana Geologi (January 6, 2026; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pantau-lebih-dari-20-gunung-api-tim-posko-esdm-sukses-mitigasi-bencana-geologi"
+  },
+  {
+   "id": "bg25",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Laporan Khusus Aktivitas Gunungapi Raung, Jawa Timur, Tanggal 20 Juni 2025 (special report No. 018/GL.03/BGL/2025; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/laporan-khusus-aktivitas-gunungapi-raung-jawa-timur-tanggal-20-juni-2025"
+  },
+  {
+   "id": "bg23",
+   "publisher": "Badan Geologi (Geological Agency of Indonesia)",
+   "title": "Penurunan Status G. Raung dari Waspada (Level II) menjadi Normal (Level I) (June 3, 2023; in Indonesian)",
+   "url": "https://geologi.esdm.go.id/media-center/penurunan-status-g-raung-dari-waspada-level-ii-menjadi-normal-level-i"
+  },
+  {
+   "id": "esdm20",
+   "publisher": "Kementerian Energi dan Sumber Daya Mineral (Ministry of Energy and Mineral Resources), Indonesia",
+   "title": "PVMBG Naikkan Status Gunung Raung Menjadi Level II (Waspada) (press release 249.Pers/04/SJI/2020, July 17, 2020; in Indonesian)",
+   "url": "https://www.esdm.go.id/id/media-center/arsip-berita/pvmbg-naikkan-status-gunung-raung-menjadi-level-ii-waspada-"
+  },
+  {
+   "id": "bpbd",
+   "publisher": "BPBD Daerah Istimewa Yogyakarta (the disaster agency of Yogyakarta’s special region)",
+   "title": "Mengenal Tingkatan Status Gunung Api (March 17, 2023; in Indonesian)",
+   "url": "https://bpbd.jogjaprov.go.id/berita/mengenal-tingkatan-status-gunung-api"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**{worst_deaths} deaths:** the figure in NOAA’s count field for 1638, where its note says “thousands”. The four entries without a number are not counted.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the Smithsonian’s summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet and miles are converted from the metric figures in the sources and rounded. Times of day are local (Western Indonesia Time), as the sources give them."
+ ],
+ "expect": {
+  "last_end": "July 11, 2025",
+  "last_span": "March 13 to July 11, 2025",
+  "last_vei": "2",
+  "prev_start": "December 15",
+  "prev_end": "December 24, 2024",
+  "n_all": "70",
+  "n_since": "51",
+  "since_year": "1900",
+  "n_written": "69",
+  "n_other": "1",
+  "n_unconfirmed": "6",
+  "n_vei1": "11",
+  "n_vei2": "49",
+  "n_vei3": "5",
+  "n_vei4": "2",
+  "n_vei5": "1",
+  "max_vei": "5",
+  "largest_year": "1593",
+  "oldest": "1593 CE",
+  "counted_from": "July 9, 2000",
+  "counted_month_year": "July 2000",
+  "span_years": "25",
+  "share": "10",
+  "n_pauses_word": "11",
+  "longest_gap_from_year": "2002",
+  "longest_gap_to_year": "2007",
+  "noaa_n": "5",
+  "noaa_first": "1593",
+  "noaa_last": "1817",
+  "noaa_deaths": "1,001",
+  "noaa_fatal_count": "1",
+  "noaa_described_count": "4",
+  "worst_date": "1638",
+  "worst_deaths": "1,001",
+  "summit_m": "3,260",
+  "summit_ft": "10,696",
+  "ground_m": "750",
+  "rise_m": "2,500",
+  "coords": "8.119°S, 114.056°E",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano",
+  "n_country": "101"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
