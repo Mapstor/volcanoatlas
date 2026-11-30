@@ -1,0 +1,221 @@
+{
+ "slug": "tacana",
+ "volcano_number": 341130,
+ "name": "Tacaná",
+ "country": "Mexico-Guatemala",
+ "title": "Tacaná Volcano: Last Eruption, 1986 Blast and Record",
+ "description": "Tacaná, on the Mexico–Guatemala border, last erupted in 1986, when a small steam blast sent about 17,000 people from their homes. The full record.",
+ "h1": "Tacaná",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1850
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "17,000 left their homes in 1986",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting, by the Smithsonian’s list,** which has no eruption of Tacaná after the one that ended in {last_end}.[[gvp]] No current alert level for Tacaná could be found on {read_date}. The newest monitoring reports read: Mexico’s disaster-prevention center CENAPRED found more small earthquakes from June 2018 but judged that they did not point to a major eruption;[[cenapred]] and the Chiapas civil-protection plan of February 2022 describes the volcano’s earthquakes as few.[[chiapas]]",
+ "lede": "Tacaná stands on the border between Mexico and Guatemala, at the northwest end of the chain of volcanoes that runs through Central America. Its eruptions in written history have all been small steam-driven blasts, but the one in 1986 still sent about 17,000 people from their homes, and about 1,950 years ago it produced pyroclastic flows. Below: whether it is erupting, what happened in 1986, what the instruments showed in 2018, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Tacaná is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}, and its main event was a small steam-driven blast high on the northeast flank on May 8, 1986.[[gvp]] Mexico’s CENAPRED counts it among the country’s highest-risk volcanoes because of the people and infrastructure within 19 miles (30 km).[[cenapred]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1850,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1878.5,
+    "label": "1878"
+   },
+   {
+    "year": 1949.97,
+    "label": "1949"
+   },
+   {
+    "year": 1986.13,
+    "label": "1986"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": 0.32,
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike is one listed eruption: 1878, the winter of 1949 to 1950 and 1986, all rated VEI 1.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "three calderas, open south",
+  "crater": "summit lava domes",
+  "crater_share": 0.1,
+  "caption": "Tacaná cut open. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The real summit is a long ridge of lava domes lined up northeast to southwest.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 3,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Tacaná erupting now?",
+   "paras": [
+    "No, by the Smithsonian’s list. Its last eruption there ran from {last_span}; the one before it ran from {prev_start} to {prev_end}.[[gvp]] That makes {quiet_span} without an eruption on the list. The pause before 1986 lasted {longest_gap_years} years.[[gvp]]",
+    "CENAPRED’s report for 2018 counted 169 small volcano-tectonic earthquakes that year, most from June on, the largest of magnitude 2.7 on July 28, and new long-period signals and tremor from June. It judged that this could not be read as the run-up to a major eruption, but did not rule out a steam-driven one like those of the past.[[cenapred]] By the Chiapas civil-protection plan of February 2022, six seismic stations watch the volcano and its earthquakes stay few, most too small to locate.[[chiapas]] No current alert level from either body could be found for this page."
+   ]
+  },
+  {
+   "id": "y1986",
+   "h": "What happened at Tacaná in 1986?",
+   "aside": "callouts",
+   "paras": [
+    "Earthquakes near the volcano picked up from December 1985, and many were felt near the volcano.[[gvp]] From 3 p.m. on May 7, 1986 a swarm came at about one a minute for 23 hours, with noises like thunder.[[gvp]]",
+    "Near noon on May 8 a moderate steam-driven explosion opened a vent about 65 ft (20 m) wide high on the northeast flank, right on the Mexico–Guatemala border, and threw out a little fine ash; the plants around it were damaged over an area of about 650 by 330 ft (200 by 100 m). The Smithsonian’s reports put the vent at heights from about 11,200 to 12,500 ft (3,400 to 3,800 m).[[gvp]]",
+    "An orange alert with zones of 10, 15 and 20 km (6, 9 and 12 miles) took effect on May 8, and about 17,000 people, most of them from villages on the flanks, left their homes, by press reports the Smithsonian cites. The earthquakes then fell off, and in late June steam rose about 1,650 ft (500 m) from the vent.[[gvp]]"
+   ]
+  },
+  {
+   "id": "older",
+   "h": "Has Tacaná had bigger eruptions?",
+   "paras": [
+    "Yes, before written records. Its eruptions in historical times, in 1878, 1949 to 1950 and 1986, were mild steam-driven blasts, but more powerful explosions with pyroclastic flows happened as recently as about 1,950 years ago.[[gvp]] The Smithsonian rates that eruption, from San Antonio, the youngest of its cones on the upper southwest flank, VEI 4 with a question mark, and dates it to about 70 CE by radiocarbon.[[gvp]]",
+    "The eruption of 1949 to 1950 began on December 22 on the southwest flank, with ash and steam from many small vents rather than one, and was shorter-lived than the activity of 1986.[[gvp]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Tacaná?",
+   "map": true,
+   "paras": [
+    "On the border between the Mexican state of Chiapas and Guatemala, at {coords} by the Smithsonian’s record, at the northwest end of the Central American volcanic arc.[[gvp]][[chiapas]] It is on the Smithsonian’s lists for both [Mexico](/volcanoes-in-mexico) and [Guatemala](/volcanoes-in-guatemala).[[gvp]]",
+    "The Chiapas plan covers the Mexican towns of Tapachula, Unión Juárez, Cacahoatán, Motozintla and Tuxtla Chico; the municipality of Unión Juárez alone had 16,008 people.[[chiapas]] Rivers on the Guatemalan side are turned by the mountains around it toward the Pacific coastal plain to the southwest.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Tacaná erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, the oldest dated to about {oldest}; seven are dated by radiocarbon and three are known from written reports.[[gvp]] One more, in 1855, is listed as uncertain.[[gvp]]",
+    "The three in written history, in 1878, 1949 to 1950 and 1986, are all rated VEI 1. Of the older ones only the eruption of about 70 CE has a rating, VEI 4 with a question mark.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Tacaná, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)** and says it rises about 5,900 ft (1,800 m) above the deeply cut land of plutonic and metamorphic rock around it.[[gvp]] In NOAA’s relief model the land {ring_mi} miles from the summit lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[gvp]][[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}. Three large calderas open to the south, and its activity has moved southwest over time; thick lava flows lie on the north and south flanks, and mudflow deposits fill many valleys.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Tacaná’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Tacaná has **{n_all} confirmed eruptions**, from about {oldest} to 1986.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Tacaná’s 1986 in two numbers",
+ "callouts": [
+  {
+   "number": "17,000",
+   "unit": "people",
+   "text": "Left their homes during the alert of May 1986, most of them from villages on the flanks.",
+   "source": "Source: Smithsonian, Bulletin report on Tacaná (press reports).[[gvp]]"
+  },
+  {
+   "number": "20",
+   "unit": "m",
+   "text": "Width of the vent the explosion of May 8, 1986 opened (about 65 ft).",
+   "source": "Source: Smithsonian, Bulletin report on Tacaná.[[gvp]]"
+  }
+ ],
+ "faq_h": "Tacaná questions and answers",
+ "faq": [
+  [
+   "Is Tacaná erupting?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}."
+  ],
+  [
+   "When did Tacaná last erupt?",
+   "In 1986: a small steam-driven explosion opened a vent high on the northeast flank on May 8, by the Smithsonian’s record."
+  ],
+  [
+   "Is Tacaná in Mexico or Guatemala?",
+   "Both: it stands on the border between the Mexican state of Chiapas and Guatemala."
+  ],
+  [
+   "How tall is Tacaná?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "How dangerous is Tacaná?",
+   "Its eruptions in written history were small, but Mexico’s CENAPRED counts it among the country’s highest-risk volcanoes because of the people and infrastructure within 19 miles (30 km)."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Tacaná record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=341130"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  },
+  {
+   "id": "cenapred",
+   "publisher": "Centro Nacional de Prevención de Desastres (CENAPRED), Mexico",
+   "title": "Monitoreo del volcán Tacaná 2018",
+   "url": "https://www1.cenapred.unam.mx/DIR_INVESTIGACION/2109/FRACCION_XLI/RV/09_Monitoreo_Tacana_2018.pdf"
+  },
+  {
+   "id": "chiapas",
+   "publisher": "Secretaría de Protección Civil, Chiapas",
+   "title": "Programa Especial de Protección Civil, Volcán Tacaná (February 2022)",
+   "url": "https://proteccioncivil.chiapas.gob.mx/storage/programas/c3dcafc0-a485-11ec-b39d-636312635ebf.pdf"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "June 1986",
+  "last_span": "February 1986 to June 1986",
+  "prev_start": "December 22, 1949",
+  "prev_end": "January 1950",
+  "n_all": "10",
+  "n_since": "3",
+  "since_year": "1850",
+  "oldest": "9450 BCE",
+  "n_vei1": "3",
+  "n_vei4": "1",
+  "n_vei_none": "6",
+  "max_vei": "4",
+  "longest_gap_years": "36",
+  "n_unconfirmed": "1",
+  "noaa_n": "0",
+  "summit_m": "4,064",
+  "ground_m": "2,100",
+  "rise_m": "1,950",
+  "summit_ft": "13,333",
+  "coords": "15.132°N, 92.109°W",
+  "rock": "andesite to basaltic andesite",
+  "type": "Stratovolcano"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
