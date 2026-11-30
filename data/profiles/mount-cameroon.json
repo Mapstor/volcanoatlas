@@ -1,0 +1,227 @@
+{
+ "slug": "mount-cameroon",
+ "volcano_number": 224010,
+ "name": "Mount Cameroon",
+ "country": "Cameroon",
+ "title": "Mount Cameroon Volcano: Last Eruption, Lava Flows, Risk",
+ "description": "Mount Cameroon last erupted in 2000 by the Smithsonian’s list. Its lava reached the Atlantic in 1922 and stopped 650 ft from it in 1999. Record and risk.",
+ "h1": "Mount Cameroon",
+ "facts": {
+  "ground": "etopo",
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "lava came 650 ft from the sea in 1999",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting.** The Smithsonian’s list, updated to November 15, 2026, has no eruption of Mount Cameroon after the one that ended {last_end}.[[gvp]] No alert level and no statement on the volcano from Cameroon’s Institute for Geological and Mining Research were found when the sources were read, on {read_date}.",
+ "lede": "Mount Cameroon rises straight from the coast of west Cameroon to {summit_ft} ft, a massive volcano with more than 100 small cinder cones on its flanks. Its eruptions are mostly lava: in 1922 a flow reached the Atlantic, in 1999 one cut the coast road and stopped about 650 ft (200 m) from the sea, and in 2000 lava came within a few miles of the town of Buea. Below: whether it is erupting, the last three eruptions, who lives in the way, where it is, how often it erupts, its height, and every eruption on record.",
+ "answer": "**Mount Cameroon is not erupting, by the Smithsonian’s list:** its last eruption ran from {last_span}.[[gvp]] Its eruptions are moderate, with lava and explosions from vents on the summit and the flanks, and the one before it, in 1999, sent lava to within about 650 ft (200 m) of the sea.[[gvp]] The summit is **{summit_ft} ft ({summit_m} m)** high.[[gvp]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1982.79,
+    "label": "1982"
+   },
+   {
+    "year": 1922.09,
+    "label": "1922"
+   },
+   {
+    "year": 1959.06,
+    "label": "1959"
+   },
+   {
+    "year": 2000.41,
+    "label": "2000"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year} on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Each spike or block is one listed eruption. The marks are 1922, when lava reached the Atlantic; 1959, the start of a 23-year pause; 1982, when two villages were evacuated; and 2000, the last eruption on the list.[[gvp]]"
+ },
+ "section": {
+  "kind": "land",
+  "note": "100+ cinder cones on its flanks",
+  "caption": "Mount Cameroon cut open. The summit height and the land around the volcano are to scale; the outline is schematic.[[gvp]][[etopo]] The real volcano holds about 340 cubic miles (1,400 km³) of rock and carries a large second peak, Etinde, on its southern flank near the coast.[[gvp]]"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 6,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "now",
+   "h": "Is Mount Cameroon erupting now?",
+   "paras": [
+    "No, by the Smithsonian’s list. Its last eruption there ran from {last_span}; the one before it ran from {prev_start} to {prev_end}.[[gvp]] That makes {quiet_span} without an eruption on the list, longer than any pause since 1954; the longest before it lasted 23 years, from 1959 to 1982.[[gvp]]",
+    "Cameroon’s Institute for Geological and Mining Research (IRGM) runs the seismographs on the mountain. In March 1999 only one of its six instruments worked, by a Smithsonian report.[[gvp]] No statement of the institute on the volcano’s present state, and no alert level, could be found for this page."
+   ]
+  },
+  {
+   "id": "recent",
+   "h": "What happened in the eruptions of 1982, 1999 and 2000?",
+   "aside": "callouts",
+   "paras": [
+    "**1982.** On October 16 a fissure opened about 4 miles (6.5 km) southwest of the summit, from about 8,500 ft (2,600 m), and lava ran downhill at about 12 mph (20 km/h). The flow reached 7.5 miles (12 km) down the southwest flank; the villages of Bakingili and Tsonko were evacuated and plantations were damaged.[[gvp]]",
+    "**1999.** Earthquakes rose from March 26 and were felt in Douala and Kumba. The eruption began on March 28 at about 8,700 ft (2,650 m) on the south flank, and a second set of vents opened two days later at about 4,600 ft (1,400 m). The lava ran 4 to 4.5 miles (6 to 7 km), cut the road from Limbe to Idenau on April 15 and stopped on April 17 about 650 ft (200 m) from the coast. About 600 people from Batoke and Bakingili were evacuated on April 11 and went home in late May.[[gvp]]",
+    "**2000.** From May 28 two sites about 2 miles (3 km) apart erupted high on the volcano, at about 13,100 and 10,800 ft (4,000 and 3,300 m); the lower one held two small lava lakes. On June 8 lava was reported 3 to 4.5 miles (5 to 7 km) from Buea; a plan to move about 3,000 people out was dropped when the front halted on June 10. The earthquakes went on for about three months.[[gvp]]"
+   ]
+  },
+  {
+   "id": "risk",
+   "h": "Who lives in the way of its lava?",
+   "paras": [
+    "About 500,000 people live or work on the volcano’s fertile flanks and face a real threat from lava flows, by a 2010 study the Smithsonian reports. The same study found the greatest risk in Limbe, on the coast, and a lower one in Buea, although Buea is closer to the summit.[[gvp]]",
+    "Lava has reached the sea before: the flow of 1922, from the southwest flank, ran all the way to the Atlantic coast.[[gvp]] NOAA’s database of significant eruptions has one entry for Mount Cameroon, the eruption that began on April 28, 1909, which came with an earthquake; it records no deaths.[[noaa]]"
+   ]
+  },
+  {
+   "id": "where",
+   "h": "Where is Mount Cameroon?",
+   "map": true,
+   "paras": [
+    "On the coast of west Cameroon, above the Bight of Biafra in the Gulf of Guinea, at {coords} by the Smithsonian’s record.[[gvp]]",
+    "It is one of {n_country} volcanoes in [Cameroon](/volcanoes-in-cameroon) on the Smithsonian’s Holocene list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Mount Cameroon erupt?",
+   "table": "periods",
+   "paras": [
+    "The Smithsonian’s list has **{n_all} confirmed eruptions**, {n_since} of them since {since_year}. The first known report comes from the Carthaginian navigator Hanno, in the 5th century BCE; reports have been frequent since about 1800.[[gvp]]",
+    "Three eruptions are rated VEI 3, the largest on the list: those of about 450 BCE, about 1650 and about 1807. Fourteen are VEI 2, one is VEI 1 and one has no rating.[[gvp]]",
+    "From {counted_month_year} on, the list gives every eruption a start and an end. In those {span_years} years the volcano was erupting on about {share} percent of the days, with {n_pauses_word} pauses, the longest from {longest_gap_from_year} to {longest_gap_to_year}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Mount Cameroon, and what kind of volcano is it?",
+   "paras": [
+    "The Smithsonian lists the summit at **{summit_ft} ft ({summit_m} m)**. The land {ring_mi} miles away lies at about {ground_ft} ft ({ground_m} m), so the summit stands about {rise_ft} ft ({rise_m} m) above it.[[gvp]][[etopo]]",
+    "It is a [stratovolcano](/types-of-volcanoes) of {rock}, steep-sided and massive: about 340 cubic miles (1,400 km³) of rock built on far older basement. More than 100 small cinder cones dot its flanks and the lowlands around it, many lined up along fissures parallel to the mountain’s long axis.[[gvp]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Mount Cameroon’s full eruption record",
+   "table": "record",
+   "paras": [
+    "The Smithsonian’s record for Mount Cameroon has **{n_all} confirmed eruptions**, all known from written reports, from about 450 BCE to 2000.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Mount Cameroon in two numbers",
+ "callouts": [
+  {
+   "number": "200",
+   "unit": "m",
+   "text": "How close the lava of 1999 came to the sea (about 650 ft), after cutting the coast road.",
+   "source": "Source: Smithsonian, Bulletin reports on Cameroon.[[gvp]]"
+  },
+  {
+   "number": "500,000",
+   "unit": "people",
+   "text": "Live or work on the volcano’s flanks in reach of its lava, by a 2010 study.",
+   "source": "Source: Smithsonian, Bulletin report on Cameroon.[[gvp]]"
+  }
+ ],
+ "faq_h": "Mount Cameroon questions and answers",
+ "faq": [
+  [
+   "Is Mount Cameroon erupting?",
+   "Not by the Smithsonian’s list: its last eruption ran from {last_span}."
+  ],
+  [
+   "When did Mount Cameroon last erupt?",
+   "From {last_span}, by the Smithsonian’s list, from two sites high on the volcano; lava came within a few miles of Buea."
+  ],
+  [
+   "Has Mount Cameroon’s lava reached the sea?",
+   "Yes, in 1922. In 1999 a flow cut the coast road and stopped about 650 ft (200 m) from the sea."
+  ],
+  [
+   "How tall is Mount Cameroon?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian’s record."
+  ],
+  [
+   "How often does Mount Cameroon erupt?",
+   "The Smithsonian’s list has {n_since} eruptions since {since_year}; before the present quiet, the longest pause since 1954 lasted from 1959 to 1982."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Cameroon record, eruption list and Bulletin reports",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=224010"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  },
+  {
+   "id": "etopo",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "ETOPO 2022 15 Arc-Second Global Relief Model, doi:10.25921/fd45-gt74",
+   "url": "https://doi.org/10.25921/fd45-gt74"
+  }
+ ],
+ "calc": [
+  "**{quiet_number} {quiet_unit}:** counted from the end of the last eruption on the Smithsonian’s list, {last_end}, to today.",
+  "**{share} percent of the days:** the days inside the listed eruptions from {counted_from} to {last_end}, divided by all the days in that time.",
+  "**About {rise_ft} ft ({rise_m} m) above the land around it:** the summit height minus the median height of the land 14 to 16 km from the summit in NOAA’s ETOPO 2022 grid, {ground_m} m, rounded to 50 m.",
+  "Feet, miles and miles per hour are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_end": "about September 15, 2000",
+  "last_span": "May 28, 2000 to about September 15, 2000",
+  "last_vei": "2?",
+  "prev_start": "March 28",
+  "prev_end": "April 17, 1999",
+  "n_all": "19",
+  "n_since": "9",
+  "since_year": "1900",
+  "n_vei3": "3",
+  "n_vei2": "14",
+  "n_vei1": "1",
+  "n_vei_none": "1",
+  "counted_from": "June 28, 1954",
+  "counted_month_year": "June 1954",
+  "span_years": "46",
+  "share": "1",
+  "n_pauses_word": "five",
+  "longest_gap_from_year": "1959",
+  "longest_gap_to_year": "1982",
+  "noaa_n": "1",
+  "noaa_first": "1909",
+  "noaa_deaths": "0",
+  "summit_m": "4,095",
+  "summit_ft": "13,435",
+  "ground_m": "700",
+  "rise_m": "3,400",
+  "coords": "4.203°N, 9.17°E",
+  "rock": "trachybasalt to tephrite basanite",
+  "type": "Stratovolcano",
+  "n_country": "3"
+ },
+ "observatory_read": "2026-11-30",
+ "reviewed": null
+}
