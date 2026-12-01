@@ -25,7 +25,7 @@ volcanoes = {}
 for f in json.load(open(os.path.join(RAW, 'gvp-volcanoes.json'), encoding='utf-8'))['features']:
     p = f['properties']
     volcanoes[str(p['Volcano_Number'])] = {
-        'name': p['Volcano_Name'], 'country': p['Country'], 'region': p.get('Region'), 'type': p.get('Primary_Volcano_Type'),
+        'name': p['Volcano_Name'], 'country': p['Country'], 'region': p.get('Region'), 'subregion': p.get('Subregion'), 'type': p.get('Primary_Volcano_Type'),
         'elevation': p.get('Elevation'), 'lat': p['Latitude'], 'lon': p['Longitude'], 'rock': p.get('Major_Rock_Type'),
         'setting': p.get('Tectonic_Setting'), 'last': p.get('Last_Eruption_Year'),
     }
