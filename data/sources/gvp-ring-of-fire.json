@@ -1,0 +1,364 @@
+{
+ "source": "Global Volcanism Program, Smithsonian Institution: What volcanoes and volcanic regions form the \"Pacific Ring of Fire\"? (FAQ)",
+ "url": "https://volcano.si.edu/faq/Pacific_Ring_of_Fire.cfm",
+ "version": "5.2.7",
+ "versionDate": "2025-02-21",
+ "retrieved": "2026-12-01",
+ "note": "Read through the web reader; the region rows add up to the totals row by row (713, 312, 3487, 196, 1529). The FAQ keeps only the northern Izu arc on or near Honshu.",
+ "totals": {
+  "holocene": [
+   713,
+   1264
+  ],
+  "active1960": [
+   196,
+   333
+  ],
+  "eruptions1960": [
+   1529,
+   2231
+  ],
+  "active1800": [
+   312,
+   529
+  ],
+  "eruptions1800": [
+   3487,
+   5396
+  ],
+  "regions": [
+   41,
+   118
+  ]
+ },
+ "regions": [
+  {
+   "region": "Austral Andean Volcanic Arc",
+   "holocene": 5,
+   "active1800": 4,
+   "eruptions1800": 14,
+   "active1960": 1,
+   "eruptions1960": 5
+  },
+  {
+   "region": "Southern Andean Volcanic Arc",
+   "holocene": 58,
+   "active1800": 25,
+   "eruptions1800": 268,
+   "active1960": 15,
+   "eruptions1960": 84
+  },
+  {
+   "region": "Central Andean Volcanic Arc",
+   "holocene": 57,
+   "active1800": 11,
+   "eruptions1800": 73,
+   "active1960": 6,
+   "eruptions1960": 36
+  },
+  {
+   "region": "Northern Andean Volcanic Arc",
+   "holocene": 35,
+   "active1800": 15,
+   "eruptions1800": 176,
+   "active1960": 9,
+   "eruptions1960": 57
+  },
+  {
+   "region": "Central America Volcanic Arc",
+   "holocene": 65,
+   "active1800": 26,
+   "eruptions1800": 439,
+   "active1960": 19,
+   "eruptions1960": 222
+  },
+  {
+   "region": "Chiapanecan Volcanic Arc",
+   "holocene": 1,
+   "active1800": 1,
+   "eruptions1800": 2,
+   "active1960": 1,
+   "eruptions1960": 1
+  },
+  {
+   "region": "Trans-Mexican Volcanic Arc",
+   "holocene": 21,
+   "active1800": 5,
+   "eruptions1800": 49,
+   "active1960": 2,
+   "eruptions1960": 16
+  },
+  {
+   "region": "Gulf of California Rift Volcanic Province",
+   "holocene": 7,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "California Coast Ranges Volcano Group",
+   "holocene": 1,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "High Cascades Volcanic Arc",
+   "holocene": 19,
+   "active1800": 3,
+   "eruptions1800": 18,
+   "active1960": 1,
+   "eruptions1960": 4
+  },
+  {
+   "region": "Garibaldi Volcanic Arc",
+   "holocene": 8,
+   "active1800": 1,
+   "eruptions1800": 9,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Queen Charlotte Volcano Group",
+   "holocene": 4,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Northern Cordilleran Volcanic Province",
+   "holocene": 13,
+   "active1800": 1,
+   "eruptions1800": 1,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Wrangell Volcanic Arc",
+   "holocene": 2,
+   "active1800": 1,
+   "eruptions1800": 4,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Alaska Peninsula Volcanic Arc",
+   "holocene": 27,
+   "active1800": 13,
+   "eruptions1800": 44,
+   "active1960": 7,
+   "eruptions1960": 25
+  },
+  {
+   "region": "Aleutian Ridge Volcanic Arc",
+   "holocene": 47,
+   "active1800": 25,
+   "eruptions1800": 271,
+   "active1960": 18,
+   "eruptions1960": 137
+  },
+  {
+   "region": "Central Kamchatka Volcanic Arc",
+   "holocene": 17,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Eastern Kamchatka Volcanic Arc",
+   "holocene": 29,
+   "active1800": 13,
+   "eruptions1800": 268,
+   "active1960": 10,
+   "eruptions1960": 138
+  },
+  {
+   "region": "Kuril Volcanic Arc",
+   "holocene": 71,
+   "active1800": 41,
+   "eruptions1800": 222,
+   "active1960": 19,
+   "eruptions1960": 102
+  },
+  {
+   "region": "Northeast Japan Volcanic Arc",
+   "holocene": 40,
+   "active1800": 20,
+   "eruptions1800": 211,
+   "active1960": 12,
+   "eruptions1960": 42
+  },
+  {
+   "region": "Izu Volcanic Arc",
+   "holocene": 9,
+   "active1800": 7,
+   "eruptions1800": 82,
+   "active1960": 6,
+   "eruptions1960": 33
+  },
+  {
+   "region": "Nankai Volcanic Arc",
+   "holocene": 13,
+   "active1800": 6,
+   "eruptions1800": 133,
+   "active1960": 5,
+   "eruptions1960": 39
+  },
+  {
+   "region": "Ryukyu Volcanic Arc",
+   "holocene": 15,
+   "active1800": 10,
+   "eruptions1800": 107,
+   "active1960": 6,
+   "eruptions1960": 49
+  },
+  {
+   "region": "Luzon Volcanic Arc",
+   "holocene": 9,
+   "active1800": 6,
+   "eruptions1800": 39,
+   "active1960": 3,
+   "eruptions1960": 19
+  },
+  {
+   "region": "Eastern Philippine Volcanic Arc",
+   "holocene": 7,
+   "active1800": 4,
+   "eruptions1800": 85,
+   "active1960": 2,
+   "eruptions1960": 35
+  },
+  {
+   "region": "Negros-Sulu Volcanic Arc",
+   "holocene": 1,
+   "active1800": 1,
+   "eruptions1800": 31,
+   "active1960": 1,
+   "eruptions1960": 23
+  },
+  {
+   "region": "Mindanao Volcanic Province",
+   "holocene": 6,
+   "active1800": 3,
+   "eruptions1800": 13,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Sangihe Volcanic Arc",
+   "holocene": 10,
+   "active1800": 10,
+   "eruptions1800": 171,
+   "active1960": 8,
+   "eruptions1960": 84
+  },
+  {
+   "region": "Halmahera Volcanic Arc",
+   "holocene": 16,
+   "active1800": 5,
+   "eruptions1800": 71,
+   "active1960": 5,
+   "eruptions1960": 24
+  },
+  {
+   "region": "Bismarck Volcanic Arc",
+   "holocene": 24,
+   "active1800": 14,
+   "eruptions1800": 176,
+   "active1960": 11,
+   "eruptions1960": 98
+  },
+  {
+   "region": "New Ireland Volcanic Arc",
+   "holocene": 2,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Solomon Volcanic Arc",
+   "holocene": 12,
+   "active1800": 4,
+   "eruptions1800": 58,
+   "active1960": 2,
+   "eruptions1960": 33
+  },
+  {
+   "region": "Vanuatu Volcanic Arc",
+   "holocene": 15,
+   "active1800": 13,
+   "eruptions1800": 165,
+   "active1960": 10,
+   "eruptions1960": 94
+  },
+  {
+   "region": "Fiji Volcanic Arc",
+   "holocene": 2,
+   "active1800": 0,
+   "eruptions1800": 0,
+   "active1960": 0,
+   "eruptions1960": 0
+  },
+  {
+   "region": "Northeast Lau Basin Volcano Group",
+   "holocene": 6,
+   "active1800": 3,
+   "eruptions1800": 10,
+   "active1960": 2,
+   "eruptions1960": 2
+  },
+  {
+   "region": "Tofua Volcanic Arc",
+   "holocene": 14,
+   "active1800": 12,
+   "eruptions1800": 53,
+   "active1960": 7,
+   "eruptions1960": 24
+  },
+  {
+   "region": "Northern Kermadec Volcanic Arc",
+   "holocene": 3,
+   "active1800": 2,
+   "eruptions1800": 30,
+   "active1960": 2,
+   "eruptions1960": 27
+  },
+  {
+   "region": "Middle Kermadec Volcanic Arc",
+   "holocene": 5,
+   "active1800": 1,
+   "eruptions1800": 1,
+   "active1960": 1,
+   "eruptions1960": 1
+  },
+  {
+   "region": "Southern Kermadec Volcanic Arc",
+   "holocene": 8,
+   "active1800": 1,
+   "eruptions1800": 6,
+   "active1960": 1,
+   "eruptions1960": 6
+  },
+  {
+   "region": "Taupo Volcanic Arc",
+   "holocene": 6,
+   "active1800": 4,
+   "eruptions1800": 186,
+   "active1960": 4,
+   "eruptions1960": 69
+  },
+  {
+   "region": "Western North Island Volcanic Province",
+   "holocene": 3,
+   "active1800": 1,
+   "eruptions1800": 1,
+   "active1960": 0,
+   "eruptions1960": 0
+  }
+ ]
+}

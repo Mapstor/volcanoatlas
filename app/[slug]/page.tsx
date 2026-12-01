@@ -15,6 +15,7 @@ import { buildCountryData, type CountryData } from '@/lib/countryRecord';
 import CountryRecordPage, { countryMeta } from './CountryRecordPage';
 import RankingRecordPage, { RANKING_SLUGS, rankingMeta, type RankingSlug } from './RankingRecordPage';
 import VeiRecordPage, { VEI_SLUG, veiMeta } from './VeiRecordPage';
+import RingRecordPage, { RING_SLUG, ringMeta } from './RingRecordPage';
 
 /** The rebuilt country page's data: the country's name as the page prints it, and the name the Smithsonian files it under. */
 const DATA_NAME: Record<string, string> = { 'Türkiye': 'Turkiye' };
@@ -49,6 +50,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
   if ((RANKING_SLUGS as readonly string[]).includes(slug)) {
     const meta = rankingMeta(slug as RankingSlug);
+    return pageMeta({ title: meta.title, description: meta.description, path: `/${slug}`, type: 'article' });
+  }
+
+  if (slug === RING_SLUG) {
+    const meta = ringMeta();
     return pageMeta({ title: meta.title, description: meta.description, path: `/${slug}`, type: 'article' });
   }
 
@@ -93,6 +99,7 @@ export default async function SpecialPage({ params }: { params: Promise<{ slug: 
   }
 
   if (slug === VEI_SLUG) return <VeiRecordPage />;
+  if (slug === RING_SLUG) return <RingRecordPage />;
 
   const page = await getSpecialPage(slug);
   if (!page) {

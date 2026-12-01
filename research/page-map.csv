@@ -7,7 +7,7 @@ latest-eruptions,root,data,informational,,gvp-weekly,T1,live,rebuild pending
 active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending
 deadliest-eruptions,root,data,informational,,noaa-ncei-volcano,T1,live,rebuild pending
 most-active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending
-ring-of-fire,root,article,informational,,gvp-volcanoes,T1,live,rebuild pending
+ring-of-fire,root,article,informational,,gvp-ring-of-fire-faq,T1,live,"rebuilt 2026-12-01 in the volcano style (owner choice A): the Smithsonian FAQ figures dated v5.2.7, map and today counts by its region names"
 supervolcanoes,root,article,informational,,gvp-eruptions,T2,live,rebuild pending
 tallest-volcanoes,root,data,informational,,gvp-volcanoes,T1,live,rebuild pending
 types-of-volcanoes,root,article,informational,,usgov-definitions,T1,live,rebuild pending

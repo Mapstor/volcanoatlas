@@ -20,6 +20,7 @@ interface RawVolcano {
   lat: number;
   lon: number;
   region: string;
+  subregion: string | null;
 }
 
 export interface CountryVolcano {
@@ -35,6 +36,8 @@ export interface CountryVolcano {
   lon: number;
   /** The Smithsonian's volcanic region, without its closing "Volcanic Regions". */
   region: string;
+  /** The Smithsonian's finer volcanic region (e.g. "Kuril Volcanic Arc"). */
+  subregion: string | null;
   href: string | null;
   /** Newest confirmed eruption on the list, by its start. */
   last: Eruption | null;
@@ -104,6 +107,7 @@ function makeRow(vn: number, v: RawVolcano, continuing: Set<number>, country: st
     lat: v.lat,
     lon: v.lon,
     region: v.region.replace(/ Volcanic Regions?$/, ''),
+    subregion: v.subregion ?? null,
     href: volcanoHrefByNumber(vn),
     last: sorted.length ? sorted[sorted.length - 1] : null,
     continuing: continuing.has(vn),
