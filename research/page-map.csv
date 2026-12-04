@@ -1,5 +1,5 @@
 slug,hub,archetype,intent,wedge,data_source,tier,status,notes
-home,root,hub,navigational,,gvp-volcanoes,T1,live,rebuild pending
+home,root,hub,navigational,,gvp-volcanoes,T1,live,"rebuilt 2026-12-04 in the volcano style: world map tool first, erupting now, this week, explore links with live figures, top 12 countries; hourly rebuild for the weekly feed"
 volcanoes,root,hub,informational,,gvp-volcanoes,T2,live,"rebuilt 2026-11-30 in the volcano style: every volcano on the Smithsonian list A to Z (1,209 rows) with search, filter and letter jumps"
 countries,root,data,informational,,gvp-volcanoes,T1,live,rebuild pending
 map,root,tool,tool,,gvp-eruptions,T1,live,"rebuilt 2026-11-30 in the volcano style: every volcano on the Smithsonian's list on one map with filters (all, erupting now, active since 2000; region), table by volcanic region"
