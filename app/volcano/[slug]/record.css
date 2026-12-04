@@ -1257,3 +1257,47 @@ body:has(.va-page) > footer {
 .va-scroll {
   position: relative; /* keeps screen-reader-only text inside the table's own scroll box */
 }
+/* home page: compact link lists */
+.va-cols {
+  columns: 3 160px;
+  column-gap: 32px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.va-cols li {
+  break-inside: avoid;
+  padding: 5px 0;
+  border-bottom: 1px solid #d5e0d8;
+}
+.va-colsub {
+  color: #4d5d58;
+  font-size: 14px;
+}
+.va-newtag {
+  color: #c21f1f;
+  font-size: 14px;
+}
+.va-explore {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 0 32px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.va-explore li {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 0;
+  border-top: 1px solid #b9cbbd;
+}
+.va-explore a {
+  font-weight: 700;
+  font-size: 17px;
+}
+.va-explore span {
+  color: #4d5d58;
+  font-size: 15px;
+}

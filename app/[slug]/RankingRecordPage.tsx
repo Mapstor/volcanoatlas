@@ -92,7 +92,7 @@ function build(slug: RankingSlug): Ranking {
       .filter((v) => v.continuing && v.last)
       .sort((a, b) => (b.last!.sy - a.last!.sy) * 10000 + ((b.last!.sm || 0) - (a.last!.sm || 0)) * 100 + ((b.last!.sd || 0) - (a.last!.sd || 0)));
     const countries = new Map<string, number>();
-    for (const v of now) for (const c of countriesOf(v.country)) countries.set(c, (countries.get(c) ?? 0) + 1);
+    for (const v of now) for (const c of countriesOf(v.country)) if (!NOT_COUNTRIES.includes(c)) countries.set(c, (countries.get(c) ?? 0) + 1);
     const [topCountry, topCount] = [...countries.entries()].sort((a, b) => b[1] - a[1])[0];
     const oldest = now[now.length - 1];
     const newest = now[0];
