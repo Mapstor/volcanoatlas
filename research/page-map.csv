@@ -3,7 +3,7 @@ home,root,hub,navigational,,gvp-volcanoes,T1,live,rebuild pending
 volcanoes,root,hub,informational,,gvp-volcanoes,T2,live,"rebuilt 2026-11-30 in the volcano style: every volcano on the Smithsonian list A to Z (1,209 rows) with search, filter and letter jumps"
 countries,root,data,informational,,gvp-volcanoes,T1,live,rebuild pending
 map,root,tool,tool,,gvp-eruptions,T1,live,"rebuilt 2026-11-30 in the volcano style: every volcano on the Smithsonian's list on one map with filters (all, erupting now, active since 2000; region), table by volcanic region"
-latest-eruptions,root,data,informational,,gvp-weekly,T1,live,rebuild pending
+latest-eruptions,root,data,informational,,gvp-weekly,T1,live,"rebuilt 2026-12-04 in the volcano style: weekly report headings and links on a map and table (no report text), USGS raised alerts, newest eruptions on the Smithsonian list; hourly rebuild"
 active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending
 deadliest-eruptions,root,data,informational,,noaa-ncei-volcano,T1,live,rebuild pending
 most-active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending

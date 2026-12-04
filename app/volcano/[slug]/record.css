@@ -1245,3 +1245,15 @@ body:has(.va-page) > footer {
   line-height: 32px;
   text-align: center;
 }
+/* text for screen readers only (link names in tables) */
+.va-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
+.va-scroll {
+  position: relative; /* keeps screen-reader-only text inside the table's own scroll box */
+}
