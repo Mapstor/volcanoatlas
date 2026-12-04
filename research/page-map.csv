@@ -8,7 +8,7 @@ active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending
 deadliest-eruptions,root,data,informational,,noaa-ncei-volcano,T1,live,rebuild pending
 most-active-volcanoes,root,data,informational,,gvp-eruptions,T1,live,rebuild pending
 ring-of-fire,root,article,informational,,gvp-ring-of-fire-faq,T1,live,"rebuilt 2026-12-01 in the volcano style (owner choice A): the Smithsonian FAQ figures dated v5.2.7, map and today counts by its region names"
-supervolcanoes,root,article,informational,,gvp-eruptions,T2,live,rebuild pending
+supervolcanoes,root,article,informational,,supereruptions,T2,live,"rebuilt 2026-12-04 in the volcano style: USGS definition, 10 eruptions compared with one named source per row, Yellowstone odds with the USGS caveat, Smithsonian VEI check"
 tallest-volcanoes,root,data,informational,,gvp-volcanoes,T1,live,rebuild pending
 types-of-volcanoes,root,article,informational,,usgs-vhp-volcano-types,T1,live,"rebuilt 2026-12-04 in the volcano style: Smithsonian type counts, bars, table of all 16 types; what each type is from USGS and NPS"
 volcanic-explosivity-index,root,article,informational,,gvp-eruptions,T1,live,"rebuilt 2026-11-30 in the volcano style: scale volumes from USGS, counts and examples per level, every VEI 6 and 7 eruption, map"
