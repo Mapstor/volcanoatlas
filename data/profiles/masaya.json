@@ -1,0 +1,201 @@
+{
+ "slug": "masaya",
+ "volcano_number": 344100,
+ "name": "Masaya",
+ "country": "Nicaragua",
+ "title": "Masaya Volcano: Santiago Crater, Caldera, Height & Eruptions",
+ "description": "Masaya, Nicaragua: a caldera 11.5 km long with the Nindirí and Masaya cones and the Santiago crater, listed as erupting since 2015. Height, caldera and full record.",
+ "h1": "Masaya Volcano",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "Santiago crater",
+  "note_weekly": "in the {period} report"
+ },
+ "lede": "Masaya is a caldera volcano southeast of Managua. Its eruptions come from young cones inside the caldera, Nindirí and Masaya, and all of its present activity from their Santiago crater. Below: its state now, the caldera and its cone, its height, how often it erupts and every eruption on record.",
+ "answer": "**Masaya is erupting, by the Smithsonian’s list.** An eruption that began on {cur_since} was continuing at the list’s last update; its activity comes from the Santiago crater.[[gvp]][[viramonte08]] Masaya is a **caldera 11.5 by 6 km (7.1 by 3.7 miles)** with young cones on its floor, the highest **{summit_ft} ft ({summit_m} m)** above sea level.[[viramonte08]][[gvp]]",
+ "timeline": {
+  "from": 1500,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1670.5,
+    "label": "1670"
+   },
+   {
+    "year": 1772.2,
+    "label": "1772"
+   },
+   {
+    "year": 2015.8,
+    "label": "2015"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The raised stretch at the right edge is the eruption the list has as continuing since {cur_since}."
+ },
+ "section": {
+  "kind": "cones",
+  "cones": {
+   "floor": {
+    "m": 265,
+    "label": "caldera floor, on average",
+    "short": "floor"
+   },
+   "cones": [
+    {
+     "name": "Nindirí",
+     "m": 594,
+     "active": true
+    }
+   ],
+   "inland": true
+  },
+  "caption": "Masaya cut across its caldera, down to sea level. Sea level, the caldera floor’s average height and the top of the Nindirí cone are to one scale; the walls, slopes and widths are schematic.[[viramonte08]][[gvp]] The rim reaches 2,130 ft (650 m) in places but averages 1,050 ft (320 m); the active Santiago crater lies in the cone complex.[[viramonte08]]"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Masaya?",
+   "map": true,
+   "paras": [
+    "In western [Nicaragua](/volcanoes-in-nicaragua), southeast of Managua; the volcano’s coordinates are {coords}.[[gvp]]",
+    "It is one of {n_country} volcanoes in Nicaragua on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Masaya erupting now?",
+   "table": "periods",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]]",
+    "All of Masaya’s present activity comes from the Santiago crater, which formed between 1850 and 1853.[[viramonte08]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "What does Masaya’s caldera look like?",
+   "aside": "callouts",
+   "paras": [
+    "An elongated basin 11.5 by 6 km (7.1 by 3.7 miles), its long axis pointing northwest.[[viramonte08]]",
+    "Its rim reaches 2,130 ft (650 m) above sea level in places, 1,050 ft (320 m) on average. The floor lies at about {floor_ft} ft ({floor_m} m) on average and rises to 1,800 ft (550 m) at the edge of the Santiago crater.[[viramonte08]]",
+    "The young cones grew on the floor near the caldera’s northwest end. The Smithsonian gives the volcano’s summit, Nindirí, as {summit_ft} ft ({summit_m} m).[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Masaya?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, by the Smithsonian.[[gvp]] Parts of the caldera rim stand a little higher, up to 2,130 ft (650 m).[[viramonte08]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Masaya erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, {n_since} of them since {since_year}.[[gvp]]",
+    "Only two of the eruptions since the 1500s sent lava out of the craters: in 1670 lava overflowed the Nindirí crater, and in March 1772 a flow broke out on the cone’s flank.[[viramonte08]] The largest on the list, about 4050 BCE, is rated 6 on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Masaya dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the volcano’s state and the park’s opening, follow Nicaragua’s monitoring institute, INETER.",
+   "paras": [
+    "NOAA’s database of significant eruptions lists one for Masaya, the eruption of about 4050 BCE, with no deaths recorded.[[noaa]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Masaya’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Masaya, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The caldera in two numbers",
+ "callouts": [
+  {
+   "number": "11.5",
+   "unit": "km",
+   "text": "Length of Masaya’s caldera, about 7.1 miles, by 6 km (3.7 miles) across.",
+   "source": "Source: Viramonte and Incer-Barquero, 2008.[[viramonte08]]"
+  },
+  {
+   "number": "265",
+   "unit": "m",
+   "text": "Average height of the caldera floor above sea level, about 869 ft; it rises to 550 m at the Santiago crater.",
+   "source": "Source: Viramonte and Incer-Barquero, 2008.[[viramonte08]]"
+  }
+ ],
+ "faq_h": "Masaya questions and answers",
+ "faq": [
+  [
+   "Is Masaya erupting now?",
+   "By the Smithsonian’s list, yes: an eruption that began on {cur_since} was continuing at the list’s last update, on {cur_last}."
+  ],
+  [
+   "Where is Masaya’s lava lake?",
+   "In the Santiago crater, the source of all of Masaya’s present activity."
+  ],
+  [
+   "How tall is Masaya?",
+   "{summit_ft} ft ({summit_m} m), by the Smithsonian."
+  ],
+  [
+   "How big is Masaya’s caldera?",
+   "11.5 by 6 km (7.1 by 3.7 miles)."
+  ],
+  [
+   "When did Masaya last send out a lava flow?",
+   "In March 1772, from the flank of the Masaya cone."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Masaya record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=344100"
+  },
+  {
+   "id": "viramonte08",
+   "publisher": "Journal of Volcanology and Geothermal Research 176 (2008), 419–426",
+   "title": "Masaya, the “Mouth of Hell”, Nicaragua: volcanological interpretation of the myths, legends and anecdotes",
+   "url": "https://pages.mtu.edu/~raman/papers2/ViramonteMasayaJVGR08.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Masaya",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "cur_since": "October 3, 2015",
+  "summit_m": "594",
+  "n_all": "36",
+  "n_since": "24",
+  "noaa_n": "1"
+ },
+ "observatory_read": "2026-12-05",
+ "reviewed": null
+}
