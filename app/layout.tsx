@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import localFont from 'next/font/local';
 import "./globals.css";
 import HeaderWrapper from "@/components/HeaderWrapper";
+import Consent from '@/components/Consent';
 import Footer from "@/components/Footer";
 import { getNavData } from "@/lib/data";
 import { defaultMetadata } from "./metadata";
-import Script from 'next/script';
 import JsonLd from '@/components/JsonLd';
 import { SITE_NAME, SITE_URL } from '@/lib/site';
 
@@ -70,30 +70,6 @@ export default async function RootLayout({
   return (
     <html lang="en" className={`${playfairDisplay.variable} ${sourceSans3.variable} ${jetbrainsMono.variable}`}>
       <head>
-        {/* Google Analytics */}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-M577GLBCD1"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-M577GLBCD1');
-          `}
-        </Script>
-
-        {/* Microsoft Clarity */}
-        <Script id="clarity-analytics" strategy="afterInteractive">
-          {`
-            (function(c,l,a,r,i,t,y){
-                c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-                t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-                y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-            })(window, document, "clarity", "script", "57c407e8336c4915e2d28eea649c8078");
-          `}
-        </Script>
       </head>
       <body className="bg-volcanic-950 text-white min-h-screen">
         <JsonLd data={siteLd} />
@@ -102,6 +78,7 @@ export default async function RootLayout({
           {children}
         </main>
         <Footer navData={navData} />
+        <Consent />
       </body>
     </html>
   );

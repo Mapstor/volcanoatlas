@@ -143,3 +143,54 @@
     background-color: #404040;
   }
 }
+/* cookie choice, shown only where consent is needed (components/Consent.tsx) */
+.va-consent {
+  position: fixed;
+  left: 16px;
+  right: 16px;
+  bottom: 16px;
+  z-index: 1000;
+  max-width: 720px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+  padding: 16px 18px;
+  background: #fbfcf9;
+  color: #17212b;
+  border: 1px solid #17212b;
+  box-shadow: 0 6px 24px rgba(23, 33, 43, 0.25);
+  font-size: 15px;
+  line-height: 1.45;
+}
+.va-consent p {
+  flex: 1 1 320px;
+  margin: 0;
+}
+.va-consent a {
+  color: #17212b;
+  text-decoration: underline;
+}
+.va-consent-btns {
+  display: flex;
+  gap: 10px;
+}
+.va-consent button {
+  font: inherit;
+  font-weight: 700;
+  min-height: 44px;
+  padding: 8px 18px;
+  border: 1px solid #17212b;
+  background: #fbfcf9;
+  color: #17212b;
+  cursor: pointer;
+}
+.va-consent button.va-consent-yes {
+  background: #17212b;
+  color: #fbfcf9;
+}
+.va-consent button:focus-visible {
+  outline: 3px solid #c21f1f;
+  outline-offset: 2px;
+}
