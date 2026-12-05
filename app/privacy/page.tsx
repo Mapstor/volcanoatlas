@@ -75,6 +75,11 @@ export default function PrivacyPage() {
           h2: 'How to limit it',
           body: (
             <ul>
+              <li>
+                In the European Union, the European Economic Area, the United Kingdom and Switzerland, Google Analytics and Microsoft Clarity run only after
+                you accept them in the cookie notice. Change your choice at any time with “Cookie settings” at the foot of every page; it is kept in your
+                browser.
+              </li>
               <li>Block or delete cookies in your browser settings; the site works without them.</li>
               <li>
                 Google offers a{' '}

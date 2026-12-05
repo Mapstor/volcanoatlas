@@ -93,6 +93,7 @@ export default async function Footer({ navData }: FooterProps) {
               <li><Link href="/contact" className={linkClass}>Contact</Link></li>
               <li><Link href="/privacy" className={linkClass}>Privacy Policy</Link></li>
               <li><Link href="/terms" className={linkClass}>Terms of Use</Link></li>
+              <li><button type="button" data-consent-open className={`${linkClass} text-left`}>Cookie settings</button></li>
             </ul>
             <p className="text-sm text-volcanic-300 mt-4 leading-relaxed">
               Volcano data from the{' '}
