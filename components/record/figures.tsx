@@ -432,6 +432,7 @@ export function SectionDrawing({ data, compact = false }: { data: RecordData; co
   if (kind === 'lagoon') return <LagoonDrawing data={data} compact={compact} />;
   if (kind === 'basin') return <BasinDrawing data={data} compact={compact} />;
   if (kind === 'seamount') return <SeamountDrawing data={data} compact={compact} />;
+  if (kind === 'cones') return <ConesDrawing data={data} compact={compact} />;
   return <ConeDrawing data={data} compact={compact} />;
 }
 
@@ -1811,6 +1812,105 @@ function ShieldDrawing({ data, compact }: { data: RecordData; compact: boolean }
           <text className="va-hand" x={cx + 102} y={summitY - 21} fontSize={23} fill={PAL.pencil}>{profile.section.note}</text>
         </>
       )}
+    </svg>
+  );
+}
+
+/**
+ * A wide dry caldera on an island with cones standing on its floor (Ambrym), cut across. Sea level, the caldera floor
+ * and the cone tops are to one scale; the walls, the outer slopes and the widths are schematic. A burst is drawn on a
+ * cone marked active only while the Smithsonian lists the eruption as continuing.
+ */
+function ConesDrawing({ data, compact }: { data: RecordData; compact: boolean }) {
+  const { profile, stats } = data;
+  const cs = profile.section.cones;
+  if (!cs) throw new Error(`record profile ${profile.slug}: a cones drawing needs section.cones`);
+  if (cs.cones.length < 1 || cs.cones.length > 2) throw new Error(`record profile ${profile.slug}: the cones drawing takes one or two cones`);
+  for (const c of cs.cones) if (c.m <= cs.floor.m) throw new Error(`record profile ${profile.slug}: cone ${c.name} must stand above the caldera floor`);
+  if (stats.current && !cs.cones.some((c) => c.active)) throw new Error(`record profile ${profile.slug}: an erupting volcano needs the active cone marked`);
+  const erupting = Boolean(stats.current);
+  const ft = (m: number) => fmt(roundTo(feet(m), 10));
+  const w = compact ? 340 : 560;
+  const sx = w / 560;
+  const fs = compact ? 12.5 : 14;
+  const bold = fs + (compact ? 1.5 : 2);
+  const line = fs + 3;
+  const top = compact ? 70 : 86;
+  const highest = Math.max(...cs.cones.map((c) => c.m));
+  const k = (compact ? 190 : 230) / highest;
+  const seaY = top + highest * k;
+  const Y = (m: number) => seaY - m * k;
+  const h = Math.round(seaY + (compact ? 34 : 40));
+  const floorY = Y(cs.floor.m);
+  // the rim is schematic: a little above the floor, so the walls read as walls
+  const rimY = floorY - (compact ? 22 : 28);
+  const xShoreL = 6 * sx;
+  const xRimL = 118 * sx;
+  const xFloorL = 138 * sx;
+  const xFloorR = 422 * sx;
+  const xRimR = 442 * sx;
+  const xShoreR = 554 * sx;
+  const ground =
+    `M0 ${f(seaY + 6)} L${f(xShoreL)} ${f(seaY)} C${f(xShoreL + 30 * sx)} ${f(seaY - (seaY - rimY) * 0.55)} ${f(xRimL - 30 * sx)} ${f(rimY + 6)} ${f(xRimL)} ${f(rimY)} ` +
+    `L${f(xFloorL)} ${f(floorY)} L${f(xFloorR)} ${f(floorY)} L${f(xRimR)} ${f(rimY)} ` +
+    `C${f(xRimR + 20 * sx)} ${f(rimY + 6)} ${f(xShoreR - 18 * sx)} ${f(seaY - (seaY - rimY) * 0.45)} ${f(xShoreR)} ${f(seaY)} L${w} ${f(seaY + 6)}`;
+  // cone centres along the floor, the higher one first from the left
+  const centres = cs.cones.length === 1 ? [w / 2] : [(compact ? 214 : 222) * sx, (compact ? 346 : 344) * sx];
+  const cones = cs.cones.map((c, i) => {
+    const cx = centres[i];
+    const ty = Y(c.m);
+    const half = Math.max(40 * sx, (floorY - ty) * 0.9) * (compact ? 0.8 : 1);
+    const crater = 10 * sx;
+    const d = `M${f(cx - half)} ${f(floorY)} C${f(cx - half * 0.55)} ${f(floorY - (floorY - ty) * 0.25)} ${f(cx - crater * 1.6)} ${f(ty + 4)} ${f(cx - crater)} ${f(ty)} L${f(cx - crater * 0.4)} ${f(ty + 7)} L${f(cx + crater * 0.4)} ${f(ty + 7)} L${f(cx + crater)} ${f(ty)} C${f(cx + crater * 1.6)} ${f(ty + 4)} ${f(cx + half * 0.55)} ${f(floorY - (floorY - ty) * 0.25)} ${f(cx + half)} ${f(floorY)}`;
+    return { ...c, cx, ty, d };
+  });
+  const label =
+    `Section drawing of ${profile.name}: a caldera${cs.width ? ` about ${fmt(cs.width.km)} km wide` : ''} whose floor lies about ${fmt(cs.floor.m)} m above sea level, ` +
+    `with ${cones.map((c) => `${c.name} rising to ${fmt(c.m)} m`).join(' and ')} on it.`;
+
+  return (
+    <svg className={`va-sec ${compact ? 'va-sec-small' : 'va-sec-wide'}`} xmlns="http://www.w3.org/2000/svg" viewBox={`0 0 ${w} ${h}`} width={w} height={h} role="img" aria-label={label}>
+      <rect x={0} y={0} width={w} height={h} fill={PAL.paper} />
+      {/* the island with its caldera, then the cones built on the floor */}
+      <path d={`${ground} V${h} H0 Z`} fill={PAL.crust} />
+      {cones.map((c) => (
+        <path key={`f-${c.name}`} d={`${c.d} Z`} fill={PAL.rock} />
+      ))}
+      <path d={ground} fill="none" stroke={PAL.ink} strokeWidth={1.6} strokeLinejoin="round" />
+      {cones.map((c) => (
+        <path key={`o-${c.name}`} d={c.d} fill="none" stroke={PAL.ink} strokeWidth={1.6} strokeLinejoin="round" />
+      ))}
+
+      {/* each cone's name and height, the active one with a burst while the eruption continues */}
+      {cones.map((c, i) => (
+        <g key={`t-${c.name}`}>
+          {erupting && c.active && (
+            <g className="va-burst" fill="none" stroke={PAL.lava} strokeWidth={2.2} strokeLinecap="round">
+              <path d={`M${f(c.cx)} ${f(c.ty + 4)} q-12 -26 -30 -14`} />
+              <path d={`M${f(c.cx)} ${f(c.ty + 4)} q-4 -34 -14 -30`} />
+              <path d={`M${f(c.cx)} ${f(c.ty + 4)} q4 -38 12 -30`} />
+              <path d={`M${f(c.cx)} ${f(c.ty + 4)} q14 -26 26 -12`} />
+            </g>
+          )}
+          <text x={c.cx + (i === 0 ? -1 : 1) * (compact ? 18 : 26)} y={c.ty - (erupting && c.active ? 44 : 14) - line} textAnchor={i === 0 && cones.length > 1 ? 'end' : 'start'} fontSize={bold} fontWeight={700} fill={PAL.ink}>{c.name}</text>
+          <text x={c.cx + (i === 0 ? -1 : 1) * (compact ? 18 : 26)} y={c.ty - (erupting && c.active ? 43 : 13)} textAnchor={i === 0 && cones.length > 1 ? 'end' : 'start'} fontSize={fs} fill={PAL.ink}>{compact ? `${ft(c.m)} ft` : `${ft(c.m)} ft (${fmt(c.m)} m)`}</text>
+        </g>
+      ))}
+
+      {/* the floor's height, written in the rock under it */}
+      <text x={w / 2} y={floorY + (compact ? 22 : 26)} textAnchor="middle" fontSize={fs} fill={PAL.ink}>
+        {compact ? `${cs.floor.short ?? "floor"}: about ${ft(cs.floor.m)} ft` : `${cs.floor.label}: about ${ft(cs.floor.m)} ft (${fmt(cs.floor.m)} m) above sea level`}
+      </text>
+      {cs.width && (
+        <text x={w / 2} y={floorY + (compact ? 22 : 26) + line} textAnchor="middle" fontSize={fs - 0.5} fill={PAL.ink}>
+          {`caldera ${fmt(cs.width.km)} km (${fmt(cs.width.mi)} mi) wide`}
+        </text>
+      )}
+      {/* the sea covers the island's foot: only the part above sea level is drawn */}
+      <rect x={0} y={seaY} width={w} height={h - seaY} fill={PAL.sea} />
+      <line x1={0} y1={seaY} x2={w} y2={seaY} stroke={PAL.seaInk} strokeWidth={1.1} />
+      <path className="va-wave" d={wavePath(seaY + 8, 18, w)} fill="none" stroke={PAL.seaInk} strokeWidth={0.9} opacity={0.5} />
+      <text x={compact ? 6 : 10} y={seaY + (compact ? 22 : 26)} fontSize={fs - 1} fill={PAL.ink}>sea level</text>
     </svg>
   );
 }

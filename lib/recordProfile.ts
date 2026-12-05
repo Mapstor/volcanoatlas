@@ -129,7 +129,7 @@ export interface RecordProfile {
    * cone whose top lies under the sea, cut across).
    */
   section: {
-    kind?: 'cone' | 'shield' | 'land' | 'caldera' | 'lagoon' | 'basin' | 'seamount';
+    kind?: 'cone' | 'shield' | 'land' | 'caldera' | 'lagoon' | 'basin' | 'seamount' | 'cones';
     /**
      * Lagoon: heights in meters from the source named in the caption, each with the words drawn beside it. `wall` is
      * the top of the cliffs above the water, `depth` the deepest water inside the caldera (a positive number) and
@@ -155,6 +155,15 @@ export interface RecordProfile {
      * the same figures from {floor_ft}, {depth_ft}, {dome_ft}.
      */
     basin?: { floor: LagoonLevel; depth: LagoonLevel; dome: LagoonLevel };
+    /**
+     * Cones: a wide dry caldera on an island with cones standing on its floor (Ambrym's Marum and Benbow), cut across.
+     * `floor` is the caldera floor's height above sea level; each cone's `m` is its top's height above sea level, as its
+     * source gives it, and `active: true` marks the cone the latest report names as erupting (a burst is drawn on it only
+     * while the Smithsonian lists the eruption as continuing). `width` is the caldera's width as its source gives it. Sea
+     * level, the floor and the cone tops are to one scale; the walls and outer slopes are schematic, which the caption
+     * has to say. Tokens: {floor_m}, {floor_ft}, {cone1_m}, {cone1_ft}, {cone2_m}, {cone2_ft}, {width_km}, {width_mi}.
+     */
+    cones?: { floor: LagoonLevel; cones: { name: string; m: number; active?: boolean }[]; width?: { km: number; mi: number } };
     /**
      * Seamount: a cone whose top lies under the sea (East Epi's Epi B), cut across. The top's depth is the summit in
      * `facts` (summit_m and summit_ft below zero, with their source). `height` is the cone's height from its foot on the
@@ -690,6 +699,19 @@ export function buildRecordData(profile: RecordProfile): RecordData {
     for (const [key, level] of [['floor', basin.floor], ['depth', basin.depth], ['dome', basin.dome]] as const) {
       set(`${key}_m`, fmt(level.m));
       set(`${key}_ft`, fmt(roundTo(feet(level.m), 10)));
+    }
+  }
+  const cones = profile.section.cones;
+  if (cones) {
+    set('floor_m', fmt(cones.floor.m));
+    set('floor_ft', fmt(roundTo(feet(cones.floor.m), 10)));
+    cones.cones.forEach((c, i) => {
+      set(`cone${i + 1}_m`, fmt(c.m));
+      set(`cone${i + 1}_ft`, fmt(roundTo(feet(c.m), 10)));
+    });
+    if (cones.width) {
+      set('width_km', fmt(cones.width.km));
+      set('width_mi', fmt(cones.width.mi));
     }
   }
   const lagoon = profile.section.lagoon;
