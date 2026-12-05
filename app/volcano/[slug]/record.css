@@ -1301,3 +1301,19 @@ body:has(.va-page) > footer {
   color: #4d5d58;
   font-size: 15px;
 }
+/* text pages (about, contact, privacy, terms) */
+.va-text > div {
+  max-width: 760px;
+}
+.va-text p + p,
+.va-text ul + p,
+.va-text p + ul {
+  margin-top: 12px;
+}
+.va-text ul {
+  padding-left: 22px;
+  list-style: disc;
+}
+.va-text li + li {
+  margin-top: 6px;
+}

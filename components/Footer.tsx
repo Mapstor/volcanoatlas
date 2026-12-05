@@ -1,6 +1,10 @@
 import Link from 'next/link';
 import { NavData, getAllCountries, getVolcanoList } from '@/lib/data';
 import { GVP_HOME } from '@/lib/site';
+import { buildCountryData } from '@/lib/countryRecord';
+
+/** The Smithsonian's spelling where it differs from the page title. */
+const DATA_NAME: Record<string, string> = { Türkiye: 'Turkiye' };
 
 interface FooterProps {
   navData: NavData;
@@ -9,13 +13,12 @@ interface FooterProps {
 export default async function Footer({ navData }: FooterProps) {
   const [countries, volcanoes] = await Promise.all([getAllCountries(), getVolcanoList()]);
 
-  // Same figure as the country page itself, so a country never shows two different counts.
+  // Counted from the Smithsonian's list, as on the country page itself, so a country never shows two different counts.
   const topCountries = countries
-    .map((country) => ({
-      slug: country.slug,
-      name: country.hero.title.replace('Volcanoes in ', '').replace(/^the\s+/i, ''),
-      count: country.hero.volcano_count,
-    }))
+    .map((country) => {
+      const name = country.hero.title.replace('Volcanoes in ', '').replace(/^the\s+/i, '');
+      return { slug: country.slug, name, count: buildCountryData(DATA_NAME[name] ?? name).volcanoes.length };
+    })
     .sort((a, b) => b.count - a.count)
     .slice(0, 6);
 
