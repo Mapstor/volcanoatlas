@@ -1,0 +1,236 @@
+{
+ "slug": "ambrym",
+ "volcano_number": 257040,
+ "name": "Ambrym",
+ "country": "Vanuatu",
+ "title": "Ambrym Volcano: Eruption Now, Alert Level, Marum & Benbow",
+ "description": "Ambrym, Vanuatu’s caldera volcano with the cones Marum and Benbow, is listed as erupting since September 2026. Its alert level, its caldera, height and full record.",
+ "h1": "Ambrym Volcano",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "in Marum crater",
+  "note_weekly": "still going in the {period} report"
+ },
+ "lede": "Ambrym is an island of Vanuatu and a vast basaltic shield volcano, with a caldera about {width_mi} miles wide at its center. Two cone complexes on the caldera floor, Marum and Benbow, do most of the erupting, and they held lava lakes for decades until 2018. Below: its state now, the caldera and its cones, its height, how often it erupts and every eruption on record.",
+ "answer": "**Ambrym is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update.[[gvp]] Vanuatu’s geohazards department put the volcano at **Level 3, “minor eruption”**, on October 8, 2026, and its page still showed that level on {read_date}.[[vmgdwarn]][[vmgd]] The latest weekly report places the activity in Marum crater.[[weekly]] Ambrym is a **shield volcano with a {width_km}-km ({width_mi}-mile) caldera**, **{summit_ft} ft ({summit_m} m)** high.[[gvp]][[vmgd]]",
+ "timeline": {
+  "from": 1760,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1774.5,
+    "label": "1774"
+   },
+   {
+    "year": 1913.8,
+    "label": "1913"
+   },
+   {
+    "year": 2026.7,
+    "label": "2026"
+   }
+  ],
+  "note": "{n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The raised stretch at the right edge is the eruption the list has as continuing since {cur_since}."
+ },
+ "section": {
+  "kind": "cones",
+  "cones": {
+   "floor": {
+    "m": 800,
+    "label": "center of the island",
+    "short": "center"
+   },
+   "cones": [
+    {
+     "name": "Marum",
+     "m": 1270,
+     "active": true
+    },
+    {
+     "name": "Benbow",
+     "m": 1159
+    }
+   ],
+   "width": {
+    "km": 12,
+    "mi": 7.5
+   }
+  },
+  "caption": "Ambrym cut across the caldera. Sea level, the height of the island’s center, where the caldera lies, and the tops of Marum and Benbow are to one scale; the walls, the outer slopes and the widths are schematic.[[nemeth09]][[britannica]][[vmgd]] The Smithsonian gives the volcano’s highest point as {summit_ft} ft ({summit_m} m), which the sources here do not place on the drawing.[[gvp]]"
+ },
+ "map_zoom": 10,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Ambrym?",
+   "map": true,
+   "paras": [
+    "Ambrym is an island in the middle of [Vanuatu](/volcanoes-in-vanuatu), in the southwest Pacific; the volcano’s coordinates are {coords}.[[gvp]]",
+    "It is one of {n_country} volcanoes in Vanuatu on the Smithsonian’s list. [Ambae](/volcano/ambae) and [Lopevi](/volcano/lopevi) are two of the others.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Ambrym erupting now?",
+   "table": "periods",
+   "paras": [
+    "By the Smithsonian’s list, yes. An eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]]",
+    "Vanuatu’s geohazards department issued a warning of a minor eruption at **Volcanic Alert Level 3** on October 8, 2026. Its page for Benbow and Marum still showed Level 3 on {read_date}.[[vmgdwarn]][[vmgd]] The scale runs from 0 to 5.[[weekly]]",
+    "The warning keeps people out of Danger Zone B: about 1.2 miles (2 km) around Benbow crater, 1.6 miles (2.5 km) around Marum crater and 0.9 mile (1.5 km) around the fissures of 2018.[[vmgdwarn]]",
+    "The latest Smithsonian / USGS weekly report relays the department: heat in Marum crater pointed to lava effusion or small explosive bursts at two active cones on the crater floor, last seen in October, while earthquakes stayed high and sulfur dioxide kept coming out.[[weekly]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "What are Marum and Benbow?",
+   "aside": "callouts",
+   "paras": [
+    "The two cone complexes on the floor of Ambrym’s caldera, and the volcano’s main vents. The caldera is about {width_km} km ({width_mi} miles) wide, and the center of the island stands about {floor_ft} ft ({floor_m} m) above sea level.[[vmgd]][[nemeth09]]",
+    "Marum rises to {cone1_ft} ft ({cone1_m} m) and Benbow to {cone2_ft} ft ({cone2_m} m).[[britannica]] Ash and cinder from both keep filling the caldera around them, while its floor sinks at about the same rate.[[nemeth09]]",
+    "For decades both held glowing lava lakes that could be seen at night from nearby islands. The lakes disappeared after the eruption of 2018.[[vmgd]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Ambrym?",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, by the Smithsonian and by Vanuatu’s geohazards department.[[gvp]][[vmgd]] Of the two cones, Marum is the taller, at {cone1_ft} ft ({cone1_m} m).[[britannica]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Ambrym erupt?",
+   "paras": [
+    "Almost every year, by Vanuatu’s geohazards department, from the cones in the caldera or from vents on the volcano’s flanks.[[vmgd]]",
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, {n_since} of them since {since_year}.[[gvp]] The oldest dated one, about 50 CE, is rated 6 on the [Volcanic Explosivity Index](/volcanic-explosivity-index), the largest on its record.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Ambrym dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the alert level in force and the danger zones, use Vanuatu’s geohazards department.[[vmgdwarn]]",
+   "paras": [
+    "Its large eruptions are. NOAA’s database of significant eruptions lists {noaa_n} on Ambrym; the deadliest, in December 1913, killed {worst_deaths} people.[[noaa]]",
+    "Large ash eruptions from Marum and Benbow sometimes cover crops and villages in the west and north of the island.[[vmgd]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Ambrym’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Ambrym, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Danger Zone B",
+ "callouts": [
+  {
+   "number": "2.5",
+   "unit": "km",
+   "text": "Radius of the zone kept clear around Marum crater, about 1.6 miles.",
+   "source": "Source: Vanuatu geohazards department, warning of October 8, 2026.[[vmgdwarn]]"
+  },
+  {
+   "number": "2",
+   "unit": "km",
+   "text": "Radius of the zone kept clear around Benbow crater, about 1.2 miles.",
+   "source": "Source: Vanuatu geohazards department, warning of October 8, 2026.[[vmgdwarn]]"
+  }
+ ],
+ "faq_h": "Ambrym questions and answers",
+ "faq": [
+  [
+   "Is Ambrym erupting now?",
+   "By the Smithsonian’s list, yes: the eruption began on {cur_since} and was continuing at the list’s last update, on {cur_last}. Vanuatu’s geohazards department had the volcano at Alert Level 3, “minor eruption”, on {read_date}."
+  ],
+  [
+   "What is Ambrym’s alert level?",
+   "Level 3, on a scale from 0 to 5, in the warning of October 8, 2026 and still shown on {read_date}. The department’s page has the level in force."
+  ],
+  [
+   "Does Ambrym still have a lava lake?",
+   "No. Vanuatu’s geohazards department says the lava lakes in Marum and Benbow disappeared after the 2018 eruption."
+  ],
+  [
+   "How tall is Ambrym?",
+   "{summit_ft} ft ({summit_m} m). Marum, the taller of its two cones, reaches {cone1_ft} ft ({cone1_m} m)."
+  ],
+  [
+   "How big is Ambrym’s caldera?",
+   "About {width_km} km ({width_mi} miles) wide."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Ambrym record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=257040"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "vmgd",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Benbow and Marum (Ambrym): current alert level, description and past eruptions",
+   "url": "https://www.vmgd.gov.vu/geohazards/volcanoes/benbow-and-marum"
+  },
+  {
+   "id": "vmgdwarn",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department",
+   "title": "Volcano warnings: Minor eruption at Ambrym volcano, issued October 8, 2026",
+   "url": "https://www.vmgd.gov.vu/warnings/volcano"
+  },
+  {
+   "id": "nemeth09",
+   "publisher": "Sedimentary Geology 220 (2009)",
+   "title": "Intra- and extra-caldera volcaniclastic facies of an active mafic island-arc volcano, Ambrym Island, Vanuatu (abstract)",
+   "url": "https://doi.org/10.1016/j.sedgeo.2009.04.019"
+  },
+  {
+   "id": "britannica",
+   "publisher": "Encyclopaedia Britannica",
+   "title": "Ambrym",
+   "url": "https://www.britannica.com/place/Ambrym"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Ambrym",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search"
+  }
+ ],
+ "calc": [
+  "**{cur_number} {cur_unit}:** counted from {cur_since} to today, on the Smithsonian’s listing of the eruption as continuing. Its last update was {cur_last}.",
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "cur_since": "September 19, 2026",
+  "summit_m": "1,334",
+  "n_all": "59",
+  "n_since": "47",
+  "noaa_n": "4",
+  "worst_deaths": "21"
+ },
+ "observatory_read": "2026-12-05",
+ "reviewed": null
+}
