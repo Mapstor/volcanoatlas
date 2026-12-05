@@ -161,9 +161,9 @@ export interface RecordProfile {
      * source gives it, and `active: true` marks the cone the latest report names as erupting (a burst is drawn on it only
      * while the Smithsonian lists the eruption as continuing). `width` is the caldera's width as its source gives it. Sea
      * level, the floor and the cone tops are to one scale; the walls and outer slopes are schematic, which the caption
-     * has to say. Tokens: {floor_m}, {floor_ft}, {cone1_m}, {cone1_ft}, {cone2_m}, {cone2_ft}, {width_km}, {width_mi}.
+     * has to say. `inland: true` draws no sea, only a dashed sea-level line, for a caldera on a mainland. Tokens: {floor_m}, {floor_ft}, {cone1_m}, {cone1_ft}, {cone2_m}, {cone2_ft}, {width_km}, {width_mi}.
      */
-    cones?: { floor: LagoonLevel; cones: { name: string; m: number; active?: boolean }[]; width?: { km: number; mi: number } };
+    cones?: { floor: LagoonLevel; cones: { name: string; m: number; active?: boolean }[]; width?: { km: number; mi: number }; inland?: boolean };
     /**
      * Seamount: a cone whose top lies under the sea (East Epi's Epi B), cut across. The top's depth is the summit in
      * `facts` (summit_m and summit_ft below zero, with their source). `height` is the cone's height from its foot on the
@@ -704,10 +704,10 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   const cones = profile.section.cones;
   if (cones) {
     set('floor_m', fmt(cones.floor.m));
-    set('floor_ft', fmt(roundTo(feet(cones.floor.m), 10)));
+    set('floor_ft', fmt(Math.round(feet(cones.floor.m))));
     cones.cones.forEach((c, i) => {
       set(`cone${i + 1}_m`, fmt(c.m));
-      set(`cone${i + 1}_ft`, fmt(roundTo(feet(c.m), 10)));
+      set(`cone${i + 1}_ft`, fmt(Math.round(feet(c.m))));
     });
     if (cones.width) {
       set('width_km', fmt(cones.width.km));

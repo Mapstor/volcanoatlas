@@ -1829,7 +1829,7 @@ function ConesDrawing({ data, compact }: { data: RecordData; compact: boolean })
   for (const c of cs.cones) if (c.m <= cs.floor.m) throw new Error(`record profile ${profile.slug}: cone ${c.name} must stand above the caldera floor`);
   if (stats.current && !cs.cones.some((c) => c.active)) throw new Error(`record profile ${profile.slug}: an erupting volcano needs the active cone marked`);
   const erupting = Boolean(stats.current);
-  const ft = (m: number) => fmt(roundTo(feet(m), 10));
+  const ft = (m: number) => fmt(Math.round(feet(m)));
   const w = compact ? 340 : 560;
   const sx = w / 560;
   const fs = compact ? 12.5 : 14;
@@ -1851,7 +1851,7 @@ function ConesDrawing({ data, compact }: { data: RecordData; compact: boolean })
   const xRimR = 442 * sx;
   const xShoreR = 554 * sx;
   const ground =
-    `M0 ${f(seaY + 6)} L${f(xShoreL)} ${f(seaY)} C${f(xShoreL + 30 * sx)} ${f(seaY - (seaY - rimY) * 0.55)} ${f(xRimL - 30 * sx)} ${f(rimY + 6)} ${f(xRimL)} ${f(rimY)} ` +
+    `M0 ${f(seaY + (cs.inland ? 0 : 6))} L${f(xShoreL)} ${f(seaY)} C${f(xShoreL + 30 * sx)} ${f(seaY - (seaY - rimY) * 0.55)} ${f(xRimL - 30 * sx)} ${f(rimY + 6)} ${f(xRimL)} ${f(rimY)} ` +
     `L${f(xFloorL)} ${f(floorY)} L${f(xFloorR)} ${f(floorY)} L${f(xRimR)} ${f(rimY)} ` +
     `C${f(xRimR + 20 * sx)} ${f(rimY + 6)} ${f(xShoreR - 18 * sx)} ${f(seaY - (seaY - rimY) * 0.45)} ${f(xShoreR)} ${f(seaY)} L${w} ${f(seaY + 6)}`;
   // cone centres along the floor, the higher one first from the left
@@ -1906,11 +1906,22 @@ function ConesDrawing({ data, compact }: { data: RecordData; compact: boolean })
           {`caldera ${fmt(cs.width.km)} km (${fmt(cs.width.mi)} mi) wide`}
         </text>
       )}
-      {/* the sea covers the island's foot: only the part above sea level is drawn */}
-      <rect x={0} y={seaY} width={w} height={h - seaY} fill={PAL.sea} />
-      <line x1={0} y1={seaY} x2={w} y2={seaY} stroke={PAL.seaInk} strokeWidth={1.1} />
-      <path className="va-wave" d={wavePath(seaY + 8, 18, w)} fill="none" stroke={PAL.seaInk} strokeWidth={0.9} opacity={0.5} />
-      <text x={compact ? 6 : 10} y={seaY + (compact ? 22 : 26)} fontSize={fs - 1} fill={PAL.ink}>sea level</text>
+      {cs.inland ? (
+        <>
+          {/* on a mainland: the land is cut at sea level, which is only a line here */}
+          <rect x={0} y={seaY} width={w} height={h - seaY} fill={PAL.paper} />
+          <line x1={0} y1={seaY} x2={w} y2={seaY} stroke={PAL.ink} strokeWidth={1} strokeDasharray="5 4" />
+          <text x={compact ? 6 : 10} y={seaY + (compact ? 18 : 20)} fontSize={fs - 1} fill={PAL.ink}>sea level (the drawing is cut here)</text>
+        </>
+      ) : (
+        <>
+          {/* the sea covers the island's foot: only the part above sea level is drawn */}
+          <rect x={0} y={seaY} width={w} height={h - seaY} fill={PAL.sea} />
+          <line x1={0} y1={seaY} x2={w} y2={seaY} stroke={PAL.seaInk} strokeWidth={1.1} />
+          <path className="va-wave" d={wavePath(seaY + 8, 18, w)} fill="none" stroke={PAL.seaInk} strokeWidth={0.9} opacity={0.5} />
+          <text x={compact ? 6 : 10} y={seaY + (compact ? 22 : 26)} fontSize={fs - 1} fill={PAL.ink}>sea level</text>
+        </>
+      )}
     </svg>
   );
 }
