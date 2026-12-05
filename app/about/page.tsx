@@ -1,23 +1,29 @@
 import Link from 'next/link';
-import { getAllCountries, getVolcanoList } from '@/lib/data';
-import { getAllGvp } from '@/lib/gvp';
 import JsonLd from '@/components/JsonLd';
-import { AUTHOR, GVP_EXPORT_DATE, GVP_HOME, SITE_URL, pageMeta } from '@/lib/site';
-import { sourceDates } from '@/lib/eruptions';
+import TextPage from '@/components/TextPage';
+import { getAllCountries, getVolcanoList } from '@/lib/data';
+import { totalVolcanoes } from '@/lib/countryRecord';
+import { fmt, longDate, sourceDates } from '@/lib/eruptions';
+import { AUTHOR, SITE_URL, pageMeta } from '@/lib/site';
 
 export const metadata = pageMeta({
-  title: 'About VolcanoAtlas',
-  description: 'What VolcanoAtlas is, who reviews its pages, where its volcano data comes from and how to report a mistake.',
+  title: 'About VolcanoAtlas: Who Runs It and Where the Data Comes From',
+  description: 'What VolcanoAtlas is, who reviews its pages, which agencies its volcano data comes from, how the site is made and how to report a mistake.',
   path: '/about',
 });
 
-const linkClass = 'text-lava hover:text-lava-light underline';
+const SOURCES: { name: string; what: string; url: string }[] = [
+  { name: 'Global Volcanism Program, Smithsonian Institution', what: 'Volcanoes of the World: every volcano, its type, height and position, and its eruptions with their dates and VEI', url: 'https://volcano.si.edu/' },
+  { name: 'Smithsonian Institution and U.S. Geological Survey', what: 'the Weekly Volcanic Activity Report', url: 'https://volcano.si.edu/reports_weekly.cfm' },
+  { name: 'U.S. Geological Survey, Volcano Hazards Program', what: 'alert levels for US volcanoes, and what volcano types and the VEI mean', url: 'https://www.usgs.gov/programs/VHP/volcano-updates' },
+  { name: 'NOAA National Centers for Environmental Information', what: 'the significant volcanic eruptions database: deaths and damage', url: 'https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-search' },
+  { name: 'NOAA ETOPO 2022', what: 'the height of the land and sea floor around each volcano', url: 'https://doi.org/10.25921/fd45-gt74' },
+  { name: 'Volcano observatories', what: 'bulletins and reports, named and linked on the volcano pages that use them', url: '' },
+];
 
 export default async function AboutPage() {
-  const [volcanoes, countries] = await Promise.all([getVolcanoList(), getAllCountries()]);
-  const gvpCount = getAllGvp().length.toLocaleString('en-US');
-
-  // Describes only what this page shows: the reviewer's name, degrees and public profile.
+  const [profiles, countries] = await Promise.all([getVolcanoList(), getAllCountries()]);
+  const { retrieved, gvpVersion } = sourceDates();
   const authorLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
@@ -30,107 +36,114 @@ export default async function AboutPage() {
   };
 
   return (
-    <div className="min-h-screen bg-volcanic-950">
+    <>
       <JsonLd data={authorLd} />
-      <section className="bg-gradient-to-b from-volcanic-900 to-volcanic-950 py-16 px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto">
-          <nav aria-label="Breadcrumb" className="text-sm text-volcanic-400 mb-6">
-            <Link href="/" className="hover:text-lava">Home</Link>
-            <span className="mx-2">/</span>
-            <span className="text-white">About</span>
-          </nav>
-          <h1 className="font-display text-4xl md:text-5xl font-bold text-white mb-4">About VolcanoAtlas</h1>
-          <p className="text-xl text-volcanic-300">A free reference site about the world&apos;s volcanoes.</p>
-        </div>
-      </section>
-
-      <section className="py-12 px-6 lg:px-8">
-        <div className="max-w-3xl mx-auto space-y-10 text-lg text-volcanic-200 leading-relaxed">
-          <div>
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">What is on the site</h2>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>
-                <Link href="/volcanoes" className={linkClass}>{volcanoes.length} volcano profiles</Link> and{' '}
-                <Link href="/countries" className={linkClass}>{countries.length} country pages</Link>.
-              </li>
-              <li>
-                A <Link href="/map" className={linkClass}>world map</Link> of the profiled volcanoes.
-              </li>
-              <li>
-                A <Link href="/latest-eruptions" className={linkClass}>latest eruptions page</Link> that follows the weekly
-                reports from the Smithsonian Institution and the USGS.
-              </li>
-              <li>
-                A short data page for each of the {gvpCount} volcanoes in the Smithsonian&apos;s Holocene volcano list.
-              </li>
-            </ul>
-          </div>
-
-          <div>
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">Where the data comes from</h2>
-            <p className="mb-4">
-              VolcanoAtlas is built on <cite>Volcanoes of the World</cite>, the database of the{' '}
-              <a href={GVP_HOME} target="_blank" rel="noopener noreferrer" className={linkClass}>
-                Global Volcanism Program, Smithsonian Institution
-              </a>{' '}
-              (version 5.3.4, exported on {GVP_EXPORT_DATE}). Volcano pages link to the matching Smithsonian record where there is one.
-            </p>
-            <p className="mb-4">
-              Pages that have been rebuilt use version {sourceDates().gvpVersion} of that database together with NOAA&apos;s database of significant
-              eruptions and the observatory that monitors the volcano. They list their sources, and how each calculated number
-              was worked out, at the end of the page.
-            </p>
-            <p>
-              The latest eruptions page reads two public feeds: the{' '}
-              <a href="https://volcano.si.edu/reports_weekly.cfm" target="_blank" rel="noopener noreferrer" className={linkClass}>
-                Smithsonian / USGS Weekly Volcanic Activity Report
-              </a>{' '}
-              and the{' '}
-              <a href="https://www.usgs.gov/programs/VHP/volcano-updates" target="_blank" rel="noopener noreferrer" className={linkClass}>
-                USGS volcano updates
-              </a>
-              .
-            </p>
-          </div>
-
-          <div id="author">
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">Who reviews the pages</h2>
-            <p>
-              VolcanoAtlas is run by {AUTHOR.name}. He holds a {AUTHOR.degrees[0]}, and a {AUTHOR.degrees[1]}, both at the{' '}
-              {AUTHOR.university}, Slovenia. A page carries his name and a review date only after he has read it.{' '}
-              <a href={AUTHOR.profile} target="_blank" rel="me noopener noreferrer" className={linkClass}>
-                {AUTHOR.name} on LinkedIn
-              </a>
-              .
-            </p>
-          </div>
-
-          <div>
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">How the site is made</h2>
-            <p>
-              The texts on VolcanoAtlas were drafted with AI assistance. A page-by-page check of every figure against its
-              source began in November 2026, and corrections are published as they are found.
-            </p>
-          </div>
-
-          <div>
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">What VolcanoAtlas is not</h2>
-            <p>
-              VolcanoAtlas is not a monitoring agency. It does not issue warnings or forecasts. If you live near a volcano
-              or plan to visit one, follow your local volcano observatory and civil protection authority.
-            </p>
-          </div>
-
-          <div>
-            <h2 className="font-display text-2xl md:text-3xl font-bold text-white mb-4">Report a mistake</h2>
-            <p>
-              Found a wrong number or a broken page? Write to{' '}
-              <a href="mailto:info@volcanosatlas.com" className={linkClass}>info@volcanosatlas.com</a> or see the{' '}
-              <Link href="/contact" className={linkClass}>contact page</Link>.
-            </p>
-          </div>
-        </div>
-      </section>
-    </div>
+      <TextPage
+        path="/about"
+        crumb="About"
+        title="About VolcanoAtlas"
+        lede={
+          <p>
+            <strong>VolcanoAtlas is a free reference to the world’s volcanoes</strong>, built on the records of the Smithsonian, the US Geological Survey,
+            NOAA and the volcano observatories. Every number on it names its source.
+          </p>
+        }
+        sections={[
+          {
+            id: 'va-what',
+            h2: 'What is on the site',
+            body: (
+              <ul>
+                <li>
+                  A <Link href="/map">world map</Link> and a <Link href="/volcanoes">full list</Link> of the {fmt(totalVolcanoes())} volcanoes on the
+                  Smithsonian’s list.
+                </li>
+                <li>
+                  {fmt(profiles.length)} volcano profiles and {fmt(countries.length)} <Link href="/countries">country pages</Link>.
+                </li>
+                <li>
+                  World rankings, from the <Link href="/active-volcanoes">volcanoes erupting now</Link> to the{' '}
+                  <Link href="/deadliest-eruptions">deadliest eruptions</Link>, and <Link href="/latest-eruptions">this week’s activity report</Link>.
+                </li>
+              </ul>
+            ),
+          },
+          {
+            id: 'va-data',
+            h2: 'Where the data comes from',
+            body: (
+              <>
+                <ul>
+                  {SOURCES.map((s) => (
+                    <li key={s.name}>
+                      {s.url ? (
+                        <a href={s.url} rel="noopener">
+                          {s.name}
+                        </a>
+                      ) : (
+                        s.name
+                      )}
+                      : {s.what}.
+                    </li>
+                  ))}
+                </ul>
+                <p>
+                  The Smithsonian’s list is version {gvpVersion}, retrieved {longDate(retrieved)}. Each page lists its sources at the end, with how every
+                  calculated number was worked out.
+                </p>
+              </>
+            ),
+          },
+          {
+            id: 'va-who',
+            h2: 'Who reviews the pages',
+            body: (
+              <>
+                <p>
+                  VolcanoAtlas is run by {AUTHOR.name}. He holds a {AUTHOR.degrees[0]}, and a {AUTHOR.degrees[1]}, both at the {AUTHOR.university}, Slovenia.
+                  A page carries his name and a review date only after he has read it.
+                </p>
+                <p>
+                  <a href={AUTHOR.profile} rel="me noopener">
+                    {AUTHOR.name} on LinkedIn
+                  </a>
+                  .
+                </p>
+              </>
+            ),
+          },
+          {
+            id: 'va-made',
+            h2: 'How the site is made',
+            body: (
+              <p>
+                The texts were drafted with AI assistance. A page-by-page check of every figure against its source began in November 2026, and
+                corrections are published as soon as they are found.
+              </p>
+            ),
+          },
+          {
+            id: 'va-not',
+            h2: 'What VolcanoAtlas is not',
+            body: (
+              <p>
+                VolcanoAtlas is not a monitoring agency and issues no warnings or forecasts. If you live near a volcano or plan to visit one, follow its
+                observatory and your civil protection authority.
+              </p>
+            ),
+          },
+          {
+            id: 'va-mistake',
+            h2: 'Report a mistake',
+            body: (
+              <p>
+                Found a wrong number or a broken page? Write to <a href="mailto:info@volcanosatlas.com">info@volcanosatlas.com</a>, or see the{' '}
+                <Link href="/contact">contact page</Link>.
+              </p>
+            ),
+          },
+        ]}
+      />
+    </>
   );
 }
