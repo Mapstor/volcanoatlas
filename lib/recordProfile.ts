@@ -125,11 +125,12 @@ export interface RecordProfile {
    * kind: "cone" (island cone with its base on the sea floor), "shield" (broad shield with the part pressed into the
    * sea floor), "land" (a volcano standing on land or rising straight from the sea surface), "caldera" (the summit
    * cut open: rim, caldera floor, a collapse pit and the lava that has refilled it), "lagoon" (a caldera flooded by
-   * the sea, cut across: the ring of cliffs, the water inside and the young island in the middle) or "seamount" (a
-   * cone whose top lies under the sea, cut across).
+   * the sea, cut across: the ring of cliffs, the water inside and the young island in the middle), "seamount" (a
+   * cone whose top lies under the sea, cut across) or "none" (no drawing: for a volcano whose shape no readable source
+   * gives the heights for; the page then shows the facts beside the map, and `note` and `caption` are left out).
    */
   section: {
-    kind?: 'cone' | 'shield' | 'land' | 'caldera' | 'lagoon' | 'basin' | 'seamount' | 'cones';
+    kind?: 'cone' | 'shield' | 'land' | 'caldera' | 'lagoon' | 'basin' | 'seamount' | 'cones' | 'none';
     /**
      * Lagoon: heights in meters from the source named in the caption, each with the words drawn beside it. `wall` is
      * the top of the cliffs above the water, `depth` the deepest water inside the caldera (a positive number) and
@@ -194,9 +195,10 @@ export interface RecordProfile {
       fills: Level[];
       fountain?: Level & { vent_m: number; when?: string };
     };
-    /** Red pencil note in the drawing. */
-    note: string;
-    caption: string;
+    /** Red pencil note in the drawing (not for kind "none"). */
+    note?: string;
+    /** Caption under the drawing (every kind but "none"). */
+    caption?: string;
     /** Name of the sea, written in the water. */
     sea?: string;
     /** Cone: name of a flank feature. */
@@ -739,6 +741,13 @@ export function buildRecordData(profile: RecordProfile): RecordData {
   if (volcano.elevation !== null) {
     set('gvp_summit_m', fmt(volcano.elevation));
     set('gvp_summit_ft', fmt(Math.round(feet(volcano.elevation))));
+  }
+  if (profile.section.kind === 'none') {
+    const { kind: _kind, ...rest } = profile.section;
+    void _kind;
+    if (Object.keys(rest).length) throw new Error(`record profile ${profile.slug}: section.kind "none" draws nothing, so it takes no other section fields (found ${Object.keys(rest).join(', ')})`);
+  } else if (!profile.section.caption || !profile.section.caption.trim()) {
+    throw new Error(`record profile ${profile.slug}: a section drawing needs its caption`);
   }
   const seamount = profile.section.seamount;
   const rows = profile.section.rows;
