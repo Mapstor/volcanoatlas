@@ -489,11 +489,13 @@ export default async function RecordPage({ profile }: { profile: RecordProfile }
           </div>
           </div>
           <div className="va-flowcol">
-          <figure className="va-fig va-bandfig">
-            <SectionDrawing data={data} />
-            <SectionDrawing data={data} compact />
-            <Html as="figcaption" html={r(profile.section.caption)} />
-          </figure>
+          {profile.section.kind !== 'none' && (
+            <figure className="va-fig va-bandfig">
+              <SectionDrawing data={data} />
+              <SectionDrawing data={data} compact />
+              <Html as="figcaption" html={r(profile.section.caption ?? '')} />
+            </figure>
+          )}
           <section className="va-factbox" aria-labelledby="va-facts-h">
             <h2 id="va-facts-h">{name} key facts</h2>
             <dl className="va-facts">

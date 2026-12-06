@@ -1,0 +1,246 @@
+{
+ "slug": "kikai",
+ "volcano_number": 282060,
+ "name": "Kikai",
+ "country": "Japan",
+ "title": "Kikai Caldera: Satsuma-Iojima Eruptions, Alert Level & Facts",
+ "description": "Kikai, Japan: a 23-by-16 km sea caldera rimmed by Satsuma-Iojima and Takeshima, source of a VEI 7 eruption. Its alert level now, latest eruption and full record.",
+ "h1": "Kikai Caldera",
+ "facts": {
+  "count_from": 1900
+ },
+ "big": {
+  "line": "Last eruption {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "at the Iodake crater",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 2 of five.** The Japan Meteorological Agency’s commentary of December 4, 2026 keeps its warning for the area around the Iodake crater on Satsuma-Iojima. In the week to that day white plumes rose up to 3,300 ft (1,000 m) above the crater rim, a night camera saw glow, and volcanic earthquakes were few.[[jma1204]]",
+ "lede": "Kikai is a caldera almost entirely under the sea, south of Kyushu. Two islands stand on its rim: Satsuma-Iojima, whose Iodake cone still erupts, and Takeshima. About 4350 BCE it produced what NOAA calls Japan’s largest eruption since the last ice age. Below: its state now, the caldera, the height of Iodake, how often it erupts and every eruption on record.",
+ "answer": "**Kikai is not erupting by the Smithsonian’s list, but it erupted as recently as {last_end}.**[[gvp]] Japan’s weather agency keeps its Iodake crater on Satsuma-Iojima at **Volcanic Alert Level 2 of five**, a warning for about a third of a mile (0.5 km) around the crater.[[jma1204]] The caldera is **23 by 16 km (14 by 10 miles)**, mostly under the sea; its highest point, Iodake, stands **{summit_ft} ft ({summit_m} m)** above sea level.[[jmapage]]",
+ "timeline": {
+  "from": 1900,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1934.7,
+    "label": "1934"
+   },
+   {
+    "year": 2026.8,
+    "label": "2026"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The 1934–35 eruption was on the sea floor east of Satsuma-Iojima; every later one the list places was at the Iodake crater.[[gvp]]"
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Kikai?",
+   "map": true,
+   "paras": [
+    "In the sea south of Kyushu, in [Japan](/volcanoes-in-japan); the volcano’s coordinates are {coords}.[[gvp]] The islands belong to Mishima Village in Kagoshima Prefecture.[[jmanow]]",
+    "Satsuma-Iojima and Takeshima are the parts of the caldera rim above water. Satsuma-Iojima, 6 by 3 km (3.7 by 1.9 miles), is also known as Kikaigashima.[[jmapage]] Kikai is one of {n_country} volcanoes in Japan on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Kikai erupting now?",
+   "table": "periods",
+   "paras": [
+    "Not by the Smithsonian’s list: its latest eruption began and ended on **{last_end}**.[[gvp]] Japan’s weather agency recorded it at 1:07 pm that day, with a plume 3,000 ft (900 m) above the crater rim and no large rocks thrown out; it was Iodake’s first eruption since May 17, 2026.[[jma1028]] A second burst followed at 2:15 pm, and the village office reported light ash in the island’s settlements.[[jma1030]]",
+    "The crater has not calmed down. In the week to December 4, 2026 plumes rose up to 3,300 ft (1,000 m), and the agency says heat and plume activity have stayed high for a long time, so eruptions that affect the area around the crater are possible.[[jma1204]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What is Kikai’s alert level?",
+   "paras": [
+    "**Level 2 of five**, a warning for the area around the crater. Within about 0.5 km (a third of a mile) of the Iodake crater’s center, the agency warns of large rocks thrown out by eruptions; downwind, ash and small stones can carry far, and volcanic gas is a hazard.[[jma1204]] The warning has stood unchanged since 2021.[[jmanow]][[jma2610]]",
+    "The volcano gives off about 1,000 metric tons of sulfur dioxide a day over the long run; in October 2026 the agency measured 400 to 900 tons a day.[[jma2610]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "How big is the Kikai caldera?",
+   "aside": "callouts",
+   "paras": [
+    "**23 by 16 km (14 by 10 miles)**, by Japan’s weather agency.[[jmapage]] Most of it lies under the sea.",
+    "Japan’s Coast Guard surveyed it from 2005 to 2008. The deepest point inside the caldera is 1,932 ft (589 m) below the surface. A broad central cone, 13 by 10 km (8 by 6 miles), rises about 1,980 ft (605 m) from the floor around it. The walls south of Takeshima slope at about 45 degrees.[[jcg]]",
+    "The survey reads Kikai as a double caldera, with a smaller one inside the outer rim.[[jcg]] From about February 2026, GPS stations on the island measured swelling centered on the sea between Satsuma-Iojima and Takeshima; by June the agency reported it had stalled since about April.[[jma0605]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Kikai?",
+   "paras": [
+    "The caldera’s highest point is **Iodake, {summit_ft} ft ({summit_m} m)** above sea level, a steep cone of rhyolite on Satsuma-Iojima with strong steam vents in its crater.[[jmapage]][[gvp]] Beside it stands Inamuradake, a smaller basalt and andesite cone.[[jmapage]]"
+   ]
+  },
+  {
+   "id": "7300",
+   "h": "What was Kikai’s great eruption?",
+   "paras": [
+    "The Smithsonian dates it to about **4350 BCE** from radiocarbon, and rates it **7** on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] NOAA calls it Japan’s largest eruption since the last ice age: ash and pyroclastic flows devastated southern Kyushu, and its note says Kyushu was not resettled for 300 to 800 years. Deaths were likely many, but NOAA gives no count.[[noaa4350]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Kikai erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, {n_since} of them since {since_year}.[[gvp]] Its eruptions on the sea floor near the island in historical times built a new island, Showa-Iojima.[[jmapage]] The 1934–35 eruption, 1.2 miles (2 km) east of Satsuma-Iojima, is the one the list records there.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Kikai dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the volcano’s state and any closure, follow the Japan Meteorological Agency and Mishima Village.",
+   "paras": [
+    "Today’s danger is close to the crater: the warning zone is about 0.5 km (a third of a mile) around it.[[jma1204]] NOAA’s database of significant eruptions lists one for Kikai, the eruption of about 4350 BCE.[[noaa4350]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Kikai’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Kikai, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The caldera in two numbers",
+ "callouts": [
+  {
+   "number": "23",
+   "unit": "km",
+   "text": "Length of the Kikai caldera, about 14 miles, by 16 km (10 miles) across.",
+   "source": "Source: Japan Meteorological Agency.[[jmapage]]"
+  },
+  {
+   "number": "589",
+   "unit": "m",
+   "text": "Depth of the deepest point inside the caldera, about 1,932 ft below the sea surface.",
+   "source": "Source: Japan Coast Guard survey, 2005–2008.[[jcg]]"
+  }
+ ],
+ "faq_h": "Kikai questions and answers",
+ "faq": [
+  [
+   "Is Kikai erupting now?",
+   "Not by the Smithsonian’s list. Its latest eruption was on {last_end}, and Japan’s weather agency keeps the Iodake crater at Volcanic Alert Level 2 of five."
+  ],
+  [
+   "When did Kikai last erupt?",
+   "On {last_end}, at the Iodake crater on Satsuma-Iojima, with a plume 3,000 ft (900 m) above the crater rim."
+  ],
+  [
+   "How big is the Kikai caldera?",
+   "23 by 16 km (14 by 10 miles), mostly under the sea."
+  ],
+  [
+   "How tall is Kikai?",
+   "Its highest point, Iodake, is {summit_ft} ft ({summit_m} m) above sea level."
+  ],
+  [
+   "When was Kikai’s VEI 7 eruption?",
+   "About 4350 BCE, by the Smithsonian’s radiocarbon date."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Kikai record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=282060"
+  },
+  {
+   "id": "jmapage",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Satsuma-Iojima: overview of the volcano (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/fukuoka/508_Satsuma-Iojima/508_index.html"
+  },
+  {
+   "id": "jmanow",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic activity of Satsuma-Iojima: warnings, alert level and commentaries (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/tokyo/STOCK/activity_info/508.html"
+  },
+  {
+   "id": "jma1204",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Commentary on the state of the volcano, Satsuma-Iojima No. 51, December 4, 2026 (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261204160000_508.html"
+  },
+  {
+   "id": "jma1030",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Commentary on the state of the volcano, Satsuma-Iojima No. 46, October 30, 2026 (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261030160000_508.html"
+  },
+  {
+   "id": "jma1028",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Commentary on the state of the volcano, Satsuma-Iojima No. 45, October 28, 2026 (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20261028141500_508.html"
+  },
+  {
+   "id": "jma2610",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Volcanic activity of Satsuma-Iojima, October 2026 (monthly document, PDF, in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/monthly_v-act_doc/fukuoka/26m10/508_26m10.pdf"
+  },
+  {
+   "id": "jma0605",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Commentary on the state of the volcano, Satsuma-Iojima No. 24, June 5, 2026 (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/report/volinfo/VK20260605160000_508.html"
+  },
+  {
+   "id": "jcg",
+   "publisher": "Japan Coast Guard, in the Bulletin of the Coordinating Committee for Prediction of Volcanic Eruptions No. 103",
+   "title": "The results of bathymetric, magnetic and gravity survey in and around Kikai Caldera (PDF, in Japanese)",
+   "url": "https://www.jma.go.jp/jma/kishou/shingikai/ccpve/Report/103/kaiho_103_26.pdf"
+  },
+  {
+   "id": "noaa4350",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Kikai, about 4350 BCE (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4468"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet and miles are converted from the metric figures in the sources and rounded.",
+  "Times of the Japan Meteorological Agency’s notices are Japan time. The agency names the volcano Satsuma-Iojima and its crater Iodake; the Smithsonian lists it as Kikai and spells the cone Iwo-dake."
+ ],
+ "expect": {
+  "last_span": "October 28, 2026",
+  "last_end": "October 28, 2026",
+  "n_all": "30",
+  "n_since": "17",
+  "summit_m": "704",
+  "noaa_n": "1",
+  "n_country": "105",
+  "noaa_described_count": "1"
+ },
+ "observatory_read": "2026-12-06",
+ "reviewed": null
+}
