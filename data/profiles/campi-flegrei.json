@@ -1,0 +1,239 @@
+{
+ "slug": "campi-flegrei",
+ "volcano_number": 211010,
+ "name": "Campi Flegrei",
+ "country": "Italy",
+ "title": "Campi Flegrei: Alert Level, Uplift, Earthquakes & Eruptions",
+ "description": "Campi Flegrei, Italy: a caldera west of Naples whose ground is rising again. INGV's latest earthquakes and uplift, the alert level, the 1538 eruption and the full record.",
+ "h1": "Campi Flegrei",
+ "facts": {
+  "count_from": 1
+ },
+ "big": {
+  "line": "Last eruption {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "the ground is rising",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Uplift and earthquakes, no eruption.** In the week of November 23 to 29, 2026, the Vesuvius Observatory located 61 earthquakes, the largest of magnitude 2.4. Since early February 2026 the ground in the area of greatest uplift has risen about 0.4 inch (10 mm) a month, and the observatory saw nothing that points to a significant change in the short term.[[ov1201]]",
+ "lede": "Campi Flegrei, the Phlegraean Fields, is a caldera on the west side of Naples, with part of it under the Bay of Pozzuoli. It last erupted in 1538, but its ground has been rising since 2005, with swarms of earthquakes under Pozzuoli. Below: what the observatory measures now, the alert level, the size of the caldera, its eruptions and every one on record.",
+ "answer": "**Campi Flegrei is not erupting; its last eruption, which built Monte Nuovo, was in {last_year}.**[[gvp]] It is restless: the ground has risen about **0.4 inch (10 mm) a month** since February 2026, and the Vesuvius Observatory located 61 earthquakes in the last week of November 2026.[[ov1201]] Italy’s volcano institute lists its alert level as **yellow (attention)**.[[ingv]] The caldera is **about 12 to 14 km (7.5 to 8.7 miles) across**, its southern third under the sea.[[nhess25]]",
+ "timeline": {
+  "from": -9000,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": -2150,
+    "label": "2150 BCE"
+   },
+   {
+    "year": 1538.75,
+    "label": "1538"
+   }
+  ],
+  "note": "{n_all} eruptions on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Most dates before 1538 are from radiocarbon and carry no end date."
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Campi Flegrei?",
+   "map": true,
+   "paras": [
+    "On the west side of Naples in southern [Italy](/volcanoes-in-italy), around the town of Pozzuoli; the volcano’s coordinates are {coords}.[[gvp]] The southern third of the caldera lies under the Bay of Pozzuoli.[[nhess25]]",
+    "It is one of {n_country} volcanoes in Italy on the Smithsonian’s list, with [Vesuvius](/volcano/vesuvius) on the other side of the city.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Campi Flegrei erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list began on {last_start}.[[gvp]]",
+    "What is happening is uplift and earthquakes. In the week of November 23 to 29, 2026, the Vesuvius Observatory located 61 earthquakes of magnitude 0 or more, the largest **2.4**, out of 102 it recorded.[[ov1201]] At the BG fumarole in the Solfatara crater the temperature averaged about 343 °F (173 °C) that week, after a significant rise in recent years.[[ov1201]]",
+    "The observatory’s outlook for the short term: nothing in the data suggests a significant change.[[ov1201]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What is Campi Flegrei’s alert level?",
+   "paras": [
+    "**Yellow, “attention”**, by the page of Italy’s volcano institute, INGV; it has been yellow since 2012.[[ingv]] The institute’s Vesuvius Observatory watches the volcano and reports to Italy’s Civil Protection Department.[[ov1201]]"
+   ]
+  },
+  {
+   "id": "uplift",
+   "h": "How much has the ground risen?",
+   "aside": "callouts",
+   "paras": [
+    "The present uplift began in 2005. By April 2025 it had raised the ground about 4.7 ft (144 cm), INGV says.[[ingv]]",
+    "Since January 2025 the GPS station at Rione Terra, the old center of Pozzuoli, has risen about **13 inches (34 cm)**, and since early February 2026 the rise has averaged about 0.4 inch (10 mm) a month.[[ov1201]] Earlier rises in 1969–72 and 1982–84 forced many people in Pozzuoli’s old center out of their homes;[[ingv]] in 1984 the whole town, about 40,000 people, was evacuated.[[nhess25]]"
+   ]
+  },
+  {
+   "id": "quakes",
+   "h": "How strong are the earthquakes?",
+   "paras": [
+    "Most are small. The strongest INGV lists before 2026 were magnitude 4.4 on May 20, 2024 and 4.6 on March 13, 2025.[[ingv]] On July 31, 2026 a swarm reached magnitude 4.7 and shifted the GPS stations in the middle of the caldera.[[ov1201]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "How big is the Campi Flegrei caldera?",
+   "paras": [
+    "**About 12 to 14 km (7.5 to 8.7 miles) across**, with its southern third under the Bay of Pozzuoli.[[nhess25]] INGV puts the caldera’s area, sea included, at roughly 130 km² (50 square miles).[[ingv]]",
+    "It formed in two collapses: the Campanian Ignimbrite eruption about 40,000 years ago, the most violent in the Mediterranean area, and the Neapolitan Yellow Tuff eruption about 15,000 years ago, which devastated about 1,000 km² (390 square miles) and dropped a smaller caldera inside the first.[[ingv]] Both are older than the oldest eruption on the Smithsonian’s list, {oldest}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "1538",
+   "h": "What happened in 1538?",
+   "paras": [
+    "The eruption began on {last_start} and built Monte Nuovo, a cone about 390 ft (120 m) high.[[nhess25]][[gvp]] In the 36 hours before, the ground rose 23 ft (7 m).[[nhess25]]",
+    "On the eruption’s eighth day a steam explosion caught people climbing the new cone in the dark; NOAA records 24 deaths.[[noaa1538]] The Smithsonian rates the eruption **{last_vei}** on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Campi Flegrei erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions.[[gvp]] All but two are dated {oldest} to 1650 BCE. After a long quiet came a small eruption at the Solfatara about 1198, then Monte Nuovo in 1538.[[gvp]] The largest on the list, Agnano Monte Spina about {largest_year}, is rated {max_vei} on the Volcanic Explosivity Index.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Campi Flegrei dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the alert level and what to do, follow Italy’s Civil Protection Department and the Vesuvius Observatory.",
+   "paras": [
+    "NOAA’s database of significant events lists three for Campi Flegrei, none since 1538 an eruption: the 24 deaths of 1538; three deaths in collapsing houses during an earthquake in March 1970;[[noaa1970]] and three people of one family who died in September 2017 when a pit of hot mud opened under them in a closed area of the Solfatara crater.[[noaa2017]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Campi Flegrei’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Campi Flegrei, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The uplift in two numbers",
+ "callouts": [
+  {
+   "number": "34",
+   "unit": "cm",
+   "text": "Rise of the ground at Pozzuoli’s Rione Terra since January 2025, about 13 inches.",
+   "source": "Source: INGV Vesuvius Observatory, bulletin of December 1, 2026.[[ov1201]]"
+  },
+  {
+   "number": "144",
+   "unit": "cm",
+   "text": "Uplift since the present phase began in 2005, to April 2025, about 4.7 ft.",
+   "source": "Source: INGV.[[ingv]]"
+  }
+ ],
+ "faq_h": "Campi Flegrei questions and answers",
+ "faq": [
+  [
+   "Is Campi Flegrei erupting?",
+   "No. Its last eruption was in 1538. The ground is rising and small earthquakes are frequent, but the Vesuvius Observatory saw nothing pointing to a significant change in the short term in its bulletin of December 1, 2026."
+  ],
+  [
+   "What is the alert level at Campi Flegrei?",
+   "Yellow, “attention”, by INGV’s page; it has been yellow since 2012."
+  ],
+  [
+   "How fast is the ground rising?",
+   "About 0.4 inch (10 mm) a month since February 2026, and about 13 inches (34 cm) in all since January 2025 at Pozzuoli’s Rione Terra."
+  ],
+  [
+   "How big is the Campi Flegrei caldera?",
+   "About 12 to 14 km (7.5 to 8.7 miles) across, with its southern third under the Bay of Pozzuoli."
+  ],
+  [
+   "When did Campi Flegrei last erupt?",
+   "In 1538, when it built Monte Nuovo."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Campi Flegrei record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=211010"
+  },
+  {
+   "id": "ov1201",
+   "publisher": "INGV, Osservatorio Vesuviano",
+   "title": "Campi Flegrei weekly bulletin, November 23–29, 2026, issued December 1, 2026 (PDF, in Italian)",
+   "url": "https://www.ov.ingv.it/index.php/monitoraggio-e-infrastrutture/bollettini-tutti/settimanali-dei-campi-flegrei/anno-2026/2099-bollettino-flegrei-2026-12-01/file"
+  },
+  {
+   "id": "ingv",
+   "publisher": "Istituto Nazionale di Geofisica e Vulcanologia (INGV)",
+   "title": "Phlegraean Fields",
+   "url": "https://www.ingv.it/en/Phlegraean-fields"
+  },
+  {
+   "id": "nhess25",
+   "publisher": "Natural Hazards and Earth System Sciences 25 (2025), 3421–3453",
+   "title": "Rolandi, Troise, Sacchi, Di Lascio and De Natale: The 1538 eruption at the Campi Flegrei resurgent caldera: implications for future unrest and eruptive scenarios",
+   "url": "https://nhess.copernicus.org/articles/25/3421/2025/nhess-25-3421-2025.html"
+  },
+  {
+   "id": "noaa1538",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Campi Flegrei, September 29, 1538 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/36"
+  },
+  {
+   "id": "noaa1970",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Campi Flegrei, March 2, 1970 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/21"
+  },
+  {
+   "id": "noaa2017",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Campi Flegrei, September 12, 2017 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/6804"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet, inches, miles and degrees Fahrenheit are converted from the metric figures in the sources and rounded.",
+  "Earthquake sizes are the observatory’s duration magnitude (Md)."
+ ],
+ "expect": {
+  "last_year": "1538",
+  "last_start": "September 29",
+  "last_vei": "3",
+  "n_all": "20",
+  "oldest": "8480 BCE",
+  "largest_year": "2150 BCE",
+  "max_vei": "5",
+  "noaa_n": "3",
+  "n_country": "13",
+  "worst_deaths": "24",
+  "n_since": "2"
+ },
+ "observatory_read": "2026-12-06",
+ "reviewed": null
+}
