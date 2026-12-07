@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { preload } from 'react-dom';
 import '../volcano/[slug]/record.css';
-import JsonLd, { breadcrumbLd } from '@/components/JsonLd';
+import JsonLd, { breadcrumbLd, faqLd } from '@/components/JsonLd';
 import { CountriesBars } from '@/components/country/CountriesBars';
 import { withArticle } from '../[slug]/CountryRecordPage';
 import { buildAllCountries, FROM_YEAR, NOT_COUNTRIES, totalVolcanoes, type CountryData } from '@/lib/countryRecord';
@@ -30,7 +30,7 @@ function figures() {
 export async function generateMetadata() {
   const { countries, eruptingIn } = figures();
   return pageMeta({
-    title: `Volcanoes by Country: All ${countries.length}, Ranked`,
+    title: `Which Country Has the Most Volcanoes? All ${countries.length} Ranked`,
     description: `${countries.length} countries have volcanoes on the Smithsonian’s list, and ${eruptingIn.length} have one erupting now. Every country ranked, with counts, eruptions and tallest.`,
     path: '/countries',
   });
@@ -62,6 +62,17 @@ export default function CountriesPage() {
       ? ` The list also has ${[antarctica && `${antarctica.volcanoes.length} volcanoes in Antarctica`, undersea && `${undersea.volcanoes.length} on the sea floor outside any country`].filter(Boolean).join(' and ')}.${R1}`
       : '');
 
+  const byErupting = [...eruptingIn].sort((a, b) => b.erupting.length - a.erupting.length || a.name.localeCompare(b.name));
+  const activeSince2000 = countries.filter((c) => c.since2000.length > 0);
+  const bySince = [...countries].sort((a, b) => b.since2000.length - a.since2000.length || a.name.localeCompare(b.name));
+  const names = (list: CountryData[]) => list.map((c) => withArticle(display(c.name))).join(', ');
+  const faq: [string, string][] = [
+    ['Which country has the most volcanoes?', `${withArticle(display(first.name)).replace(/^the /, 'The ')}, with ${first.volcanoes.length} on the Smithsonian’s list, ahead of ${withArticle(display(second.name))} with ${second.volcanoes.length} and ${withArticle(display(third.name))} with ${third.volcanoes.length}.`],
+    ['Which countries have volcanoes erupting now?', `${byErupting.length}, by the eruptions the Smithsonian’s list marks as continuing: ${names(byErupting)}.`],
+    ['Which country has the most active volcanoes?', `${withArticle(display(bySince[0].name)).replace(/^the /, 'The ')}, with ${bySince[0].since2000.length} volcanoes active at some time since 2000; ${activeSince2000.length} countries have at least one.`],
+    ['How many volcanoes are there in the world?', `${fmt(total)} on the Smithsonian’s list of volcanoes active in the past 10,000 years, in ${countries.length} countries, Antarctica and on the sea floor.`],
+  ];
+
   const crumbs = [
     { name: 'Home', path: '/' },
     { name: 'Countries', path: '/countries' },
@@ -81,6 +92,7 @@ export default function CountriesPage() {
     <>
       <JsonLd data={breadcrumbLd(crumbs)} />
       <JsonLd data={listLd} />
+      <JsonLd data={faqLd(faq.map(([question, answer]) => ({ question, answer })))} />
       <article className="va-page">
         <header className="va-hero">
           <nav className="va-crumbs" aria-label="Breadcrumb">
@@ -180,6 +192,18 @@ export default function CountriesPage() {
                   __html: `Source: Global Volcanism Program, Volcanoes of the World v. ${all[0].gvpVersion}, retrieved ${retrievedMonth}.${R1} A volcano on a border counts for each country the Smithsonian names (${shared} such entries in the table); one it lists as claimed or administered by another country counts for the first country only. “Erupting now”: an eruption the list marks as continuing. Only confirmed eruptions are counted. Countries with their own page are linked.`,
                 }}
               />
+            </div>
+          </section>
+
+          <section className="va-wide" id="va-faq">
+            <h2 className="va-h2">Questions and answers</h2>
+            <div className="va-faqgrid">
+              {faq.map(([q, a]) => (
+                <div className="va-qa" key={q}>
+                  <h3>{q}</h3>
+                  <p>{a}</p>
+                </div>
+              ))}
             </div>
           </section>
 

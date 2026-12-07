@@ -1757,3 +1757,138 @@
 - Unverified: the phone layout in the owner's Chrome (the render checks ran at phone width); a real phone.
 - Commit: 3f67f33 (merged)
 - Notes: §6 holds 40 entries. Jan Mayen (§5)
+
+### 2026-11-30 · VOL-112 JAN MAYEN · chat · done
+- What: §6 archived first (VOL-092…VOL-101, 20 entries, to DEVLOG-ARCHIVE.md; §7 line). Then the record page for Jan Mayen (/volcano/jan-mayen, h1 “Jan Mayen (Beerenberg)”) in place of the old profile. Hero “Last eruption ended Jan 9, 1985 / 41 years ago / lava built new land in 1970”; status box: not erupting by the list, no alert level found, the March 2025 earthquake. Sections: now; 1970; 1732 and older; where (map at zoom 8, no Norway hub to link); how often (Polar Institute: one in 100-130 years); height (2,197 m on the list, 2,277 m by the Polar Institute); full record. Two new registry rows.
+- Files: `data/profiles/jan-mayen.json` (new), `research/data-sources.csv` (notes on two rows, rows gov-norway-npolar and research-geomar), `research/page-map.csv`, `DEVLOG.md`, `DEVLOG-ARCHIVE.md`
+- Verified: the Polar Institute page and GEOMAR's release through the reader; the Smithsonian record and summary from the download; every paragraph read in the rendered text; pictures looked at (hero, strip with the note moved off the 1851 spike, map, drawing, phone). `npx tsc --noEmit` clean; fresh build 226/226; crawl 1,212 pages, 0 broken; only /volcano/jan-mayen differs; check-render ok; 16 traces; `check_sources.py` OK.
+- Unverified: preview and live page in the owner's Chrome (next entry); a real phone. NOT read: the Smithsonian volcano page (the reader served Taveuni's twice), so its 1970 reports (evacuation of 39, ash to 5-6 km, four fissures) are not printed; the University of Bergen station report (moved).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (the old page said the 1970 eruption went unnoticed for three days by people 30 km away, put about 18 personnel on the island and called Beerenberg Norway's only active volcano, all from no source read). §6 holds 21 entries. Next: Changbaishan (§5).
+
+### 2026-11-30 · VOL-112 JAN MAYEN · chat · live
+- What: pull request 210 merged (merge commit 8c9d019) after the look at its preview in the owner's Chrome; production build READY; the live page checked. 109 of 222 pages live.
+- Files: none after the preview look unless named under Verified
+- Verified: preview (80d18ad) and production (8c9d019, READY) looked at in the owner's Chrome: title, canonical, hero, no raw tokens or 'undefined', no sideways scroll
+- Unverified: the phone layout in the owner's Chrome (the render checks ran at phone width); a real phone.
+- Commit: 8c9d019 (merged)
+- Notes: §6 holds 22 entries. Changbaishan (§5)
+
+### 2026-11-30 · VOL-113 CHANGBAISHAN · chat · done
+- What: record page for Changbaishan (/volcano/changbaishan, h1 “Changbaishan (Mount Paektu)”) in place of the old profile. Hero “Last eruption on record: 1903 / 123 years ago / unrest from 2002 to 2005”; status box: not erupting by the list; no public alert level; the observatory's 2021 study (seismicity back to background about 2008, no major eruptive hazard foreseen). Sections: now; the 2002-2005 unrest (6.8 cm of height change, ML 4.4, intrusion 2-6 km down, the Wangqing earthquake); 946; where (China hub linked; no North Korea hub); how often; height (ETOPO ring); full record.
+- Files: `data/profiles/changbaishan.json` (new), `research/data-sources.csv` (notes on five rows), `research/page-map.csv`, `DEVLOG.md`
+- Verified: Liu et al. 2021 (open access), Wei et al. 2013 and Li et al. 2009 abstracts through the reader; NOAA's note from the API; the Smithsonian record and summary from the download; every paragraph read in the rendered text; pictures looked at (hero, strip, map, drawing, phone). `npx tsc --noEmit` clean; fresh build 226/226; crawl 1,212 pages, 0 broken; only /volcano/changbaishan differs; check-render ok; 16 traces; `check_sources.py` OK.
+- Unverified: preview and live page in the owner's Chrome (next entry); a real phone. NOT read: the Smithsonian volcano page (the reader served Jan Mayen's), so its observatory report on 2002-2005 is not used; the 38 cm horizontal figure in Li et al. is not printed.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 5/10 (the old page said a major eruption could affect millions and that Heaven Lake holds about 2 billion m³ of water, both from no source read, and gave the 946 eruption as VEI 6-7 without saying who says which). All 48 old profiles left wait on sources that did not read; §5 says which to retry first. §6 holds 23 entries.
+
+### 2026-11-30 · VOL-113 CHANGBAISHAN · chat · live
+- What: pull request 212 merged (merge commit 196e56d) after the look at its preview in the owner's Chrome; production build READY; the live page checked. 110 of 222 pages live.
+- Files: none after the preview look unless named under Verified
+- Verified: preview (09aa8d9) and production (196e56d, READY) looked at in the owner's Chrome: title, canonical, hero, no raw tokens or 'undefined', no sideways scroll
+- Unverified: the phone layout in the owner's Chrome (the render checks ran at phone width); a real phone.
+- Commit: 196e56d (merged)
+- Notes: §6 holds 24 entries. retry the waiting sources, CIVISA first (§5)
+
+### 2026-11-30 · VOL-114 COUNTRY PAGES · chat · done
+- What: owner's answers of 2026-11-30 recorded (D-69 no news-agency alert levels; D-70 country pages in the volcano style). New country template for all 46 `/volcanoes-in-*` pages (D-70); the old country code in `app/[slug]/page.tsx` removed with its unused imports. §5's country item removed.
+- Files: `lib/countryRecord.ts`, `app/[slug]/CountryRecordPage.tsx`, `app/[slug]/page.tsx`, `components/country/CountryStrip.tsx`, `components/country/CountryMap.tsx`, `components/country/LazyCountryMap.tsx`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` clean; eslint on the new files clean (one `any` error left in the old special-page code of `app/[slug]/page.tsx`, there before); fresh build 226/226; crawl 1,223 pages (11 more database-only pages now reached from the country tables), 0 broken, 221 sitemap URLs; the 110 rebuilt volcano pages unchanged (diff-pages: 0 changed lines); all 46 country pages: no raw token, “undefined” or NaN, titles and descriptions within limits; pictures of Italy (wide and phone) and the United States looked at.
+- Unverified: preview and live pages in the owner's Chrome (next entry); a real phone. Two noindexed database-only pages both titled “Sumbing: stratovolcano in Indonesia” (two volcanoes of that name; there before, now reached from the Indonesia table).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 7/10 across the old country pages (hand-typed counts that no longer matched the list, Italy's “322 eruptions” and “8 erupted in recorded history”, superlatives with no source). The words are now the same sentences on every country page with different numbers: a hand-written, sourced paragraph per country is the next step if search demand calls for it. §6 holds 25 entries.
+
+### 2026-11-30 · VOL-114 COUNTRY PAGES · chat · live
+- What: pull request 214 merged (merge commit 7556c35) after the look at its previews in the owner's Chrome (Indonesia, Mexico, Türkiye, the United States); two fixes on the way (map legend in the key facts' words; “in 1855”, not “on 1855”, for a date without a day); production build READY; Italy and Japan checked live. 156 of 222 pages live.
+- Verified: Vercel production deployment of 7556c35 READY; live Italy: title, canonical, 13 table rows, strip, no “undefined” or NaN, no sideways scroll; live Japan: 116 rows.
+- Unverified: a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: next: the hubs in the volcano style (§0). §6 holds 26 entries.
+
+### 2026-11-30 · VOL-115 COUNTRIES HUB · chat · done
+- What: /countries rebuilt in the volcano style from data (`app/countries/page.tsx`, `components/country/CountriesBars.tsx`, `buildAllCountries` and `totalVolcanoes` in `lib/countryRecord.ts`): headline 76 countries, 22 with one erupting now; the answer from the numbers (1,209 volcanoes; the United States 165, Japan 116, Indonesia 101; Antarctica and the sea floor counted apart); bars of the 20 countries with the most volcanoes, red for those active since 2000; every country in a table with links to the 46 country pages. Counting rule of D-70. The old page's hand-typed hero counts are gone; `components/CountriesListClient.tsx` is no longer used.
+- Files: `app/countries/page.tsx`, `components/country/CountriesBars.tsx`, `lib/countryRecord.ts`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean on the changed files; fresh build 226/226; crawl 1,223 pages, 0 broken, 221 sitemap URLs; 110 volcano pages unchanged; pictures at 1440 and 390 looked at.
+- Unverified: preview and live page in the owner's Chrome (recorded in the next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (hand-typed counts from the old country files, dark old style). §6 holds 27 entries.
+
+### 2026-11-30 · VOL-115 COUNTRIES HUB · chat · live
+- What: pull request 216 merged (merge commit 68f1c0b) after its preview in the owner's Chrome (title, 78 rows with Antarctica and the sea floor, “The United States has the most”, no sideways scroll); production READY; live page checked (title, canonical, 78 rows). 157 of 222 pages live.
+
+### 2026-11-30 · VOL-116 RANKINGS · chat · done
+- What: the four world rankings rebuilt in the volcano style from data (`app/[slug]/RankingRecordPage.tsx`, `RankBars` in `components/country/CountriesBars.tsx`, `buildAllRows` and `displayName` in `lib/countryRecord.ts`): /active-volcanoes (48 erupting now by the list's continuing flag, in 23 countries; strip one row per volcano; world map; table with start and time so far), /most-active-volcanoes (confirmed eruptions since 1900: Piton de la Fournaise 102; top 50), /deadliest-eruptions (NOAA's deaths: Tambora 1815, 60,000; top 50 with links to NOAA's event pages), /tallest-volcanoes (Smithsonian summit heights: Nevados Ojos del Salado 6,879 m; top 50). Each: headline number, answer from the numbers, bar chart or strip, table, FAQ, sources. The Smithsonian's inverted names (“Fournaise, Piton de la”) print the right way round on these and the country pages. The old hand-made ranking files (data/content/ranking-*.json) are no longer read by these four pages.
+- Files: `app/[slug]/RankingRecordPage.tsx`, `app/[slug]/page.tsx`, `components/country/CountriesBars.tsx`, `components/country/LazyCountryMap.tsx`, `lib/countryRecord.ts`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean on the changed files; fresh build 226/226; crawl 1,222 pages, 0 broken, 221 sitemap URLs; 110 volcano pages unchanged; the four pages read in the rendered text (dates “on April 10, 1815”, “450 CE”); pictures of /active-volcanoes (wide, map) and /deadliest-eruptions (phone) looked at.
+- Unverified: preview and live pages in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 7/10 (the old rankings were hand-typed lists: “117 with eruptions since 2020”, “25 deadliest” with tolls from no stated source). §6 holds 29 entries.
+
+### 2026-11-30 · VOL-116 RANKINGS · chat · live
+- What: pull request 217 merged (merge commit 7f714bf) after its previews in the owner's Chrome; one fix on the way: the maps crossed the 180th meridian even for the whole world and could not zoom out far enough, so /active-volcanoes showed only the Pacific (now: cross it only when that makes the map narrower; zoom out to level 1; Tonga checked again). Production READY; /active-volcanoes (48 rows) and /deadliest-eruptions (50 rows) checked live. 161 of 222 pages live. Also in this commit: a volcano type printed “Shield(pyroclastic)” now reads “Shield (pyroclastic)”.
+- Unverified: a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: next: /map, /volcanic-explosivity-index, /volcanoes, /ring-of-fire, /types-of-volcanoes, /latest-eruptions, /supervolcanoes, the home page, the trust pages (§0). §6 holds 30 entries.
+
+### 2026-11-30 · VOL-117 MAP AND VEI · chat · done
+- What: /map and /volcanic-explosivity-index rebuilt in the volcano style from data. /map (`app/map/page.tsx`, `components/country/WorldMapTool.tsx`): all 1,209 volcanoes on the Smithsonian's list on one map drawn on a canvas (red erupting now 48, pink active since 2000, 234 with them), opening on the Pacific; filters all / erupting now / active since 2000 and a region menu; table of the 19 volcanic regions (count, active since 2000, erupting now, tallest); FAQ; sources. /volcanic-explosivity-index (`app/[slug]/VeiRecordPage.tsx`): scale volumes from USGS's Yellowstone Volcano Observatory column (new registry row usgs-yvo-vei; Newhall & Self 1982 linked as the origin), the lower edge of each level computed from its tenfold steps and converted; 7,744 rated confirmed eruptions with bars per level, the newest eruption at each level, every VEI 6 and 7 eruption (58) with a map; the paragraph comparing St. Helens 1980 (VEI 5) and Pinatubo 1991 (VEI 6) stops the build if the list changes either. The old data/content/special-volcanic-explosivity-index.json is no longer read. Volcano rows now carry the Smithsonian's region.
+- Files: `app/map/page.tsx`, `app/[slug]/VeiRecordPage.tsx`, `app/[slug]/page.tsx`, `components/country/WorldMapTool.tsx`, `components/country/CountryMap.tsx`, `components/country/LazyCountryMap.tsx`, `lib/countryRecord.ts`, `app/volcano/[slug]/record.css`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean on the changed files; fresh build 226/226; crawl 1,224 pages, 0 broken, h1 one per page, JSON-LD valid; 110 volcano pages unchanged; registry check RESULT: OK; pictures at 1280 and 390 px looked at (map opens on the Pacific, no sideways scroll; VEI table scrolls in its own box on a phone).
+- Fixed after the first preview: on screens under 980 px the map beside the text came out 2 px wide on the VEI page and, live since VOL-116, on the four rankings (the band's map box did not stretch without a fact box beside it); the map box now takes the full width (volcano and country pages already did: Stromboli and Japan measured 567 px of 614 live).
+- Unverified: the final previews and live pages in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: /map 5/10 (only the 158 profiled volcanoes, no sources beyond a homepage link); VEI 7/10 (hand-typed counts that no longer matched the list, “11,079 eruptions”, prose from no stated source). §6 holds 31 entries.
+
+### 2026-11-30 · VOL-117 MAP AND VEI · chat · live
+- What: pull request 219 merged (merge commit 8f89a1d) after the previews in the owner's Chrome (map filters: erupting now and Western Pacific gave 8; VEI map 47 markers; /active-volcanoes map 567 px wide on the second preview). Production READY; /map (canvas map, 19 region rows, canonical) and /volcanic-explosivity-index (47 markers, 58 rows, canonical) checked live. 163 of 222 pages live.
+- Unverified: a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: the Ring of Fire page waits on a definition: the Smithsonian's FAQ defines it by 41 volcanic regions of v. 5.2.7 (two of them, New Ireland and Solomon, are drawn differently in v. 5.4.1, and only part of the Izu arc counts, with no names given), so its count cannot be reproduced from today's list (§5).
+
+### 2026-11-30 · VOL-118 VOLCANO LIST · chat · done
+- What: /volcanoes rebuilt in the volcano style: every volcano on the Smithsonian's list, 1,209, A to Z (country, type, summit, last eruption, each linked), with a search box, an erupting-now / active-since-2000 choice, a count and letter jumps (`components/country/ListFilter.tsx` filters the server-rendered rows in place). The rows go in as one HTML string so the page data does not carry them twice: 786 KB, 92 KB compressed (React elements: 1.2 MB). The old page listed only the 158 profiles.
+- Files: `app/volcanoes/page.tsx`, `components/country/ListFilter.tsx`, `app/volcano/[slug]/record.css`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean on the changed files; fresh build 226/226; crawl 1,272 pages, 0 broken, 221 indexable all in the sitemap; 110 volcano pages unchanged; registry check OK; picture at 390 px looked at (the 1280 px full-page picture of a 54,000 px page came out clipped in headless Chrome: checked in the owner's Chrome instead).
+- Unverified: the previews and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 5/10 (158 profiles only, four number boxes, no sources). §6 holds 33 entries.
+
+### 2026-12-01 · VOL-118 VOLCANO LIST · chat · live
+- What: pull request 220 merged (76c23ca) after the preview in the owner's Chrome (1,209 rows; "japan strato" gave 73). Production READY; /volcanoes checked live (1,209 rows, canonical, note "48 erupting now"). 164 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-01 · VOL-119 RING OF FIRE · chat · done
+- What: /ring-of-fire rebuilt in the volcano style (D-71): big number 713 and the 41-region table from the Smithsonian's FAQ (new `data/sources/gvp-ring-of-fire.json`, rows checked to add up to every total), today's count and erupting-now per region from v. 5.4.1 by region name, bars of eruptions since 1960 by region, a canvas map of today's 684 volcanoes in those regions (all 17 Izu; New Ireland and Solomon named differently today, left off and said so). `scripts/build-data.py` now keeps the Smithsonian's Subregion in gvp-volcanoes.json (only that field added: 1,209 records otherwise identical); `CountryVolcano.subregion`.
+- Files: `app/[slug]/RingRecordPage.tsx`, `app/[slug]/page.tsx`, `data/sources/gvp-ring-of-fire.json`, `data/sources/gvp-volcanoes.json`, `scripts/build-data.py`, `lib/countryRecord.ts`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; registry check OK; pictures at 1280 and 390 px looked at (the map draws the ring across the 180° line). 110-page diff: 18 volcano pages changed, all from the Smithsonian's weekly feed (a newer report since 2026-11-30 no longer lists them, so their weekly-report lines drop and source numbers shift), none from this change.
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 7/10 (850 of 1,222 and other unsourced figures). §6 holds 35 entries.
+
+### 2026-12-04 · VOL-119 RING OF FIRE · chat · live
+- What: pull request 221 merged (c0e829d) after the preview in the owner's Chrome (41 rows, canvas map, no sideways scroll). Production READY; /ring-of-fire checked live (713, 41 rows, canonical). 165 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-04 · VOL-120 TYPES OF VOLCANOES · chat · done
+- What: /types-of-volcanoes rebuilt in the volcano style: the Smithsonian's 16 types (singular and plural forms counted together) with bars, a table (volcanoes, active since 2000, erupting now, tallest, most eruptions since 1900) and nine short descriptions of what each type is, paraphrased from the USGS Volcano Hazards Program and the National Park Service (new registry rows usgs-vhp-volcano-types, nps-volcano-types). The build stops if a described type disappears from the list. The old page's "661 (54%) of 1,222" and fatality claims are gone.
+- Files: `app/[slug]/TypesRecordPage.tsx`, `app/[slug]/page.tsx`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; registry check OK; pictures at 1280 and 390 px looked at. 110-page diff: 22 volcano pages changed, all from the Smithsonian's weekly report of Nov 26 – Dec 2 (weekly lines and source numbers), none from this change.
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (hand-typed counts that no longer matched the list, unsourced fatality claim). §6 holds 37 entries. /supervolcanoes needs its own sources (USGS on Yellowstone, GNS on Taupo): next PR.
+
+### 2026-12-04 · VOL-120 TYPES OF VOLCANOES · chat · live
+- What: pull request 222 merged (41c1a86) after the preview in the owner's Chrome (17 rows, 9 descriptions, no sideways scroll). Production READY; /types-of-volcanoes checked live (659, 17 rows, canonical). 166 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-04 · VOL-121 SUPERVOLCANOES · chat · done
+- What: /supervolcanoes rebuilt in the volcano style: the USGS definition (VEI 8, over 240 cubic miles / 1,000 km³); bars and a table of 10 eruptions (five supereruptions, five smaller for scale), each row naming its one source (new `data/sources/supereruptions.json`, registry row supereruptions); Yellowstone's yearly odds with the USGS's own caveat; the check that no eruption on the Smithsonian's list is VEI 8 (the build stops if one appears). Taupō's age and size follow GeoNet, because the two USGS pages disagree with it and with each other (22,600 and 27,000 years). The old page's "about 20 calderas" and unsourced list are gone. Links only to volcano pages that exist (Toba and La Garita have none).
+- Files: `app/[slug]/SuperRecordPage.tsx`, `app/[slug]/page.tsx`, `data/sources/supereruptions.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; 110 volcano pages unchanged; registry check OK; pictures at 1280 and 390 px looked at (phone bars shortened to fit).
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 7/10 (unsourced counts and probabilities). §6 holds 38 entries.
+
+### 2026-12-04 · VOL-121 SUPERVOLCANOES · chat · live
+- What: pull request 223 merged (aec5aa4) after the preview in the owner's Chrome (10 rows, 6 sources, no sideways scroll); the branch first took in main's merge of 222, no content change. Production READY; /supervolcanoes checked live (240, 10 rows, canonical). 167 of 222 live.
+- Commit: this commit (pushed: work branch)

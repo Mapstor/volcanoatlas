@@ -134,6 +134,7 @@ function build(slug: RankingSlug): Ranking {
       tableNote: `Source: Global Volcanism Program, Volcanoes of the World v. ${gvpVersion}, retrieved ${MONTHS[retrieved[1]]} ${retrieved[0]}.${R1} “Erupting now”: an eruption the list marks as continuing. “So far” is counted from its start to the day the data was retrieved. The Smithsonian adds an eruption to its list some time after it begins, so the newest may be missing.`,
       faq: [
         ['How many volcanoes are erupting right now?', `${now.length}, by the eruptions the Smithsonian’s list marks as continuing.`],
+        ['How many active volcanoes are there in the world?', `The Smithsonian’s list holds ${fmt(all.length)} volcanoes active in the past 10,000 years; ${now.length} of them are erupting now.`],
         ['Which volcano has been erupting the longest?', `${oldest.name}, erupting since ${startLabel(oldest.last!)}, by the Smithsonian’s list.`],
         ['Which country has the most volcanoes erupting now?', `${DISPLAY[topCountry] ?? topCountry}, with ${topCount}.`],
       ],
@@ -228,6 +229,7 @@ function build(slug: RankingSlug): Ranking {
       tableNote: `Source: NOAA NCEI/WDS Global Significant Volcanic Eruptions Database, retrieved ${MONTHS[retrieved[1]]} ${retrieved[0]}.${R2} Its totals count deaths from the eruption and from indirect causes that followed it. Each date opens NOAA’s page for that event. Country: the Smithsonian’s, for the volcano.${R1}`,
       faq: [
         ['What was the deadliest volcanic eruption?', `${first.v.name}, ${onNoaa(first.e).replace(/^(on|in) /, '')}, with ${fmt(first.e.deaths)} deaths in NOAA’s database.`],
+        ['What were the 10 deadliest volcanic eruptions?', `By NOAA’s death counts: ${top.slice(0, 10).map((x) => `${x.v.name} (${x.e.y < 0 ? `${-x.e.y} BCE` : x.e.y < 1000 ? `${x.e.y} CE` : x.e.y}, ${fmt(x.e.deaths)})`).join(', ')}.`],
         ['How many people have volcanic eruptions killed?', `NOAA counts ${fmt(totalDeaths)} deaths over ${fmt(events.length)} eruptions in its database of significant eruptions.`],
       ],
       noaa: true,
