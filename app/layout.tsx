@@ -4,6 +4,7 @@ import "./globals.css";
 import HeaderWrapper from "@/components/HeaderWrapper";
 import Consent from '@/components/Consent';
 import Footer from "@/components/Footer";
+import FrameGate from "@/components/FrameGate";
 import { getNavData } from "@/lib/data";
 import { defaultMetadata } from "./metadata";
 import JsonLd from '@/components/JsonLd';
@@ -73,12 +74,9 @@ export default async function RootLayout({
       </head>
       <body className="bg-volcanic-950 text-white min-h-screen">
         <JsonLd data={siteLd} />
-        <HeaderWrapper navData={navData} />
-        <main>
+        <FrameGate header={<HeaderWrapper navData={navData} />} footer={<Footer navData={navData} />} consent={<Consent />}>
           {children}
-        </main>
-        <Footer navData={navData} />
-        <Consent />
+        </FrameGate>
       </body>
     </html>
   );

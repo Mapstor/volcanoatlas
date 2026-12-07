@@ -1317,3 +1317,57 @@ body:has(.va-page) > footer {
 .va-text li + li {
   margin-top: 6px;
 }
+
+/* Embeddable map of the volcanoes erupting now (/embed/erupting-now) and its code box on /active-volcanoes */
+.va-embed {
+  min-height: 100vh;
+  padding: 10px 12px 8px;
+  background: #f4f6f2;
+  color: #17202a;
+  font-family: var(--font-sans), Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.va-embed-h {
+  font-weight: 700;
+  margin: 0;
+  font-family: 'Archivo', var(--font-sans), Arial, sans-serif;
+  font-size: 1.1rem;
+}
+.va-embed-h a {
+  color: #17202a;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.va-embed-h strong {
+  color: #c21f1f;
+}
+.va-embed .va-map-embed {
+  height: calc(100vh - 84px);
+  min-height: 300px;
+}
+.va-embed-src {
+  margin: 0;
+  font-size: 0.8rem;
+  color: #3d4852;
+}
+.va-embed-src a {
+  color: #17202a;
+}
+.va-embedtext {
+  max-width: 68ch;
+}
+.va-embedcode {
+  display: block;
+  width: 100%;
+  max-width: 68ch;
+  font-family: var(--font-mono), monospace;
+  font-size: 0.85rem;
+  padding: 10px;
+  border: 1px solid #b9c2bb;
+  border-radius: 4px;
+  background: #fff;
+  color: #17202a;
+  resize: none;
+}

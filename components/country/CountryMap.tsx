@@ -20,6 +20,8 @@ export interface CountryMapProps {
   canvas?: boolean;
   /** A fixed opening view instead of fitting every volcano: the world map opens on the Pacific. */
   view?: { center: [number, number]; zoom: number; phoneZoom: number };
+  /** Open volcano links in a new tab (the embedded map on other sites). */
+  newTab?: boolean;
 }
 
 /**
@@ -27,7 +29,7 @@ export interface CountryMapProps {
  * in the browser. A volcano on the far side of the 180th meridian from the others is moved by 360 degrees so the map
  * stays in one piece.
  */
-export default function CountryMap({ points, canvas, view }: CountryMapProps) {
+export default function CountryMap({ points, canvas, view, newTab }: CountryMapProps) {
   const touch = typeof window !== 'undefined' && window.matchMedia('(pointer: coarse)').matches;
   // shift the western points by 360 degrees only when that makes the map narrower (Tonga, Fiji, the Aleutians)
   const plain = points.map((p) => p.lon);
@@ -75,7 +77,7 @@ export default function CountryMap({ points, canvas, view }: CountryMapProps) {
             </Tooltip>
             <Popup>
               {p.href ? (
-                <a href={p.href}>
+                <a href={p.href} {...(newTab ? { target: '_blank', rel: 'noopener' } : {})}>
                   <strong>{p.name}</strong>
                 </a>
               ) : (

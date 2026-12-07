@@ -29,7 +29,7 @@ export default function LazyCountryMap(props: CountryMapProps & { waitText?: str
 
   return (
     <div ref={box} className={`va-map ${props.className ?? 'va-map-country'}`} role="region" aria-label={`Map of the volcanoes in ${props.country}`}>
-      {show ? <CountryMap points={props.points} country={props.country} canvas={props.canvas} view={props.view} /> : <p className="va-mapwait">{props.waitText ?? `Map of the ${props.points.length} volcanoes in ${props.country} on the Smithsonian’s list.`}</p>}
+      {show ? <CountryMap points={props.points} country={props.country} canvas={props.canvas} view={props.view} newTab={props.newTab} /> : <p className="va-mapwait">{props.waitText ?? `Map of the ${props.points.length} volcanoes in ${props.country} on the Smithsonian’s list.`}</p>}
     </div>
   );
 }

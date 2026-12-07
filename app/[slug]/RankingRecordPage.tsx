@@ -9,6 +9,7 @@ import type { CountryMapPoint } from '@/components/country/CountryMap';
 import { buildAllRows, countriesOf, FROM_YEAR, NOT_COUNTRIES, type CountryData, type CountryVolcano } from '@/lib/countryRecord';
 import { daysBetween, durationText, endLabel, feet, fmt, longDate, MONTHS, sourceDates, startLabel, type NoaaEvent, type Ymd } from '@/lib/eruptions';
 import { countryHref, resolveInternalPath } from '@/lib/routes';
+import { SITE_URL } from '@/lib/site';
 
 /**
  * The four world rankings (active, most active, deadliest, tallest) in the look of the rebuilt volcano pages. Every
@@ -408,6 +409,26 @@ export default function RankingRecordPage({ slug }: { slug: RankingSlug }) {
               <p className="va-srcline" dangerouslySetInnerHTML={{ __html: `${r.tableNote}${vei && r.noaa ? ` VEI is the <a href="${vei}">Volcanic Explosivity Index</a>.` : ''}` }} />
             </div>
           </section>
+
+          {slug === 'active-volcanoes' && (
+            <section className="va-wide" id="va-embed">
+              <h2 className="va-h2">Put this map on your site</h2>
+              <p className="va-embedtext">
+                The map of the volcanoes erupting now can go on any website or classroom page for free. It updates with the
+                Smithsonian’s list and carries a link back here. Copy this code into your page:
+              </p>
+              <textarea
+                className="va-embedcode"
+                readOnly
+                rows={3}
+                aria-label="Code to embed the map of volcanoes erupting now"
+                value={`<iframe src="${SITE_URL}/embed/erupting-now" title="Volcanoes erupting now" width="100%" height="460" style="border:0" loading="lazy"></iframe>`}
+              />
+              <p className="va-embedtext">
+                <Link href="/embed/erupting-now">See the embedded map on its own</Link>
+              </p>
+            </section>
+          )}
 
           <section className="va-wide" id="va-faq">
             <h2 className="va-h2">Questions and answers</h2>
