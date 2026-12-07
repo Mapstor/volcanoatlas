@@ -7,6 +7,7 @@ import VolcanoLocationMap from '@/components/VolcanoLocationMap';
 import JsonLd, { breadcrumbLd, faqLd } from '@/components/JsonLd';
 import BasicVolcanoPage from './BasicVolcanoPage';
 import RecordPage from './RecordPage';
+import YellowstoneRecordPage, { YELLOWSTONE_SLUG, yellowstoneMeta } from './YellowstoneRecordPage';
 import { buildRecordData, getRecordProfile, getRecordSlugs, plain } from '@/lib/recordProfile';
 import { getGvpByLegacySlug, getGvpBySlug } from '@/lib/gvp';
 import { basicPageSlug, countryHref, profileSlugForNumber, volcanoHrefByNumber } from '@/lib/routes';
@@ -27,6 +28,8 @@ function cleanType(type: string | null | undefined) {
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const { slug } = await params;
+
+  if (slug === YELLOWSTONE_SLUG) return pageMeta({ ...yellowstoneMeta(), path: `/volcano/${YELLOWSTONE_SLUG}`, type: 'article' });
 
   // Rebuilt profiles (data/profiles/) replace the older article for the same address.
   const record = getRecordProfile(slug);
@@ -69,6 +72,9 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 
 export default async function VolcanoPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
+
+  // Yellowstone is not in the Smithsonian's list, so its page is built from USGS data alone.
+  if (slug === YELLOWSTONE_SLUG) return <YellowstoneRecordPage />;
 
   const record = getRecordProfile(slug);
   if (record) return <RecordPage profile={record} />;
