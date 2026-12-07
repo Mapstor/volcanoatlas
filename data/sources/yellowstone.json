@@ -1,0 +1,27 @@
+{
+ "note": "Every figure the Yellowstone page prints, as the cited USGS pages give it, read 2026-12-07. The caldera eruptions (names, ages, volumes) come from supereruptions.json. Yellowstone is not in the Smithsonian's Holocene list, so the page has no Smithsonian record.",
+ "usgs_vnum": 325010,
+ "lat": 44.43,
+ "lon": -110.67,
+ "summit": { "m": 2805, "ft": 9203, "source": "yvo1201" },
+ "last_flow": { "years": 70000, "place": "Pitchstone Plateau", "source": "faq-last" },
+ "flows_since": { "rhyolite": 27, "nonexplosive": 80, "since_years": 631000, "source_rhyolite": "history-questions", "source_nonexplosive": "super-questions" },
+ "caldera": { "km": [85, 45], "mi": [53, 28], "source": "history" },
+ "recurrence": { "text": "about 600,000 to 800,000 years", "source": "history-questions" },
+ "monthly": { "date": "December 1, 2026", "month": "November", "quakes": 56, "largest": "2.2", "source": "yvo1201" },
+ "quakes_per_year": { "text": "1,500 to 2,500", "source": "quakes" },
+ "hebgen": { "year": 1959, "mw": "7.3", "deaths": 28, "source": "quakes" },
+ "y2024": { "quakes": 1173, "largest": "3.3", "felt": 7, "source": "yvo2024" },
+ "biscuit": { "date": "July 23, 2024", "source": "yvo2024" },
+ "norris": { "date": "April 15, 2024", "m": 3, "ft": 10, "source": "yvo2024" },
+ "sources": {
+  "yvo1201": { "publisher": "U.S. Geological Survey, Yellowstone Volcano Observatory", "title": "Yellowstone monthly update, December 1, 2026", "url": "https://volcanoes.usgs.gov/hans-public/notice/DOI-USGS-YVO-2026-12-01T17:42:41+00:00" },
+  "faq-last": { "publisher": "U.S. Geological Survey", "title": "When was the last time Yellowstone erupted?", "url": "https://www.usgs.gov/faqs/when-was-last-time-yellowstone-erupted" },
+  "history-questions": { "publisher": "U.S. Geological Survey, Yellowstone Volcano Observatory", "title": "Questions about Yellowstone volcanic history", "url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-yellowstone-volcanic-history" },
+  "history": { "publisher": "U.S. Geological Survey, Yellowstone Volcano Observatory", "title": "Summary of Yellowstone eruption history", "url": "https://www.usgs.gov/volcanoes/yellowstone/science/summary-yellowstone-eruption-history" },
+  "super-questions": { "publisher": "U.S. Geological Survey, Yellowstone Volcano Observatory", "title": "Questions about supervolcanoes", "url": "https://www.usgs.gov/volcanoes/yellowstone/questions-about-supervolcanoes" },
+  "quakes": { "publisher": "U.S. Geological Survey, Yellowstone Volcano Observatory", "title": "Earthquakes at Yellowstone", "url": "https://www.usgs.gov/volcanoes/yellowstone/earthquakes-yellowstone" },
+  "yvo2024": { "publisher": "U.S. Geological Survey", "title": "Yellowstone Volcano Observatory 2024 Annual Report (Circular 1566)", "url": "https://pubs.usgs.gov/publication/cir1566/full" },
+  "volcano-watch-2005": { "publisher": "U.S. Geological Survey, Hawaiian Volcano Observatory", "title": "Volcano Watch: Supersized eruptions are all the rage! (April 28, 2005)", "url": "https://www.usgs.gov/news/volcano-watch-supersized-eruptions-are-all-rage" }
+ }
+}
