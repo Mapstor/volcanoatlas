@@ -1,0 +1,215 @@
+{
+ "slug": "novarupta",
+ "volcano_number": 312180,
+ "name": "Novarupta",
+ "country": "United States",
+ "title": "Novarupta: The 1912 Eruption, Valley of Ten Thousand Smokes & Facts",
+ "description": "Novarupta, Alaska: vent of the largest eruption of the 20th century in June 1912, which made the Valley of Ten Thousand Smokes and collapsed Mount Katmai. Facts and record.",
+ "h1": "Novarupta",
+ "facts": {
+  "count_from": 1912
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "the 20th century’s largest",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Not erupting. Volcano Alert Level Normal, Aviation Color Code Green.** The Alaska Volcano Observatory’s statement of February 25, 2026 put every volcano of the Katmai area, Novarupta among them, at NORMAL and GREEN. Strong winds were lifting loose ash from the 1912 eruption, which the observatory said was not volcanic activity.[[avo0225]]",
+ "lede": "Novarupta is the vent of the largest volcanic eruption of the 20th century, on the Alaska Peninsula in Katmai National Park and Preserve. In June 1912 it blew out enough magma to fill the Valley of Ten Thousand Smokes with hot ash and made the top of nearby Mount Katmai collapse. Below: what is there now, the eruption, its effects and the full record.",
+ "answer": "**Novarupta is not erupting.** Its one eruption on the Smithsonian’s list ran from {last_span} and is rated **{max_vei}** on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] In about 60 hours from June 6, 1912 it threw out **3.1 to 3.4 cubic miles (13 to 14 km³) of magma**, the largest eruption of the 20th century.[[npsaps]][[usgsfaq]] What marks the vent today is a lava dome only about **200 ft (65 m)** high.[[npsplace]]",
+ "timeline": {
+  "from": 1800,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1912.43,
+    "label": "1912"
+   }
+  ],
+  "note": "one eruption on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The single raised stretch is the eruption of {last_span}; the growth of the lava dome marked its end.[[gvp]][[usgsvolcus]]"
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 9,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Novarupta?",
+   "map": true,
+   "paras": [
+    "On the Alaska Peninsula in [the United States](/volcanoes-in-united-states), inside Katmai National Park and Preserve; the volcano’s coordinates are {coords}.[[gvp]] It sits at the head of the Valley of Ten Thousand Smokes, about 14 miles from the Windy Creek trailhead on the park’s Valley Road.[[npsplace]]",
+    "The Smithsonian gives the vent’s height as {summit_ft} ft ({summit_m} m).[[gvp]] It is one of {n_country} volcanoes in the United States on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Novarupta erupting now?",
+   "paras": [
+    "No. Its only eruption on the list ended in {last_end}.[[gvp]] The Alaska Volcano Observatory keeps it at alert level NORMAL; in February 2026 it said strong winds were lifting ash from 1912 into low clouds, a hazard to aircraft but not an eruption.[[avo0225]]",
+    "The dome still gives off warm steam.[[npsplace]]"
+   ]
+  },
+  {
+   "id": "1912",
+   "h": "What happened in 1912?",
+   "aside": "callouts",
+   "paras": [
+    "People in the area had felt earthquakes for at least five days. The first towering cloud was seen at 1 p.m. on **June 6, 1912**, and the explosive part lasted about 60 hours, in three episodes, ending on June 9.[[npsaps]]",
+    "In all, **3.1 to 3.4 cubic miles (13 to 14 km³)** of magma came out, by the National Park Service; the USGS puts it at about 15 km³, some 30 times what Mount St. Helens erupted in 1980.[[npsaps]][[usgsfaq]] The first 16 hours sent out ash flows of about 2.6 cubic miles (11 km³), filling valleys up to 600 ft (200 m) deep.[[npsaps]]",
+    "The eruption ended with lava pushing up near the center of the vent as the Novarupta dome.[[usgsvolcus]] The dome is about 200 ft (65 m) high and marks the center of a vent about 1.5 miles (2 km) wide.[[npsplace]]"
+   ]
+  },
+  {
+   "id": "katmai",
+   "h": "Why did Mount Katmai collapse?",
+   "paras": [
+    "The magma that came out at Novarupta drained from under nearby Mount Katmai. About 1.2 cubic miles (5 km³) of the mountain collapsed, leaving a caldera 1.5 miles (2.5 km) wide that now holds a lake about 800 ft (250 m) deep.[[npsaps]]",
+    "The collapse came with 14 earthquakes of magnitude 6 to 7 and more than 100 above magnitude 5.[[npsaps]] For decades people thought Mount Katmai itself had erupted; Novarupta was shown to be the vent only in 1968.[[npsaps]]"
+   ]
+  },
+  {
+   "id": "valley",
+   "h": "What is the Valley of Ten Thousand Smokes?",
+   "paras": [
+    "The valley the ash flows filled, reaching about 12.5 miles (20 km) northwest from the vent.[[npsaps]] A National Geographic Society expedition in 1916 found the deposits still hot enough to boil water, with thousands of jets of steam, and named it.[[usgsvolcus]]",
+    "The ash flows stayed hot for several decades.[[npsaps]]"
+   ]
+  },
+  {
+   "id": "ash",
+   "h": "Where did the ash fall?",
+   "paras": [
+    "Kodiak got about a foot (30 cm) of ash in three spells. Ash began falling within 4 hours, and by the next day it had spread 625 miles (1,000 km) east.[[npsaps]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Did anyone die in the 1912 eruption?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. For the volcano’s state, follow the Alaska Volcano Observatory.",
+   "paras": [
+    "NOAA’s database of significant eruptions records **2 deaths**: a woman in Kodiak during the ashfall, and a man who died weeks later after being buried to his arms in wet ash for three hours. NOAA dates its entry September 6, 1912.[[noaa1912]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Novarupta’s eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Novarupta.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "1912 in two numbers",
+ "callouts": [
+  {
+   "number": "60",
+   "unit": "hours",
+   "text": "Length of the explosive eruption that began on June 6, 1912.",
+   "source": "Source: National Park Service.[[npsaps]]"
+  },
+  {
+   "number": "13–14",
+   "unit": "km³",
+   "text": "Magma erupted, 3.1 to 3.4 cubic miles; the USGS gives about 15 km³.",
+   "source": "Sources: National Park Service; USGS.[[npsaps]][[usgsfaq]]"
+  }
+ ],
+ "faq_h": "Novarupta questions and answers",
+ "faq": [
+  [
+   "Is Novarupta active?",
+   "It is not erupting. The Alaska Volcano Observatory keeps it at alert level NORMAL, and its dome still gives off warm steam."
+  ],
+  [
+   "When did Novarupta erupt?",
+   "From June 6, 1912. The explosive phase lasted about 60 hours; the Smithsonian’s list ends the eruption in {last_end}."
+  ],
+  [
+   "How big was the Novarupta eruption?",
+   "3.1 to 3.4 cubic miles (13 to 14 km³) of magma by the National Park Service, about 15 km³ by the USGS: the largest eruption of the 20th century."
+  ],
+  [
+   "How tall is the Novarupta dome?",
+   "About 200 ft (65 m) above the valley floor."
+  ],
+  [
+   "Did Mount Katmai erupt in 1912?",
+   "No. The eruption came out at Novarupta; Mount Katmai collapsed as the magma drained from beneath it."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Novarupta record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=312180"
+  },
+  {
+   "id": "avo0225",
+   "publisher": "USGS Alaska Volcano Observatory",
+   "title": "Information statement on Katmai, February 25, 2026",
+   "url": "https://avo.alaska.edu/news/hans/DOI-USGS-AVO-2026-02-26T01:09:23+00:00"
+  },
+  {
+   "id": "npsaps",
+   "publisher": "National Park Service, Katmai National Park and Preserve",
+   "title": "Judy Fierstein: The Great Eruption of 1912 (Alaska Park Science)",
+   "url": "https://www.nps.gov/articles/aps-v11-i1-c2.htm"
+  },
+  {
+   "id": "npsplace",
+   "publisher": "National Park Service, Katmai National Park and Preserve",
+   "title": "Novarupta",
+   "url": "https://www.nps.gov/places/novarupta.htm"
+  },
+  {
+   "id": "usgsfaq",
+   "publisher": "U.S. Geological Survey",
+   "title": "What was the largest volcanic eruption of the 20th century?",
+   "url": "https://www.usgs.gov/faqs/what-was-largest-volcanic-eruption-20th-century"
+  },
+  {
+   "id": "usgsvolcus",
+   "publisher": "U.S. Geological Survey",
+   "title": "Volcanoes of the United States: Novarupta, Katmai National Monument",
+   "url": "https://pubs.usgs.gov/gip/volcus/page30.html"
+  },
+  {
+   "id": "noaa1912",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Novarupta, 1912 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/3248"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet and miles are converted from the metric figures in the sources and rounded, except where the source prints both."
+ ],
+ "expect": {
+  "last_span": "June 6, 1912 to October 1912",
+  "last_end": "October 1912",
+  "max_vei": "6",
+  "n_all": "1",
+  "noaa_n": "1",
+  "n_country": "165",
+  "summit_m": "841"
+ },
+ "observatory_read": "2026-12-07",
+ "reviewed": null
+}
