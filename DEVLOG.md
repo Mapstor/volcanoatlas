@@ -332,7 +332,7 @@ _last update: 2026-12-07 · VOL-133 done_
 - What: owner's "embed go" (2026-12-07). /embed/erupting-now: the map of the volcanoes erupting now for other sites' iframes, counted from the same Smithsonian retrieval as /active-volcanoes, noindex, every link opening the site in a new tab, a credit line linking back. `components/FrameGate.tsx` (client) leaves out the header, footer and consent notice under /embed/, so no analytics run inside other sites. /active-volcanoes gets a "Put this map on your site" box with the iframe code. `CountryMap` takes `newTab`. The build now makes 227 pages.
 - Files: `components/FrameGate.tsx`, `app/layout.tsx`, `app/embed/erupting-now/page.tsx`, `app/[slug]/RankingRecordPage.tsx`, `components/country/CountryMap.tsx`, `components/country/LazyCountryMap.tsx`, `app/volcano/[slug]/record.css`, `DEVLOG.md`
 - Verified: tsc and eslint clean; fresh build 227/227; crawl 1,273, 0 broken, 0 invalid JSON-LD, one h1 everywhere; the embed's HTML has no header, footer, analytics or consent code; volcano-page diff: only Novarupta's approved additions (VOL-131).
-- Unverified: how the iframe looks on a third-party page. The first preview showed an empty map (the map box had no fixed height, so the map inside it was 0 px tall); fixed with a height of the window minus the heading and credit lines.
+- Unverified: how the iframe looks on a third-party page. The first preview showed an empty map (the map box had no fixed height, so the map inside it was 0 px tall); fixed with a height of the window minus the heading and credit lines. The map now fits the erupting volcanoes instead of opening on a fixed world view (tiny at zoom 1 on a wide window).
 - Commit: this commit (pushed: work branch)
 
 ## §7 History & archive

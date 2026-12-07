@@ -48,7 +48,6 @@ export default function EmbedEruptingNow() {
       <LazyCountryMap
         country="the world"
         points={points}
-        view={{ center: [15, 180], zoom: 1, phoneZoom: 0 }}
         newTab
         className="va-map-embed"
         waitText={`Map of the ${now.length} volcanoes erupting now on the Smithsonian’s list.`}
