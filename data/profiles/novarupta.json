@@ -17,7 +17,7 @@
   "note_weekly": "in the {period} weekly report"
  },
  "since_check": "**Not erupting. Volcano Alert Level Normal, Aviation Color Code Green.** The Alaska Volcano Observatory’s statement of February 25, 2026 put every volcano of the Katmai area, Novarupta among them, at NORMAL and GREEN. Strong winds were lifting loose ash from the 1912 eruption, which the observatory said was not volcanic activity.[[avo0225]]",
- "lede": "Novarupta is the vent of the largest volcanic eruption of the 20th century, on the Alaska Peninsula in Katmai National Park and Preserve. In June 1912 it blew out enough magma to fill the Valley of Ten Thousand Smokes with hot ash and made the top of nearby Mount Katmai collapse. Below: what is there now, the eruption, its effects and the full record.",
+ "lede": "Novarupta is the vent of the largest volcanic eruption of the 20th century, on the Alaska Peninsula in Katmai National Park and Preserve. In June 1912 it blew out enough magma to fill the Valley of Ten Thousand Smokes with hot ash and made the top of Mount Katmai, 6 miles away, collapse. Below: what is there now, the eruption, its effects and the full record.",
  "answer": "**Novarupta is not erupting.** Its one eruption on the Smithsonian’s list ran from {last_span} and is rated **{max_vei}** on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]] In about 60 hours from June 6, 1912 it threw out **3.1 to 3.4 cubic miles (13 to 14 km³) of magma**, the largest eruption of the 20th century.[[npsaps]][[usgsfaq]] What marks the vent today is a lava dome only about **200 ft (65 m)** high.[[npsplace]]",
  "timeline": {
   "from": 1800,
@@ -73,7 +73,7 @@
    "id": "katmai",
    "h": "Why did Mount Katmai collapse?",
    "paras": [
-    "The magma that came out at Novarupta drained from under nearby Mount Katmai. About 1.2 cubic miles (5 km³) of the mountain collapsed, leaving a caldera 1.5 miles (2.5 km) wide that now holds a lake about 800 ft (250 m) deep.[[npsaps]]",
+    "The magma that came out at Novarupta drained from under Mount Katmai, whose summit stood about 6 miles (10 km) away.[[npsvalley]] About 1.2 cubic miles (5 km³) of the mountain collapsed, leaving a caldera 1.5 miles (2.5 km) wide that now holds a lake about 800 ft (250 m) deep.[[npsaps]]",
     "The collapse came with 14 earthquakes of magnitude 6 to 7 and more than 100 above magnitude 5.[[npsaps]] For decades people thought Mount Katmai itself had erupted; Novarupta was shown to be the vent only in 1968.[[npsaps]]"
    ]
   },
@@ -81,15 +81,15 @@
    "id": "valley",
    "h": "What is the Valley of Ten Thousand Smokes?",
    "paras": [
-    "The valley the ash flows filled, reaching about 12.5 miles (20 km) northwest from the vent.[[npsaps]] A National Geographic Society expedition in 1916 found the deposits still hot enough to boil water, with thousands of jets of steam, and named it.[[usgsvolcus]]",
-    "The ash flows stayed hot for several decades.[[npsaps]]"
+    "The valley the ash flows filled, reaching about 12.5 miles (20 km) northwest from the vent.[[npsaps]] A National Geographic Society expedition in 1916 found the deposits still hot enough to boil water, with thousands of jets of steam.[[usgsvolcus]] Its botanist, Robert F. Griggs, named the place the Valley of Ten Thousand Smokes.[[npsvalley]]",
+    "The ash flows stayed hot for several decades; by the 1930s most of the steam vents had cooled, leaving their mineral crusts behind.[[npsaps]][[npsvalley]]"
    ]
   },
   {
    "id": "ash",
    "h": "Where did the ash fall?",
    "paras": [
-    "Kodiak got about a foot (30 cm) of ash in three spells. Ash began falling within 4 hours, and by the next day it had spread 625 miles (1,000 km) east.[[npsaps]]"
+    "Kodiak, about 100 miles southeast, got about a foot (30 cm) of ash in three spells, and roofs collapsed under its weight.[[usgsfs]][[npsaps]] The town was in darkness for nearly three full days.[[npsvalley]] Ash began falling within 4 hours, and by the next day it had spread 625 miles (1,000 km) east.[[npsaps]]"
    ]
   },
   {
@@ -145,7 +145,7 @@
   ],
   [
    "Did Mount Katmai erupt in 1912?",
-   "No. The eruption came out at Novarupta; Mount Katmai collapsed as the magma drained from beneath it."
+   "No. The eruption came out at Novarupta; Mount Katmai, about 6 miles away, collapsed as the magma drained from beneath it."
   ]
  ],
  "sources": [
@@ -172,6 +172,18 @@
    "publisher": "National Park Service, Katmai National Park and Preserve",
    "title": "Novarupta",
    "url": "https://www.nps.gov/places/novarupta.htm"
+  },
+  {
+   "id": "npsvalley",
+   "publisher": "National Park Service, Katmai National Park and Preserve",
+   "title": "Valley of Ten Thousand Smokes",
+   "url": "https://www.nps.gov/katm/learn/nature/valley-of-ten-thousand-smokes.htm"
+  },
+  {
+   "id": "usgsfs",
+   "publisher": "U.S. Geological Survey",
+   "title": "Fact Sheet 075-98, on the 1912 eruption at Novarupta",
+   "url": "https://pubs.usgs.gov/fs/fs075-98/"
   },
   {
    "id": "usgsfaq",
