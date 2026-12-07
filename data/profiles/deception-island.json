@@ -1,0 +1,195 @@
+{
+ "slug": "deception-island",
+ "volcano_number": 390030,
+ "name": "Deception Island",
+ "country": "Antarctica",
+ "title": "Deception Island Volcano: Caldera, Eruptions & Volcanic Alert",
+ "description": "Deception Island, Antarctica: a horseshoe-shaped volcano whose flooded caldera is a harbor. Its alert light, the 1967–1970 eruptions that wrecked two bases, and its record.",
+ "h1": "Deception Island",
+ "facts": {
+  "count_from": 1800
+ },
+ "big": {
+  "line": "Last eruption on record: {last_year}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "traffic light green",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic traffic light green.** The daily report of Spain’s Gabriel de Castilla base on Deception Island gave the volcanic traffic light as green on March 10, 2026, as the base closed for the southern winter.[[army0310]] The bases there normally run from December to March; Spain’s National Geographic Institute (IGN) reviews the island’s seismic data all year.[[ign]]",
+ "lede": "Deception Island is a volcano in Antarctica’s South Shetland Islands, shaped like a horseshoe around a caldera the sea has flooded. Ships sail into it through a narrow gap. Its last eruptions, from 1967 to 1970, wrecked a Chilean and a British base. Below: its state now, the caldera, the eruptions and the full record.",
+ "answer": "**Deception Island is not erupting.** Its last eruption on the Smithsonian’s list began in **{last_year}**.[[gvp]] Spain’s base on the island last reported the volcanic traffic light as **green** on March 10, 2026, before closing for the winter.[[army0310]] The island is **12 to 15 km (7.5 to 9.3 miles) across**, around a flooded caldera 5 to 7 km wide; its highest point, Mount Pond, is about 1,770 ft (540 m).[[ign]]",
+ "timeline": {
+  "from": 1800,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1842.5,
+    "label": "1842"
+   },
+   {
+    "year": 1967.9,
+    "label": "1967"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Several entries carry only a year."
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Deception Island?",
+   "map": true,
+   "paras": [
+    "In the South Shetland Islands of [Antarctica](/volcanoes-in-antarctica); the volcano’s coordinates are {coords}.[[gvp]]",
+    "The flooded caldera, Port Foster, opens to the sea through a narrow passage called Neptune’s Bellows.[[ign]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Deception Island erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list began in {last_year}.[[gvp]]",
+    "Spain’s base gave the volcanic traffic light as green in its daily report of March 10, 2026, its last before closing for the winter.[[army0310]] The light turned from green to yellow in earlier unrest, in 1992–93, 1998–99, 2014–15 and 2019–20, IGN says.[[ign]]"
+   ]
+  },
+  {
+   "id": "caldera",
+   "h": "How big is Deception Island’s caldera?",
+   "aside": "callouts",
+   "paras": [
+    "The island is a horseshoe **12 to 15 km (7.5 to 9.3 miles)** across on the outside and 5 to 7 km (3 to 4.3 miles) on the inside.[[ign]] The caldera formed in a collapse about 8,300 years ago that threw out an estimated 60 km³ (14 cubic miles) of material.[[ign]]",
+    "Port Foster, the bay inside, is 190 m (620 ft) deep, by the Smithsonian’s description quoted in NOAA’s record.[[noaa1967]] Under the sea, the volcano’s base lies about 850 m below the surface and is 25 to 30 km (16 to 19 miles) across. About 60% of the island is under ice.[[ign]]"
+   ]
+  },
+  {
+   "id": "1967",
+   "h": "What happened in 1967–1970?",
+   "paras": [
+    "On December 4, 1967 an eruption began under the water of Telefon Bay, and the water of Pendulum Cove boiled.[[noaa1967]] The eruptions went on until 1970; in February 1969 one destroyed Chile’s Presidente Aguirre base and badly damaged the British base.[[ign]]",
+    "The Smithsonian rates the last of them, from August 1970, {last_vei} on the [Volcanic Explosivity Index](/volcanic-explosivity-index).[[gvp]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Deception Island?",
+   "paras": [
+    "Its highest point, Mount Pond, is about 1,770 ft (540 m) above sea level, by IGN.[[ign]] The Smithsonian lists the summit as {summit_ft} ft ({summit_m} m).[[gvp]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Deception Island erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, {n_since} of them since {since_year}.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Deception Island dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. Visits are governed by the Antarctic Treaty’s rules for the island; for its volcanic state, follow Spain’s National Geographic Institute (IGN).",
+   "paras": [
+    "NOAA’s database of significant eruptions lists one for Deception Island, the eruption of December 1967, which it links to a tsunami record.[[noaa1967]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Deception Island’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Deception Island, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "The island in two numbers",
+ "callouts": [
+  {
+   "number": "12–15",
+   "unit": "km",
+   "text": "Width of the horseshoe-shaped island, about 7.5 to 9.3 miles.",
+   "source": "Source: Spain’s National Geographic Institute.[[ign]]"
+  },
+  {
+   "number": "8,300",
+   "unit": "years",
+   "text": "Time since the collapse that formed the caldera.",
+   "source": "Source: Spain’s National Geographic Institute.[[ign]]"
+  }
+ ],
+ "faq_h": "Deception Island questions and answers",
+ "faq": [
+  [
+   "Is Deception Island an active volcano?",
+   "Yes. It last erupted from 1967 to 1970, and Spain’s base on the island reported its volcanic traffic light as green on March 10, 2026."
+  ],
+  [
+   "When did Deception Island last erupt?",
+   "In {last_year}, by the Smithsonian’s list; eruptions ran from 1967 to 1970."
+  ],
+  [
+   "How deep is the bay inside Deception Island?",
+   "Port Foster is 190 m (620 ft) deep."
+  ],
+  [
+   "Can you sail into Deception Island?",
+   "Yes: ships enter the flooded caldera through a narrow passage called Neptune’s Bellows."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Deception Island record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=390030"
+  },
+  {
+   "id": "army0310",
+   "publisher": "Spanish Army, Gabriel de Castilla Antarctic Base",
+   "title": "Daily operations report, March 10, 2026 (PDF, in Spanish)",
+   "url": "https://ejercito.defensa.gob.es/eu/Galerias/Descarga_pdf/Unidades/Antartica/antartica/XXXIXCAET/Diario_de_operaciones/72._10MAR26_DIARIO_OPERACIONES_XXXIX.pdf"
+  },
+  {
+   "id": "ign",
+   "publisher": "Instituto Geográfico Nacional (IGN), Spain",
+   "title": "Deception Island, Antarctica: volcanic monitoring (PDF, in Spanish)",
+   "url": "https://www.ign.es/resources/docs/IGNCnig/VLC-Teoria-IslaDecepcion-Antartida.pdf"
+  },
+  {
+   "id": "noaa1967",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Deception Island, December 4, 1967 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/4412"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet and miles are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "last_year": "1970",
+  "n_all": "24",
+  "n_since": "8",
+  "noaa_n": "1",
+  "last_vei": "3",
+  "summit_m": "602"
+ },
+ "observatory_read": "2026-12-07",
+ "reviewed": null
+}
