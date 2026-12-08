@@ -1,0 +1,190 @@
+{
+ "slug": "yasur",
+ "volcano_number": 257100,
+ "name": "Yasur",
+ "country": "Vanuatu",
+ "title": "Yasur Volcano, Tanna: Erupting Now, Alert Level & Facts",
+ "description": "Yasur on Tanna, Vanuatu: a 361 m cone in near-constant eruption for centuries. Its alert level, how long it has erupted, the crater and its eruption record.",
+ "h1": "Yasur",
+ "facts": {
+  "count_from": 1
+ },
+ "big": {
+  "line": "Erupting since {cur_start_year}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "a radiocarbon date",
+  "note_weekly": "still going in the {period} report"
+ },
+ "lede": "Yasur is a small volcano on Tanna Island in Vanuatu that has been erupting for centuries, and the most visited of the country’s volcanoes. Below: its alert level, how long it has been going, the crater, and every eruption on record.",
+ "answer": "**Yasur is erupting, by the Smithsonian’s list: the eruption began in {cur_since} and was continuing at the list’s last update.**[[gvp]] Vanuatu’s geohazards department shows it at **Level 2, “major unrest”**, on a scale of 0 to 5.[[vmgd]] It is a cone **{summit_ft} ft ({summit_m} m)** high with a summit crater about 1,300 ft (400 m) wide.[[vmgd]]",
+ "timeline": {
+  "from": 1,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 434,
+    "label": "434"
+   },
+   {
+    "year": 1270,
+    "label": "1270"
+   }
+  ],
+  "note": "{n_all} eruptions on the Smithsonian’s list",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] All three start dates are radiocarbon dates with wide margins; the last stretch runs to the present."
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Yasur?",
+   "map": true,
+   "paras": [
+    "At the southeast tip of Tanna Island in [Vanuatu](/volcanoes-in-vanuatu); the volcano’s coordinates are {coords}.[[gvp]][[vmgd]] It is one of {n_country} volcanoes in Vanuatu on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Yasur erupting now?",
+   "table": "periods",
+   "paras": [
+    "Yes. The Smithsonian’s list has its eruption as continuing, from {cur_since}.[[gvp]] Vanuatu’s geohazards department rates it **Level 2, major unrest**.[[vmgd]]",
+    "Its eruptions are Strombolian and Vulcanian: frequent bursts that throw out lava fragments and ash from the crater.[[vmgd]] The activity has been more or less continuous since Captain Cook saw ash eruptions in 1774, and may have gone on in this way for about 800 years.[[vmgd]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Yasur?",
+   "aside": "callouts",
+   "paras": [
+    "**{summit_ft} ft ({summit_m} m)**, a mostly bare cone of scoria with a nearly round crater about 1,300 ft (400 m) wide.[[vmgd]][[gvp]]"
+   ]
+  },
+  {
+   "id": "long",
+   "h": "How long has Yasur been erupting?",
+   "paras": [
+    "The Smithsonian dates the start of the present eruption to {cur_since}, from radiocarbon.[[gvp]] Vanuatu’s geohazards department puts it at possibly the past 800 years.[[vmgd]] Either way it is one of the longest-running eruptions on the [list of volcanoes erupting now](/active-volcanoes)."
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Yasur erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, the oldest about {oldest}, and the last of them still going.[[gvp]]"
+   ]
+  },
+  {
+   "id": "danger",
+   "h": "Is Yasur dangerous?",
+   "table": "noaa",
+   "note": "This page is a record, not a safety guide. Before visiting, follow Vanuatu’s geohazards department and local guides’ instructions.",
+   "paras": [
+    "Yasur is the most visited of Vanuatu’s volcanoes.[[vmgd]] NOAA’s database of significant events lists {noaa_n} for Yasur.[[noaa]] In January 1994 and February 1995, during very strong activity that threw bombs up to about 1,300 ft (400 m) from the crater rim, two accidents killed three visitors.[[noaa1994]] For an eruption in August 1863 NOAA records deaths but gives no count.[[noaa1863]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Yasur’s eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Yasur, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Yasur in two numbers",
+ "callouts": [
+  {
+   "number": "400",
+   "unit": "m",
+   "text": "Width of the summit crater, about 1,300 ft.",
+   "source": "Source: Vanuatu Meteorology and Geo-hazards Department.[[vmgd]]"
+  },
+  {
+   "number": "1774",
+   "unit": "",
+   "text": "Year Captain Cook saw its ash eruptions; it has been active more or less ever since.",
+   "source": "Source: Vanuatu Meteorology and Geo-hazards Department.[[vmgd]]"
+  }
+ ],
+ "faq_h": "Yasur questions and answers",
+ "faq": [
+  [
+   "Is Yasur erupting?",
+   "Yes. The Smithsonian’s list has it erupting since {cur_since}, and Vanuatu’s geohazards department rates it Level 2, major unrest."
+  ],
+  [
+   "How tall is Yasur?",
+   "{summit_ft} ft ({summit_m} m)."
+  ],
+  [
+   "How long has Yasur been erupting?",
+   "Since {cur_since} by the Smithsonian’s radiocarbon date; more or less continuously since at least 1774, when Captain Cook saw it erupt."
+  ],
+  [
+   "Where is Yasur?",
+   "At the southeast tip of Tanna Island in Vanuatu."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Yasur record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=257100"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "vmgd",
+   "publisher": "Vanuatu Meteorology and Geo-hazards Department (VMGD)",
+   "title": "Yasur: current alert level and description",
+   "url": "https://www.vmgd.gov.vu/geohazards/volcanoes/yasur"
+  },
+  {
+   "id": "noaa1994",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Yasur, January 15, 1994 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/2308"
+  },
+  {
+   "id": "noaa1863",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database: Yasur, August 17, 1863 (event record with comments)",
+   "url": "https://www.ngdc.noaa.gov/hazel/view/hazards/volcano/event-more-info/5624"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet are converted from the metric figures in the sources and rounded."
+ ],
+ "expect": {
+  "noaa_described_count": "1",
+  "noaa_n": "5",
+  "n_all": "3",
+  "summit_m": "361",
+  "cur_start_year": "1270",
+  "oldest": "434 CE"
+ },
+ "observatory_read": "2026-12-08",
+ "reviewed": null
+}

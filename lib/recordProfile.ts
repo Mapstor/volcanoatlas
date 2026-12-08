@@ -347,7 +347,7 @@ export function getRecordOnlyPages(): RecordOnlyPage[] {
         lat: volcano.lat,
         lon: volcano.lon,
         last_eruption_year: volcano.last,
-        last_eruption: stats.current && stats.currentStart ? `${stats.currentStart[0]}–present` : volcano.last !== null ? yearText(volcano.last) : 'Unknown',
+        last_eruption: stats.current ? `${yearText(stats.currentStart ? stats.currentStart[0] : stats.current.sy)}–present` : volcano.last !== null ? yearText(volcano.last) : 'Unknown',
       };
     });
 }
@@ -417,6 +417,15 @@ export function buildRecordData(profile: RecordProfile): RecordData {
       `record profile ${profile.slug}: the Smithsonian does not list this volcano as erupting, so the profile needs "since_check": ` +
         'what its observatory showed on the day it was read, with the source. The eruption list can run months behind.',
     );
+  }
+  // a continuing eruption whose start the record gives by year only (a radiocarbon date, Yasur's 1270 ± 110): the
+  // year, its margin, and whole years to the day the page is rendered
+  if (stats.current && !stats.currentStart) {
+    const c = stats.current;
+    set('cur_since', `${yearText(c.sy)}${c.sunc ? ` (± ${c.sunc} years)` : ''}`);
+    set('cur_start_year', yearText(c.sy));
+    set('cur_number', new Date().getUTCFullYear() - c.sy);
+    set('cur_unit', 'years');
   }
   // current eruption and its place among continuing ones
   if (stats.currentStart && stats.currentLast) {
