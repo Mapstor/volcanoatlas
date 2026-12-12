@@ -1,0 +1,185 @@
+{
+ "slug": "akan",
+ "volcano_number": 285070,
+ "name": "Akan",
+ "country": "Japan",
+ "title": "Akan Volcano (Meakandake): Alert Level, Eruptions & Facts",
+ "description": "Akan, Hokkaido: the caldera whose Meakandake cones erupt every few years. Its alert level now, the small eruptions of 2025–26 and the full eruption record.",
+ "h1": "Akan",
+ "facts": {
+  "count_from": 1950
+ },
+ "big": {
+  "line": "Last eruption ended {last_end}",
+  "number": "{quiet_number}",
+  "unit": "{quiet_unit} ago",
+  "note": "at Meakandake",
+  "note_weekly": "in the {period} weekly report"
+ },
+ "since_check": "**Volcanic Alert Level 1 of five.** Japan’s weather agency lowered Meakandake from Level 2 to Level 1 at 10:00 on November 4, 2026: no eruption since March 2026, the swelling under the crater had stopped and earthquakes had been few since October. Small bursts inside the crater are still possible.[[jma1104]]",
+ "lede": "Akan is a caldera in eastern Hokkaido, Japan. Its active part is Meakandake, a group of small volcanoes on the caldera’s southwest wall whose Ponmachineshiri crater has small steam explosions every few years. Below: its alert level, the eruptions of 2025 and 2026, how often it erupts and the full record.",
+ "answer": "**Akan is not erupting; its last eruption, at Meakandake, ended on {last_end}.**[[gvp]] Japan’s weather agency lowered Meakandake to **Volcanic Alert Level 1 of five** on November 4, 2026, after very small eruptions in September and October 2025 and March 2026.[[jma1104]] Its highest point, Meakandake, is **{summit_ft} ft ({summit_m} m)**.[[jmapage]]",
+ "timeline": {
+  "from": 1950,
+  "to": 2030,
+  "label_gaps": 1,
+  "marks": [
+   {
+    "year": 1955.9,
+    "label": "1955"
+   },
+   {
+    "year": 2025.7,
+    "label": "2025"
+   }
+  ],
+  "note": "the Smithsonian lists {n_since} eruptions since {since_year}",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] Since 1955 the eruptions have been small steam explosions at the Ponmachineshiri crater.[[jmapage]]"
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 11,
+ "table": {
+  "rows": 8,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Akan?",
+   "map": true,
+   "paras": [
+    "In eastern Hokkaido, [Japan](/volcanoes-in-japan); the volcano’s coordinates are {coords}.[[gvp]] Meakandake stands on the southwest wall of the Akan caldera; Oakandake, on the other side of Lake Akan, is another cone of the caldera.[[jmapage]][[jmaoakan]]",
+    "Akan is one of {n_country} volcanoes in Japan on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Akan erupting now?",
+   "table": "periods",
+   "paras": [
+    "No. Its last eruption on the Smithsonian’s list ran from {last_span}.[[gvp]]",
+    "Unrest began on September 11, 2025, with volcanic earthquakes, tremor that tilted the ground and more heat at the Ponmachineshiri crater; Japan’s weather agency raised the level to 2 on September 15, 2025. Very small eruptions followed in September and October 2025 and in March 2026.[[jma1104]] From May 2026 the swelling under the crater stopped and the steam slowly weakened, and on November 4, 2026 the agency lowered the level to 1.[[jma1104]]"
+   ]
+  },
+  {
+   "id": "level",
+   "h": "What is Akan’s alert level?",
+   "paras": [
+    "**Level 1 of five**, “be aware it is an active volcano”, since November 4, 2026. The agency judged that an eruption reaching about 0.3 mile (500 m) from the Ponmachineshiri crater had become unlikely, but small bursts inside the crater can still happen without warning, and people near the crater should watch for volcanic gas and ash.[[jma1104]]"
+   ]
+  },
+  {
+   "id": "meakan",
+   "h": "What is Meakandake?",
+   "aside": "callouts",
+   "paras": [
+    "A group of eight small volcanoes, among them Ponmachineshiri and Akanfuji, built of basalt, andesite and dacite.[[jmapage]] In its middle is the Nakamachineshiri crater, about 0.7 mile (1.1 km) across, formed by pyroclastic flows about 13,000 years ago.[[jmapage]]",
+    "About 1,000 years ago a moderate scoria eruption came from the top of Ponmachineshiri; since then the eruptions have been mostly steam explosions, which opened the Akanuma crater about 400 years ago.[[jmapage]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Akan?",
+   "paras": [
+    "Meakandake, its highest point, is **{summit_ft} ft ({summit_m} m)**; its neighbor Akanfuji is 4,843 ft (1,476 m).[[jmapage]]"
+   ]
+  },
+  {
+   "id": "often",
+   "h": "How often does Akan erupt?",
+   "paras": [
+    "The Smithsonian’s list holds {n_all} confirmed eruptions, {n_since} of them since {since_year}.[[gvp]] Japan’s weather agency counts at least ten small steam explosions in the century before 1955, and intermittent ones at the summit crater since.[[jmapage]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "Akan’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Akan, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Meakandake in two numbers",
+ "callouts": [
+  {
+   "number": "8",
+   "unit": "",
+   "text": "Small volcanoes that make up Meakandake.",
+   "source": "Source: Japan Meteorological Agency.[[jmapage]]"
+  },
+  {
+   "number": "1.1",
+   "unit": "km",
+   "text": "Width of the Nakamachineshiri crater, about 0.7 mile, formed about 13,000 years ago.",
+   "source": "Source: Japan Meteorological Agency.[[jmapage]]"
+  }
+ ],
+ "faq_h": "Akan questions and answers",
+ "faq": [
+  [
+   "Is Akan erupting?",
+   "No. Its last eruption ended on {last_end}, and Japan’s weather agency lowered Meakandake to Volcanic Alert Level 1 on November 4, 2026."
+  ],
+  [
+   "When did Meakandake last erupt?",
+   "In March 2026, a very small eruption; the Smithsonian’s list has it ending on {last_end}."
+  ],
+  [
+   "How tall is Meakandake?",
+   "{summit_ft} ft ({summit_m} m)."
+  ],
+  [
+   "Is Akan the same as Meakandake?",
+   "Akan is the caldera; Meakandake is the group of active cones on its southwest wall, and the Smithsonian lists their eruptions under Akan."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Akan record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=285070"
+  },
+  {
+   "id": "jma1104",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Meakandake’s alert level lowered to 1, press release of November 4, 2026 (in Japanese)",
+   "url": "https://www.jma.go.jp/jma/press/2611/04a/meakandake_20261104.html"
+  },
+  {
+   "id": "jmapage",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Meakandake: overview and eruption history (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sapporo/105_Meakan/105_index.html"
+  },
+  {
+   "id": "jmaoakan",
+   "publisher": "Japan Meteorological Agency",
+   "title": "Oakandake: overview (in Japanese)",
+   "url": "https://www.data.jma.go.jp/vois/data/sapporo/120_Oakandake/120_index.html"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet and miles are converted from the metric figures in the sources and rounded.",
+  "Japan’s weather agency names the active cones Meakandake; the Smithsonian lists them under the Akan caldera."
+ ],
+ "expect": {
+  "last_end": "March 15, 2026",
+  "n_all": "37",
+  "n_since": "19",
+  "summit_m": "1,499",
+  "noaa_n": "0"
+ },
+ "observatory_read": "2026-12-12",
+ "reviewed": null
+}
