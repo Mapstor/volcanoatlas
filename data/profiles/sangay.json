@@ -1,0 +1,222 @@
+{
+ "slug": "sangay",
+ "volcano_number": 352090,
+ "name": "Sangay",
+ "country": "Ecuador",
+ "title": "Sangay Volcano, Ecuador: Eruption Now, Height & Facts",
+ "description": "Sangay in Ecuador has been erupting since March 2019 and, by the Smithsonian’s dates, on most days since 1728. Its state now, height, 1976 deaths and record.",
+ "h1": "Sangay Volcano",
+ "facts": {
+  "count_from": 2011
+ },
+ "big": {
+  "line": "Erupting since {cur_since}",
+  "number": "{cur_number}",
+  "unit": "{cur_unit}",
+  "note": "its observatory counts from 1628",
+  "note_weekly": "still going in the {period} report"
+ },
+ "since_check": "**Alert level Yellow.** Ecuador’s risk agency listed Sangay at Yellow for Morona Santiago province in its monitoring report of April 16, 2026, the newest read for this page.[[sngr]] The Instituto Geofísico’s note of November 12, 2026, read on {read_date}, rates internal activity low and surface activity moderate, both unchanged.[[igfly]]",
+ "lede": "Sangay is the southernmost volcano of Ecuador’s Andes, a steep cone in Morona Santiago province with three craters in a line along its summit. It has erupted almost without a break for centuries, far from towns, and its ash still drifts west over Chimborazo. Below: its state now, what the record shows, the 1976 deaths, its height and every eruption on record.",
+ "answer": "**Sangay is erupting.** The Smithsonian’s list has its current eruption beginning on {cur_since} and continuing at the list’s last update, on {cur_last}.[[gvp]] Ecuador’s Instituto Geofísico, which monitors the volcano, counts its eruptive period from 1628, and its note of November 12, 2026 rates surface activity moderate.[[ig]][[igfly]] Sangay is a **stratovolcano** in southeastern Ecuador, **{summit_ft} ft ({summit_m} m)** high on the Smithsonian’s list.[[gvp]]",
+ "timeline": {
+  "from": 1600,
+  "to": 2030,
+  "low_label": "quiet",
+  "label_gaps": 0,
+  "marks": [
+   {
+    "year": 1628.8,
+    "label": "1628"
+   },
+   {
+    "year": 1728.75,
+    "label": "1728"
+   },
+   {
+    "year": 1934.6,
+    "label": "1934"
+   },
+   {
+    "year": 2019.23,
+    "label": "2019"
+   }
+  ],
+  "note": "the Smithsonian lists {n_all} eruptions",
+  "note_at": "bottom",
+  "caption": "Drawn from the Smithsonian’s eruption dates, not an instrument record.[[gvp]] The two long bands are the eruptions it dates from {long1_span} (the end in or before that year) and from {long2_span}. The 1628 eruption has a start date only."
+ },
+ "section": {
+  "kind": "none"
+ },
+ "map_zoom": 9,
+ "map_label": "below",
+ "table": {
+  "rows": 11,
+  "gap_label": "Quiet time that followed"
+ },
+ "sections": [
+  {
+   "id": "where",
+   "h": "Where is Sangay?",
+   "map": true,
+   "paras": [
+    "Sangay stands in the Cordillera Real, the eastern range of Ecuador’s Andes, in the province of Morona Santiago, at {coords}.[[gvp]][[ig]] The Instituto Geofísico calls it the southernmost volcano in Ecuador.[[ig]]",
+    "Two rivers bound it, the Sangay to the north and the Volcán to the south. Mudflows down the Río Volcán have dammed the Río Upano downstream and affected the bridge on the road to Macas.[[ig]] Sangay is one of {n_country} volcanoes in [Ecuador](/volcanoes-in-ecuador) on the Smithsonian’s list.[[gvp]]"
+   ]
+  },
+  {
+   "id": "now",
+   "h": "Is Sangay erupting now?",
+   "table": "periods",
+   "paras": [
+    "Yes. The Smithsonian’s list has an eruption that began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]] It keeps an eruption on its list of continuing ones as long as activity returns without a break of three months or more.[[gvpcur]] The Instituto Geofísico’s special report of November 2021 dates the present phase from May 6, 2019.[[ig21]]",
+    "The institute’s newest statement read for this page is a note published on November 12, 2026, after a flight around the volcano on October 28. Two small lava flows, each shorter than about 0.9 mile (1.5 km), were moving down the southeastern ravine, still high on the cone. Small bursts of gas with a little ash came about every 10 minutes, and a thermal camera measured temperatures below about 930 °F (500 °C). The institute rates internal activity low and surface activity moderate, both unchanged.[[igfly]]",
+    "The alert level is Yellow. Ecuador’s risk agency listed it for Morona Santiago in its national monitoring report of April 16, 2026, the newest read for this page; that report also logged an ash cloud about 0.75 mile (1,200 m) above the crater, drifting southeast.[[sngr]]"
+   ]
+  },
+  {
+   "id": "record",
+   "h": "How long has Sangay been erupting?",
+   "aside": "callouts",
+   "paras": [
+    "For most of the last three centuries. The Smithsonian’s list has an eruption from {long1_span} or earlier and another from {long2_span}, and from {counted_from} to its last update the volcano was erupting on {share} percent of the days, by the list’s dates.[[gvp]]",
+    "Since 2011 the list splits the activity into shorter entries: {n_since} eruptions from {since_year} on, the newest the one still going.[[gvp]] The Instituto Geofísico counts the whole stretch as one eruptive period that began in 1628, and says activity has risen notably since 2019.[[ig]]"
+   ]
+  },
+  {
+   "id": "ash",
+   "h": "Where does Sangay’s ash fall?",
+   "paras": [
+    "Mostly to the west. The Instituto Geofísico says ash falls often in Chimborazo province and sometimes reaches El Oro and Guayas on the coast; once it closed Guayaquil’s airport. In the eruptive period that began in 1628, one ash column drifted about 31 miles (50 km) northwest and dropped ash on Riobamba.[[ig]]",
+    "NOAA’s database records the ash of March 5 and 6, 2021: Ecuador’s risk agency reported that it affected 108,457 people, along with crops and animals.[[noaa]] The institute says the lava and pyroclastic flows are no direct threat to people because the volcano is so remote, and that the booms of its explosions can be heard as far as the valleys near Quito without any danger.[[ig]]"
+   ]
+  },
+  {
+   "id": "deaths",
+   "h": "Has Sangay killed anyone?",
+   "paras": [
+    "Yes, once on record. On {worst_date}, {noaa_deaths} members of a British expedition were killed and four seriously injured as they neared the summit; NOAA’s database gives tephra, rock thrown out by the volcano, as the cause.[[noaa]] It is the only fatal event NOAA lists for Sangay.[[noaa]]"
+   ]
+  },
+  {
+   "id": "tall",
+   "h": "How tall is Sangay?",
+   "paras": [
+    "The Smithsonian’s list gives **{summit_ft} ft ({summit_m} m)**.[[gvp]] The Instituto Geofísico gives about 17,160 ft (5,230 m), and this page prints both.[[ig]]",
+    "Its base is 6 to 7.5 miles (10 to 12 km) across and its flanks slope at about 35°. To the west a plain of volcanic debris stretches about 9 miles (15 km).[[ig]]"
+   ]
+  },
+  {
+   "id": "full",
+   "h": "Sangay’s full eruption record",
+   "table": "record",
+   "paras": [
+    "Every eruption on the Smithsonian’s list for Sangay, newest first.[[gvp]]"
+   ]
+  }
+ ],
+ "callout_note": "Sangay in two numbers",
+ "callouts": [
+  {
+   "number": "3",
+   "unit": "",
+   "text": "Craters lined up along the summit.",
+   "source": "Source: Instituto Geofísico.[[ig]]"
+  },
+  {
+   "number": "35",
+   "unit": "°",
+   "text": "Slope of the cone’s flanks, in degrees.",
+   "source": "Source: Instituto Geofísico.[[ig]]"
+  }
+ ],
+ "faq_h": "Sangay questions and answers",
+ "faq": [
+  [
+   "Is Sangay erupting now?",
+   "Yes. The Smithsonian’s list has an eruption that began on {cur_since} and was continuing at its last update, on {cur_last}. Ecuador’s Instituto Geofísico counts the volcano’s eruptive period from 1628."
+  ],
+  [
+   "How tall is Sangay?",
+   "{summit_ft} ft ({summit_m} m) on the Smithsonian’s list; the Instituto Geofísico gives about 17,160 ft (5,230 m)."
+  ],
+  [
+   "Has Sangay killed anyone?",
+   "Once on record: {noaa_deaths} members of a British expedition died near the summit on {worst_date}."
+  ],
+  [
+   "Where is Sangay?",
+   "In Morona Santiago province, in the eastern range of Ecuador’s Andes; it is the country’s southernmost volcano."
+  ]
+ ],
+ "sources": [
+  {
+   "id": "gvp",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Volcanoes of the World, v. {gvp_version} ({gvp_version_date}): Sangay record and eruption list",
+   "url": "https://volcano.si.edu/volcano.cfm?vn=352090"
+  },
+  {
+   "id": "weekly",
+   "publisher": "Smithsonian / USGS",
+   "title": "Weekly Volcanic Activity Report",
+   "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "gvpcur",
+   "publisher": "Global Volcanism Program, Smithsonian Institution",
+   "title": "Current Eruptions: what “continuing” means",
+   "url": "https://volcano.si.edu/gvp_currenteruptions.cfm"
+  },
+  {
+   "id": "ig",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Sangay (volcano profile, in Spanish; last changed February 23, 2026)",
+   "url": "https://www.igepn.edu.ec/sangay"
+  },
+  {
+   "id": "igfly",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Sobrevuelo de vigilancia volcánica a los volcanes Sangay, El Altar y Tungurahua (November 12, 2026, in Spanish)",
+   "url": "https://www.igepn.edu.ec/interactuamos-con-usted/2436-sobrevuelo-de-vigilancia-volcanica-a-los-volcanes-sangay-el-altar-y-tungurahua"
+  },
+  {
+   "id": "ig21",
+   "publisher": "Instituto Geofísico, Escuela Politécnica Nacional (Ecuador)",
+   "title": "Informe Volcánico Especial – Sangay – 2021 – N° 002 (November 24, 2021, in Spanish)",
+   "url": "https://igepn.edu.ec/servicios/noticias/1902-informe-volcanico-especial-sangay-2021-n-002"
+  },
+  {
+   "id": "sngr",
+   "publisher": "Secretaría Nacional de Gestión de Riesgos (Ecuador)",
+   "title": "Reporte de Monitoreo de Amenazas y Eventos Adversos No. 0212, April 16, 2026 (PDF, in Spanish)",
+   "url": "https://www.gestionderiesgos.gob.ec/wp-content/uploads/2026/04/Reporte_de_Monitoreo_Nacional_0212_16042026_09h00.pdf"
+  },
+  {
+   "id": "noaa",
+   "publisher": "NOAA National Centers for Environmental Information",
+   "title": "NCEI/WDS Global Significant Volcanic Eruptions Database, doi:10.7289/V5JW8BSH",
+   "url": "https://doi.org/10.7289/V5JW8BSH"
+  }
+ ],
+ "calc": [
+  "Feet, miles and °F are converted from the metric figures in the sources and rounded.",
+  "The share of days in eruption counts the days inside the Smithsonian’s listed eruptions from the first dated one to the list’s last update; the 1728 eruption’s end is given as 1916 or earlier, so the share is an upper bound."
+ ],
+ "expect": {
+  "cur_since": "March 26, 2019",
+  "summit_m": "5,286",
+  "n_all": "11",
+  "n_since": "8",
+  "long1_span": "1728 to 1916",
+  "long2_span": "1934 to 2011",
+  "noaa_deaths": "2",
+  "noaa_fatal_count": "1",
+  "worst_date": "August 12, 1976",
+  "noaa_described_count": "0",
+  "counted_from": "September 1728"
+ },
+ "observatory_read": "2026-12-12",
+ "reviewed": null
+}
