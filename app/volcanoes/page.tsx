@@ -67,11 +67,10 @@ export default function VolcanoesPage() {
     mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
   };
   const bigNumber = fmt(all.length);
-  // the 1,209 rows go in as one HTML string: as React elements they would be sent a second time in the page's data
-  const rowsHtml = all
-    .map((v, i) => {
-      const l = letterOf(v.name);
-      const id = firstOf.get(l) === i ? ` id="va-l-${l}"` : '';
+  // the 1,209 rows go in as one HTML string: as React elements they would be sent a second time in the page's data.
+  // One table per letter, each in a block the browser lays out only when it nears the screen (content-visibility in
+  // record.css): one table of 1,209 rows made the page slow to show and slow to answer the search box on phones.
+  const rowHtml = (v: CountryVolcano) => {
       const tier = v.continuing ? 2 : active2000(v) ? 1 : 0;
       const country = countriesOf(v.country)
         .map((n) => {
@@ -81,7 +80,17 @@ export default function VolcanoesPage() {
         })
         .join(' / ');
       const name = v.href ? `<a href="${v.href}">${esc(v.name)}</a>` : esc(v.name);
-      return `<tr${id} data-tier="${tier}"><td>${name}</td><td>${country}</td><td>${esc(v.type ?? 'not given')}</td><td class="va-num">${v.elevation === null ? 'not given' : height(v.elevation)}</td><td>${esc(lastText(v))}</td></tr>`;
+      return `<tr data-tier="${tier}"><td>${name}</td><td>${country}</td><td>${esc(v.type ?? 'not given')}</td><td class="va-num">${v.elevation === null ? 'not given' : height(v.elevation)}</td><td>${esc(lastText(v))}</td></tr>`;
+  };
+  const head =
+    '<colgroup><col class="va-c-name"><col class="va-c-country"><col class="va-c-type"><col class="va-c-summit"><col class="va-c-last"></colgroup>' +
+    '<thead><tr><th scope="col">Volcano</th><th scope="col">Country</th><th scope="col">Type</th><th scope="col" class="va-num">Summit</th><th scope="col">Last eruption</th></tr></thead>';
+  const letters = [...firstOf.keys()];
+  const groupsHtml = letters
+    .map((l, k) => {
+      const rows = all.slice(firstOf.get(l), k + 1 < letters.length ? firstOf.get(letters[k + 1]) : all.length);
+      // the row count sets the height kept for a block not drawn yet (record.css), so the page keeps about its length
+      return `<div class="va-lgroup" id="va-l-${l}" data-group style="--va-rows:${rows.length}"><table class="va-table va-ltable"><caption>${l}</caption>${head}<tbody>${rows.map(rowHtml).join('')}</tbody></table></div>`;
     })
     .join('');
 
@@ -152,20 +161,7 @@ export default function VolcanoesPage() {
                 The {fmt(all.length)} volcanoes on the Smithsonian’s list, A to Z
               </p>
               <div className="va-scroll" role="region" aria-labelledby="va-t-cap" tabIndex={0}>
-                <table className="va-table" id="va-t-list" aria-labelledby="va-t-cap">
-                  <thead>
-                    <tr>
-                      <th scope="col">Volcano</th>
-                      <th scope="col">Country</th>
-                      <th scope="col">Type</th>
-                      <th scope="col" className="va-num">
-                        Summit
-                      </th>
-                      <th scope="col">Last eruption</th>
-                    </tr>
-                  </thead>
-                  <tbody dangerouslySetInnerHTML={{ __html: rowsHtml }} />
-                </table>
+                <div id="va-t-list" dangerouslySetInnerHTML={{ __html: groupsHtml }} />
               </div>
               <p
                 className="va-srcline"

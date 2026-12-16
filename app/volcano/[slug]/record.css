@@ -1371,3 +1371,100 @@ body:has(.va-page) > footer {
   color: #17202a;
   resize: none;
 }
+/* the A-to-Z list: one table per letter, drawn only when it nears the screen; fixed columns keep the letters'
+   tables lined up with each other */
+.va-lgroup {
+  content-visibility: auto;
+  contain-intrinsic-size: auto calc(80px + var(--va-rows, 40) * 46px);
+}
+@media (max-width: 700px) {
+  .va-lgroup {
+    contain-intrinsic-size: auto calc(74px + var(--va-rows, 40) * 65px);
+  }
+}
+.va-ltable {
+  table-layout: fixed;
+  min-width: 760px;
+}
+.va-ltable caption {
+  caption-side: top;
+  text-align: left;
+  font-weight: 700;
+  font-size: 20px;
+  padding: 14px 14px 2px;
+  color: #17212b;
+}
+.va-ltable td {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.va-ltable .va-c-name {
+  width: 25%;
+}
+.va-ltable .va-c-country,
+.va-ltable .va-c-type {
+  width: 19%;
+}
+.va-ltable .va-c-summit {
+  width: 18%;
+}
+.va-ltable .va-c-last {
+  width: 19%;
+}
+/* "Cite this page": two references with a copy button each, set as plain rows under the sources */
+.va-cite {
+  margin: 4px 0 16px;
+  padding-top: 12px;
+  border-top: 1px solid #dfe8df;
+}
+.va-cite h3 {
+  font-size: 17px;
+  font-weight: 700;
+  margin: 0 0 6px;
+}
+.va-cite-row {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) auto;
+  gap: 4px 12px;
+  align-items: baseline;
+  padding: 6px 0;
+}
+.va-cite-k {
+  font-size: 14px;
+  font-weight: 700;
+  color: #4d5d58;
+}
+.va-cite-row p {
+  margin: 0;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.va-cite-row button {
+  font: inherit;
+  font-size: 14px;
+  min-height: 32px;
+  padding: 2px 12px;
+  border: 1px solid #b9cbbd;
+  border-radius: 4px;
+  background: #fbfcf9;
+  color: #17212b;
+  cursor: pointer;
+}
+.va-cite-row button:focus-visible {
+  outline: 2px solid #17212b;
+  outline-offset: 2px;
+}
+.va-cite-note {
+  font-size: 14px;
+  color: #4d5d58;
+  margin: 4px 0 0;
+}
+@media (max-width: 560px) {
+  .va-cite-row {
+    grid-template-columns: 44px minmax(0, 1fr);
+  }
+  .va-cite-row button {
+    grid-column: 2;
+    justify-self: start;
+  }
+}
