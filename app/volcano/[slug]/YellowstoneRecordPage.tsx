@@ -9,6 +9,11 @@ import supers from "@/data/sources/supereruptions.json";
 import { fmt } from "@/lib/eruptions";
 import { countryHref } from "@/lib/routes";
 import { getUsgsStatus } from "@/lib/usgs";
+import CiteThis from "@/components/record/CiteThis";
+import { SITE_URL } from "@/lib/site";
+
+// the day this page was built, shown in the reference until the browser puts in the reader's own date
+const BUILT = new Date();
 
 /**
  * Yellowstone's page, in the look of the rebuilt volcano pages. Yellowstone is not in the Smithsonian's list of
@@ -424,6 +429,7 @@ export default async function YellowstoneRecordPage() {
                 </li>
               </ul>
             </div>
+            <CiteThis title="Yellowstone" url={`${SITE_URL}/volcano/${YELLOWSTONE_SLUG}`} built={[BUILT.getUTCFullYear(), BUILT.getUTCMonth() + 1, BUILT.getUTCDate()]} />
           </section>
 
           <nav className="va-wide va-related" aria-labelledby="va-related-h">

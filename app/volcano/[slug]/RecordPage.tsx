@@ -9,8 +9,11 @@ import { endLabel, fmt, isoToYmd, longDate, METHOD_LABEL, MONTHS, NOAA_TOLL, sta
 import { buildRecordData, fill, noaaDate, plain, possessive, rich, type RecordProfile, type RecordSection } from '@/lib/recordProfile';
 import { countryHref, resolveInternalPath } from '@/lib/routes';
 import { AUTHOR, SITE_URL, gvpVolcanoUrl } from '@/lib/site';
+import CiteThis from '@/components/record/CiteThis';
 import { getUsgsStatus } from '@/lib/usgs';
 import { getWeeklyEntry } from '@/lib/weekly';
+// the day this page was built, shown in the reference until the browser puts in the reader's own date
+const BUILT = new Date();
 
 /**
  * A rebuilt volcano profile ("record page"). Text comes from data/profiles/<slug>.json, every number from
@@ -563,6 +566,7 @@ export default async function RecordPage({ profile }: { profile: RecordProfile }
             <p className="va-srcline">
               Smithsonian and NOAA data retrieved {longDate(retrieved)}. The other sources were read on {longDate(isoToYmd(profile.observatory_read))}.
             </p>
+            <CiteThis title={profile.h1} url={`${SITE_URL}${path}`} built={[BUILT.getUTCFullYear(), BUILT.getUTCMonth() + 1, BUILT.getUTCDate()]} />
           </section>
 
           {(others.length > 0 || explore.length > 0) && (
