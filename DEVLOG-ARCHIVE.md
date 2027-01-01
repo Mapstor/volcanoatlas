@@ -1892,3 +1892,121 @@
 ### 2026-12-04 · VOL-121 SUPERVOLCANOES · chat · live
 - What: pull request 223 merged (aec5aa4) after the preview in the owner's Chrome (10 rows, 6 sources, no sideways scroll); the branch first took in main's merge of 222, no content change. Production READY; /supervolcanoes checked live (240, 10 rows, canonical). 167 of 222 live.
 - Commit: this commit (pushed: work branch)
+
+### 2026-12-04 · VOL-122 LATEST ERUPTIONS · chat · done
+- What: /latest-eruptions rebuilt in the volcano style from its two live feeds plus the list: this week's Smithsonian / USGS report (big number, map with new activity red, table of heading and link per volcano; the report text is no longer quoted), the USGS's raised US alerts (color, level, observatory, latest notice), and the 12 newest eruptions on the Smithsonian's list. Falls back to the list's count when the feed cannot be read; rebuilds hourly as before. `.va-sr` (screen-reader text) added; `.va-scroll` now positioned so that text cannot widen the page (it caused sideways scroll at 390 px).
+- Files: `app/latest-eruptions/page.tsx`, `app/volcano/[slug]/record.css`, `research/page-map.csv`, `DEVLOG.md`, `DEVLOG-ARCHIVE.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; 110 volcano pages unchanged; registry check OK; pictures at 1280 and 390 px looked at, no sideways scroll at 390 (Stromboli rechecked too).
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 5/10 (300-character quotes of the report text, no map legend source, alert descriptions of our own). §6 archived: oldest 20 entries moved.
+
+### 2026-12-04 · VOL-122 LATEST ERUPTIONS · chat · live
+- What: pull request 224 merged (f999624) after the preview in the owner's Chrome (23 markers, 23 report rows, 3 US alerts, 12 newest, no sideways scroll). Production READY; /latest-eruptions checked live (23, canonical). 168 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-04 · VOL-123 HOME · chat · done
+- What: the home page rebuilt in the volcano style, compact top: H1, one answer line, then the world map tool (all 1,209 volcanoes, filters) above the fold; then the 48 eruptions going on (oldest first, linked), this week's report volcanoes (new activity marked), twelve "explore" links each with a live figure, and the 12 countries with the most volcanoes. Hourly rebuild for the weekly feed. Countries erupting now no longer count Antarctica (Erebus): 22, here and on /active-volcanoes (was 23).
+- Files: `app/page.tsx`, `app/[slug]/RankingRecordPage.tsx`, `app/volcano/[slug]/record.css`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; 110 volcano pages unchanged; registry check OK; pictures at 1280 and 390 px looked at, no sideways scroll.
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (map of 158 profiles only, counts taken from old country files, cards). The home page's first screen is now the map (owner's taste: compact top with a map).
+
+### 2026-12-05 · VOL-123 HOME · chat · live
+- What: pull request 225 merged (02a866a) after the preview in the owner's Chrome (canvas map, 48 erupting, 23 this week, 12 explore links, no sideways scroll). Production READY; home checked live (title, canonical). 169 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-05 · VOL-124 TRUST PAGES · chat · done
+- What: /about, /contact, /privacy and /terms rebuilt in the volcano style through one layout (`components/TextPage.tsx`). About: counts from data (it said 158 profiles but "1,222 volcanoes, version 5.3.4"), a linked list of every data source, the reviewer and his degrees (Person JSON-LD kept), the AI note, not a warning service. Privacy: rewritten short and exact to the stack (GA4, Clarity, OpenStreetMap, Vercel, email), opt-out links, rights; "Subscribe to updates (if available)" and the boilerplate removed; says no ads at present. Terms: quoting and linking allowed with credit, data under its sources' terms, not a warning service, no warranty. Footer country counts now come from the Smithsonian's list (Japan 116, was 105 from old files), as on the country pages.
+- Files: `components/TextPage.tsx`, `components/Footer.tsx`, `app/about/page.tsx`, `app/contact/page.tsx`, `app/privacy/page.tsx`, `app/terms/page.tsx`, `app/volcano/[slug]/record.css`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable in the sitemap; registry check OK; pictures at 1280 and 390 px, no sideways scroll. 110-page diff: 10 lines on volcano pages, all a newer USGS notice for Kilauea and month counts rolling over; none from this change.
+- Unverified: the preview and live pages in the owner's Chrome (next entry); a real phone.
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 5/10 (stale counts and version on About, boilerplate privacy and terms). Privacy must change when Raptive goes live (ads, Raptive CMP); GA4 and Clarity still run without consent (§0 open question).
+
+### 2026-12-05 · VOL-124 TRUST PAGES · chat · live
+- What: pull request 226 merged (c75ed91) after the preview in the owner's Chrome (4 pages, footer Japan 116). Production READY; all four checked live (status 200, canonical). 173 of 222 live: every site page rebuilt.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-05 · VOL-125 COOKIE CONSENT · chat · done
+- What: owner's decision (D-72): a simple consent notice for the EU, EEA, UK and Switzerland. Google Analytics and Microsoft Clarity no longer load from the layout; `components/Consent.tsx` loads them at once elsewhere, and in those countries only after "Accept" (choice kept in localStorage `va-consent`; "Cookie settings" in the footer asks again; Reject after Accept reloads without them). `app/api/consent-region` (edge) answers from Vercel's `x-vercel-ip-country` header; no header counts as needing consent. Privacy page says so.
+- Files: `components/Consent.tsx`, `app/api/consent-region/route.ts`, `app/layout.tsx`, `components/Footer.tsx`, `app/globals.css`, `app/privacy/page.tsx`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; API: no header → required, US → not, SI → required; headless test: notice shown, no analytics scripts → Accept loads both and stores granted → reload keeps them, no notice → Cookie settings reopens → Reject stores denied and reloads without them; crawl 0 broken; 110 volcano pages unchanged; picture at 390 px.
+- Unverified: the preview and live site in the owner's Chrome from Slovenia (next entry); a US visit on production (header path checked locally only).
+- Commit: this commit (pushed: work branch)
+- Notes: when Raptive goes live its consent tool replaces this one (remove Consent.tsx's notice, keep the region rule only if Raptive asks). Expect fewer GA4 visits from Europe.
+
+### 2026-12-05 · VOL-125 COOKIE CONSENT · chat · live
+- What: pull request 227 merged (e937d28) after the preview in the owner's Chrome from Slovenia (required: true, notice shown, no analytics before a choice; no button pressed). Production READY; the live site answered the same.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-05 · VOL-126 AMBRYM · chat · done
+- What: /volcano/ambrym rebuilt (`data/profiles/ambrym.json`, generator `work_scripts/make_ambrym.py`). New drawing kind `cones` (`section.cones`: floor, one or two cones with heights above sea level, `active` for the cone the latest report names, caldera width; sea level, floor and cone tops to scale, walls and slopes schematic; the build stops when an erupting volcano has no active cone). Ambrym: the island's center at about 800 m (Sedimentary Geology 2009 abstract, labeled "center of the island", not "caldera floor"), Marum 1,270 m and Benbow 1,159 m (Britannica), 12-km caldera (VMGD), burst on Marum (weekly report of 26 Nov–2 Dec 2026: heat in Marum crater). VMGD warning of 8 Oct 2026: Level 3 and Danger Zone B radii. NOAA: 4 events, deadliest December 1913, 21 deaths. The Smithsonian's 1,334 m summit is not placed on the drawing; the caption says so.
+- Files: `components/record/figures.tsx`, `lib/recordProfile.ts`, `data/profiles/ambrym.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable; 110 other volcano pages unchanged; registry check OK; drawing looked at in 1280 and 390 px pictures, no sideways scroll.
+- Unverified: the preview and live page in the owner's Chrome (next entry); a real phone; the IRD paper on the caldera walls (site under maintenance on 2026-12-05).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (old profile). The `cones` drawing can take Masaya next (needs sourced floor and cone heights).
+
+### 2026-12-05 · VOL-126 AMBRYM · chat · live
+- What: pull request 228 merged (d89e5a4) after the preview in the owner's Chrome (burst on Marum, 69 table rows, no sideways scroll). Production READY; /volcano/ambrym checked live. 174 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-05 · VOL-127 MASAYA · chat · done
+- What: /volcano/masaya rebuilt with the `cones` drawing, now with `inland: true` (no sea, a dashed sea-level line where the land is cut). Floor 265 m on average, rim to 650 m (average 320 m), caldera 11.5 × 6 km, Santiago crater formed 1850–1853 and the source of all present activity, 1670 and 1772 flows: Viramonte and Incer-Barquero 2008 (JVGR, full text read); summit Nindirí 594 m, eruption continuing since 3 Oct 2015: the Smithsonian. INETER is named without a link: no deep page of its own could be found. The cones drawing and its tokens now print feet to the foot, not to the nearest 10 (Ambrym now shows 4,167 / 3,802 / 2,625 ft, matching Britannica's 4,167 and 3,802).
+- Files: `components/record/figures.tsx`, `lib/recordProfile.ts`, `data/profiles/masaya.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 0 broken, 221 indexable; volcano-page diff: only Ambrym's feet (20 lines) and Masaya new; registry check OK; drawing looked at at 1280 and 390 px, no sideways scroll.
+- Unverified: the preview and live page in the owner's Chrome (next entry); INETER's current statement on the lava lake (only news reports found, not used).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (old profile). Generator `work_scripts/make_masaya.py`.
+
+### 2026-12-05 · VOL-127 MASAYA · chat · live
+- What: pull request 229 merged (dacf0cc) after the preview in the owner's Chrome. Production READY; /volcano/masaya checked live. 175 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-06 · VOL-128 KIKAI · chat · done
+- What: section kind "none" (D-73): `RecordPage.tsx` draws no figure, `recordProfile.ts` refuses other section fields with it and now asks every drawing for its caption. /volcano/kikai rebuilt (h1 "Kikai Caldera"): not erupting by the list (last eruption 28 Oct 2026, one day); JMA Level 2 with commentary No. 51 of 4 Dec 2026 (plumes to 1,000 m, night glow) as `since_check`; eruptions of 28 Oct from commentaries No. 45 and 46; SO2 from the October monthly document; caldera 23 × 16 km and island 6 × 3 km from JMA's volcano page; deepest point 589 m and central cone 13 × 10 km, about 605 m high, from the Coast Guard survey (CCPVE bulletin 103); NOAA's note on about 4350 BCE (no death count, said so). JMA's activity page and monthly document give different start dates for the 2021 warning, so the page says only 2021.
+- Files: `lib/recordProfile.ts`, `app/volcano/[slug]/RecordPage.tsx`, `data/profiles/kikai.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` and eslint clean; fresh build 226/226; crawl 1,272 pages, 0 broken, 221 indexable; volcano-page diff: Kikai new, the rest calendar and USGS-notice changes only; registry check OK; page looked at at 1280 and 390 px, no sideways scroll; map zoom raised to 11 after the preview look (islands too small at 10), build re-run 226/226.
+- Unverified: the preview and live page in the owner's Chrome (next entry).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10 (old profile). Generator `work_scripts/make_kikai.py`, notes `notes/kikai.md`.
+
+### 2026-12-06 · VOL-128 KIKAI · chat · live
+- What: pull request 230 merged (3487881) after the preview in the owner's Chrome (map zoom raised to 11 on the preview so both rim islands show). Production READY; /volcano/kikai checked live (39 table rows, no sideways scroll). 176 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-06 · VOL-129 CAMPI FLEGREI · chat · done
+- What: /volcano/campi-flegrei rebuilt without a section drawing (D-73). Not erupting since 1538 by the list; INGV Vesuvius Observatory bulletin of 1 Dec 2026 as `since_check` (61 located quakes, Md max 2.4; uplift about 10 mm a month since Feb 2026; about 34 cm at Rione Terra since Jan 2025; BG fumarole about 173 °C; the 31 Jul 2026 swarm to Md 4.7); alert level yellow, "attention", from INGV's own page (not from news, D-69); caldera 12–14 km across and the 1538 eruption (Monte Nuovo about 120 m, 7 m of uplift in 36 h, the 1984 evacuation) from Rolandi et al., NHESS 2025 (CC BY); NOAA's notes on 1538, 1970 and 2017 read (no private names).
+- Files: `data/profiles/campi-flegrei.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` clean; fresh build 226/226; crawl 1,272 pages, 0 broken; volcano-page diff: Campi Flegrei new, Kikai only its final wording; registry check OK; page looked at at 1280 and 390 px, no sideways scroll.
+- Unverified: the preview and live page in the owner's Chrome (next entry).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 7/10 (old profile). Generator `work_scripts/make_campi_flegrei.py`.
+
+### 2026-12-07 · VOL-129 CAMPI FLEGREI · chat · live
+- What: pull request 231 merged (9f22333) after the preview in the owner's Chrome. Production READY; /volcano/campi-flegrei checked live (24 table rows, alert line present). 177 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-07 · VOL-130 NOVARUPTA · chat · done
+- What: /volcano/novarupta rebuilt without a section drawing (D-73). One eruption on the list (6 Jun to Oct 1912, VEI 6); AVO statement of 25 Feb 2026 (Katmai-area volcanoes NORMAL/GREEN, wind-lifted 1912 ash) as `since_check`; the live USGS level box as on other US pages; 1912 from NPS (Fierstein, Alaska Park Science: 60 hours, 13–14 km³, Katmai caldera 2.5 km with a 250 m lake, Kodiak ash) with the USGS FAQ's 15 km³ beside it; dome 65 m and vent 2 km from the NPS place page; the 1916 expedition from USGS "Volcanoes of the United States"; NOAA's note (2 deaths, entry dated 6 Sep 1912). Distances to Mount Katmai left out: the pages read give none.
+- Files: `data/profiles/novarupta.json`, `research/data-sources.csv`, `research/page-map.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` clean; fresh build 226/226; crawl 1,272, 0 broken; volcano-page diff: Novarupta new, the rest calendar and USGS-notice changes; registry check OK; page at 1280 and 390 px, no sideways scroll (timeline widened to start at 1800 after the end label hit the strip note).
+- Unverified: the preview and live page in the owner's Chrome (next entry).
+- Commit: this commit (pushed: work branch)
+- Notes: how bad it was: 6/10. Generator `work_scripts/make_novarupta.py`.
+
+### 2026-12-07 · VOL-130 NOVARUPTA · chat · live
+- What: pull request 232 merged (9b0945a) after the preview in the owner's Chrome (USGS box NORMAL/GREEN, 2 table rows). Production READY; /volcano/novarupta checked live. 178 of 222 live.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-07 · VOL-131 NOVARUPTA SOURCES · chat · done
+- What: the owner approved two addresses on 2026-12-07 ("i can approve both links"): NPS's Valley of Ten Thousand Smokes page and USGS Fact Sheet 075-98. Added from them: Mount Katmai's summit 6 miles (10 km) from Novarupta, Griggs naming the valley in 1916, most vents cooled by the 1930s, Kodiak about 100 miles away, dark for nearly three days, roofs collapsed under the ash.
+- Files: `data/profiles/novarupta.json`, `research/data-sources.csv`, `DEVLOG.md`
+- Verified: `npx tsc --noEmit` clean; fresh build 226/226; crawl 1,272, 0 broken; registry check OK; new sentences render locally.
+- Commit: this commit (pushed: work branch)
+
+### 2026-12-07 · VOL-131 NOVARUPTA SOURCES · chat · live
+- What: pull request 233 merged (d9bbdec) after the preview in the owner's Chrome (new sentences present, 12 sources, no sideways scroll).
+- Commit: this commit (pushed: work branch)
