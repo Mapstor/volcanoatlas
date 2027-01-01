@@ -3,6 +3,7 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
 import Link from 'next/link';
+import { track } from '@/lib/track';
 
 interface SearchResult {
   type: 'volcano' | 'country' | 'special' | 'ranking';
@@ -28,6 +29,8 @@ export default function GlobalSearch({ isOpen, onClose }: GlobalSearchProps) {
   const [recentSearches, setRecentSearches] = useState<string[]>([]);
   
   const searchInputRef = useRef<HTMLInputElement>(null);
+  // One `search_no_results` event per opening of the dialog, so partial words typed on the way don't count twice.
+  const noResultSent = useRef(false);
   const router = useRouter();
 
   // Load recent searches from localStorage
@@ -41,6 +44,7 @@ export default function GlobalSearch({ isOpen, onClose }: GlobalSearchProps) {
   // Focus input when modal opens
   useEffect(() => {
     if (isOpen) {
+      noResultSent.current = false;
       searchInputRef.current?.focus();
       setQuery('');
       setResults([]);
@@ -60,8 +64,14 @@ export default function GlobalSearch({ isOpen, onClose }: GlobalSearchProps) {
       try {
         const response = await fetch(`/api/search?q=${encodeURIComponent(query)}&category=${category}&limit=10`);
         const data = await response.json();
-        setResults(data.results || []);
+        const found = data.results || [];
+        setResults(found);
         setSelectedIndex(0);
+        if (!found.length && !noResultSent.current) {
+          noResultSent.current = true;
+          // How many words and which tab, never the words themselves.
+          track('search_no_results', { word_count: query.trim().split(/\s+/).length, tab: category });
+        }
       } catch (error) {
         console.error('Search error:', error);
         setResults([]);
@@ -223,8 +233,9 @@ export default function GlobalSearch({ isOpen, onClose }: GlobalSearchProps) {
             </div>
           </div>
 
-          {/* Search Results */}
-          <div className="max-h-[60vh] overflow-y-auto">
+          {/* Search Results. Masked in Clarity: recent searches are what visitors typed, and typed text never goes
+              into a recording. */}
+          <div className="max-h-[60vh] overflow-y-auto" data-clarity-mask="true">
             {loading && (
               <div className="p-8 text-center text-gray-400">
                 Searching...
@@ -233,8 +244,17 @@ export default function GlobalSearch({ isOpen, onClose }: GlobalSearchProps) {
 
             {!loading && query.length >= 2 && results.length === 0 && (
               <div className="p-8 text-center">
-                <div className="text-gray-400 mb-2">No results found for "{query}"</div>
-                <div className="text-sm text-gray-500">Try different keywords or check the spelling</div>
+                <div className="text-gray-400 mb-2">Nothing on the site matches that search.</div>
+                <div className="text-sm text-gray-500">Try a volcano&apos;s name or a country, or browse:</div>
+                {/* Both are fixed pages of the site (STATIC_PATHS in lib/routes.ts). */}
+                <div className="mt-4 flex flex-wrap justify-center gap-3 text-sm">
+                  <Link href="/volcanoes" onClick={onClose} className="px-3 py-1.5 rounded-full border border-gray-700 text-amber-400 hover:text-amber-300 hover:border-amber-500 transition-colors">
+                    Every volcano, A to Z
+                  </Link>
+                  <Link href="/countries" onClick={onClose} className="px-3 py-1.5 rounded-full border border-gray-700 text-amber-400 hover:text-amber-300 hover:border-amber-500 transition-colors">
+                    Volcanoes by country
+                  </Link>
+                </div>
               </div>
             )}
 

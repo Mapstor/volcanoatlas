@@ -12,6 +12,7 @@ const TileLayer = dynamic(() => import('react-leaflet').then(mod => mod.TileLaye
 const Marker = dynamic(() => import('react-leaflet').then(mod => mod.Marker), { ssr: false });
 const Popup = dynamic(() => import('react-leaflet').then(mod => mod.Popup), { ssr: false });
 const CircleMarker = dynamic(() => import('react-leaflet').then(mod => mod.CircleMarker), { ssr: false });
+const MapZoomEvents = dynamic(() => import('./MapZoomEvents'), { ssr: false });
 
 interface VolcanoLocationMapProps {
   // New unified interface
@@ -30,9 +31,11 @@ interface VolcanoLocationMapProps {
   volcanoName?: string;
   zoom?: number;
   height?: string;
+  /** The page template that shows the map, sent with the zoom event: 'basic' (database page) or 'profile' (old profile). */
+  template?: string;
 }
 
-export default function VolcanoLocationMap({ volcano, lat, lon, volcanoName, zoom = 8, height = "h-full" }: VolcanoLocationMapProps) {
+export default function VolcanoLocationMap({ volcano, lat, lon, volcanoName, zoom, height = "h-full", template = 'basic' }: VolcanoLocationMapProps) {
   const [isLoading, setIsLoading] = useState(true);
   const [mapError, setMapError] = useState(false);
 
@@ -51,6 +54,13 @@ export default function VolcanoLocationMap({ volcano, lat, lon, volcanoName, zoo
     () => [volcanoData.coordinates.lat, volcanoData.coordinates.lon],
     [volcanoData.coordinates]
   );
+
+  // Open wide enough to show where the volcano lies in its region. At zoom 8 an island or sea-floor volcano opened on
+  // open water, and readers pressed zoom-out again and again before any land showed (Clarity recordings, December
+  // 2026). A volcano whose summit lies below sea level starts one step wider still (the Smithsonian's types rarely say
+  // "submarine": Ahyi is listed as a stratovolcano at -55 m).
+  const seaFloor = volcanoData.elevation_m < 0 || /submarine/i.test(volcanoData.type || '');
+  const startZoom = zoom ?? (seaFloor ? 4 : 5);
 
   useEffect(() => {
     // Simulate loading and check for map availability
@@ -101,8 +111,8 @@ export default function VolcanoLocationMap({ volcano, lat, lon, volcanoName, zoo
     return (
       <div className={`relative ${height} w-full rounded-xl overflow-hidden`}>
         <MapContainer 
-          center={position} 
-          zoom={zoom} 
+          center={position}
+          zoom={startZoom}
           className="h-full w-full"
           style={{ background: '#0a0a0a' }}
           scrollWheelZoom={false}
@@ -112,7 +122,8 @@ export default function VolcanoLocationMap({ volcano, lat, lon, volcanoName, zoo
           attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'
           url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
         />
-        
+        <MapZoomEvents template={template} />
+
         {/* Main volcano marker */}
         <CircleMarker
           center={position}

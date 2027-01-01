@@ -2,6 +2,7 @@
 
 import 'leaflet/dist/leaflet.css';
 import { AttributionControl, CircleMarker, MapContainer, Popup, TileLayer, Tooltip } from 'react-leaflet';
+import MapZoomEvents from '@/components/MapZoomEvents';
 
 export interface RecordMapProps {
   name: string;
@@ -41,6 +42,7 @@ export default function RecordMap({ name, lat, lon, zoom, detail, label }: Recor
       className="va-leaflet"
     >
       <AttributionControl prefix={false} />
+      <MapZoomEvents template="record" />
       <TileLayer
         url="https://tile.openstreetmap.org/{z}/{x}/{y}.png"
         attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'

@@ -234,6 +234,7 @@ export default async function VolcanoPage({ params }: { params: Promise<{ slug: 
                     <h2 className="text-3xl font-bold text-white mb-6">Where {volcano.hero.name} is</h2>
                     <div className="h-[400px] rounded-lg overflow-hidden relative z-0">
                       <VolcanoLocationMap
+                        template="profile"
                         volcano={{
                           name: volcano.hero.name,
                           coordinates: { lat: coords.lat, lon: coords.lon },
