@@ -17,7 +17,7 @@
   "note_weekly": "still going in the {period} report"
  },
  "lede": "Ambrym is an island of Vanuatu and a vast basaltic shield volcano, with a caldera about {width_mi} miles wide at its center. Two cone complexes on the caldera floor, Marum and Benbow, do most of the erupting, and they held lava lakes for decades until 2018. Below: its state now, the caldera and its cones, its height, how often it erupts and every eruption on record.",
- "answer": "**Ambrym is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update.[[gvp]] Vanuatu’s geohazards department put the volcano at **Level 3, “minor eruption”**, on October 8, 2026, and its page still showed that level on {read_date}.[[vmgdwarn]][[vmgd]] The latest weekly report places the activity in Marum crater.[[weekly]] Ambrym is a **shield volcano with a {width_km}-km ({width_mi}-mile) caldera**, **{summit_ft} ft ({summit_m} m)** high.[[gvp]][[vmgd]]",
+ "answer": "**Ambrym is erupting, by the Smithsonian’s list.** The eruption began on {cur_since} and was continuing at the list’s last update.[[gvp]] Vanuatu’s geohazards department put the volcano at **Level 3, “minor eruption”**, on October 8, 2026, and its page still showed that level on {read_date}.[[vmgdwarn]][[vmgd]] The weekly report of November 26 – December 2, 2026 placed the activity in Marum crater.[[wvar2026]] Ambrym is a **shield volcano with a {width_km}-km ({width_mi}-mile) caldera**, **{summit_ft} ft ({summit_m} m)** high.[[gvp]][[vmgd]]",
  "timeline": {
   "from": 1760,
   "to": 2030,
@@ -88,9 +88,9 @@
    "table": "periods",
    "paras": [
     "By the Smithsonian’s list, yes. An eruption began on **{cur_since}** and was continuing when the list was last updated, on {cur_last}.[[gvp]]",
-    "Vanuatu’s geohazards department issued a warning of a minor eruption at **Volcanic Alert Level 3** on October 8, 2026. Its page for Benbow and Marum still showed Level 3 on {read_date}.[[vmgdwarn]][[vmgd]] The scale runs from 0 to 5.[[weekly]]",
+    "Vanuatu’s geohazards department issued a warning of a minor eruption at **Volcanic Alert Level 3** on October 8, 2026. Its page for Benbow and Marum still showed Level 3 on {read_date}.[[vmgdwarn]][[vmgd]] The scale runs from 0 to 5.[[wvar2026]]",
     "The warning keeps people out of Danger Zone B: about 1.2 miles (2 km) around Benbow crater, 1.6 miles (2.5 km) around Marum crater and 0.9 mile (1.5 km) around the fissures of 2018.[[vmgdwarn]]",
-    "The latest Smithsonian / USGS weekly report relays the department: heat in Marum crater pointed to lava effusion or small explosive bursts at two active cones on the crater floor, last seen in October, while earthquakes stayed high and sulfur dioxide kept coming out.[[weekly]]"
+    "The Smithsonian / USGS weekly report of November 26 – December 2, 2026 relayed the department: heat in Marum crater pointed to lava effusion or small explosive bursts at two active cones on the crater floor, last seen in October, while earthquakes stayed high and sulfur dioxide kept coming out.[[wvar2026]]"
    ]
   },
   {
@@ -187,6 +187,12 @@
    "publisher": "Smithsonian / USGS",
    "title": "Weekly Volcanic Activity Report",
    "url": "https://volcano.si.edu/reports_weekly.cfm"
+  },
+  {
+   "id": "wvar2026",
+   "publisher": "Global Volcanism Program, Smithsonian Institution and U.S. Geological Survey",
+   "title": "Weekly Volcanic Activity Report, November 26 – December 2, 2026: Ambrym",
+   "url": "https://volcano.si.edu/showreport.cfm?gvpvar=GVP.WVAR20261126-257040"
   },
   {
    "id": "vmgd",
