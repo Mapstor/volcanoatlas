@@ -1,0 +1,99 @@
+PASS api first result for 'volcanoes in indonesia' - /volcanoes-in-indonesia of 11
+PASS api first result for 'kilauea hawaii' - /volcano/kilauea of 1
+PASS api first result for 'is kelud still active' - /volcano/kelud of 1
+PASS api first result for 'popocatepetl' - /volcano/popocatepetl of 1
+PASS api first result for 'mt fuji' - /volcano/fujisan of 1
+PASS api first result for 'stromboli' - /volcano/stromboli of 1
+PASS api first result for 'white island' - /volcano/whakaari-white-island of 1
+PASS api 'himalay' finds nothing - 0
+PASS api 'volcanoes' (stop words only) still finds pages - 52
+PASS chromium-1440 /volcano/ahyi opens at zoom 4 - [4]
+PASS chromium-1440 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS chromium-1440 /volcano/alaid opens at zoom 5 - [5]
+PASS chromium-1440 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS chromium-1440 /volcano/kelud opens at zoom 5 - [5]
+PASS chromium-1440 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS chromium-1440 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS chromium-1440 results box carries data-clarity-mask
+PASS chromium-1440 no-result notice does not repeat the typed words
+PASS chromium-1440 no-result links - ['/volcanoes', '/countries']
+PASS chromium-1440 no sideways scroll with the dialog open - 0px
+PASS chromium-1440 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS chromium-1440 'volcanoes in indonesia' lists Indonesia first
+PASS chromium-1440 the first result opens /volcanoes-in-indonesia
+PASS chromium-1440 no script errors
+PASS chromium-390 /volcano/ahyi opens at zoom 4 - [4]
+PASS chromium-390 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS chromium-390 /volcano/alaid opens at zoom 5 - [5]
+PASS chromium-390 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS chromium-390 /volcano/kelud opens at zoom 5 - [5]
+PASS chromium-390 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS chromium-390 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS chromium-390 results box carries data-clarity-mask
+PASS chromium-390 no-result notice does not repeat the typed words
+PASS chromium-390 no-result links - ['/volcanoes', '/countries']
+PASS chromium-390 no sideways scroll with the dialog open - 0px
+PASS chromium-390 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS chromium-390 'volcanoes in indonesia' lists Indonesia first
+PASS chromium-390 the first result opens /volcanoes-in-indonesia
+PASS chromium-390 no script errors
+PASS firefox-1440 /volcano/ahyi opens at zoom 4 - [4]
+PASS firefox-1440 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS firefox-1440 /volcano/alaid opens at zoom 5 - [5]
+PASS firefox-1440 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS firefox-1440 /volcano/kelud opens at zoom 5 - [5]
+PASS firefox-1440 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS firefox-1440 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS firefox-1440 results box carries data-clarity-mask
+PASS firefox-1440 no-result notice does not repeat the typed words
+PASS firefox-1440 no-result links - ['/volcanoes', '/countries']
+PASS firefox-1440 no sideways scroll with the dialog open - 0px
+PASS firefox-1440 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS firefox-1440 'volcanoes in indonesia' lists Indonesia first
+PASS firefox-1440 the first result opens /volcanoes-in-indonesia
+PASS firefox-1440 no script errors
+PASS firefox-390 /volcano/ahyi opens at zoom 4 - [4]
+PASS firefox-390 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS firefox-390 /volcano/alaid opens at zoom 5 - [5]
+PASS firefox-390 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS firefox-390 /volcano/kelud opens at zoom 5 - [5]
+PASS firefox-390 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS firefox-390 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS firefox-390 results box carries data-clarity-mask
+PASS firefox-390 no-result notice does not repeat the typed words
+PASS firefox-390 no-result links - ['/volcanoes', '/countries']
+PASS firefox-390 no sideways scroll with the dialog open - 0px
+PASS firefox-390 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS firefox-390 'volcanoes in indonesia' lists Indonesia first
+PASS firefox-390 the first result opens /volcanoes-in-indonesia
+PASS firefox-390 no script errors
+PASS webkit-1440 /volcano/ahyi opens at zoom 4 - [4]
+PASS webkit-1440 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS webkit-1440 /volcano/alaid opens at zoom 5 - [5]
+PASS webkit-1440 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS webkit-1440 /volcano/kelud opens at zoom 5 - [5]
+PASS webkit-1440 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS webkit-1440 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS webkit-1440 results box carries data-clarity-mask
+PASS webkit-1440 no-result notice does not repeat the typed words
+PASS webkit-1440 no-result links - ['/volcanoes', '/countries']
+PASS webkit-1440 no sideways scroll with the dialog open - 0px
+PASS webkit-1440 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS webkit-1440 'volcanoes in indonesia' lists Indonesia first
+PASS webkit-1440 the first result opens /volcanoes-in-indonesia
+PASS webkit-1440 no script errors
+PASS webkit-390 /volcano/ahyi opens at zoom 4 - [4]
+PASS webkit-390 /volcano/ahyi sends map_zoom on zoom-out - [{"direction": "out", "zoom": 3, "template": "basic"}]
+PASS webkit-390 /volcano/alaid opens at zoom 5 - [5]
+PASS webkit-390 /volcano/alaid sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "basic"}]
+PASS webkit-390 /volcano/kelud opens at zoom 5 - [5]
+PASS webkit-390 /volcano/kelud sends map_zoom on zoom-out - [{"direction": "out", "zoom": 4, "template": "profile"}]
+PASS webkit-390 /volcano/stromboli sends map_zoom on zoom-out - [{"direction": "out", "zoom": 6, "template": "record"}]
+PASS webkit-390 results box carries data-clarity-mask
+PASS webkit-390 no-result notice does not repeat the typed words
+PASS webkit-390 no-result links - ['/volcanoes', '/countries']
+PASS webkit-390 no sideways scroll with the dialog open - 0px
+PASS webkit-390 one search_no_results event - [{"word_count": 1, "tab": "all"}]
+PASS webkit-390 'volcanoes in indonesia' lists Indonesia first
+PASS webkit-390 the first result opens /volcanoes-in-indonesia
+PASS webkit-390 no script errors

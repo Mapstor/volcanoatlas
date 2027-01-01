@@ -1,0 +1,80 @@
+▲ Next.js 16.4.6 (Turbopack)
+- Local:         http://localhost:3100
+- Network:       http://10.1.0.58:3100
+✓ Ready in 387ms
+✓ Running next.config.ts took 43ms
+Attention: Next.js now collects completely anonymous telemetry regarding usage.
+This information is used to shape Next.js' roadmap and prioritize features.
+You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+https://nextjs.org/telemetry
+
+
+Browserslist: browsers data (caniuse-lite) is 12 months old. Please run:
+  npx update-browserslist-db@latest
+  Why you should do it regularly: https://github.com/browserslist/update-db#readme
+○ Compiling / ...
+ GET / 200 in 1107ms (next.js: 175ms, application-code: 932ms)
+ GET / 200 in 348ms (next.js: 1.3ms, application-code: 347ms)
+ GET /volcano/ahyi 200 in 713ms (next.js: 21ms, generate-params: 488ms, application-code: 205ms)
+ GET /volcano/alaid 200 in 204ms (next.js: 1.2ms, generate-params: 20ms, application-code: 184ms)
+ GET /volcano/kelud 200 in 256ms (next.js: 1.4ms, generate-params: 0.0ms, application-code: 255ms)
+ GET /volcano/stromboli 200 in 390ms (next.js: 1.3ms, generate-params: 0.0ms, application-code: 389ms)
+ GET /api/search?q=etna 200 in 153ms (next.js: 58ms, application-code: 95ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 60ms (next.js: 1.2ms, application-code: 59ms)
+ GET /api/search?q=kilauea%20hawaii&category=all&limit=10 200 in 67ms (next.js: 2ms, application-code: 64ms)
+ GET /api/search?q=is%20kelud%20still%20active&category=all&limit=10 200 in 47ms (next.js: 1.6ms, application-code: 46ms)
+ GET /api/search?q=popocatepetl&category=all&limit=10 200 in 43ms (next.js: 0.8ms, application-code: 42ms)
+ GET /api/search?q=mt%20fuji&category=all&limit=10 200 in 45ms (next.js: 0.8ms, application-code: 44ms)
+ GET /api/search?q=stromboli&category=all&limit=10 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET /api/search?q=white%20island&category=all&limit=10 200 in 64ms (next.js: 1.1ms, application-code: 63ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET /api/search?q=volcanoes&category=all&limit=10 200 in 43ms (next.js: 0.7ms, application-code: 42ms)
+ GET /volcano/ahyi 200 in 301ms (next.js: 1.1ms, generate-params: 18ms, application-code: 281ms)
+ GET /volcano/alaid 200 in 217ms (next.js: 0.9ms, generate-params: 18ms, application-code: 198ms)
+ GET /volcano/kelud 200 in 260ms (next.js: 0.9ms, generate-params: 17ms, application-code: 242ms)
+ GET /volcano/stromboli 200 in 388ms (next.js: 0.8ms, generate-params: 17ms, application-code: 370ms)
+ GET / 200 in 400ms (next.js: 1.3ms, application-code: 399ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 78ms (next.js: 1.0ms, application-code: 77ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 61ms (next.js: 0.7ms, application-code: 60ms)
+ GET /volcanoes-in-indonesia 200 in 785ms (next.js: 21ms, generate-params: 482ms, application-code: 282ms)
+[browser] Detected `scroll-behavior: smooth` on the `<html>` element. To disable smooth scrolling during route transitions, add `data-scroll-behavior="smooth"` to your <html> element. Learn more: https://nextjs.org/docs/messages/missing-data-scroll-behavior
+ GET /volcano/ahyi 200 in 337ms (next.js: 1.0ms, generate-params: 31ms, application-code: 305ms)
+ GET /volcano/alaid 200 in 178ms (next.js: 0.9ms, generate-params: 19ms, application-code: 158ms)
+ GET /volcano/kelud 200 in 203ms (next.js: 0.8ms, generate-params: 17ms, application-code: 185ms)
+ GET /volcano/stromboli 200 in 319ms (next.js: 0.9ms, generate-params: 19ms, application-code: 298ms)
+ GET / 200 in 331ms (next.js: 0.7ms, application-code: 330ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 46ms (next.js: 1.0ms, application-code: 45ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 57ms (next.js: 0.7ms, application-code: 57ms)
+ GET /volcanoes-in-indonesia 200 in 273ms (next.js: 1.6ms, generate-params: 17ms, application-code: 254ms)
+ GET /volcano/ahyi 200 in 284ms (next.js: 1.3ms, generate-params: 22ms, application-code: 260ms)
+ GET /volcano/alaid 200 in 171ms (next.js: 0.8ms, generate-params: 12ms, application-code: 158ms)
+ GET /volcano/kelud 200 in 239ms (next.js: 0.9ms, generate-params: 19ms, application-code: 219ms)
+ GET /volcano/stromboli 200 in 286ms (next.js: 0.8ms, generate-params: 19ms, application-code: 267ms)
+ GET / 200 in 430ms (next.js: 1.3ms, application-code: 428ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 76ms (next.js: 1.0ms, application-code: 75ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 55ms (next.js: 1.0ms, application-code: 54ms)
+ GET /volcanoes-in-indonesia 200 in 284ms (next.js: 1.4ms, generate-params: 20ms, application-code: 263ms)
+ GET /volcano/ahyi 200 in 170ms (next.js: 0.9ms, generate-params: 21ms, application-code: 148ms)
+ GET /volcano/alaid 200 in 173ms (next.js: 0.8ms, generate-params: 20ms, application-code: 153ms)
+ GET /volcano/kelud 200 in 247ms (next.js: 0.8ms, generate-params: 20ms, application-code: 226ms)
+ GET /volcano/stromboli 200 in 293ms (next.js: 1.0ms, generate-params: 20ms, application-code: 271ms)
+ GET / 200 in 334ms (next.js: 1.3ms, application-code: 333ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 56ms (next.js: 1.2ms, application-code: 55ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 48ms (next.js: 0.9ms, application-code: 47ms)
+ GET /volcanoes-in-indonesia 200 in 532ms (next.js: 1.2ms, generate-params: 23ms, application-code: 507ms)
+ GET /volcano/ahyi 200 in 189ms (next.js: 1.2ms, generate-params: 22ms, application-code: 166ms)
+ GET /volcano/alaid 200 in 174ms (next.js: 0.8ms, generate-params: 21ms, application-code: 153ms)
+ GET /volcano/kelud 200 in 229ms (next.js: 0.9ms, generate-params: 21ms, application-code: 208ms)
+ GET /volcano/stromboli 200 in 333ms (next.js: 0.7ms, generate-params: 21ms, application-code: 311ms)
+ GET / 200 in 338ms (next.js: 1.1ms, application-code: 337ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 45ms (next.js: 0.8ms, application-code: 45ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 46ms (next.js: 0.7ms, application-code: 45ms)
+ GET /volcanoes-in-indonesia 200 in 318ms (next.js: 1.5ms, generate-params: 19ms, application-code: 297ms)
+ GET /volcano/ahyi 200 in 297ms (next.js: 1.1ms, generate-params: 32ms, application-code: 264ms)
+ GET /volcano/alaid 200 in 172ms (next.js: 0.9ms, generate-params: 21ms, application-code: 150ms)
+ GET /volcano/kelud 200 in 222ms (next.js: 0.9ms, generate-params: 20ms, application-code: 201ms)
+ GET /volcano/stromboli 200 in 287ms (next.js: 0.7ms, generate-params: 19ms, application-code: 266ms)
+ GET / 200 in 316ms (next.js: 0.7ms, application-code: 315ms)
+ GET /api/search?q=himalay&category=all&limit=10 200 in 48ms (next.js: 0.8ms, application-code: 47ms)
+ GET /api/search?q=volcanoes%20in%20indonesia&category=all&limit=10 200 in 56ms (next.js: 0.7ms, application-code: 56ms)
+ GET /volcanoes-in-indonesia 200 in 360ms (next.js: 1.3ms, generate-params: 22ms, application-code: 336ms)
